@@ -421,6 +421,11 @@
         "text": "People today make God's house a house of merchandise when their minds are full of worries about worldly business while they attend religious exercises.",
         "modality": "warning",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "Henry states it as a fact ('Those now make God's house...'). The warning is implied, not imperative, so the declarative form should stay."
       }
     },
     {
@@ -444,6 +449,11 @@
         "text": "People also make God's house a house of merchandise when they perform Divine offices out of love of gain.",
         "modality": "warning",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "This is the same declarative sentence as idea 3, joined by 'or'. It is an assertion, not an explicit warning."
       }
     },
     {
@@ -557,6 +567,11 @@
         "text": "People go wrong when they take literally what Scripture says figuratively.",
         "modality": "warning",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "'Men mistake by understanding...' is a general statement of fact, not a warning or exhortation."
       }
     },
     {
@@ -598,8 +613,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "The first public work we find Christ doing was driving the traders out of the temple. The covetous priests and rulers had encouraged these traders to turn its courts into a market-place. Those whose minds are filled with worries about worldly business while they attend religious exercises, or who perform Divine offices for love of gain, now make God's house a house of merchandise. Having cleansed the temple in this way, Christ gave a sign to those who demanded one, to prove his authority for doing it. He foretells his death through the malice of the Jews: Destroy ye this temple; I will allow you to destroy it. He foretells his resurrection by his own power: In three days I will raise it up. Christ took his own life back again. Men go wrong by taking literally what the Scripture says figuratively. When Jesus had risen from the dead, his disciples remembered that he had said this. It helps much in understanding the Divine word to observe the fulfilling of the Scriptures.",
+  "text_hash": "7ee7876267ffde935f2c5f2f1390a8797134b4d92fea37f1731a60ffd29cf3c1",
   "code_checks": [
     {
       "check": "references",
@@ -613,8 +628,8 @@
     },
     {
       "check": "new_proper_nouns",
-      "result": "fail",
-      "detail": "not in the original: Jews"
+      "result": "pass",
+      "detail": "none added"
     },
     {
       "check": "protected_words",
@@ -628,8 +643,8 @@
     },
     {
       "check": "names_and_numbers",
-      "result": "warn",
-      "detail": "missing: Jews'"
+      "result": "pass",
+      "detail": "all present"
     },
     {
       "check": "length_ratio",
@@ -644,7 +659,8 @@
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"a house of merchandise\"; \"Destroy ye this temple\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"a house of merchandise\"; \"Destroy ye this temple\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -662,27 +678,105 @@
           "note": "Sentence 7: 'he has said this' is rendered as 'he had said this', the intended tense."
         }
       ],
-      "check": null
+      "check": {
+        "packet_hash": "d61103a64a36fc938faf172265f0fa7d782aea4328028f808375f4b826722844",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "'he had said this' fixes the tense of Henry's 'he has said this'. The meaning is unchanged."
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "dated_view",
+            "detail": "Henry's view here may read as dated or harsh today.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
-  "tags": [],
+  "ai_modernized": true,
+  "tags": [
+    "dated_view"
+  ],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T17:10:23.665Z"
   }
 }
