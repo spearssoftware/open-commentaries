@@ -18,13 +18,544 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "d9bc93014cc49e8bcbdda6dfce2cf4e022aada620726f7d96837c2400d6a0bfe",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Satan prompts men to excesses by which they murder themselves and others.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Satan",
+            "men"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "What Satan puts into the mind tends to ruin men's souls.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Satan",
+            "men's souls"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He is the great promoter of falsehood of every kind.",
+          "modality": "assertion",
+          "strength": "every kind",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He is a liar.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "All his temptations are carried on by calling evil good and good evil, and by promising freedom in sin.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "his temptations"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He is the author of all lies.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Liars resemble and obey him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "liars",
+            "whom"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "All liars shall have their portion with him for ever.",
+          "modality": "warning",
+          "strength": "all; for ever",
+          "referents": [
+            "all liars",
+            "whom"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The special lusts of the devil are spiritual wickedness, the lusts of the mind, corrupt reasonings, pride and envy, wrath and malice, enmity to good, and enticing others to evil.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the devil"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Here 'the truth' should be understood as the revealed will of God concerning the salvation of men by Jesus Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the truth",
+            "God",
+            "Jesus Christ",
+            "men"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "This truth is what Christ was now preaching, and what the Jews opposed.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the Jews",
+            "the truth"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "d9bc93014cc49e8bcbdda6dfce2cf4e022aada620726f7d96837c2400d6a0bfe",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Satan prompts men to excesses by which they murder themselves and others.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Satan",
+            "men"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "What Satan puts into the mind tends to ruin men's souls.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "men's souls"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He is the great promoter of every kind of falsehood.",
+          "modality": "assertion",
+          "strength": "every kind",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He is a liar.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "All his temptations work by calling evil good and good evil, and by promising freedom in sin.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "his temptations"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He is the author of all lies.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Liars resemble and obey him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "liars",
+            "whom"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "All liars shall have their portion with him for ever.",
+          "modality": "warning",
+          "strength": "all; for ever",
+          "referents": [
+            "all liars",
+            "whom"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The devil's special lusts are spiritual wickedness: the lusts of the mind and corrupt reasonings, pride and envy, wrath and malice, enmity to good, and enticing others to evil.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the devil"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Here, 'the truth' means God's revealed will about the salvation of men by Jesus Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the truth",
+            "God",
+            "Jesus Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "This truth is what Christ was now preaching, and the Jews opposed it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the Jews"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Satan prompts men to excesses by which they murder themselves and others.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Satan",
+        "men"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "What Satan puts into the mind tends to ruin men's souls.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Satan",
+        "men's souls",
+        "he"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "He is the great promoter of falsehood of every kind.",
+      "modality": "assertion",
+      "strength": "every kind",
+      "referents": [
+        "He"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "He is a liar.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "All his temptations are carried on by calling evil good and good evil, and by promising freedom in sin.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "his temptations"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "He is the author of all lies.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "He"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Liars resemble and obey him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "liars",
+        "whom"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "All liars shall have their portion with him for ever.",
+      "modality": "warning",
+      "strength": "all; for ever",
+      "referents": [
+        "all liars",
+        "whom"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "The special lusts of the devil are spiritual wickedness, the lusts of the mind, corrupt reasonings, pride and envy, wrath and malice, enmity to good, and enticing others to evil.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the devil"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "Here 'the truth' should be understood as the revealed will of God concerning the salvation of men by Jesus Christ.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the truth",
+        "God",
+        "Jesus Christ",
+        "men"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "This truth is what Christ was now preaching, and what the Jews opposed.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "the Jews",
+        "the truth"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Satan prompts men to excesses by which they murder themselves and others, while what he puts into the mind tends to ruin men's souls. He is the great promoter of falsehood of every kind. He is a liar; all his temptations are carried out by calling evil good and good evil, and by promising freedom in sin. He is the author of all lies. Liars resemble and obey him, and all liars will have their portion with him forever. The special lusts of the devil are spiritual wickedness, the lusts of the mind, corrupt reasonings, pride and envy, wrath and malice, hostility to good, and enticing others to evil. By \"the truth\" here, understand the revealed will of God concerning the salvation of men by Jesus Christ: the truth Christ was now preaching, and which the Jews opposed.",
+      "modernizer_packet_hash": "95bd3c4f712e40e234bfd6e06f94bd628212dbe24ac6d2fcd186d9eaf3435012",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -33,10 +564,13 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",

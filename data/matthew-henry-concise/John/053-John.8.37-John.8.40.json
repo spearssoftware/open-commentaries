@@ -18,28 +18,625 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "f3091b25a8eb5f2248e668a6624af57d270ef5e40226f83c914d67dd55799a4a",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord opposed the proud and empty confidence of these Jews.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "these Jews"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He showed that being descended from Abraham could not benefit those whose spirit was the opposite of his.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "their descent from Abraham",
+            "those of a contrary spirit to him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Where the word of God has no place, no good can be expected.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "the word of God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Where the word of God has no place, room is left for every kind of wickedness.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the word of God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "A sick person who turns away from his doctor and will take neither medicine nor food is beyond hope of recovery.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "A sick person",
+            "his physician"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The truth both heals and feeds the hearts of those who receive it.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "The truth",
+            "those who receive it"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The truth taught by philosophers does not have this power and effect; only the truth of God has it.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "The truth taught by philosophers",
+            "the truth of God"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Those who claim Abraham's privileges must do Abraham's works.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those who claim the privileges of Abraham"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They must be strangers and temporary residents in this world.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those who claim the privileges of Abraham"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They must keep up the worship of God in their families.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those who claim the privileges of Abraham"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They must always walk before God.",
+          "modality": "exhortation",
+          "strength": "always",
+          "referents": [
+            "Those who claim the privileges of Abraham"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "f3091b25a8eb5f2248e668a6624af57d270ef5e40226f83c914d67dd55799a4a",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord opposed the proud and empty confidence of these Jews.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "these Jews"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He showed that being descended from Abraham could not benefit those whose spirit was the opposite of his.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "their descent from Abraham",
+            "those of a contrary spirit to him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Where the word of God has no place, no good can be expected.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "the word of God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Where the word of God has no place, room is left for every kind of wickedness.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the word of God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "A sick person who turns away from his doctor and will take neither medicine nor food is beyond hope of recovery.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "A sick person",
+            "his physician"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The truth both heals and nourishes the hearts of those who receive it.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "The truth",
+            "those who receive it"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The truth taught by philosophers does not have this power and effect; only the truth of God does.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "The truth taught by philosophers",
+            "the truth of God"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Those who claim the privileges of Abraham must do Abraham's works.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those who claim the privileges of Abraham"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They must be strangers and sojourners in this world.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those who claim the privileges of Abraham"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They must keep up the worship of God in their families.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those who claim the privileges of Abraham"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They must always walk before God.",
+          "modality": "exhortation",
+          "strength": "always",
+          "referents": [
+            "Those who claim the privileges of Abraham"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Our Lord opposed the proud and empty confidence of these Jews.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Our Lord",
+        "these Jews"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "He showed that being descended from Abraham could not benefit those whose spirit was the opposite of his.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "their descent from Abraham",
+        "those of a contrary spirit to him"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Where the word of God has no place, no good can be expected.",
+      "modality": "assertion",
+      "strength": "no",
+      "referents": [
+        "the word of God"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Where the word of God has no place, room is left for every kind of wickedness.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "the word of God"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "A sick person who turns away from his doctor and will take neither medicine nor food is beyond hope of recovery.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "A sick person",
+        "his physician"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "A sick person who turns away from his doctor and will take neither medicine nor food is beyond hope of recovery.",
+        "modality": "conditional",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "Henry states a general fact about a type of sick person; the relative clause describes the subject and is not an if-then condition, so it is an assertion used as an illustration."
+      }
+    },
+    {
+      "n": 6,
+      "text": "The truth both heals and feeds the hearts of those who receive it.",
+      "modality": "assertion",
+      "strength": "both",
+      "referents": [
+        "The truth",
+        "those who receive it"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "The truth taught by philosophers does not have this power and effect; only the truth of God has it.",
+      "modality": "assertion",
+      "strength": "only",
+      "referents": [
+        "The truth taught by philosophers",
+        "the truth of God"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "Those who claim Abraham's privileges must do Abraham's works.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "Those who claim the privileges of Abraham"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "They must be strangers and temporary residents in this world.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "Those who claim the privileges of Abraham"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "They must keep up the worship of God in their families.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "Those who claim the privileges of Abraham"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "They must always walk before God.",
+      "modality": "exhortation",
+      "strength": "always",
+      "referents": [
+        "Those who claim the privileges of Abraham"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Our Lord opposed the proud and empty confidence of these Jews. He showed that their descent from Abraham could not benefit those whose spirit was the opposite of his. Where the word of God has no place, no good is to be expected; room is left there for all wickedness. A sick person who turns away from his doctor, and will take neither medicine nor food, is beyond hope of recovery. The truth both heals and nourishes the hearts of those who receive it. The truth taught by philosophers does not have this power and effect; only the truth of God has it. Those who claim the privileges of Abraham must do Abraham's works. They must be strangers and temporary residents in this world, keep up the worship of God in their families, and always walk before God.",
+  "text_hash": "dabef885465c9e37118f86cc12a68872c415833e152f7a034e1dbb0fe6851b4a",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.05 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Our Lord opposed the proud and empty confidence of these Jews. He showed that their descent from Abraham could not benefit those whose spirit was the opposite of his. Where the word of God has no place, no good is to be expected; room is left there for all wickedness. A sick person who turns away from his doctor, and will take neither medicine nor food, is beyond hope of recovery. The truth both heals and nourishes the hearts of those who receive it. The truth taught by philosophers does not have this power and effect; only the truth of God has it. Those who claim the privileges of Abraham must do Abraham's works. They must be strangers and temporary residents in this world, keep up the worship of God in their families, and always walk before God.",
+      "modernizer_packet_hash": "ddb4ddd6871773388f3307973ffd9b13fa2029e85f78c8e0a5e70d2eeabc42e6",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "bf1adaa9b133f5ad57c57d50e37d76f16d4a327023ac036ea0cda7988694eba5",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:39:24.973Z"
   }
 }
