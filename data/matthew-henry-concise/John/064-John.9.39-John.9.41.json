@@ -461,6 +461,11 @@
         "text": "Because they reject it, the guilt of their sin stays unpardoned and the power of their sin stays unbroken.",
         "modality": "assertion",
         "strength": "therefore"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "therefore",
+        "note": "Henry asserts a causal link ('therefore'): rejecting the gospel is why the guilt stays unpardoned and the power stays unbroken. The modern text keeps 'therefore' for both results."
       }
     },
     {
@@ -482,8 +487,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Christ came into the world to give sight to those who were spiritually blind. He also came so that those who see might be made blind: so that those who have a high opinion of their own wisdom might be sealed up in ignorance. The preaching of the cross was thought to be foolishness by those who, through carnal wisdom, did not know God. Nothing fortifies men's corrupt hearts against the convictions of the word more than the high opinion others have of them, as if all that won applause with men must obtain acceptance with God. Christ silenced them. But the sin of the self-conceited and self-confident remains. They reject the gospel of grace; therefore the guilt of their sin remains unpardoned, and the power of their sin remains unbroken.",
+  "text_hash": "c71c9ed13217c163a58d6cedb21b3c796fba4a0edf592b3c21821e6dd85e588f",
   "code_checks": [
     {
       "check": "references",
@@ -528,7 +533,8 @@
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"that those who see might be made blind\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"that those who see might be made blind\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -541,27 +547,91 @@
       "modernizer_packet_hash": "ad22ccc5472703ee9ed441bbe2346a6e3869668fcec52059745893bb6c638cca",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "af3b3762c37c5c24c75d27aebd12f415f85083f073f21c0426297e3b44f1d2ee",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:57:04.469Z"
   }
 }
