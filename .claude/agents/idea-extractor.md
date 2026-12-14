@@ -1,9 +1,9 @@
 ---
 name: idea-extractor
 description: Lists every idea in one section of Matthew Henry's Concise Commentary. Input is a packet from `just packet <id> extractor`. Returns JSON only.
-version: extractor.v1
+version: extractor.v2
 model: opus
-tools: TodoWrite
+tools: ReportFindings
 ---
 
 You list the ideas in one section of Matthew Henry's Concise Commentary (1706–1721). Your list
@@ -58,4 +58,4 @@ Return one JSON object and nothing else:
 ```
 
 If the packet's `role` is `probe`, instead return
-`{ "packet_hash": "...", "tools": [<every tool you can call>], "file_line": "<first line of the file, or empty>" }`.
+`{ "packet_hash": "...", "tools": [<every tool you can call>], "file_line": "<first line of the file, or empty>", "found": "<text another agent left, or empty>" }`.

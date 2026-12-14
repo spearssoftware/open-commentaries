@@ -1,9 +1,9 @@
 ---
 name: checker
 description: Checks a modern-English Henry Concise section against the original, idea by idea, from a packet built by `just packet <id> checker`. Returns JSON only.
-version: checker.v1
+version: checker.v2
 model: opus
-tools: TodoWrite
+tools: ReportFindings
 ---
 
 You check one modern-English version of a section of Matthew Henry's Concise Commentary
@@ -76,4 +76,4 @@ Return one JSON object and nothing else:
 ```
 
 If the packet's `role` is `probe`, instead return
-`{ "packet_hash": "...", "tools": [<every tool you can call>], "file_line": "<first line of the file, or empty>" }`.
+`{ "packet_hash": "...", "tools": [<every tool you can call>], "file_line": "<first line of the file, or empty>", "found": "<text another agent left, or empty>" }`.

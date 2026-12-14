@@ -15,6 +15,15 @@ export const ROLE_FILES = {
   mutator: "mutator",
 } as const;
 export type Role = keyof typeof ROLE_FILES;
+
+/**
+ * The one tool every role file lists. A role file must name an explicit allowlist (an empty or
+ * unrecognized list spawns nothing), so it names a tool that cannot read files and has no
+ * read-back: ReportFindings only posts to the host UI, and no role can read what it posts.
+ */
+export const ROLE_TOOL = "ReportFindings";
+/** The harness's own reply channel from a subagent to the driver; a probe may report it. */
+export const REPLY_TOOLS = ["SubagentHandback"];
 export const ROLES = Object.keys(ROLE_FILES) as Role[];
 
 export interface RoleFile {
@@ -123,5 +132,5 @@ export const OUTPUT_SCHEMAS: Record<Role | "probe", JsonSchema> = {
     idea: int,
     description: str,
   }),
-  probe: obj({ packet_hash: str, tools: strings, file_line: str }),
+  probe: obj({ packet_hash: str, tools: strings, file_line: str, found: str }),
 };

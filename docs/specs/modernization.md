@@ -173,9 +173,14 @@ enforced, not assumed.
   notes on those flags, labeled as claims rather than evidence. It never holds the modernizer's
   role file, its reasoning, or earlier drafts.
 - Each driver session starts with `just probe-agents`, which prints a probe packet asking each
-  tool-less role to list its tools and read a repo file; `just probe-check` checks each reply.
-  The run stops if any role has a tool beyond `TodoWrite` (listed only so the role file can
-  name an explicit, harmless allowlist) or can read the repo.
+  tool-less role to list its tools, read a repo file, leave a canary string where another agent
+  could find it, and look for a canary left by an earlier role. The driver sends the probes one
+  at a time, in order, and `just probe-check` checks each reply. The run stops if any role has a
+  tool beyond `ReportFindings` (listed only so the role file can name an explicit, harmless
+  allowlist: it posts to the host UI, cannot read files, and nothing can read back what it
+  posts), can read the repo, or finds another role's canary. The harness's own reply channel to
+  the driver (`SubagentHandback`) may be reported and is allowed. Claude Code reads role files at
+  session start, so a role-file change takes effect only in a new session.
 - The GPT verifier keeps the October isolation unchanged: fresh empty temp directory, stdin only,
   settings, memory, tools, and instruction files disabled, read-only sandbox.
 

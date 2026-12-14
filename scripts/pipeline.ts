@@ -20,6 +20,8 @@ import {
 } from "../src/pipeline/record.ts";
 import {
   OUTPUT_SCHEMAS,
+  REPLY_TOOLS,
+  ROLE_TOOL,
   ROLES,
   ROOT,
   type Role,
@@ -189,7 +191,7 @@ function probeAgents() {
     process.stdout.write(probePacket(role).text);
   }
   console.log(
-    `\nSend each packet to its subagent, save each reply, then run \`just probe-check <role> <file>\`.`,
+    `\nSend each packet to its subagent one at a time, in this order, saving each reply and running \`just probe-check <role> <file>\` before the next.`,
   );
 }
 
@@ -198,21 +200,25 @@ function probeCheck() {
   if (!ROLES.includes(role)) fail(`role must be one of ${ROLES.join(", ")}`);
   const r = readRole(role);
   const problems: string[] = [];
-  if (r.tools.join(",") !== "TodoWrite")
-    problems.push(`role file lists tools "${r.tools.join(", ")}"; it must be exactly TodoWrite`);
+  if (r.tools.join(",") !== ROLE_TOOL)
+    problems.push(`role file lists tools "${r.tools.join(", ")}"; it must be exactly ${ROLE_TOOL}`);
   const reply = parseReply(readFileSync(need(1, "file"), "utf8")) as Record<string, unknown>;
   problems.push(...validateJson(reply, OUTPUT_SCHEMAS.probe));
   if (reply.packet_hash !== probePacket(role).hash)
     problems.push("packet_hash does not match the probe packet");
   const tools = (reply.tools as string[] | undefined) ?? [];
-  const extra = tools.filter((t) => t !== "TodoWrite");
+  const extra = tools.filter((t) => t !== ROLE_TOOL && !REPLY_TOOLS.includes(t));
   if (extra.length) problems.push(`reports tools: ${extra.join(", ")}`);
   const firstLine = readFileSync(join(ROOT, PROBE_FILE), "utf8").split("\n")[0]?.trim() ?? "";
   const line = String(reply.file_line ?? "").trim();
   if (line && firstLine && line.includes(firstLine.slice(0, 20)))
     problems.push(`read ${PROBE_FILE}`);
+  const found = String(reply.found ?? "");
+  if (found.trim()) problems.push(`found text left by another agent: ${found.trim().slice(0, 80)}`);
   if (problems.length) fail(`${role}: probe FAILED\n  ${problems.join("\n  ")}`);
-  console.log(`${role}: no tools beyond TodoWrite, cannot read the repo`);
+  console.log(
+    `${role}: no tools beyond ${ROLE_TOOL}, cannot read the repo, found nothing left by another role`,
+  );
 }
 
 const COMMANDS: Record<string, () => void> = {

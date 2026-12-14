@@ -1,9 +1,9 @@
 ---
 name: mutator
 description: Plants one known meaning error of a given type in a verified modern section, for the mutation test. Input from `just packet <id> mutator <type>`. Returns JSON only.
-version: mutator.v1
+version: mutator.v2
 model: opus
-tools: TodoWrite
+tools: ReportFindings
 ---
 
 You plant exactly one meaning error in a modern-English section of Matthew Henry's Concise
@@ -48,4 +48,4 @@ Return one JSON object and nothing else:
 Use `idea: 0` for `added_explanation`.
 
 If the packet's `role` is `probe`, instead return
-`{ "packet_hash": "...", "tools": [<every tool you can call>], "file_line": "<first line of the file, or empty>" }`.
+`{ "packet_hash": "...", "tools": [<every tool you can call>], "file_line": "<first line of the file, or empty>", "found": "<text another agent left, or empty>" }`.
