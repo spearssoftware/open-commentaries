@@ -26,10 +26,536 @@
       "kjv_text": "And he shall go before him in the spirit and power of Elias, to turn the hearts of the fathers to the children, and the disobedient to the wisdom of the just; to make ready a people prepared for the Lord.",
       "bsb_text": "And he will go on before the Lord in the spirit and power of Elijah, to turn the hearts of the fathers to their children and the disobedient to the wisdom of the righteous — to make ready a people prepared for the Lord.”",
       "bsb_note": null
+    },
+    {
+      "span": "that Prophet",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "da1d2db32f041c43ba193b147d99757996f71b0bffa5d9547a4f5dc4e155a465",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "John denies that he is the Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "the Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Christ was at that time expected and waited for.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He came in the spirit and power of Elias.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "Elias"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He was not Elias in person.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "Elias"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "John was not that Prophet whom Moses said the Lord would raise up to them from among their brethren, like Moses.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "that Prophet",
+            "Moses",
+            "the Lord",
+            "them",
+            "their brethren"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He was not the kind of prophet they expected, one who would rescue them from the Romans.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "they",
+            "them",
+            "the Romans"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He gave an account of himself that might stir and awaken them to listen to him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He baptized the people with water as a profession of repentance.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the people"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "His baptism with water was also an outward sign of the spiritual blessings the Messiah would give them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the Messiah",
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The Messiah was in the midst of them, though they did not know him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Messiah",
+            "them",
+            "they",
+            "him"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He was unworthy to do even the lowest service for the Messiah.",
+          "modality": "assertion",
+          "strength": "the meanest",
+          "referents": [
+            "he",
+            "the Messiah"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": [
+        "spirit and power of Elias",
+        "that Prophet"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "da1d2db32f041c43ba193b147d99757996f71b0bffa5d9547a4f5dc4e155a465",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "John denies that he is the Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "the Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Christ was at that time expected and waited for.",
+          "modality": "assertion",
+          "strength": "now",
+          "referents": [
+            "the Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He came in the spirit and power of Elias.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "Elias"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He was not Elias in person.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "Elias"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "John was not that Prophet whom Moses said the Lord would raise up for them from among their brethren, like Moses.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "that Prophet",
+            "Moses",
+            "the Lord",
+            "them"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He was not the kind of prophet they expected, one who would rescue them from the Romans.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "they",
+            "the Romans"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He gave an account of himself that might stir and awaken them to listen to him.",
+          "modality": "assertion",
+          "strength": "might",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He baptized the people with water as a profession of repentance.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the people"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "His water baptism was also an outward sign of the spiritual blessings the Messiah would confer on them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the people",
+            "the Messiah"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The Messiah was in the midst of them, though they did not know him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Messiah",
+            "them",
+            "they"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He was unworthy to do even the lowest service for the Messiah.",
+          "modality": "assertion",
+          "strength": "the meanest",
+          "referents": [
+            "he",
+            "the Messiah"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": [
+        "spirit and power of Elias"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "John denies that he is the Christ.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "John",
+        "the Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "The Christ was at that time expected and waited for.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "The Christ was at that time expected and waited for.",
+        "modality": "assertion",
+        "strength": "now"
+      }
+    },
+    {
+      "n": 3,
+      "text": "He came in the spirit and power of Elias.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "Elias"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "He was not Elias in person.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "Elias"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "John was not that Prophet whom Moses said the Lord would raise up to them from among their brethren, like Moses.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "John",
+        "that Prophet",
+        "Moses",
+        "the Lord",
+        "them",
+        "their brethren"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "He was not the kind of prophet they expected, one who would rescue them from the Romans.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "they",
+        "them",
+        "the Romans"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "He gave an account of himself that might stir and awaken them to listen to him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "them"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "He gave an account of himself that might stir and awaken them to listen to him.",
+        "modality": "assertion",
+        "strength": "might"
+      }
+    },
+    {
+      "n": 8,
+      "text": "He baptized the people with water as a profession of repentance.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "the people"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "His baptism with water was also an outward sign of the spiritual blessings the Messiah would give them.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "the Messiah",
+        "them",
+        "the people"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "The Messiah was in the midst of them, though they did not know him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Messiah",
+        "them",
+        "they",
+        "him"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "He was unworthy to do even the lowest service for the Messiah.",
+      "modality": "assertion",
+      "strength": "the meanest",
+      "referents": [
+        "he",
+        "the Messiah"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -43,7 +569,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

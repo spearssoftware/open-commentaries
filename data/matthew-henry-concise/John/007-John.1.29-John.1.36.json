@@ -44,10 +44,913 @@
       "kjv_text": "The next day John seeth Jesus coming unto him, and saith, Behold the Lamb of God, which taketh away the sin of the world.",
       "bsb_text": "The next day John saw Jesus coming toward him and said, “Look, the Lamb of God, who takes away the sin of the world!",
       "bsb_note": null
+    },
+    {
+      "span": "saw and bare record that he is the Son of God",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "Lamb of God",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "0626f4e0e75cd587a2f3f687afb60c2618e4d832a163fb6a1e55d77b6d2c42b2",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "John saw Jesus coming to him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "Jesus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "John pointed him out as the Lamb of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Passover lamb represented the salvation of sinners by faith in Christ: the shedding and sprinkling of its blood, the roasting and eating of its flesh, and all the other details of the ordinance.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the paschal lamb",
+            "sinners",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The lambs sacrificed every morning and evening can only refer to Christ, slain as a sacrifice to redeem us to God by his blood.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "the lambs sacrificed every morning and evening",
+            "Christ",
+            "us"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "John came as a preacher of repentance.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Even so, John told his followers to look for the pardon of their sins to Jesus only, and to his death.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "he",
+            "his followers",
+            "Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "It is consistent with God's glory to pardon all who depend on Christ's atoning sacrifice.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "God",
+            "all who depend on the atoning sacrifice of Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He takes away the sin of the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He purchases pardon for all who repent and believe the gospel.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "He",
+            "all that repent and believe the gospel"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "This encourages our faith.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our faith"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "If Christ takes away the sin of the world, why not my sin too?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "my sin"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "He bore sin for us, and so he carries it away from us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "us"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "God could have taken away sin by taking away the sinner, as he took away the sin of the old world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "the sinner",
+            "the old world"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "But here is a way of doing away with sin while sparing the sinner: by making his Son sin, that is, a sin-offering, for us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the sinner",
+            "his Son",
+            "us"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "See Jesus taking away sin, and let that make you hate sin and resolve against it.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "sin"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Let us not hold on to what the Lamb of God came to take away.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "the Lamb of God"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "To confirm his testimony about Christ, John declares what appeared at his baptism, in which God himself bore witness to him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "Christ",
+            "God himself",
+            "him"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He saw, and testified that he is the Son of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "he"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "The aim and object of John's testimony is that Jesus was the promised Messiah.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "Jesus"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "John took every opportunity that came to lead people to Christ.",
+          "modality": "assertion",
+          "strength": "every",
+          "referents": [
+            "John",
+            "people",
+            "Christ"
+          ],
+          "sentences": [
+            14
+          ]
+        }
+      ],
+      "quote_spans": [
+        "away the sin of the world",
+        "away the sin of the world",
+        "saw and bare record that he is the Son of God"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "0626f4e0e75cd587a2f3f687afb60c2618e4d832a163fb6a1e55d77b6d2c42b2",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "John saw Jesus coming to him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "Jesus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "John pointed him out as the Lamb of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Passover lamb represented the salvation of sinners by faith in Christ, through the shedding and sprinkling of its blood, the roasting and eating of its flesh, and all the other details of the ordinance.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the paschal lamb",
+            "sinners",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The lambs sacrificed every morning and evening can only refer to Christ, slain as a sacrifice to redeem us to God by his blood.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "the lambs sacrificed every morning and evening",
+            "Christ",
+            "us"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "John came as a preacher of repentance.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Yet John told his followers to look for the pardon of their sins to Jesus only, and to his death.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "he",
+            "his followers",
+            "Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "It agrees with God's glory to pardon all who depend on the atoning sacrifice of Christ.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "God",
+            "all who depend on the atoning sacrifice of Christ",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He takes away the sin of the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the world"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He purchases pardon for all who repent and believe the gospel.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "He",
+            "all that repent and believe the gospel"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "This encourages our faith.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our faith"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "If Christ takes away the sin of the world, then why not my sin?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "my sin"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "He bore sin for us, and so he bears it away from us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "us"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "God could have taken away sin by taking away the sinner, as he took away the sin of the old world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "the sinner",
+            "the old world"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "But here is a way of doing away with sin while sparing the sinner: by making his Son sin, that is, a sin-offering, for us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the sinner",
+            "his Son",
+            "us"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "See Jesus taking away sin, and let that produce hatred of sin and resolutions against it.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "sin"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Let us not hold fast to what the Lamb of God came to take away.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "the Lamb of God"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "To confirm his testimony about Christ, John declares the appearance at his baptism, in which God himself bore witness to him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "Christ",
+            "God himself",
+            "him"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He saw and bore record that he is the Son of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "he"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "The end and object of John's testimony is this: that Jesus was the promised Messiah.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "Jesus"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "John took every opportunity that offered to lead people to Christ.",
+          "modality": "assertion",
+          "strength": "every",
+          "referents": [
+            "John",
+            "people",
+            "Christ"
+          ],
+          "sentences": [
+            14
+          ]
+        }
+      ],
+      "quote_spans": [
+        "away the sin of the world",
+        "away the sin of the world",
+        "Lamb of God"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "John saw Jesus coming to him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "John",
+        "Jesus"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "John pointed him out as the Lamb of God.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "John",
+        "him"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "The Passover lamb represented the salvation of sinners by faith in Christ: the shedding and sprinkling of its blood, the roasting and eating of its flesh, and all the other details of the ordinance.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "the paschal lamb",
+        "sinners",
+        "Christ"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "The lambs sacrificed every morning and evening can only refer to Christ, slain as a sacrifice to redeem us to God by his blood.",
+      "modality": "assertion",
+      "strength": "only",
+      "referents": [
+        "the lambs sacrificed every morning and evening",
+        "Christ",
+        "us"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "John came as a preacher of repentance.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "John"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Even so, John told his followers to look for the pardon of their sins to Jesus only, and to his death.",
+      "modality": "assertion",
+      "strength": "only",
+      "referents": [
+        "he",
+        "his followers",
+        "Jesus"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "It is consistent with God's glory to pardon all who depend on Christ's atoning sacrifice.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "God",
+        "all who depend on the atoning sacrifice of Christ",
+        "Christ"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "He takes away the sin of the world.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "the world"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "He purchases pardon for all who repent and believe the gospel.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "He",
+        "all that repent and believe the gospel"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "This encourages our faith.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "our faith"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "If Christ takes away the sin of the world, why not my sin too?",
+      "modality": "question",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "my sin"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "He bore sin for us, and so he carries it away from us.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "us"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "God could have taken away sin by taking away the sinner, as he took away the sin of the old world.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "God",
+        "the sinner",
+        "the old world"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "But here is a way of doing away with sin while sparing the sinner: by making his Son sin, that is, a sin-offering, for us.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the sinner",
+        "his Son",
+        "us"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "See Jesus taking away sin, and let that make you hate sin and resolve against it.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "Jesus",
+        "sin"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "Let us not hold on to what the Lamb of God came to take away.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "us",
+        "the Lamb of God"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 17,
+      "text": "To confirm his testimony about Christ, John declares what appeared at his baptism, in which God himself bore witness to him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "John",
+        "Christ",
+        "God himself",
+        "him"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "He saw, and testified that he is the Son of God.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "he"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 19,
+      "text": "The aim and object of John's testimony is that Jesus was the promised Messiah.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "John",
+        "Jesus"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 20,
+      "text": "John took every opportunity that came to lead people to Christ.",
+      "modality": "assertion",
+      "strength": "every",
+      "referents": [
+        "John",
+        "people",
+        "Christ"
+      ],
+      "sentences": [
+        14
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -61,7 +964,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

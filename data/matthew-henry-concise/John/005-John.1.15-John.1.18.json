@@ -802,8 +802,66 @@
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.99 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"even grace\"; \"even grace,\"; \"holy, just, and good\""
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "In the order of time and in starting his work, Christ came after John, but in every other way he was before him. The expression clearly shows that Jesus existed before he appeared on earth as man. All fullness dwells in him, and from it alone fallen sinners have, and will receive, by faith, all that makes them wise, strong, holy, useful, and happy. All that we receive through Christ is summed up in this one word, grace; we have received \"even grace,\" a gift so great, so rich, so invaluable: the good will of God toward us, and the good work of God in us. The law of God is holy, just, and good; and we should make proper use of it. But we cannot get pardon, righteousness, or strength from it. It teaches us to adorn the doctrine of God our Saviour, but it cannot take the place of that doctrine. As no mercy comes from God to sinners except through Jesus Christ, no man can come to the Father except by him; no man can know God, except as he is made known in the only begotten and beloved Son.",
+      "modernizer_packet_hash": "457c37b7ba33b6f19ca767133365db952d9d9b405ddd653a8496ef2a7b67f6f0",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -813,11 +871,12 @@
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
