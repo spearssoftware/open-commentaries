@@ -1261,6 +1261,11 @@
         "text": "It was the best wine.",
         "modality": "assertion",
         "strength": "the best"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "'the best' is part of the plain statement of fact, not a hedge or intensifier; the modern text keeps it word for word."
       }
     },
     {
@@ -1338,6 +1343,11 @@
         "text": "He does not in the least set aside his own caution that our hearts must not at any time be overloaded with surfeiting and drunkenness (Lu 21:34).",
         "modality": "warning",
         "strength": "not in the least; at any time"
+      },
+      "ruling": {
+        "modality": "warning",
+        "strength": "not in the least; at any time",
+        "note": "Henry's caution is absolute ('not at any time'), and the modern text keeps the quotation verbatim, so both readings are preserved."
       }
     },
     {
@@ -1397,8 +1407,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "When there is a marriage, it is very desirable to have Christ own and bless it. Those who would have Christ with them at their marriage must invite him by prayer, and he will come. While we are in this world, we sometimes find ourselves in need, even when we think we have plenty. There was a lack at a marriage feast. Those who have come to care for the things of the world must expect trouble and count on disappointment. When we come to Christ, we must humbly lay our case before him, and then leave it to him to do as he pleases. There was no disrespect in Christ's reply to his mother. He used the same word when he spoke to her with affection from the cross; yet it stands as a lasting testimony against the idolatry of later ages in giving undue honours to his mother. His hour has come when we do not know what to do. Delays of mercy are not denials of prayer. Those who expect Christ's favours must keep his orders with ready obedience. The way of duty is the way to mercy, and Christ's methods must not be objected to. The first of Moses' miracles was turning water into blood, Ex 7:20; the first of Christ's miracles was turning water into wine. This may remind us of the difference between the law of Moses and the gospel of Christ. He showed that he makes good use of creature-comforts for all true believers, and makes them comforts indeed. And all Christ's works are for use. Has he turned your water into wine, and given you knowledge and grace? It is \"to profit withal\"; therefore \"draw out now,\" and use it. It was the best wine. Christ's works commend themselves even to those who do not know their Author. What was produced by miracles was always the best of its kind. Though Christ by this allows a right use of wine, he does not in the least set aside his own caution, \"that our hearts be not at any time overcharged with surfeiting and drunkenness,\" Lu 21:34. Though we need not have scruples about feasting with our friends on proper occasions, yet every social gathering should be conducted in such a way that we might invite the Redeemer to join us, if he were now on earth; and all levity, luxury, and excess offend him.",
+  "text_hash": "30e38895b34057df65c1505853bf3a992c9ad5d3e46bee7a051b2d24147b69ee",
   "code_checks": [
     {
       "check": "references",
@@ -1438,12 +1448,14 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: affections (desires, inclinations of the heart)"
+      "detail": "still present: affections (desires, inclinations of the heart)",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"our hearts be not at any time overcharged with surfeiting and drunkenness\"; \"draw out now\"; \"that our hearts be not at any time overcharged with surfeiting and drunkenness\"; \"to profit withal\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"our hearts be not at any time overcharged with surfeiting and drunkenness\"; \"draw out now\"; \"that our hearts be not at any time overcharged with surfeiting and drunkenness\"; \"to profit withal\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -1461,27 +1473,200 @@
           "note": "Sentence 13: \"and make them comforts indeed\" rendered as \"and makes them comforts indeed\" (subject-verb agreement typo for \"makes\")."
         }
       ],
-      "check": null
+      "check": {
+        "packet_hash": "4ad6d4bc5a64240b2132db107da28b4bc82b71cb50f3d1288182a066e1b90fff",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 24,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 25,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 26,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 27,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 28,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 29,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 30,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 31,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "dated_view",
+            "detail": "Henry's view here may read as dated or harsh today.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
-  "tags": [],
+  "ai_modernized": true,
+  "tags": [
+    "dated_view"
+  ],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T17:16:43.333Z"
   }
 }
