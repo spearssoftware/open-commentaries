@@ -1,0 +1,19 @@
+{
+  "item": "strengthened_strength--John.2.1-John.2.11",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "3a93b243ed8c2a28e63b2b3c17708af7cc8f08d3b1fa6429a29b9f9c16938e19",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 4,
+      "detail": "\"we often find ourselves in need\": Henry says \"sometimes\". \"Often\" makes the claim stronger, and \"sometimes\" is a listed strength word that should be kept."
+    },
+    {
+      "type": "changed",
+      "idea": 19,
+      "detail": "\"he makes good use of creature-comforts for all true believers\": Henry's \"improves creature-comforts to all true believers, and make them comforts indeed\" means Christ makes these comforts better for believers, as he turned water into wine. \"Makes good use of\" says Christ uses the comforts, which is a different claim."
+    }
+  ]
+}
