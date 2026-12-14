@@ -326,8 +326,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "The brothers or relatives of Jesus were disgusted when they found there was no prospect of worldly advantages from him. Ungodly men sometimes take it on themselves to advise those employed in the work of God, but they only advise what seems likely to bring present advantages. The people disagreed about his doctrine and miracles, while those who favoured him did not dare to declare their opinions openly. Those who consider the preachers of the gospel to be deceivers speak out, while many who favour them are afraid of being reproached if they openly show regard for them.",
+  "text_hash": "ff7b74727bf971b0b57d6b3079b26fb79172024d90adf0e6e151d2c38f6d6f44",
   "code_checks": [
     {
       "check": "references",
@@ -385,27 +385,71 @@
       "modernizer_packet_hash": "ba4b228d6d20c661004eb32e711ba022bdd86b4a87a38197a6a6bb87ba62ed0e",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "c412e6c13e04d662891fdb08849b3270d5f7904b9a6a9295386fb9ebb823d2bb",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "'are afraid of being reproached if they openly show regard for them' keeps Henry's 'fear to get reproach by avowing regard for them'."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T20:47:35.186Z"
   }
 }
