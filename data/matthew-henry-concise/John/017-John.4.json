@@ -201,9 +201,9 @@
       "disputed": false
     }
   ],
-  "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_heading": "Chapter Outline",
+  "modern_text": "Christ's departure for Galilee. (1-3)\n\nHis discussion with the Samaritan woman. (4-26)\n\nThe effects of Christ's dealings with the woman of Samaria. (27-42)\n\nChrist heals the nobleman's son. (43-54)",
+  "text_hash": "f34f2da93578ab2353f943c0923bd4c38e02267f34e18080d9c218dbb59b01b7",
   "code_checks": [
     {
       "check": "references",
@@ -272,27 +272,56 @@
       "modernizer_packet_hash": "e0793ab5e12dc9731c7a8999ed4771d00ecdcdd7368d58c50844bb103fb727a5",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "cf6aa9dc5041b5fef8b4c66204561d671dfa46738f8fe77b5101e52ec1bcb16d",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "\"discussion\" for \"discourse\" keeps the same content and referents."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "\"dealings with\" fits Henry's older sense of \"conversation with\" (interaction, dealings), which the glossary marks as drifted. Referents and content are unchanged."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T20:39:13.928Z"
   }
 }
