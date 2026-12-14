@@ -3,20 +3,17 @@
 export const SECTION_KINDS = ["intro", "comment"] as const;
 export type SectionKind = (typeof SECTION_KINDS)[number];
 
-export const REVIEW_STATUSES = [
-  "unreviewed",
-  "machine_verified",
-  "needs_human",
-  "human_reviewed",
+export const STATUSES = [
+  "unprocessed",
+  "agent_verified",
+  "gpt_verified",
+  "gpt_flagged",
   "withheld",
 ] as const;
-export type ReviewStatus = (typeof REVIEW_STATUSES)[number];
+export type Status = (typeof STATUSES)[number];
 
-export const SECTION_TAGS = ["dated_view", "contested_withdrawn", "pipeline_error"] as const;
+export const SECTION_TAGS = ["dated_view", "pipeline_error", "reader_reported"] as const;
 export type SectionTag = (typeof SECTION_TAGS)[number];
-
-export const MODEL_FAMILIES = ["claude", "gpt"] as const;
-export type ModelFamily = (typeof MODEL_FAMILIES)[number];
 
 export interface Reference {
   osis: string;
@@ -26,10 +23,13 @@ export interface Reference {
 export const KJV_MATCHES = ["exact", "loose", "none"] as const;
 export type KjvMatch = (typeof KJV_MATCHES)[number];
 
+export const QUOTE_SOURCES = ["extractor", "gpt", "code"] as const;
+export type QuoteSource = (typeof QUOTE_SOURCES)[number];
+
 export interface Quote {
   span: string;
   osis: string | null;
-  source: ModelFamily | "code";
+  source: QuoteSource;
   kjv_match: KjvMatch;
   kjv_text: string | null;
   bsb_text: string | null;
@@ -47,93 +47,144 @@ export const MODALITIES = [
 ] as const;
 export type Modality = (typeof MODALITIES)[number];
 
-export interface Claim {
-  n: number;
+export const IDEA_SOURCES = ["extractor_1", "extractor_2", "gpt"] as const;
+export type IdeaSource = (typeof IDEA_SOURCES)[number];
+
+/** One idea as an extractor returns it, before reconciliation. */
+export interface ExtractedIdea {
   text: string;
   modality: Modality;
   strength: string;
+  referents: string[];
   sentences: number[];
-  found_by: ModelFamily[];
+}
+
+/** One extractor's raw result, kept for audit and reconciliation. */
+export interface Extraction {
+  by: IdeaSource;
+  packet_hash: string;
+  role_version: string;
+  ideas: ExtractedIdea[];
+  quote_spans: string[];
+}
+
+/** The checker's ruling on an idea whose modality or strength the extractions disagree on. */
+export interface IdeaRuling {
+  modality: Modality;
+  strength: string;
+  note: string;
+}
+
+export interface Idea extends ExtractedIdea {
+  n: number;
+  found_by: IdeaSource[];
   disputed: boolean;
+  ruling?: IdeaRuling;
 }
 
-export const SHALL_SENSES = ["future", "obligation"] as const;
-export type ShallSense = (typeof SHALL_SENSES)[number];
-
-export interface ModernSentence {
-  text: string;
-  source: number[];
-  shall_sense?: ShallSense;
-}
-
-export interface RuleCheck {
-  check: string;
-  result: "pass" | "fail" | "warn";
-  detail: string;
-  justification?: string;
-  verifier_accepted?: boolean;
-  override?: string;
-}
-
-export const FLAG_TYPES = [
-  "dropped",
-  "added",
+export const IDEA_VERDICTS = [
+  "same",
+  "missing",
   "changed",
-  "strength",
-  "modality",
-  "referent",
-  "reference",
+  "weakened",
+  "strengthened",
+  "form_changed",
+  "referent_changed",
+] as const;
+export type IdeaVerdict = (typeof IDEA_VERDICTS)[number];
+
+export interface IdeaJudgment {
+  idea: number;
+  verdict: IdeaVerdict;
+  detail: string;
+}
+
+export const CHECK_RESULTS = ["pass", "fail", "warn"] as const;
+export type CheckResult = (typeof CHECK_RESULTS)[number];
+
+export interface CodeCheck {
+  check: string;
+  result: CheckResult;
+  detail: string;
+  /** The checker's ruling on a warning: accepted means the warning does not show a problem. */
+  checker_ruling?: "accepted" | "rejected";
+}
+
+/** Every flag type blocks except `voice` and `dated_view`. */
+export const FLAG_TYPES = [
+  "missing",
+  "changed",
+  "weakened",
+  "strengthened",
+  "form_changed",
+  "referent_changed",
+  "added",
+  "warning_rejected",
+  "meaning",
   "wording",
   "voice",
-  "justification_rejected",
   "dated_view",
-  "meaning",
 ] as const;
 export type FlagType = (typeof FLAG_TYPES)[number];
+export const NON_BLOCKING_FLAGS: readonly FlagType[] = ["voice", "dated_view"];
+
+export const FLAG_ORIGINS = ["checker", "gpt", "reader"] as const;
+export type FlagOrigin = (typeof FLAG_ORIGINS)[number];
+
+export const FLAG_STATUSES = ["open", "withdrawn_after_note", "closed"] as const;
+export type FlagStatus = (typeof FLAG_STATUSES)[number];
 
 export interface Flag {
   type: FlagType;
-  claim?: number;
-  sentence?: number;
+  idea?: number;
   detail: string;
-  origin: "verifier" | "human";
-  status: "open" | "withdrawn" | "closed";
+  origin: FlagOrigin;
+  status: FlagStatus;
+  /** GitHub issue number, for reader flags. */
+  issue?: number;
+}
+
+export interface RoundCheck {
+  packet_hash: string;
+  role_version: string;
+  verdict: "pass" | "flags";
+  judgments: IdeaJudgment[];
+  added: string[];
+  flags: Flag[];
 }
 
 export interface Round {
   round: number;
+  modern_heading: string | null;
   modern_text: string;
-  verifier_model: string;
+  modernizer_packet_hash: string;
+  modernizer_version: string;
+  /** The modernizer's short notes answering flags or recording typo corrections. */
+  notes: string | null;
+  /** Null until the checker has run on this text (a blocking code check skips it). */
+  check: RoundCheck | null;
+}
+
+export interface GptPass {
+  milestone: number;
+  text_hash: string;
+  model: string;
   verdict: "pass" | "flags";
   flags: Flag[];
-  contest: string | null;
-  notes: string | null;
+  packet_hash: string;
+  date: string;
 }
 
 export interface Provenance {
+  role_versions: Record<string, string>;
   prompt_versions: Record<string, string>;
   /** SHA-256 of the glossary files the run used; null before modernization. */
   glossary_hash: string | null;
   modernizer_model: string | null;
-  verifier_model: string | null;
+  checker_model: string | null;
+  gpt_model: string | null;
   source_edition: string;
   generated_at: string | null;
-}
-
-export const REVIEWER_ROLES = ["maintainer", "study-leader", "pastor"] as const;
-export type ReviewerRole = (typeof REVIEWER_ROLES)[number];
-
-export interface Review {
-  reviewer: ReviewerRole;
-  phase: "blind" | "amended";
-  decision: "approve" | "flag";
-  type?: "meaning" | "wording";
-  dated_view: boolean;
-  text_hash: string | null;
-  status_at_review: ReviewStatus;
-  round: number | null;
-  date: string;
-  adjudication?: { result: "confirmed" | "rejected"; reason: string };
 }
 
 export interface SectionState {
@@ -149,18 +200,19 @@ export interface SectionState {
   original_sentences: string[];
   references: Reference[];
   quotes: Quote[];
-  claims: Claim[];
+  extractions: Extraction[];
+  ideas: Idea[];
   modern_heading: string | null;
-  modern_sentences: ModernSentence[];
   modern_text: string | null;
   text_hash: string | null;
-  rule_checks: RuleCheck[];
+  code_checks: CodeCheck[];
   rounds: Round[];
-  review_status: ReviewStatus;
+  /** Flags from GPT and readers. Only a GPT pass on changed text closes them. */
+  external_flags: Flag[];
+  gpt: GptPass[];
+  status: Status;
   ai_modernized: boolean;
-  human_edited: boolean;
   tags: SectionTag[];
   editorial_note: null;
   provenance: Provenance;
-  reviews: Review[];
 }

@@ -331,6 +331,9 @@ waiting.
 
 ## Reader reports
 
+Deferred (Kevin, December 14, 2026): the issue form and triage below are not built in Stage 1a.
+The state schema already carries reader flags so they can be added later without a migration.
+
 Real readers are the human check. The flow:
 
 1. The repo has a GitHub issue form, "Report a modernization problem", that asks for the section
@@ -361,10 +364,11 @@ Issue text written by readers is public on GitHub. The README and the issue form
 | `CLAUDE.md` | The driver's runbook. No fidelity instructions. |
 | `prompts/` | GPT prompts for `codex exec` (extract, verify), versioned. Never shown to Claude roles. |
 | `config/go-bar.json` | Go-bar thresholds. Kevin-only. |
+| `config/protected-words.json` | The protected words. Kevin-only. |
 | `data/<commentary_id>/<book>/` | Per-section state files, the source of truth |
 | `mutations/tuning/`, `mutations/heldout/` | Mutation sets. `heldout/` is frozen. |
 | `milestones/` | One file per milestone: batch, sections, commit, GPT results summary |
-| `.github/ISSUE_TEMPLATE/` | The reader report form |
+| `.github/ISSUE_TEMPLATE/` | The reader report form (deferred) |
 | `docs/pilot-report.md`, `docs/dated-views.md` | Written in Stage 3 |
 | `src/models/` | Existing isolated runner, used for `codex exec` at milestones and kept for an API-key path later |
 | `review-site/`, review scripts | Removed in Stage 1a |
@@ -381,8 +385,13 @@ flags and GPT results are added.
 - `ideas`: an array of `{ n, text, modality, strength, referents, sentences, found_by: [extractor_1, extractor_2, gpt], disputed, ruling? }`
 - `modern_heading`, `modern_text`, `text_hash`
 - `code_checks`: an array of `{ check, result: pass | fail | warn, detail, checker_ruling? }`
-- `rounds`: an array of `{ round, modern_text, packet_hash, verdicts, added, flags, notes }`
+- `extractions`: each extractor's raw result `{ by, packet_hash, role_version, ideas, quote_spans }`, kept for audit and reconciliation
+- `rounds`: an array of `{ round, modern_heading, modern_text, modernizer_packet_hash, modernizer_version, notes, check }`
+  - `check` is null when a blocking code check sent the text back without a checker call;
+    otherwise `{ packet_hash, role_version, verdict, judgments, added, flags }`.
   - Each flag is `{ type, idea?, detail, origin: checker | gpt | reader, status: open | withdrawn_after_note | closed, issue? }`.
+- `external_flags`: open and closed flags from GPT and readers. Only a GPT pass on changed text
+  closes them.
 - `gpt`: an array of `{ milestone, text_hash, model, verdict, flags, packet_hash, date }`
 - `status`: `unprocessed` | `agent_verified` | `gpt_verified` | `gpt_flagged` | `withheld`
   - `gpt_verified` means the Claude checker and GPT both passed the current `text_hash`.
@@ -563,8 +572,9 @@ The report also includes:
 7. Given `just build`, `dist/` passes the schema test and `modern_text` is null for every section
    that is not `gpt_verified`.
 8. `docs/pilot-report.md` covers every go-bar item and every report item above.
-9. The issue form exists, and the README explains the AI process, the same-family limitation,
-   GPT coverage, how to report a problem, and where the originals are.
+9. The README explains the AI process, the same-family limitation,
+   GPT coverage, and where the originals are. (How to report a problem is added with the
+   deferred issue form.)
 10. No PR that changes a guarded file was merged without the `kevin-approved` label.
 
 ## Decisions

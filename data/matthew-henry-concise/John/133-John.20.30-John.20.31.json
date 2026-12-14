@@ -24,25 +24,27 @@
       "bsb_note": null
     }
   ],
-  "claims": [],
+  "extractions": [],
+  "ideas": [],
   "modern_heading": null,
-  "modern_sentences": [],
   "modern_text": null,
   "text_hash": null,
-  "rule_checks": [],
+  "code_checks": [],
   "rounds": [],
-  "review_status": "unreviewed",
+  "external_flags": [],
+  "gpt": [],
+  "status": "unprocessed",
   "ai_modernized": false,
-  "human_edited": false,
   "tags": [],
   "editorial_note": null,
   "provenance": {
+    "role_versions": {},
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,
-    "verifier_model": null,
+    "checker_model": null,
+    "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": null
-  },
-  "reviews": []
+  }
 }

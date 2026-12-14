@@ -130,27 +130,29 @@ export function buildSections(book: string): SectionState[] {
       original_sentences: splitSentences(d.block.text),
       references,
       quotes: detectQuotes(d.block.text, sources, near),
-      claims: [],
+      extractions: [],
+      ideas: [],
       modern_heading: null,
-      modern_sentences: [],
       modern_text: null,
       text_hash: null,
-      rule_checks: [],
+      code_checks: [],
       rounds: [],
-      review_status: "unreviewed",
+      external_flags: [],
+      gpt: [],
+      status: "unprocessed",
       ai_modernized: false,
-      human_edited: false,
       tags: [],
       editorial_note: null,
       provenance: {
+        role_versions: {},
         prompt_versions: {},
         glossary_hash: null,
         modernizer_model: null,
-        verifier_model: null,
+        checker_model: null,
+        gpt_model: null,
         source_edition: MHCC_EDITION,
         generated_at: null,
       },
-      reviews: [],
     };
   });
 }
@@ -169,8 +171,8 @@ export function readSections(book: string, dir = join(DATA_DIR, book)): SectionS
 }
 
 /**
- * Writes state files. Unchanged files are left alone; a file whose section has moved past
- * "unreviewed" or has recorded reviews is never overwritten.
+ * Writes state files. Unchanged files are left alone; a file whose section has pipeline results
+ * is never overwritten.
  */
 export function writeSections(
   book: string,
@@ -181,11 +183,14 @@ export function writeSections(
   const existing = new Map(readSections(book, dir).map((s) => [s.id, s]));
   const blocked = sections.filter((s) => {
     const prev = existing.get(s.id);
-    return prev && (prev.review_status !== "unreviewed" || prev.reviews.length > 0);
+    return (
+      prev &&
+      (prev.status !== "unprocessed" || prev.rounds.length > 0 || prev.extractions.length > 0)
+    );
   });
   if (blocked.length) {
     throw new Error(
-      `Refusing to re-ingest ${blocked.length} section(s) past "unreviewed" or with reviews, e.g. ${blocked[0]?.id}`,
+      `Refusing to re-ingest ${blocked.length} section(s) with pipeline results, e.g. ${blocked[0]?.id}`,
     );
   }
   const expected = new Set(sections.map(sectionFileName));
