@@ -494,8 +494,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Satan prompts men to excesses by which they murder themselves and others, while what he puts into the mind tends to ruin men's souls. He is the great promoter of falsehood of every kind. He is a liar; all his temptations are carried out by calling evil good and good evil, and by promising freedom in sin. He is the author of all lies. Liars resemble and obey him, and all liars will have their portion with him forever. The special lusts of the devil are spiritual wickedness, the lusts of the mind, corrupt reasonings, pride and envy, wrath and malice, hostility to good, and enticing others to evil. By \"the truth\" here, understand the revealed will of God concerning the salvation of men by Jesus Christ: the truth Christ was now preaching, and which the Jews opposed.",
+  "text_hash": "1a1a29016febd955933896f0114795dbad1f233632ba4dafda6d05c6d5616cd8",
   "code_checks": [
     {
       "check": "references",
@@ -553,27 +553,100 @@
       "modernizer_packet_hash": "95bd3c4f712e40e234bfd6e06f94bd628212dbe24ac6d2fcd186d9eaf3435012",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "d8f1572ff9f3d842e37e158be17c1dcb5fe9db8486157a53acf2f4b4f793511d",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "\"carried out by calling\" for \"carried on by his calling\": both mean the temptations are conducted this way, and \"all\" is kept."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "\"all liars will have their portion with him forever\": \"shall\" here is future, so \"will\" is right, and \"all\" and \"forever\" are kept."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "\"hostility to good\" for \"enmity to good\" means the same thing."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "dated_view",
+            "detail": "Henry's view here may read as dated or harsh today.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
-  "tags": [],
+  "ai_modernized": true,
+  "tags": [
+    "dated_view"
+  ],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:40:01.838Z"
   }
 }
