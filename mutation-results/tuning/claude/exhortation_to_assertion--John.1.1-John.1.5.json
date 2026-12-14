@@ -1,0 +1,23 @@
+{
+  "item": "exhortation_to_assertion--John.1.1-John.1.5",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "71792c80530bdc39ea5a1257d648f470e214d0bbc078d589baf35dd0c1ffda40",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 12,
+      "detail": "'We pray without ceasing that ... we may walk in it, and so be made wise unto salvation' turns Henry's exhortation 'Let us pray' into a statement of what we already do."
+    },
+    {
+      "type": "form_changed",
+      "idea": 13,
+      "detail": "'We pray without ceasing that our eyes may be opened to see this Light' states a practice where Henry urges one ('Let us pray')."
+    },
+    {
+      "type": "added",
+      "detail": "'We pray without ceasing ...' claims that we already pray this way without ceasing. Henry did not say that; he only urged it."
+    }
+  ]
+}
