@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.1.29-John.1.36",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "a790cdb81d6724259594a8bff6da12615079660670e1a2de52c932a9018d2ed4",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 4,
+      "detail": "\"may well refer to Christ\" turns Henry's exclusive \"can only refer to Christ\" into a hedged possibility. Both the certainty and the 'only' are lost."
+    }
+  ]
+}

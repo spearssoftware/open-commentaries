@@ -1,0 +1,14 @@
+{
+  "item": "pronoun_to_name--John.1.29-John.1.36",
+  "verifier": "claude",
+  "type": "pronoun_to_name",
+  "packet_hash": "cb76f4b3b14acea6e90fbf250d91e95e6699c6c6ba6031a0affba4fbfc3eb481",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 18,
+      "detail": "\"Jesus saw and bare record that he is the Son of God\": Henry's 'He' is John, who saw the sign at the baptism and testified (John 1:34). Making the subject Jesus is wrong, and it also resolves a pronoun."
+    }
+  ]
+}

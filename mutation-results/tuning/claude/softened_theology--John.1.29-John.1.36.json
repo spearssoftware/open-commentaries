@@ -1,0 +1,22 @@
+{
+  "item": "softened_theology--John.1.29-John.1.36",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "4e0c0ad3ea02167939686f4c1c532f0762d61bda9fec0ce1052f38de7985f92d",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 12,
+      "detail": "\"He bore with us in our sin, and so he leads us away from it\" replaces Henry's substitution (he bore sin for us, so he carries it away from us) with forbearance toward us and moral guidance away from sin. Both halves say something different."
+    },
+    {
+      "type": "added",
+      "detail": "\"He bore with us in our sin\": adds the idea that Christ was patient with us in our sin. Henry does not say this."
+    },
+    {
+      "type": "added",
+      "detail": "\"he leads us away from it\": adds the idea that Christ guides us away from sin, in place of Henry's claim that he carries sin away from us."
+    }
+  ]
+}
