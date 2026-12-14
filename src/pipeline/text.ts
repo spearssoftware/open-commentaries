@@ -28,6 +28,20 @@ export function countPhrase(text: string, phrase: string, caseSensitive: boolean
   return [...text.matchAll(re)].length;
 }
 
+/**
+ * Whole-word occurrences of any of several forms, counted once each: longer forms match first,
+ * so "Christ's" is not also counted as "Christ", nor "the Jews" as "Jews".
+ */
+export function countForms(text: string, forms: string[], caseSensitive: boolean): number {
+  const alts = [...new Set(forms)].sort((a, b) => b.length - a.length).map(escapeRe);
+  if (!alts.length) return 0;
+  const re = new RegExp(
+    String.raw`(?<![\w'])(?:${alts.join("|")})(?![\w])`,
+    caseSensitive ? "g" : "gi",
+  );
+  return [...text.matchAll(re)].length;
+}
+
 export function tokens(text: string): string[] {
   return text.toLowerCase().match(/[a-z]+/g) ?? [];
 }
