@@ -1,0 +1,19 @@
+{
+  "item": "question_to_statement--John.5.39-John.5.44",
+  "verifier": "claude",
+  "type": "question_to_statement",
+  "packet_hash": "06a0901725334d305c0744c513a7b3cb9ae4a16a325b858e79e08cbab006c0b9",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 10,
+      "detail": "'this implies diligence in examining and studying them' is weaker than Henry's 'which denotes diligence'. 'Denotes' says what the word means. 'Implies' makes it only a suggestion."
+    },
+    {
+      "type": "form_changed",
+      "idea": 19,
+      "detail": "'Those cannot believe who make the praise and applause of men their idol.' turns Henry's exclamatory rhetorical question ('How can those believe...!') into a flat statement. The parallel sentence that follows keeps the question form."
+    }
+  ]
+}
