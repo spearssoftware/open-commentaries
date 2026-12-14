@@ -41,9 +41,1361 @@
       "inferred": false
     }
   ],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "our hearts be not at any time overcharged with surfeiting and drunkenness",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "draw out now",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "that our hearts be not at any time overcharged with surfeiting and drunkenness",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "to profit withal",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "ba7c6e2b376ae99a3dfdc380ac3d7cd4a18b46463ed20f9ac5265cb96416e0ce",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "When there is a marriage, it is very desirable to have Christ own and bless it.",
+          "modality": "assertion",
+          "strength": "very",
+          "referents": [
+            "a marriage",
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Those who would have Christ with them at their marriage must invite him by prayer.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those that would have Christ with them at their marriage",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "If they invite him by prayer, he will come.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "While we are in this world we sometimes find ourselves in need, even when we think we have plenty.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "There was a shortage at a marriage feast.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a marriage feast"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Those who have come to care for the things of the world must expect trouble and count on disappointment.",
+          "modality": "warning",
+          "strength": "must",
+          "referents": [
+            "Those who are come to care for the things of the world"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "When we come to Christ, we must humbly lay our case before him.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Having laid our case before him, we must then leave it to him to do as he pleases.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "him"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "There was no disrespect in Christ's reply to his mother.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "Christ",
+            "his mother"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "He used the same word when he spoke to her with affection from the cross.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "her"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Yet his reply stands as a lasting testimony against the idolatry of later ages in giving undue honours to his mother.",
+          "modality": "assertion",
+          "strength": "standing",
+          "referents": [
+            "it",
+            "the idolatry of after-ages",
+            "his mother"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "His hour has come when we do not know what to do.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His",
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Delays of mercy are not denials of prayer.",
+          "modality": "assertion",
+          "strength": "not",
+          "referents": [
+            "Delays of mercy",
+            "prayer"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Those who expect Christ's favours must keep his orders with ready obedience.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those that expect Christ's favours",
+            "his"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "The way of duty is the way to mercy.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The way of duty"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Christ's methods must not be objected to.",
+          "modality": "exhortation",
+          "strength": "must not",
+          "referents": [
+            "Christ's methods"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Moses' first miracle was turning water into blood (Ex 7:20); Christ's first miracle was turning water into wine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Moses",
+            "Christ"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "This contrast may remind us of the difference between the law of Moses and the gospel of Christ.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "us",
+            "the law of Moses",
+            "the gospel of Christ"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He showed that he improves creature-comforts for all true believers and makes them comforts indeed.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "He",
+            "all true believers"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "All Christ's works are for use.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ's works"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Has he turned your water into wine, given you knowledge and grace? It is for you to profit by.",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "he",
+            "thy",
+            "thee"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "Therefore draw it out now and use it.",
+          "modality": "exhortation",
+          "strength": "now",
+          "referents": [
+            "thee"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "It was the best wine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "It"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Christ's works commend themselves even to those who do not know who made them.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "Christ's works",
+            "those who know not their Author"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Whatever was produced by miracles was always the best of its kind.",
+          "modality": "assertion",
+          "strength": "always",
+          "referents": [
+            "What was produced by miracles"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "Christ by this allows a right use of wine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "He does not in the least set aside his own caution that our hearts should never be overloaded with overeating and drunkenness (Lu 21:34).",
+          "modality": "warning",
+          "strength": "not in the least",
+          "referents": [
+            "he",
+            "our hearts"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "We need not have scruples about feasting with our friends on proper occasions.",
+          "modality": "assertion",
+          "strength": "need not",
+          "referents": [
+            "we",
+            "our friends"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "Yet every social gathering should be so conducted that we could invite the Redeemer to join us if he were now on earth.",
+          "modality": "exhortation",
+          "strength": "every",
+          "referents": [
+            "every social interview",
+            "the Redeemer",
+            "we"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "All levity, luxury, and excess offend him.",
+          "modality": "warning",
+          "strength": "all",
+          "referents": [
+            "all levity, luxury, and excess",
+            "him"
+          ],
+          "sentences": [
+            20
+          ]
+        }
+      ],
+      "quote_spans": [
+        "our hearts be not at any time overcharged with surfeiting and drunkenness",
+        "draw out now"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "ba7c6e2b376ae99a3dfdc380ac3d7cd4a18b46463ed20f9ac5265cb96416e0ce",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "When there is a marriage, it is very desirable to have Christ own and bless it.",
+          "modality": "assertion",
+          "strength": "very",
+          "referents": [
+            "Christ",
+            "a marriage"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Those who want Christ with them at their marriage must invite him by prayer.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "those that would have Christ with them at their marriage",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "If they invite him by prayer, he will come.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "While in this world we sometimes find ourselves in need, even when we think we have plenty.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "There was a shortage at a marriage feast.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a marriage feast"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Those who have come to care for the things of the world must expect trouble and count on disappointment.",
+          "modality": "warning",
+          "strength": "must",
+          "referents": [
+            "those who are come to care for the things of the world"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "When we come to Christ, we must humbly lay our case before him.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Having laid our case before him, we must then leave it to him to do as he pleases.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "him"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "There was no disrespect in Christ's reply to his mother.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "Christ",
+            "his mother"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "He used the same word when he spoke to her with affection from the cross.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "her"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Yet his reply is a standing testimony against the idolatry of later ages in giving undue honours to his mother.",
+          "modality": "assertion",
+          "strength": "standing",
+          "referents": [
+            "it",
+            "after-ages",
+            "his mother"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "His hour has come when we do not know what to do.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his",
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Delays of mercy are not denials of prayer.",
+          "modality": "assertion",
+          "strength": "not",
+          "referents": [
+            "delays of mercy",
+            "prayer"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Those who expect Christ's favours must obey his orders readily.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "those that expect Christ's favours",
+            "his orders"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "The way of duty is the way to mercy.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the way of duty"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Christ's methods must not be objected to.",
+          "modality": "exhortation",
+          "strength": "must not",
+          "referents": [
+            "Christ's methods"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Moses' first miracle was turning water into blood (Ex 7:20); Christ's first miracle was turning water into wine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Moses",
+            "Christ"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "This contrast may remind us of the difference between the law of Moses and the gospel of Christ.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "us",
+            "the law of Moses",
+            "the gospel of Christ"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He showed that he improves creature-comforts for all true believers and makes them comforts indeed.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "he",
+            "all true believers"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Christ's works are all for use.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ's works"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Has he turned your water into wine, given you knowledge and grace?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "he",
+            "thy",
+            "thee"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "If he has, it is given to profit by.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "Therefore draw it out now and use it.",
+          "modality": "exhortation",
+          "strength": "now",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "It was the best wine.",
+          "modality": "assertion",
+          "strength": "the best",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Christ's works commend themselves even to those who do not know who made them.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "Christ's works",
+            "those who know not their Author"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "What was produced by miracles was always the best of its kind.",
+          "modality": "assertion",
+          "strength": "always",
+          "referents": [
+            "what was produced by miracles"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "Christ by this allows a right use of wine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "wine"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "He does not in the least set aside his own caution that our hearts must not at any time be overloaded with surfeiting and drunkenness (Lu 21:34).",
+          "modality": "warning",
+          "strength": "not in the least; at any time",
+          "referents": [
+            "he",
+            "our hearts"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "We need not scruple to feast with our friends on proper occasions.",
+          "modality": "assertion",
+          "strength": "need not",
+          "referents": [
+            "we",
+            "our friends"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "Yet every social gathering should be so conducted that we might invite the Redeemer to join us, if he were now on earth.",
+          "modality": "exhortation",
+          "strength": "every",
+          "referents": [
+            "every social interview",
+            "we",
+            "the Redeemer"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "All levity, luxury, and excess offend him.",
+          "modality": "warning",
+          "strength": "all",
+          "referents": [
+            "all levity, luxury, and excess",
+            "him"
+          ],
+          "sentences": [
+            20
+          ]
+        }
+      ],
+      "quote_spans": [
+        "that our hearts be not at any time overcharged with surfeiting and drunkenness",
+        "to profit withal"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "When there is a marriage, it is very desirable to have Christ own and bless it.",
+      "modality": "assertion",
+      "strength": "very",
+      "referents": [
+        "a marriage",
+        "Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Those who would have Christ with them at their marriage must invite him by prayer.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "Those that would have Christ with them at their marriage",
+        "him",
+        "those that would have Christ with them at their marriage"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "If they invite him by prayer, he will come.",
+      "modality": "promise",
+      "strength": "will",
+      "referents": [
+        "he"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "While we are in this world we sometimes find ourselves in need, even when we think we have plenty.",
+      "modality": "assertion",
+      "strength": "sometimes",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "There was a shortage at a marriage feast.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "a marriage feast"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Those who have come to care for the things of the world must expect trouble and count on disappointment.",
+      "modality": "warning",
+      "strength": "must",
+      "referents": [
+        "Those who are come to care for the things of the world",
+        "those who are come to care for the things of the world"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "When we come to Christ, we must humbly lay our case before him.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "we",
+        "Christ"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "Having laid our case before him, we must then leave it to him to do as he pleases.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "we",
+        "him"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "There was no disrespect in Christ's reply to his mother.",
+      "modality": "assertion",
+      "strength": "no",
+      "referents": [
+        "Christ",
+        "his mother"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "He used the same word when he spoke to her with affection from the cross.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "her",
+        "he"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "Yet his reply stands as a lasting testimony against the idolatry of later ages in giving undue honours to his mother.",
+      "modality": "assertion",
+      "strength": "standing",
+      "referents": [
+        "it",
+        "the idolatry of after-ages",
+        "his mother",
+        "after-ages"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "His hour has come when we do not know what to do.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "His",
+        "we",
+        "his"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "Delays of mercy are not denials of prayer.",
+      "modality": "assertion",
+      "strength": "not",
+      "referents": [
+        "Delays of mercy",
+        "prayer",
+        "delays of mercy"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "Those who expect Christ's favours must keep his orders with ready obedience.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "Those that expect Christ's favours",
+        "his",
+        "those that expect Christ's favours",
+        "his orders"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "The way of duty is the way to mercy.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The way of duty",
+        "the way of duty"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "Christ's methods must not be objected to.",
+      "modality": "exhortation",
+      "strength": "must not",
+      "referents": [
+        "Christ's methods"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 17,
+      "text": "Moses' first miracle was turning water into blood (Ex 7:20); Christ's first miracle was turning water into wine.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Moses",
+        "Christ"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "This contrast may remind us of the difference between the law of Moses and the gospel of Christ.",
+      "modality": "assertion",
+      "strength": "may",
+      "referents": [
+        "us",
+        "the law of Moses",
+        "the gospel of Christ"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 19,
+      "text": "He showed that he improves creature-comforts for all true believers and makes them comforts indeed.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "He",
+        "all true believers",
+        "he"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 20,
+      "text": "All Christ's works are for use.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "Christ's works"
+      ],
+      "sentences": [
+        14
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 21,
+      "text": "Has he turned your water into wine, given you knowledge and grace? It is for you to profit by.",
+      "modality": "question",
+      "strength": "none",
+      "referents": [
+        "he",
+        "thy",
+        "thee"
+      ],
+      "sentences": [
+        15
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 22,
+      "text": "Therefore draw it out now and use it.",
+      "modality": "exhortation",
+      "strength": "now",
+      "referents": [
+        "thee",
+        "it"
+      ],
+      "sentences": [
+        15
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 23,
+      "text": "If he has, it is given to profit by.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "it"
+      ],
+      "sentences": [
+        15
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 24,
+      "text": "It was the best wine.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "It",
+        "it"
+      ],
+      "sentences": [
+        16
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "It was the best wine.",
+        "modality": "assertion",
+        "strength": "the best"
+      }
+    },
+    {
+      "n": 25,
+      "text": "Christ's works commend themselves even to those who do not know who made them.",
+      "modality": "assertion",
+      "strength": "even",
+      "referents": [
+        "Christ's works",
+        "those who know not their Author"
+      ],
+      "sentences": [
+        17
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 26,
+      "text": "Whatever was produced by miracles was always the best of its kind.",
+      "modality": "assertion",
+      "strength": "always",
+      "referents": [
+        "What was produced by miracles",
+        "what was produced by miracles"
+      ],
+      "sentences": [
+        18
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 27,
+      "text": "Christ by this allows a right use of wine.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "wine"
+      ],
+      "sentences": [
+        19
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 28,
+      "text": "He does not in the least set aside his own caution that our hearts should never be overloaded with overeating and drunkenness (Lu 21:34).",
+      "modality": "warning",
+      "strength": "not in the least",
+      "referents": [
+        "he",
+        "our hearts"
+      ],
+      "sentences": [
+        19
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "He does not in the least set aside his own caution that our hearts must not at any time be overloaded with surfeiting and drunkenness (Lu 21:34).",
+        "modality": "warning",
+        "strength": "not in the least; at any time"
+      }
+    },
+    {
+      "n": 29,
+      "text": "We need not have scruples about feasting with our friends on proper occasions.",
+      "modality": "assertion",
+      "strength": "need not",
+      "referents": [
+        "we",
+        "our friends"
+      ],
+      "sentences": [
+        20
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 30,
+      "text": "Yet every social gathering should be so conducted that we could invite the Redeemer to join us if he were now on earth.",
+      "modality": "exhortation",
+      "strength": "every",
+      "referents": [
+        "every social interview",
+        "the Redeemer",
+        "we"
+      ],
+      "sentences": [
+        20
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 31,
+      "text": "All levity, luxury, and excess offend him.",
+      "modality": "warning",
+      "strength": "all",
+      "referents": [
+        "all levity, luxury, and excess",
+        "him"
+      ],
+      "sentences": [
+        20
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -57,7 +1409,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

@@ -15,8 +15,152 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "06984fe276ee50af9ad44b20f2ae23d0e5cbfaabed7f044370b053ea00bf99b1",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "The miracle at Cana (verses 1-11).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the miracle at Cana"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ drives the buyers and sellers out of the temple (verses 12-22).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the buyers and sellers",
+            "the temple"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Many believe in Christ (verses 23-25).",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "Many",
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "06984fe276ee50af9ad44b20f2ae23d0e5cbfaabed7f044370b053ea00bf99b1",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "The miracle at Cana (verses 1-11).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the miracle at Cana"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ drives the buyers and sellers out of the temple (verses 12-22).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the buyers and sellers",
+            "the temple"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Many believe in Christ (verses 23-25).",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "Many",
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "The miracle at Cana (verses 1-11).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the miracle at Cana"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Christ drives the buyers and sellers out of the temple (verses 12-22).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "the buyers and sellers",
+        "the temple"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Many believe in Christ (verses 23-25).",
+      "modality": "assertion",
+      "strength": "Many",
+      "referents": [
+        "Many",
+        "Christ"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -30,7 +174,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

@@ -656,6 +656,11 @@
         "text": "True Christianity, by its nature, is following Jesus.",
         "modality": "assertion",
         "strength": "true"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "'true' belongs to the referent 'true Christianity'. It does not intensify the claim."
       }
     },
     {
@@ -713,6 +718,11 @@
         "text": "All who want to profit from the word of God must beware of prejudice against places or against groups of people.",
         "modality": "exhortation",
         "strength": "All; must"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "All; must",
+        "note": "Both readings agree. 'All' scopes the group and 'must' gives the obligation."
       }
     },
     {
@@ -753,6 +763,11 @@
         "text": "They will sometimes find good where they expected none.",
         "modality": "assertion",
         "strength": "sometimes"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "sometimes",
+        "note": "'they will sometimes find' is a hedged statement of what happens, not a promise."
       }
     },
     {
@@ -1075,8 +1090,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "See the nature of true Christianity: it is following Jesus, devoting ourselves to him and treading in his steps. Note the objection Nathanael made. All who want to profit by the word of God must beware of prejudices against places or denominations of men. They should examine for themselves, and they will sometimes find good where they expected none. Many people are kept from the ways of religion by the unreasonable prejudices they form. The best way to remove false ideas about religion is to try it. There was no guile in Nathanael. His profession of faith was not hypocritical. He was neither a pretender nor dishonest; he was a sound character, a really upright, godly man. Christ knows what men really are. Does He know us? Let us desire to know him. Let us seek and pray to be Israelites indeed, in whom is no guile; true Christians, approved by Christ himself. Some weak, imperfect, and sinful things are found in all, but hypocrisy is not part of a believer's character. Jesus saw what happened when Nathanael was under the fig tree. Probably he was then in fervent prayer, seeking direction about the Hope and Consolation of Israel, where no human eye saw him. This showed him that our Lord knew the secrets of his heart. Through Christ we have communion with, and benefit from, the holy angels; and things in heaven and things on earth are reconciled and united together.",
+  "text_hash": "54aa585eb04f9cd5ae892bbb8fbff15d1ad49c9b94962405ff32a0aa48f950d9",
   "code_checks": [
     {
       "check": "references",
@@ -1116,12 +1131,14 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected)); want (lack, need); profession (profession of faith)"
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected)); want (lack, need); profession (profession of faith)",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"Hope and Consolation of Israel\"; \"things in heaven and things on earth\"; \"the Hope and Consolation of Israel\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Hope and Consolation of Israel\"; \"things in heaven and things on earth\"; \"the Hope and Consolation of Israel\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -1134,27 +1151,156 @@
       "modernizer_packet_hash": "631b16bfd673a60ba8b108d3b3322d2110f3a8cebd3e99c8759e68c09f4bc724",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "444b47301bbafa26374a0e5d4bb51262033ad664762eb130a42879617c45f282",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "'pretender' for 'dissembler' keeps the sense: someone who puts on a false appearance."
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 24,
+            "verdict": "same",
+            "detail": "Keeps Henry's structure, in which 'through Christ' carries over from the first clause by the shared sentence."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T17:04:24.435Z"
   }
 }
