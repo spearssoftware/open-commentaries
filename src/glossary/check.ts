@@ -5,8 +5,12 @@ import { join } from "node:path";
 import type { CandidatesFile } from "./candidates.ts";
 import { coverKey, termKey } from "./keys.ts";
 
-/** Protected words from the spec's fidelity rules. */
-export const PROTECTED = ["man", "men", "mankind", "the Jews", "Christ", "Lord"];
+/** Protected words from the spec's fidelity rules, kept in a guarded file only Kevin changes. */
+export const PROTECTED: string[] = (
+  JSON.parse(readFileSync(join(import.meta.dir, "../../config/protected-words.json"), "utf8")) as {
+    words: string[];
+  }
+).words;
 
 export interface LockedEntry {
   term: string;

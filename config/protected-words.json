@@ -1,0 +1,4 @@
+{
+  "note": "Protected words from the Fidelity rules. Kevin-only: CI fails a PR that changes this file without the kevin-approved label.",
+  "words": ["man", "men", "mankind", "the Jews", "Christ", "Lord"]
+}

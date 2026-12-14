@@ -6,7 +6,6 @@
       "!sources",
       "!data",
       "!glossary",
-      "!review-site",
       "!node_modules",
       "!dist",
       "!tests/fixtures"

@@ -80,16 +80,16 @@ test("round trip: no text is lost or duplicated", () => {
   expect(normalizeWords(ingested)).toBe(normalizeWords(source));
 });
 
-test("re-ingest refuses to overwrite a section past unreviewed", () => {
+test("re-ingest refuses to overwrite a section with pipeline results", () => {
   const dir = mkdtempSync(join(tmpdir(), "oc-ingest-"));
   try {
     cpSync(join(DATA_DIR, "John"), dir, { recursive: true });
     const first = onDisk[5];
     if (!first) throw new Error("no sections");
     const path = join(dir, sectionFileName(first));
-    writeFileSync(path, JSON.stringify({ ...first, review_status: "needs_human" }));
-    expect(() => writeSections("John", onDisk, dir)).toThrow('past "unreviewed"');
-    expect(JSON.parse(readFileSync(path, "utf8")).review_status).toBe("needs_human");
+    writeFileSync(path, JSON.stringify({ ...first, status: "withheld" }));
+    expect(() => writeSections("John", onDisk, dir)).toThrow("with pipeline results");
+    expect(JSON.parse(readFileSync(path, "utf8")).status).toBe("withheld");
     writeFileSync(path, `${JSON.stringify(first, null, 2)}\n`);
     expect(writeSections("John", onDisk, dir)).toEqual({ written: 0, unchanged: onDisk.length });
   } finally {

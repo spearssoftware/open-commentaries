@@ -2,15 +2,18 @@
 // (empty when valid) so a test can report every issue at once.
 
 import {
+  CHECK_RESULTS,
+  FLAG_ORIGINS,
+  FLAG_STATUSES,
   FLAG_TYPES,
+  IDEA_SOURCES,
+  IDEA_VERDICTS,
   KJV_MATCHES,
   MODALITIES,
-  MODEL_FAMILIES,
-  REVIEW_STATUSES,
-  REVIEWER_ROLES,
+  QUOTE_SOURCES,
   SECTION_KINDS,
   SECTION_TAGS,
-  SHALL_SENSES,
+  STATUSES,
 } from "./types.ts";
 
 type Check = (value: unknown, path: string, problems: string[]) => void;
@@ -73,17 +76,24 @@ const shape =
       if (!(key in fields)) out.push(`${p}.${key}: unexpected field`);
   };
 
-const modelFamily = oneOf(...MODEL_FAMILIES);
-const reviewStatus = oneOf(...REVIEW_STATUSES);
+const modality = oneOf(...MODALITIES);
 
-const flag = shape({
+export const flagShape = shape({
   type: oneOf(...FLAG_TYPES),
-  claim: optional(num),
-  sentence: optional(num),
+  idea: optional(num),
   detail: str,
-  origin: oneOf("verifier", "human"),
-  status: oneOf("open", "withdrawn", "closed"),
+  origin: oneOf(...FLAG_ORIGINS),
+  status: oneOf(...FLAG_STATUSES),
+  issue: optional(num),
 });
+
+const extractedIdeaFields = {
+  text: str,
+  modality,
+  strength: str,
+  referents: array(str),
+  sentences: array(num),
+};
 
 const section = shape({
   id: str,
@@ -101,78 +111,88 @@ const section = shape({
     shape({
       span: str,
       osis: nullable(str),
-      source: oneOf(...MODEL_FAMILIES, "code"),
+      source: oneOf(...QUOTE_SOURCES),
       kjv_match: oneOf(...KJV_MATCHES),
       kjv_text: nullable(str),
       bsb_text: nullable(str),
       bsb_note: nullable(str),
     }),
   ),
-  claims: array(
+  extractions: array(
     shape({
+      by: oneOf(...IDEA_SOURCES),
+      packet_hash: str,
+      role_version: str,
+      ideas: array(shape(extractedIdeaFields)),
+      quote_spans: array(str),
+    }),
+  ),
+  ideas: array(
+    shape({
+      ...extractedIdeaFields,
       n: num,
-      text: str,
-      modality: oneOf(...MODALITIES),
-      strength: str,
-      sentences: array(num),
-      found_by: array(modelFamily),
+      found_by: array(oneOf(...IDEA_SOURCES)),
       disputed: bool,
+      ruling: optional(shape({ modality, strength: str, note: str })),
     }),
   ),
   modern_heading: nullable(str),
-  modern_sentences: array(
-    shape({ text: str, source: array(num), shall_sense: optional(oneOf(...SHALL_SENSES)) }),
-  ),
   modern_text: nullable(str),
   text_hash: nullable(str),
-  rule_checks: array(
+  code_checks: array(
     shape({
       check: str,
-      result: oneOf("pass", "fail", "warn"),
+      result: oneOf(...CHECK_RESULTS),
       detail: str,
-      justification: optional(str),
-      verifier_accepted: optional(bool),
-      override: optional(str),
+      checker_ruling: optional(oneOf("accepted", "rejected")),
     }),
   ),
   rounds: array(
     shape({
       round: num,
+      modern_heading: nullable(str),
       modern_text: str,
-      verifier_model: str,
-      verdict: oneOf("pass", "flags"),
-      flags: array(flag),
-      contest: nullable(str),
+      modernizer_packet_hash: str,
+      modernizer_version: str,
       notes: nullable(str),
+      check: nullable(
+        shape({
+          packet_hash: str,
+          role_version: str,
+          verdict: oneOf("pass", "flags"),
+          judgments: array(shape({ idea: num, verdict: oneOf(...IDEA_VERDICTS), detail: str })),
+          added: array(str),
+          flags: array(flagShape),
+        }),
+      ),
     }),
   ),
-  review_status: reviewStatus,
+  external_flags: array(flagShape),
+  gpt: array(
+    shape({
+      milestone: num,
+      text_hash: str,
+      model: str,
+      verdict: oneOf("pass", "flags"),
+      flags: array(flagShape),
+      packet_hash: str,
+      date: str,
+    }),
+  ),
+  status: oneOf(...STATUSES),
   ai_modernized: bool,
-  human_edited: bool,
   tags: array(oneOf(...SECTION_TAGS)),
   editorial_note: nul,
   provenance: shape({
+    role_versions: record(str),
     prompt_versions: record(str),
     glossary_hash: nullable(str),
     modernizer_model: nullable(str),
-    verifier_model: nullable(str),
+    checker_model: nullable(str),
+    gpt_model: nullable(str),
     source_edition: str,
     generated_at: nullable(str),
   }),
-  reviews: array(
-    shape({
-      reviewer: oneOf(...REVIEWER_ROLES),
-      phase: oneOf("blind", "amended"),
-      decision: oneOf("approve", "flag"),
-      type: optional(oneOf("meaning", "wording")),
-      dated_view: bool,
-      text_hash: nullable(str),
-      status_at_review: reviewStatus,
-      round: nullable(num),
-      date: str,
-      adjudication: optional(shape({ result: oneOf("confirmed", "rejected"), reason: str })),
-    }),
-  ),
 });
 
 export function validateSection(value: unknown, path = "section"): string[] {

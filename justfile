@@ -9,10 +9,9 @@ default:
 # Install dependencies.
 setup:
     bun install
-    npm ci --prefix review-site
 
 # CI gate: lint, type-check, and tests.
-check: lint typecheck test review-site-check
+check: lint typecheck test
 
 # Run the unit and integration tests.
 test *args:
@@ -45,48 +44,6 @@ ingest book:
 # Make one real isolated call to each model CLI and check that nothing leaks in.
 probe-models:
     bun scripts/probe-models.ts
-
-# Upload a book's sections for review, e.g. `just review-deploy John 1-3`.
-review-deploy book chapters:
-    bun scripts/review-deploy.ts "$1" "$2"
-
-# Create a private review link, e.g. `just review-assign pastor John 1-3`.
-review-assign reviewer book chapters:
-    bun scripts/review-assign.ts "$1" "$2" "$3"
-
-# Revoke a review link by its token id.
-review-revoke id:
-    bun scripts/review-revoke.ts "$1"
-
-# Pull reviewer decisions into the section state files and reviews/private/.
-import-reviews:
-    bun scripts/import-reviews.ts
-
-# Type-check and test the review site.
-review-site-check:
-    cd review-site && npm run typecheck && npx vitest run
-
-# Deploy the review site (one-time Cloudflare setup is printed first).
-review-site-deploy:
-    #!/usr/bin/env bash
-    set -euo pipefail
-    cat <<'EOF'
-    One-time setup (from review-site/):
-      npx wrangler login
-      npx wrangler d1 create open-commentaries-review   # put the id in wrangler.jsonc
-    Then, after the first deploy, from the repo root:
-      just review-rotate-keys                           # sets both secrets and writes .env.local
-    EOF
-    if grep -q REPLACE_ME review-site/wrangler.jsonc; then
-      echo "review-site/wrangler.jsonc still contains REPLACE_ME; create the D1 database and set database_id first." >&2
-      exit 1
-    fi
-    cd review-site && npm ci && npm run deploy
-
-# Generate a new salt and maintainer token, set both Worker secrets, and write .env.local (invalidates all review links).
-[confirm("This invalidates every review link already issued. Continue?")]
-review-rotate-keys:
-    bun scripts/review-rotate-keys.ts
 
 # Collect glossary candidates from both models, one isolated call per chapter. Resumable.
 glossary-candidates book:

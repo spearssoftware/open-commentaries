@@ -4,10 +4,10 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { runClaude } from "../models/claude.ts";
 import { runCodex } from "../models/codex.ts";
-import { MODELS } from "../models/models.ts";
+import { MODELS, type ModelFamily } from "../models/models.ts";
 import type { ModelCall, ModelResult } from "../models/runner.ts";
 import type { JsonSchema } from "../models/schema.ts";
-import type { ModelFamily, SectionState } from "../types.ts";
+import type { SectionState } from "../types.ts";
 import { termKey } from "./keys.ts";
 
 export const PROMPT_VERSION = "glossary-candidates.v1";

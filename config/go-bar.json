@@ -1,0 +1,17 @@
+{
+  "note": "Go-bar thresholds for the John pilot (docs/specs/modernization.md, Go bar for John). Kevin-only: CI fails a PR that changes this file without the kevin-approved label.",
+  "heldout_catch_rate_claude_overall": 0.9,
+  "heldout_catch_rate_claude_per_type": 0.8,
+  "false_positive_rate_max": 0.1,
+  "gpt_first_pass_flag_rate_max": 0.1,
+  "sample_recheck_disagreement_max": 0.1,
+  "gpt_verified_share_min": 0.8,
+  "pipeline_errors_max": 0,
+  "reader_meaning_misses_max": 0,
+  "reader_meaning_misses_stop": 2,
+  "tuning_withheld_rate_max": 0.15,
+  "tuning_prompt_versions_max": 5,
+  "checker_rounds_max": 5,
+  "gpt_round_trips_max": 2,
+  "sample_recheck_share": 0.2
+}
