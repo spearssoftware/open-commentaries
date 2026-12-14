@@ -3,7 +3,7 @@ import { readGlossaries } from "../src/glossary/check.ts";
 import { blockingFailures, runCodeChecks } from "../src/pipeline/checks.ts";
 import { reconcile } from "../src/pipeline/ledger.ts";
 import { locate } from "../src/pipeline/store.ts";
-import { countPhrase, outsideQuotes } from "../src/pipeline/text.ts";
+import { countForms, countPhrase, outsideQuotes } from "../src/pipeline/text.ts";
 import type { Extraction } from "../src/types.ts";
 import { pristine } from "./support.ts";
 
@@ -125,5 +125,21 @@ describe("ledger", () => {
       ex("extractor_2", [idea("John came as a witness", [3])]),
     ]);
     expect(ledger).toHaveLength(2);
+  });
+});
+
+describe("protected word counts", () => {
+  test("a possessive counts once, not as both forms", () => {
+    const original = `Observe Christ's disregard. ${s.original_text}`;
+    const withPossessive = { ...s, original_text: original };
+    const modern = `Notice how Christ disregarded it. ${s.original_text}`;
+    expect(
+      blockingFailures(runCodeChecks(withPossessive, modern, g, isName)).map((c) => c.check),
+    ).not.toContain("protected_words");
+  });
+
+  test("countForms prefers the longer form", () => {
+    expect(countForms("Christ's word and Christ", ["Christ", "Christ's"], true)).toBe(2);
+    expect(countForms("the Jews and Jews", ["the Jews", "Jews"], true)).toBe(2);
   });
 });

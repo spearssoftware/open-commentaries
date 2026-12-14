@@ -7,6 +7,7 @@ import { parsePlainReferences } from "../ingest/references.ts";
 import type { CodeCheck, SectionState } from "../types.ts";
 import {
   allCapitals,
+  countForms,
   countPhrase,
   midSentenceCapitals,
   outsideQuotes,
@@ -110,10 +111,7 @@ export function runCodeChecks(
   const lostProtected: string[] = [];
   for (const e of protectedEntries) {
     const caseSensitive = e.term !== e.term.toLowerCase();
-    const count = (t: string) =>
-      e.forms.reduce((n, f) => n + countPhrase(t, f, caseSensitive), 0) -
-      // "the Jews" also lists "Jews"; count the bare form once.
-      (e.forms.includes("the Jews") ? countPhrase(t, "the Jews", true) : 0);
+    const count = (t: string) => countForms(t, e.forms, caseSensitive);
     const before = count(origOut);
     const after = count(modOut);
     if (after < before) lostProtected.push(`${e.term} (${before} → ${after})`);
