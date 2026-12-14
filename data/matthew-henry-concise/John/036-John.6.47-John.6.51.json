@@ -14,8 +14,278 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "bc10fe60f9061b05b078f232b678115648abc7def0f2f8000d1d3bd72c3da6de",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "The advantage of the manna was small.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the manna"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The manna only referred to this life.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "the manna"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The living Bread is so excellent that the man who feeds on it shall never die.",
+          "modality": "promise",
+          "strength": "never",
+          "referents": [
+            "the living Bread",
+            "the man who feedeth on it"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "This bread is Christ's human nature.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This bread",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He took this human nature to present it to the Father as a sacrifice for the sins of the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the Father",
+            "the world"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He took it to purchase all things pertaining to life and godliness for sinners of every nation who repent and believe in him.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "he",
+            "sinners of every nation, who repent and believe in him"
+          ],
+          "sentences": [
+            1
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "bc10fe60f9061b05b078f232b678115648abc7def0f2f8000d1d3bd72c3da6de",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "The advantage of the manna was small.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the manna"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The manna only had to do with this life.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "it",
+            "the manna"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The living Bread is so excellent that the man who feeds on it will never die.",
+          "modality": "promise",
+          "strength": "never",
+          "referents": [
+            "the living Bread",
+            "the man who feedeth on it"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "This bread is Christ's human nature.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This bread",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He took this human nature in order to present it to the Father as a sacrifice for the sins of the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the Father",
+            "the world"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He took it to purchase all things that belong to life and godliness for sinners of every nation who repent and believe in him.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "he",
+            "sinners of every nation"
+          ],
+          "sentences": [
+            1
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "The advantage of the manna was small.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the manna"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "The manna only referred to this life.",
+      "modality": "assertion",
+      "strength": "only",
+      "referents": [
+        "the manna",
+        "it"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "The living Bread is so excellent that the man who feeds on it shall never die.",
+      "modality": "promise",
+      "strength": "never",
+      "referents": [
+        "the living Bread",
+        "the man who feedeth on it"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "This bread is Christ's human nature.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "This bread",
+        "Christ"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "He took this human nature to present it to the Father as a sacrifice for the sins of the world.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "the Father",
+        "the world"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "He took it to purchase all things pertaining to life and godliness for sinners of every nation who repent and believe in him.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "he",
+        "sinners of every nation, who repent and believe in him",
+        "sinners of every nation"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -29,7 +299,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

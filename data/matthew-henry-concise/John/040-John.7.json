@@ -155,9 +155,9 @@
       "disputed": false
     }
   ],
-  "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_heading": "Chapter Outline",
+  "modern_text": "Christ goes to the feast of tabernacles. (1-13)\n\nHis discourse at the feast. (14-39)\n\nThe people argue about Christ. (40-53)",
+  "text_hash": "5553a216eb7a465b15bd1bd34a55f30987faccb5ee29fe36f6cd693f308ed2cb",
   "code_checks": [
     {
       "check": "references",
@@ -226,27 +226,51 @@
       "modernizer_packet_hash": "55242bf12fe6ad169c34282867b8beded0e9bdee29a90522224c381b65c54343",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "1d04183678873c5ee4e54611df5fab528b763eb141b0540a95175576a2f76003",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "\"argue about\" keeps the meaning of \"dispute concerning\"."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T20:42:21.599Z"
   }
 }

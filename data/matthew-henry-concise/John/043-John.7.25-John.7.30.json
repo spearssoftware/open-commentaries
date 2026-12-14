@@ -15,8 +15,292 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "b1641d54a3d5b1c8379b9064990e7eb0e6ba3809b1cafcaf78b588dd0f8c8794",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ proclaimed aloud that they were wrong in what they thought about where he came from.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "they",
+            "his"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He was sent by God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "God showed himself true to his promises.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "himself"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His declaration that they did not know God, together with his claim to special knowledge, provoked the hearers.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his",
+            "they",
+            "the hearers"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They tried to seize him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "God can tie men's hands even though he does not turn their hearts.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "men"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "b1641d54a3d5b1c8379b9064990e7eb0e6ba3809b1cafcaf78b588dd0f8c8794",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ proclaimed aloud that they were wrong in what they thought about where he came from.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "they",
+            "his"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He was sent by God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "God showed himself true to his promises.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "who",
+            "himself"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His declaration that they did not know God, together with his claim to special knowledge, provoked the hearers.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This declaration",
+            "they",
+            "his",
+            "the hearers"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The hearers tried to seize him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "God can tie men's hands, even though he does not turn their hearts.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "men",
+            "he",
+            "their"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ proclaimed aloud that they were wrong in what they thought about where he came from.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "they",
+        "his"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "He was sent by God.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "God"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "God showed himself true to his promises.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "God",
+        "himself",
+        "who"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "His declaration that they did not know God, together with his claim to special knowledge, provoked the hearers.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "his",
+        "they",
+        "the hearers",
+        "This declaration"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "They tried to seize him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "they",
+        "him"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "God can tie men's hands even though he does not turn their hearts.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "God",
+        "men",
+        "he",
+        "their"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -30,7 +314,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

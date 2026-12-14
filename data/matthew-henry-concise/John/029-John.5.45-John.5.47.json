@@ -14,8 +14,242 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "84ca1bf8c7c22b3400bedcc497c939849ba683ef624ce3312c65881f23066844",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Many people trust in some form of doctrines or in some parties.",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "Many"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "These people understand the real meaning of those doctrines, or the views of the persons whose names they bear, no better than the Jews understood the meaning of Moses.",
+          "modality": "assertion",
+          "strength": "no more",
+          "referents": [
+            "who",
+            "the Jews",
+            "Moses"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Let us search the Scriptures and pray over them, intent on finding eternal life.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "the Scriptures"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Let us notice how Christ is the great subject of the Scriptures.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "Christ",
+            "them"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Let us go to him every day for the life he gives.",
+          "modality": "exhortation",
+          "strength": "daily",
+          "referents": [
+            "us",
+            "him",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "84ca1bf8c7c22b3400bedcc497c939849ba683ef624ce3312c65881f23066844",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Many people trust in some form of doctrine or in some party.",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "Many"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "These people understand the real meaning of those doctrines, or the views of the people whose names they bear, no better than the Jews understood the meaning of Moses.",
+          "modality": "assertion",
+          "strength": "no more",
+          "referents": [
+            "who",
+            "the Jews",
+            "Moses"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Let us search the Scriptures and pray over them, intent on finding eternal life.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "the Scriptures"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Let us notice how Christ is the great subject of the Scriptures.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "Christ",
+            "them"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Let us turn to him every day for the life he gives.",
+          "modality": "exhortation",
+          "strength": "daily",
+          "referents": [
+            "us",
+            "him",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Many people trust in some form of doctrines or in some parties.",
+      "modality": "assertion",
+      "strength": "Many",
+      "referents": [
+        "Many"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "These people understand the real meaning of those doctrines, or the views of the persons whose names they bear, no better than the Jews understood the meaning of Moses.",
+      "modality": "assertion",
+      "strength": "no more",
+      "referents": [
+        "who",
+        "the Jews",
+        "Moses"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Let us search the Scriptures and pray over them, intent on finding eternal life.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "us",
+        "the Scriptures"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Let us notice how Christ is the great subject of the Scriptures.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "us",
+        "Christ",
+        "them"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Let us go to him every day for the life he gives.",
+      "modality": "exhortation",
+      "strength": "daily",
+      "referents": [
+        "us",
+        "him",
+        "he"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -29,7 +263,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,
