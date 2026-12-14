@@ -376,6 +376,11 @@
         "text": "The Christ was at that time expected and waited for.",
         "modality": "assertion",
         "strength": "now"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "\"now\" marks the time, not the strength. It is a plain statement that the Christ was expected at that time, and the modern text keeps \"now\"."
       }
     },
     {
@@ -477,6 +482,11 @@
         "text": "He gave an account of himself that might stir and awaken them to listen to him.",
         "modality": "assertion",
         "strength": "might"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "might",
+        "note": "Henry plainly states that John gave an account of himself. Only its effect is hedged (\"as might excite\"), and the modern text keeps \"might\"."
       }
     },
     {
@@ -593,7 +603,7 @@
     {
       "check": "length_ratio",
       "result": "pass",
-      "detail": "modern/original = 1.02 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
     },
     {
       "check": "drift_words",
@@ -616,6 +626,94 @@
       "modernizer_packet_hash": "16116bb1bd814332ee16432362cf844a381d0c823a8fab991bfa3bb68b042a64",
       "modernizer_version": "modernizer.v2",
       "notes": [],
+      "check": {
+        "packet_hash": "20a8578206b323a238f8fdee35c4f95e18e1205b0b38c52077d2b53e1fbca4ae",
+        "role_version": "checker.v2",
+        "verdict": "flags",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "\"like Moses\" spells out \"like unto him\", but the referent is plainly Moses in Henry's sentence, so the meaning is unchanged."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "referent_changed",
+            "detail": "\"The Messiah was in the midst of them, though they did not know him, and he was unworthy to do even the lowest service for him.\" The Messiah is now the subject of the sentence, so \"he was unworthy\" most naturally reads as the Messiah being unworthy. In Henry's relative clause (\"to whom he was unworthy\") it is clearly John who is unworthy."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "referent_changed",
+            "idea": 11,
+            "detail": "\"The Messiah was in the midst of them, though they did not know him, and he was unworthy to do even the lowest service for him.\" The Messiah is now the subject of the sentence, so \"he was unworthy\" most naturally reads as the Messiah being unworthy. In Henry's relative clause (\"to whom he was unworthy\") it is clearly John who is unworthy.",
+            "origin": "checker",
+            "status": "open"
+          },
+          {
+            "type": "voice",
+            "detail": "In the last sentence, \"he ... for him\" after \"The Messiah\" as subject is unclear about who is meant.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "John denies that he is the Christ, who was now expected and waited for. He came in the spirit and power of Elias, but he was not Elias in person. John was not that Prophet whom Moses said the Lord would raise up to them from among their brethren, like Moses. He was not the kind of prophet they expected, one who would rescue them from the Romans. He gave such an account of himself as might stir and awaken them to listen to him. He baptized the people with water as a profession of repentance, and as an outward sign of the spiritual blessings to be given to them by the Messiah. He was unworthy to do even the lowest service for the Messiah, who was in the midst of them, though they did not know him.",
+      "modernizer_packet_hash": "aacb9e4997db27abed3984c97ab556006b09f26a5b7ae4ffa80b2f7dd0646253",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
       "check": null
     }
   ],
@@ -629,12 +727,13 @@
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": null
