@@ -37,7 +37,7 @@ export function midSentenceCapitals(text: string): Set<string> {
   const found = new Set<string>();
   for (const m of squash(text).matchAll(/(^|[.!?;:]["')\]]?\s+|\s|["'([—–-])([A-Z][a-zA-Z']*)/g)) {
     const before = m[1] ?? "";
-    const word = (m[2] ?? "").replace(/'s$/, "");
+    const word = (m[2] ?? "").replace(/'s?$/, "");
     const sentenceStart = before === "" || /[.!?]/.test(before);
     if (!sentenceStart && word !== "I") found.add(word);
   }
@@ -46,5 +46,7 @@ export function midSentenceCapitals(text: string): Set<string> {
 
 /** Every capitalized word, wherever it stands. */
 export function allCapitals(text: string): Set<string> {
-  return new Set((squash(text).match(/\b[A-Z][a-zA-Z']*/g) ?? []).map((w) => w.replace(/'s$/, "")));
+  return new Set(
+    (squash(text).match(/\b[A-Z][a-zA-Z']*/g) ?? []).map((w) => w.replace(/'s?$/, "")),
+  );
 }

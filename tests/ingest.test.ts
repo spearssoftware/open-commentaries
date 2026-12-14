@@ -16,8 +16,10 @@ import { openMhccNt } from "../src/sources/mhcc.ts";
 import { decodeEntities } from "../src/sources/osis.ts";
 import { validateSection } from "../src/validate.ts";
 import ccel from "./fixtures/ccel-john.json";
+import { pristine } from "./support.ts";
 
-const onDisk = readSections("John");
+// Pipeline results recorded in data/ are not ingest output; compare the ingest-owned state.
+const onDisk = readSections("John").map(pristine);
 const comments = onDisk.filter((s) => s.kind === "comment");
 
 /** Sections whose normalized text differs from CCEL only in a reference abbreviation (ERRATA.md). */
@@ -83,7 +85,7 @@ test("round trip: no text is lost or duplicated", () => {
 test("re-ingest refuses to overwrite a section with pipeline results", () => {
   const dir = mkdtempSync(join(tmpdir(), "oc-ingest-"));
   try {
-    cpSync(join(DATA_DIR, "John"), dir, { recursive: true });
+    writeSections("John", onDisk, dir);
     const first = onDisk[5];
     if (!first) throw new Error("no sections");
     const path = join(dir, sectionFileName(first));
