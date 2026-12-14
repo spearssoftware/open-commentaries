@@ -401,6 +401,11 @@
         "text": "By believing it, our faith and hope will be in God.",
         "modality": "promise",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "none",
+        "note": "'thus' marks what follows from believing, which is stated with certainty ('will be', 'shall not'). It is a promised result within the prayer, not a stated condition."
       }
     },
     {
@@ -458,8 +463,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Our Lord declared his authority and character as the Messiah. The time had come when the dead would hear his voice, as the Son of God, and live. Our Lord first refers to his raising those who were dead in sin to newness of life, by the power of the Spirit, and then to his raising the dead in their graves. The office of Judge of all men can be exercised only by one who has all knowledge and almighty power. May we believe His testimony; so our faith and hope will be in God, and we will not come into condemnation. And may His voice reach the hearts of those dead in sin, so that they may do works meet for repentance and prepare for the solemn day.",
+  "text_hash": "ab23d6fce2663d084a4e62a0318b72640b6db006b17d11bed813268e9a324cb5",
   "code_checks": [
     {
       "check": "references",
@@ -504,7 +509,8 @@
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"works meet for repentance\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"works meet for repentance\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -517,27 +523,86 @@
       "modernizer_packet_hash": "00988288318d62571a7bd4a9d4a314075602b3ba464b06b4726d63b5a32a5489",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "9d51fbc87ea8f844e81e3f8e6c32b6f1da599b4662e4d2d31fe07ab6195dbe9c",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "'so our faith and hope will be in God' keeps Henry's 'thus': the outcome of believing, said with the same certainty."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "'we will not come into condemnation' uses the future sense of 'shall', and the negation still covers the same claim."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "The modern text says this through 'so that they may do works meet for repentance and prepare for the solemn day', which is part of the same prayer."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:09:58.962Z"
   }
 }
