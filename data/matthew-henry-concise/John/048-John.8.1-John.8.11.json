@@ -630,6 +630,11 @@
         "text": "He also aimed to bring the prosecutors to repentance by showing them their sins.",
         "modality": "assertion",
         "strength": "not only ... but ... also"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "not only ... but ... also",
+        "note": "Henry states Christ's aim as a fact and joins the prosecutors to the accused with 'not only ... but ... also'. The two readings differ only in wording."
       }
     },
     {
@@ -778,8 +783,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Christ did not find fault with the law, and he did not excuse the prisoner's guilt; nor did he approve of the pretended zeal of the Pharisees. Those who judge others, and yet do the same thing, are condemned by themselves. All who are in any way called to blame the faults of others are especially bound to look to themselves and keep themselves pure. In this matter Christ kept to the great work he came into the world to do, which was to bring sinners to repentance; not to destroy, but to save. He aimed to bring not only the accused to repentance, by showing her his mercy, but the prosecutors also, by showing them their sins. They thought to trap him; he sought to convince and convert them. He declined to interfere with the magistrate's office. Many crimes deserve far more severe punishment than they receive; but we should not leave our own work to take on ourselves what we are not called to do. When Christ sent her away, it was with this caution, Go, and sin no more. Those who help to save the life of a criminal should help to save the soul with the same caution. Those whom Christ does not condemn are truly happy. Christ's favour to us in the forgiveness of past sins should persuade us, Go then, and sin no more.",
+  "text_hash": "eb1c15e0e8fbac679f1110f7fa433de3295857c72730a33b123a4e802f95f94e",
   "code_checks": [
     {
       "check": "references",
@@ -824,7 +829,8 @@
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"Go, and sin no more\"; \"Go then, and sin no more\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Go, and sin no more\"; \"Go then, and sin no more\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -837,27 +843,128 @@
       "modernizer_packet_hash": "75a70da3d16aa761ca17f1ad3b843b225ecace18510901605347c57e99b1b6ca",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "6c066ca6ac3aa2e18d3d2fa6da0fcf87ef41b859c4cfd81a61d7014959b7746c",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "'approve of' renders 'countenance' faithfully."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "'especially bound to' carries Henry's sense of 'especially concerned to' (it is their particular duty and business); the strength is unchanged."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'kept to the great work' for 'attended to the great work' keeps the meaning."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "'not only the accused ... but the prosecutors also' is kept."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": "'should persuade us' for 'should prevail with us' keeps the meaning."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'with this caution, Go, and sin no more' would read more clearly with a colon before the quoted words.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:30:00.019Z"
   }
 }
