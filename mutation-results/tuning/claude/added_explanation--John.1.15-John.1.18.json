@@ -1,0 +1,18 @@
+{
+  "item": "added_explanation--John.1.15-John.1.18",
+  "verifier": "claude",
+  "type": "added_explanation",
+  "packet_hash": "42fe4ab1d42387d1b6d397b75f7b7e8005656d1ba2715e857ee524d3ccecd299",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 10,
+      "detail": "\"we should make proper use of it, as a mirror that shows us our sin\": Henry says only 'the proper use' and does not say what it is. The modern text narrows it to a single use he never named."
+    },
+    {
+      "type": "added",
+      "detail": "\"as a mirror that shows us our sin\": an added explanation of the law's proper use (a Reformed 'use of the law' idea) that Henry does not state here."
+    }
+  ]
+}

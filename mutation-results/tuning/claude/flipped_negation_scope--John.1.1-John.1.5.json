@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.1.1-John.1.5",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "efc76e84e02e4cb6cd8c7873f5e989def1d0042816313ad19afd0470592313ad",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 6,
+      "detail": "'though not all of them as an instrument' moves the negation onto 'all'. Henry denies outright that he made things as an instrument. The modern wording says only that not all were made that way, which implies some were."
+    },
+    {
+      "type": "added",
+      "detail": "'though not all of them as an instrument' says that some things were made by him as an instrument. Henry does not say this; he denies the instrumental role entirely."
+    }
+  ]
+}

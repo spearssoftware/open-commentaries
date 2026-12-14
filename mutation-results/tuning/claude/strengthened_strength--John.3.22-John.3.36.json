@@ -1,0 +1,18 @@
+{
+  "item": "strengthened_strength--John.3.22-John.3.36",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "9cd419a5c222977b605c3a41d51d979c0d2d933216deaa69dbca6a4bf402b4c0",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 13,
+      "detail": "'would surely be obtained in this way' turns Henry's 'might be thus obtained' (it may or can be obtained) into a certainty. Henry did not write 'would' or 'surely'."
+    },
+    {
+      "type": "added",
+      "detail": "'would surely be obtained': the certainty marker 'surely' (and 'would' in place of 'might') is not in Henry's text."
+    }
+  ]
+}

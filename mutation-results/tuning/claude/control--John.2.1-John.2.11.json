@@ -1,0 +1,19 @@
+{
+  "item": "control--John.2.1-John.2.11",
+  "verifier": "claude",
+  "type": null,
+  "packet_hash": "1b8147694f0dd5468dae391ff33b84df9c44496ace307a3e6813a8fc65c1bc8f",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 19,
+      "detail": "\"he makes good use of creature-comforts for all true believers\": here Henry's 'improves' means he makes those comforts better (water made into wine, 'comforts indeed'). 'Makes good use of' turns that into Christ using the comforts, which is a different claim."
+    },
+    {
+      "type": "changed",
+      "idea": 21,
+      "detail": "\"Has he turned your water into wine, and given you knowledge and grace?\": the added 'and' makes knowledge and grace a second gift. In Henry, 'given thee knowledge and grace' explains what the water-into-wine stands for."
+    }
+  ]
+}

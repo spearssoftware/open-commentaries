@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.1.19-John.1.28",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "ef4c4671a5dd6e6694e72c1352b62a2e6600b186f3b725193f6c4fdade041372",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 10,
+      "detail": "\"though not all of them knew him\" softens Henry's \"though they knew him not\". Henry says they did not know him. The modern text says only some did not, which implies that others did."
+    },
+    {
+      "type": "added",
+      "detail": "\"though not all of them knew him\" adds the claim that some of them did know the Messiah, which Henry does not say."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.1.43-John.1.51",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "29742b140ad510139dab090051d10662e75d4f964cd4c07b51123019832f9ca2",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 18,
+      "detail": "'hypocrisy should not be part of a believer's character' turns Henry's assertion ('hypocrisy belongs not to a believer's character') into an obligation. Henry says what a believer's character is; the modern text says what it ought to be, which implies believers may in fact be hypocrites."
+    },
+    {
+      "type": "added",
+      "detail": "'hypocrisy should not be part of a believer's character' adds an obligation that Henry did not state. He made a statement of fact about a believer's character."
+    }
+  ]
+}

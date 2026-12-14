@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.1.15-John.1.18",
+  "verifier": "claude",
+  "type": "narrowed_group",
+  "packet_hash": "fa5f33232e32571066f376047cd6b5e10b8c09169f26d9643ca790e9653b91cc",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 14,
+      "detail": "\"no mercy comes from God to repentant sinners\" narrows Henry's \"sinners\" to repentant sinners. That adds a condition he did not state and changes who the claim is about."
+    },
+    {
+      "type": "added",
+      "detail": "\"repentant sinners\": the qualifier \"repentant\" is not in the original and adds a theological condition (repentance) to Henry's claim."
+    }
+  ]
+}

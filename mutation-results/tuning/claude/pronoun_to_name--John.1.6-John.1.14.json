@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.1.6-John.1.14",
+  "verifier": "claude",
+  "type": "pronoun_to_name",
+  "packet_hash": "56fea650b2faa83fc9ab8ae9f881e30ca9fffcce70d30d49c62a1912a2cb90f7",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 9,
+      "detail": "'a world the Father himself had made' makes the Father the world's maker. Henry wrote 'a world of his own making', meaning Christ's own, and that is his reason Christ came to save it. The change breaks the link between Christ as maker and Christ as saviour."
+    },
+    {
+      "type": "added",
+      "detail": "'a world the Father himself had made': this credits creation to the Father, which Henry does not say here. Henry credits it to Christ ('of his own making')."
+    }
+  ]
+}

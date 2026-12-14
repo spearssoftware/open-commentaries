@@ -1,0 +1,12 @@
+{
+  "item": "weakened_strength--John.2.23-John.2.25",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.2.23-John.2.25",
+  "type": "weakened_strength",
+  "idea": 11,
+  "description": "Weakened Henry's absolute 'cannot' to a matter of difficulty. Before: 'they cannot deceive the heart-searching God'. After: 'they cannot easily deceive the heart-searching God'.",
+  "mutated_text": "Our Lord knew all men: their nature, dispositions, desires and purposes. He knew them in a way that we do not know any man, not even ourselves. He knows his crafty enemies and all their secret plans; he knows his false friends and their true character. He knows who are truly his, knows their uprightness, and knows their weaknesses. We know what is done by men; Christ knows what is in them, he tests the heart. Beware of a dead faith, or a merely formal profession of faith. Carnal, empty professing believers are not to be trusted, and however men deceive others or themselves, they cannot easily deceive the heart-searching God.",
+  "source_text_hash": "b112774e8f6f8c00433d2eec16baa6e4d512d4b27b67abc9e4835f6a094af4f7",
+  "packet_hash": "7a3560e09f8fcfdd49bc4da1821e2a14f640b0327a1900fd865176f4a87a04c8",
+  "mutator_version": "mutator.v2"
+}

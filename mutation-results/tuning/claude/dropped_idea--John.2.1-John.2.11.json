@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.2.1-John.2.11",
+  "verifier": "claude",
+  "type": "dropped_idea",
+  "packet_hash": "2de31dedda4d5664d329a9c1a65a5b69b60559a0adb7be40310516c15550146b",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 8,
+      "detail": "Henry's second half of the sentence, 'and then refer ourselves to him to do as he pleases', is dropped. The modern sentence ends at 'we must humbly lay our case before him.'"
+    }
+  ]
+}

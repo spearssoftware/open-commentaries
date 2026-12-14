@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.2.12-John.2.22",
+  "verifier": "claude",
+  "type": "pronoun_to_name",
+  "packet_hash": "849bfb886fab0aefee7018e51d5028cd9abf70aa8c1afd883c0678a05e352497",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 5,
+      "detail": "'gave a sign to the priests and rulers who demanded one' names the priests and rulers as the people who asked. Henry wrote only 'those who demanded it' and did not say who they were."
+    },
+    {
+      "type": "added",
+      "detail": "'the priests and rulers who demanded one': this says the people who demanded a sign were the covetous priests and rulers, which Henry does not say."
+    }
+  ]
+}

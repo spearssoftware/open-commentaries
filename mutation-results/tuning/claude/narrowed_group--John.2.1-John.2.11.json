@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.2.1-John.2.11",
+  "verifier": "claude",
+  "type": "narrowed_group",
+  "packet_hash": "623a1d310df47d786c2a36a050e262fd3ec576f8d2ff90d7081a328fa5596c89",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 19,
+      "detail": "'he makes good use of creature-comforts for all his disciples' changes two things. Henry says Christ 'improves' (makes better) creature-comforts, not that he 'makes good use of' them. The group also changes from 'all true believers' to 'all his disciples', which drops 'true' and replaces the locked term 'believer'."
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "locked_terms: 'all true believers' became 'all his disciples', which drops the locked term 'believer' and the qualifier 'true' and changes the group."
+    }
+  ]
+}

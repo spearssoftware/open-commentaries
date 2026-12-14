@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.1.37-John.1.42",
+  "verifier": "claude",
+  "type": "added_explanation",
+  "packet_hash": "4ceb7b55c909f65f912a0ba8997c2d99acd9f1003624934099f909bd5e9fc717",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "'for his presence makes any place a place of blessing' gives a reason Henry did not state for why it is good to be where Christ is."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "item": "strengthened_strength--John.1.6-John.1.14",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "c622b9ef61777627ab21182879e20df25a59c66e5ef1bea8a4de391120c4d9b4",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 12,
+      "detail": "\"Most of those who say that they are Christ's own do not receive him\" turns Henry's 'Many say... yet do not receive him' into a claim about the majority of all who profess Christ. It raises 'many' to 'most' and makes it a claim about how many professing believers this describes, which Henry did not make."
+    },
+    {
+      "type": "added",
+      "detail": "\"Most of those who say that they are Christ's own\": this adds a claim that most people who profess Christ do not receive him. Henry says only that many who profess do not receive him."
+    }
+  ]
+}

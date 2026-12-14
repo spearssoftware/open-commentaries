@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.2.1-John.2.11",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "7d1d340f7a68b76ef82f155f02eeaf3037a0dbbe3102c751518a0e5f09c78763",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 26,
+      "detail": "'was usually the best of its kind' turns Henry's 'always was the best in its kind' from a universal claim into a mostly-true one."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.1.37-John.1.42",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "2ec7dda2956b2457de2053cf492aeaad324f98205c57c22ca9a189237f0e79af",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 4,
+      "detail": "\"we all ask ourselves the question Jesus put to them\" drops Henry's \"should\". His exhortation (we should all ask ourselves this) becomes a statement that we all already do it."
+    }
+  ]
+}

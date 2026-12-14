@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.1.6-John.1.14",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "a6b7f50e48aac4c3897fa3ac8e618fc01212e50f1f6aacc462f056de021080a7",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 2,
+      "detail": "\"Few things show the darkness of men's minds more fully\" weakens Henry's absolute \"Nothing more fully shows\". The modern text allows that other things show it as fully or more fully, which Henry denies."
+    }
+  ]
+}

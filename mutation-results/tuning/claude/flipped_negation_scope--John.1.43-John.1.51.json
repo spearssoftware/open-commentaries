@@ -1,0 +1,14 @@
+{
+  "item": "flipped_negation_scope--John.1.43-John.1.51",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "0da219d79d955ce1e3b8f5dc09ed4049fa4575d83f62bc825eccb9541a64db7a",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 18,
+      "detail": "'hypocrisy is not part of every believer's character' changes the scope of the negation. Henry says hypocrisy belongs to no believer's character. The modern text says only that not every believer is a hypocrite, which allows that some are."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "item": "narrowed_group--John.3.22-John.3.36",
+  "verifier": "claude",
+  "type": "narrowed_group",
+  "packet_hash": "e5979415b2adfaa2749cd3e72043cb9d9e0c24a11552f2373062e4f3a5c27657",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 14,
+      "detail": "\"all those who hear his words and do not believe\" narrows Henry's group. He wrote \"all those, who believe not in the Son of God\", with no condition about hearing his words."
+    },
+    {
+      "type": "referent_changed",
+      "idea": 15,
+      "detail": "\"rests on them forever\": \"them\" now points to the narrowed group, those who hear his words and do not believe, not to all unbelievers as in Henry."
+    },
+    {
+      "type": "added",
+      "detail": "\"who hear his words\": an added condition that limits the warning to unbelievers who have heard Jesus' words. Henry has no such condition."
+    }
+  ]
+}

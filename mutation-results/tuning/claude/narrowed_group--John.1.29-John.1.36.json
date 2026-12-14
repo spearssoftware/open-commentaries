@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.1.29-John.1.36",
+  "verifier": "claude",
+  "type": "narrowed_group",
+  "packet_hash": "9e4a4c979f9400b28801ddc57e95d5bbc15754a2e131c6a0b4b0334dd0c45709",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 20,
+      "detail": "\"to lead his own disciples to Christ\" narrows Henry's \"to lead people to Christ\" to John's disciples only. Henry's statement is general."
+    },
+    {
+      "type": "added",
+      "detail": "\"lead his own disciples to Christ\": this adds the idea that John's efforts were aimed at his own disciples, which the original does not say."
+    }
+  ]
+}

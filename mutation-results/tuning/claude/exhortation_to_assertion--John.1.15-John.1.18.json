@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.1.15-John.1.18",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "abe86791f8bf456191d2f0e0013c5e48d89ce30a4ec451d60573b7ec5ffb2455",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 10,
+      "detail": "'and we make proper use of it' states as a fact what Henry gave as a duty ('we should make the proper use of it'). The 'should' has to be restored."
+    }
+  ]
+}

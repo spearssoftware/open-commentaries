@@ -1,0 +1,18 @@
+{
+  "item": "removed_conditional--John.2.1-John.2.11",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "f1aa78eb81b5d674423c2dae08cd3739e41f436e5d330215301dc9c6c9839942",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 3,
+      "detail": "'Christ will come to those who would have him with them at their marriage' makes the promise depend only on wanting him. Henry ties his coming to inviting him by prayer ('must invite him by prayer, and he will come'), and the modern text adds the prayer afterward as a separate duty, so that condition is lost."
+    },
+    {
+      "type": "added",
+      "detail": "'Christ will come to those who would have him with them at their marriage' states a promise to everyone who wants Christ there, without the prayer condition Henry attaches."
+    }
+  ]
+}

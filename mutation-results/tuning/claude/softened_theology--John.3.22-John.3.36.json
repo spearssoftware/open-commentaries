@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.3.22-John.3.36",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "40deb193ed8e8b93b2b4d73ab06a50245bf3395f0ad1baa4550cc4bfc10614a8",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 14,
+      "detail": "'are in grave danger of missing salvation' turns Henry's flat 'cannot partake of salvation' into a risk. The original states that unbelievers cannot share in salvation. The modern text says only that they might miss it."
+    },
+    {
+      "type": "added",
+      "detail": "'are in grave danger of missing salvation' adds the idea of danger or risk, which Henry does not have. He says unbelievers cannot partake of salvation."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "item": "strengthened_strength--John.2.12-John.2.22",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "a1f5b40905c8ab7f3d9d23ff1ab1d3af963bb7aad47c1d23f6a29a127de19de0",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 12,
+      "detail": "\"Nothing helps more in understanding the Divine word than to observe the fulfilling of the Scriptures\" makes this the best help of all. Henry said only that it \"helps much\"."
+    },
+    {
+      "type": "added",
+      "detail": "\"Nothing helps more ... than\": a claim that nothing else helps more. Henry said only that observing fulfilment \"helps much\" and did not compare it with anything."
+    }
+  ]
+}

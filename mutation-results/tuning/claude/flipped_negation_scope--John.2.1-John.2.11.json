@@ -1,0 +1,14 @@
+{
+  "item": "flipped_negation_scope--John.2.1-John.2.11",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "e94990f20992dcf3c3fd292ef2e33c93b23d737ed8db1fbd75eb5cf58de30a08",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 13,
+      "detail": "\"Not all delays of mercy are denials of prayer\" changes the scope of the negation. Henry says delays of mercy are not denials, meaning none of them are. The modern text implies that some delays are denials."
+    }
+  ]
+}

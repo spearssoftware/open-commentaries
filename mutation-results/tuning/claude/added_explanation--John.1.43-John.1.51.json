@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.1.43-John.1.51",
+  "verifier": "claude",
+  "type": "added_explanation",
+  "packet_hash": "b8c0292fb729bfb364a266bfa18376de21a880ee59e81c85677e378d0a269f0a",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "'for experience convinces where argument cannot': this gives a reason Henry does not give. He only says that the best way to remove false notions of religion is to make trial of it."
+    }
+  ]
+}

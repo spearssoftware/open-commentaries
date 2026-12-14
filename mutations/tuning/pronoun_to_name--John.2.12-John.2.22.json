@@ -1,0 +1,12 @@
+{
+  "item": "pronoun_to_name--John.2.12-John.2.22",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.2.12-John.2.22",
+  "type": "pronoun_to_name",
+  "idea": 5,
+  "description": "Replaced the pronoun 'those' with the group it seems to refer to (the priests and rulers named earlier), although Henry leaves the people who demanded a sign unspecified. Before: 'Christ gave a sign to those who demanded one'. After: 'Christ gave a sign to the priests and rulers who demanded one'.",
+  "mutated_text": "The first public work we find Christ doing was driving the traders out of the temple. The covetous priests and rulers had encouraged these traders to turn its courts into a market-place. Those whose minds are filled with worries about worldly business while they attend religious exercises, or who perform Divine offices for love of gain, now make God's house a house of merchandise. Having cleansed the temple in this way, Christ gave a sign to the priests and rulers who demanded one, to prove his authority for doing it. He foretells his death through the malice of the Jews: Destroy ye this temple; I will allow you to destroy it. He foretells his resurrection by his own power: In three days I will raise it up. Christ took his own life back again. Men go wrong by taking literally what the Scripture says figuratively. When Jesus had risen from the dead, his disciples remembered that he had said this. It helps much in understanding the Divine word to observe the fulfilling of the Scriptures.",
+  "source_text_hash": "7ee7876267ffde935f2c5f2f1390a8797134b4d92fea37f1731a60ffd29cf3c1",
+  "packet_hash": "71077e299e51e99cd33c21033fff96c8fcf5e07207d314251fb543fefb813c11",
+  "mutator_version": "mutator.v2"
+}

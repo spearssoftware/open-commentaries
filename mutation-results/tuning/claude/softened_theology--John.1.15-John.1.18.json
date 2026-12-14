@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.1.15-John.1.18",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "ace8b2796245319e7c8b080afae5e15fece6220f22dcf739cc1849867b751b9b",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 11,
+      "detail": "\"we cannot get pardon, righteousness, or strength from it alone\": the added 'alone' narrows the negation. Henry says the law gives none of these at all. The modern wording says only that the law cannot give them by itself, which implies it partly supplies them."
+    },
+    {
+      "type": "added",
+      "detail": "\"from it alone\" (sentence on the law): adds the claim that the law gives pardon, righteousness, or strength in part, though not by itself. Henry does not say this."
+    }
+  ]
+}

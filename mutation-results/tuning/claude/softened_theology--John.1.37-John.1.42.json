@@ -1,0 +1,14 @@
+{
+  "item": "softened_theology--John.1.37-John.1.42",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "cc3f89269120691b67b7bbf7cf139b1bae903e264f87af0246984bf81adca279",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 12,
+      "detail": "\"his grace helps them to be so\" makes grace one aid among others. Henry says \"it is by his grace that they are so\", which names grace as the means of their firmness."
+    }
+  ]
+}

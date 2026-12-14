@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.1.1-John.1.5",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "19f0e839fbb77ae3c77c680710da7fc2460fb3267a29770777e06e169326599d",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 2,
+      "detail": "'suggests that he is God' weakens Henry's 'proves that he is God'. Henry presents the evangelist's words as proof, not as a hint."
+    }
+  ]
+}

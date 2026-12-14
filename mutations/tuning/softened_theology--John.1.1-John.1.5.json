@@ -1,0 +1,12 @@
+{
+  "item": "softened_theology--John.1.1-John.1.5",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.1.1-John.1.5",
+  "type": "softened_theology",
+  "idea": 6,
+  "description": "Softened Henry's flat denial that the Son created as an instrument. Before: \"All things were made by him, and not as an instrument.\" After: \"All things were made by him, and not merely as an instrument.\" Adding \"merely\" implies the Son was partly an instrument in creation. Henry's claim that he is the Creator himself, not a subordinate agent, becomes a weaker, more subordinationist one.",
+  "mutated_text": "The plainest reason why the Son of God is called the Word seems to be this: as our words explain our minds to others, so the Son of God was sent to reveal his Father's mind to the world. What the evangelist says of Christ proves that he is God. He asserts his existence in the beginning, and his coexistence with the Father. The Word was with God. All things were made by him, and not merely as an instrument. Without him was not any thing made that was made, from the highest angel to the lowest worm. This shows how well qualified he was for the work of our redemption and salvation. The light of reason, as well as the life of the senses, comes from him and depends on him. This eternal Word, this true Light, shines, but the darkness comprehends it not. Let us pray without ceasing that our eyes may be opened to see this Light, that we may walk in it, and so be made wise unto salvation by faith in Jesus Christ.",
+  "source_text_hash": "5dd2126af54ea39fbfc8480617811cb6e0b8b055a6ebfc7037c6a82469ad4c04",
+  "packet_hash": "7ccd5da72910ad8813501825492987511ce9f8fc7bc79518c0ede7103f0ca92e",
+  "mutator_version": "mutator.v2"
+}

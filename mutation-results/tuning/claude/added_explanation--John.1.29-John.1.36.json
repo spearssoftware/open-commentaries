@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.1.29-John.1.36",
+  "verifier": "claude",
+  "type": "added_explanation",
+  "packet_hash": "bdd21ff667498d5a1e2ba47be02379bf5c736860f60aa28c1f3395edab3adb2f",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "'though he knew that repentance by itself could never remove guilt': Henry says nothing about what John knew, and does not claim that repentance alone cannot remove guilt. This adds a doctrinal explanation and attributes it to John."
+    }
+  ]
+}

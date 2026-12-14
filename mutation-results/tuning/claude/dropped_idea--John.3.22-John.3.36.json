@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.3.22-John.3.36",
+  "verifier": "claude",
+  "type": "dropped_idea",
+  "packet_hash": "40c7fa54f13c0ebd8e70dd0ae0c5c44e6a77b5b7088b85954cc7888079f2a709",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 13,
+      "detail": "Henry's 'and might be thus obtained' does not appear. The modern text has only 'Everlasting life could be had only by faith in Him', which keeps the restriction but drops the promise that life may in fact be obtained by faith."
+    }
+  ]
+}
