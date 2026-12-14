@@ -142,6 +142,36 @@ describe("mutation test", () => {
     );
   });
 
+  test("tuning reaches John 4–9 but never shares a section with the held-out set", () => {
+    const sharedRoot = mkdtempSync(join(tmpdir(), "mut-shared-"));
+    const later = { ...s, chapter: 5 };
+    const reply = {
+      packet_hash: mutatorPacket(later, "weakened_strength").hash,
+      mutated_text: weakened,
+      idea: 2,
+      description: "d",
+    };
+    const item = makeItem(
+      later,
+      "tuning",
+      "weakened_strength",
+      reply,
+      g,
+      "v",
+      ctx.isName,
+      sharedRoot,
+    );
+    saveItem(item, sharedRoot);
+    expect(() =>
+      makeItem(later, "heldout", "weakened_strength", reply, g, "v", ctx.isName, sharedRoot),
+    ).toThrow(/already used by the tuning set/);
+    // Tuning controls stay in John 1–3, and the held-out set gets no control from a tuning section.
+    expect(testItems("tuning", [later], sharedRoot).map((i) => i.type ?? "control")).toEqual([
+      "weakened_strength",
+    ]);
+    expect(testItems("heldout", [later], sharedRoot)).toEqual([]);
+  });
+
   test("items mix with controls and are scored by flag kind and idea", () => {
     const item = makeItem(
       s,

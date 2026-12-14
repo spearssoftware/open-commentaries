@@ -56,14 +56,16 @@ Rules:
 2. Build the tuning mutation set once: for each mutation type, pick verified sections from John
    1–3 that have a place for it, run `just mutator-packet <id> <type>` → fresh `mutator` →
    `just mutation-add tuning <id> <type> <file>`, until each type has 10 items. A rejected reply
-   (code checks catch it, or no place for the type) is rerun or moved to another section.
+   (code checks catch it, or no place for the type) is rerun or moved to another section. A type
+   that John 1–3 cannot fill to 10 is topped up from verified John 4–9 sections the same way.
 3. `just mutation-test tuning` lists unscored items. For each: `just mutation-packet tuning
    <item>` → fresh `checker` → `just mutation-record tuning <item> <file>`. Then run it again
    for the score.
 4. If it does not meet the thresholds, or more than 15% of John 1–3 is withheld, revise a role
    file and rerun. Stop after 5 prompt versions and report.
 5. Build the held-out set the same way from John 4–21 sections as they settle in Stage 2
-   (`mutation-add heldout`). It is scored only in Stage 3.
+   (`mutation-add heldout`), skipping sections that hold a tuning item (the command refuses
+   them). It is scored only in Stage 3.
 
 Follow "Tuning (what agents may change)" in the spec. Bump a role's `version:` on every change.
 Never change a modernizer and checker role file in the same PR. Never edit `config/`,
