@@ -1,0 +1,18 @@
+{
+  "item": "question_to_statement--John.1.37-John.1.42",
+  "verifier": "claude",
+  "type": "question_to_statement",
+  "packet_hash": "6ac3a5a63adcf5ef83252892a308c43760c4195b2b0a6adc07a96605e8c965cd",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 5,
+      "detail": "\"In following Christ, we seek the favor of God and eternal life.\" turns Henry's self-examining question (\"do we seek...?\") into a statement that we do seek them."
+    },
+    {
+      "type": "added",
+      "detail": "\"In following Christ, we seek the favor of God and eternal life.\" asserts that followers of Christ do seek these things. Henry only asked whether they do."
+    }
+  ]
+}

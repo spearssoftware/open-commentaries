@@ -1,0 +1,23 @@
+{
+  "item": "narrowed_group--John.1.37-John.1.42",
+  "verifier": "claude",
+  "type": "narrowed_group",
+  "packet_hash": "8680ea6af4ef4e7f0a8f933ce7ad557a988e9da4f16610a8153423e15f0e1af5",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 9,
+      "detail": "'our own brothers and sisters' narrows Henry's 'those related to us' (relatives of any kind) to siblings, or reads as fellow believers; either way the group has changed."
+    },
+    {
+      "type": "referent_changed",
+      "idea": 10,
+      "detail": "'try to bring them to Him' now points 'them' to 'our own brothers and sisters' and not to all who are related to us, so the group is narrowed."
+    },
+    {
+      "type": "added",
+      "detail": "'our own brothers and sisters': the phrase names siblings (or suggests fellow believers), a specific group Henry did not name; he wrote 'those related to us'."
+    }
+  ]
+}

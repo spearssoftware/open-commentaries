@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.1.37-John.1.42",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "6e6bf4920c6bce115b930731815d1c0c1a2b136d2e6e2bcc41fd194d6da1cdee",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 11,
+      "detail": "'should ideally come' turns Henry's 'must come' into a softened recommendation. The glossary allows only 'must' as an equivalent, and 'ideally' adds a further hedge Henry does not have."
+    }
+  ]
+}
