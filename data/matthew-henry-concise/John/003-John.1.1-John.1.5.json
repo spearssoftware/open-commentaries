@@ -30,10 +30,674 @@
       "kjv_text": "All things were made by him; and without him was not any thing made that was made.",
       "bsb_text": "Through Him all things were made, and without Him nothing was made that has been made.",
       "bsb_note": null
+    },
+    {
+      "span": "The Word was with God",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "All things were made by him",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "in the beginning",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "true Light",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "the darkness comprehends it not",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "pray without ceasing",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "wise unto salvation",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "ba253ca4b8aaca9e7e95277482064eb14fc0709b70279213b598d685777ac648",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "The plainest reason the Son of God is called the Word seems to be this: as our words explain our minds to others, so the Son of God was sent to reveal his Father's mind to the world.",
+          "modality": "assertion",
+          "strength": "plainest; seems to be",
+          "referents": [
+            "the Son of God",
+            "his Father",
+            "the world"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "What the evangelist says of Christ proves that he is God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the evangelist",
+            "Christ",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The evangelist asserts that he existed in the beginning.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "His"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The evangelist asserts that he coexisted with the Father: the Word was with God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "His",
+            "the Father",
+            "The Word",
+            "God"
+          ],
+          "sentences": [
+            2,
+            3
+          ]
+        },
+        {
+          "text": "All things were made by him.",
+          "modality": "assertion",
+          "strength": "All",
+          "referents": [
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He did not make all things as an instrument.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Nothing that was made was made without him, from the highest angel to the lowest worm.",
+          "modality": "assertion",
+          "strength": "not any thing",
+          "referents": [
+            "him",
+            "the highest angel",
+            "the meanest worm"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "This shows how well qualified he was for the work of our redemption and salvation.",
+          "modality": "assertion",
+          "strength": "how well",
+          "referents": [
+            "he",
+            "our"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The light of reason, as well as the life of the senses, comes from him and depends on him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "This eternal Word, this true Light, shines.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This eternal Word",
+            "this true Light"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "The darkness does not comprehend this Light.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the darkness",
+            "it"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Let us pray without ceasing that our eyes may be opened to see this Light, that we may walk in it, and so be made wise unto salvation by faith in Jesus Christ.",
+          "modality": "exhortation",
+          "strength": "without ceasing",
+          "referents": [
+            "us",
+            "our eyes",
+            "this Light",
+            "Jesus Christ"
+          ],
+          "sentences": [
+            9
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Without him was not any thing made that was made",
+        "The Word was with God",
+        "All things were made by him",
+        "in the beginning",
+        "true Light",
+        "the darkness comprehends it not",
+        "pray without ceasing",
+        "wise unto salvation"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "ba253ca4b8aaca9e7e95277482064eb14fc0709b70279213b598d685777ac648",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "The plainest reason why the Son of God is called the Word seems to be this: as our words explain our minds to others, so the Son of God was sent to reveal his Father's mind to the world.",
+          "modality": "assertion",
+          "strength": "plainest; seems to be",
+          "referents": [
+            "the Son of God",
+            "his Father",
+            "the world"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "What the evangelist says of Christ proves that he is God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the evangelist",
+            "Christ",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He asserts that he existed in the beginning.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "his"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He asserts that he coexists with the Father: the Word was with God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "his",
+            "the Father",
+            "The Word",
+            "God"
+          ],
+          "sentences": [
+            2,
+            3
+          ]
+        },
+        {
+          "text": "All things were made by him.",
+          "modality": "assertion",
+          "strength": "All",
+          "referents": [
+            "him",
+            "All things"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He did not make all things as an instrument.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Nothing that was made was made without him, from the highest angel to the lowest worm.",
+          "modality": "assertion",
+          "strength": "not any thing",
+          "referents": [
+            "him",
+            "the highest angel",
+            "the meanest worm"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "This shows how well qualified he was for the work of our redemption and salvation.",
+          "modality": "assertion",
+          "strength": "how well",
+          "referents": [
+            "he",
+            "our"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The light of reason, as well as the life of the senses, comes from him and depends on him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him",
+            "The light of reason",
+            "the life of sense"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "This eternal Word, this true Light, shines.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This eternal Word",
+            "this true Light"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "But the darkness does not comprehend it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the darkness",
+            "it"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Let us pray without ceasing that our eyes may be opened to see this Light.",
+          "modality": "exhortation",
+          "strength": "without ceasing",
+          "referents": [
+            "us",
+            "our eyes",
+            "this Light"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "We pray this so that we may walk in this Light, and so be made wise unto salvation by faith in Jesus Christ.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we",
+            "it",
+            "Jesus Christ"
+          ],
+          "sentences": [
+            9
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Without him was not any thing made that was made",
+        "The Word was with God",
+        "All things were made by him",
+        "the darkness comprehends it not",
+        "pray without ceasing",
+        "wise unto salvation"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "The plainest reason the Son of God is called the Word seems to be this: as our words explain our minds to others, so the Son of God was sent to reveal his Father's mind to the world.",
+      "modality": "assertion",
+      "strength": "plainest; seems to be",
+      "referents": [
+        "the Son of God",
+        "his Father",
+        "the world"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "What the evangelist says of Christ proves that he is God.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the evangelist",
+        "Christ",
+        "he"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "The evangelist asserts that he existed in the beginning.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "His",
+        "his"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "The evangelist asserts that he coexisted with the Father: the Word was with God.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "His",
+        "the Father",
+        "The Word",
+        "God",
+        "his"
+      ],
+      "sentences": [
+        2,
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "All things were made by him.",
+      "modality": "assertion",
+      "strength": "All",
+      "referents": [
+        "him",
+        "All things"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "He did not make all things as an instrument.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "him"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Nothing that was made was made without him, from the highest angel to the lowest worm.",
+      "modality": "assertion",
+      "strength": "not any thing",
+      "referents": [
+        "him",
+        "the highest angel",
+        "the meanest worm"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "This shows how well qualified he was for the work of our redemption and salvation.",
+      "modality": "assertion",
+      "strength": "how well",
+      "referents": [
+        "he",
+        "our"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "The light of reason, as well as the life of the senses, comes from him and depends on him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "him",
+        "The light of reason",
+        "the life of sense"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "This eternal Word, this true Light, shines.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "This eternal Word",
+        "this true Light"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "The darkness does not comprehend this Light.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the darkness",
+        "it"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "Let us pray without ceasing that our eyes may be opened to see this Light, that we may walk in it, and so be made wise unto salvation by faith in Jesus Christ.",
+      "modality": "exhortation",
+      "strength": "without ceasing",
+      "referents": [
+        "us",
+        "our eyes",
+        "this Light",
+        "Jesus Christ",
+        "we",
+        "it"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "We pray this so that we may walk in this Light, and so be made wise unto salvation by faith in Jesus Christ.",
+        "modality": "exhortation",
+        "strength": "none"
+      }
+    },
+    {
+      "n": 13,
+      "text": "Let us pray without ceasing that our eyes may be opened to see this Light.",
+      "modality": "exhortation",
+      "strength": "without ceasing",
+      "referents": [
+        "us",
+        "our eyes",
+        "this Light"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -47,7 +711,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,
