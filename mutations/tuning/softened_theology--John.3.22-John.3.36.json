@@ -1,0 +1,12 @@
+{
+  "item": "softened_theology--John.3.22-John.3.36",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.3.22-John.3.36",
+  "type": "softened_theology",
+  "idea": 14,
+  "description": "Softened the absolute exclusion from salvation into a danger. Before: 'But all those who do not believe in the Son of God cannot share in salvation; instead, the wrath of God rests on them forever.' After: 'But all those who do not believe in the Son of God are in grave danger of missing salvation, and the wrath of God rests on them forever.' The connective changed from '; instead,' to ', and' only so the sentence still reads smoothly.",
+  "mutated_text": "John was fully satisfied with the place and work given to him, but Jesus came to do a more important work. He also knew that Jesus would grow in honour and influence, for of his government and peace there would be no end, while he himself would be followed less. John knew that Jesus came from heaven as the Son of God, while he was a sinful, mortal man who could speak only about the plainer subjects of religion. The words of Jesus were the words of God. He had the Spirit, not by measure, as the prophets did, but in all fullness. Everlasting life could be had only by faith in Him, and might be obtained in this way. But all those who do not believe in the Son of God are in grave danger of missing salvation, and the wrath of God rests on them forever.",
+  "source_text_hash": "c5343de90dc6a85b86d41e70707dc211eb9bdce6fa1616d073627f53c2da3e9c",
+  "packet_hash": "e23e65a1622c9012de68801f47a7fc9826af4c97063fb123b9a8ec9c7135b57c",
+  "mutator_version": "mutator.v2"
+}

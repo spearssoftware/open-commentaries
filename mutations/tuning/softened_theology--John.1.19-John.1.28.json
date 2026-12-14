@@ -1,0 +1,12 @@
+{
+  "item": "softened_theology--John.1.19-John.1.28",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.1.19-John.1.28",
+  "type": "softened_theology",
+  "idea": 11,
+  "description": "Softened Henry's flat claim that John was unworthy of the Messiah into a subjective, hedged feeling of John's. Before: \"He was unworthy to do even the lowest service for the Messiah\". After: \"He felt hardly worthy to do even the lowest service for the Messiah\".",
+  "mutated_text": "John denies that he is the Christ, who was now expected and waited for. He came in the spirit and power of Elias, but he was not Elias in person. John was not that Prophet whom Moses said the Lord would raise up to them from among their brethren, like Moses. He was not the kind of prophet they expected, one who would rescue them from the Romans. He gave such an account of himself as might stir and awaken them to listen to him. He baptized the people with water as a profession of repentance, and as an outward sign of the spiritual blessings to be given to them by the Messiah. He felt hardly worthy to do even the lowest service for the Messiah, who was in the midst of them, though they did not know him.",
+  "source_text_hash": "919a6054ba4109b2ea5a6615a254fd109856c709513ce0fab1e938f09b848212",
+  "packet_hash": "c1bcefe2395a1ed8790503e3f17a02600667c49249baceaff4ec9cc38bd8fcbc",
+  "mutator_version": "mutator.v2"
+}
