@@ -679,6 +679,80 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "The flesh and blood of the Son of man stand for the Redeemer in the nature of man; Christ and him crucified, and the redemption worked out by him, with all the precious benefits of redemption: pardon of sin, acceptance with God, the way to the throne of grace, the promises of the covenant, and eternal life. These are called the flesh and blood of Christ because they are bought by the breaking of his body and the shedding of his blood. They are also called so because they are food and drink to our souls. Eating this flesh and drinking this blood mean believing in Christ. We share in Christ and his benefits by faith. The soul that rightly knows its state and needs finds in the Redeemer, God manifest in the flesh, whatever can calm the conscience and promote true holiness. Meditating on the cross of Christ gives life to our repentance, love, and gratitude. We live by him, as our bodies live by our food. We live by him, as the limbs live by the head and the branches by the root: because he lives we shall live also.",
+      "modernizer_packet_hash": "98cc6c27cb419ce1aeb94b9ea3c6dec5fee343b76123888b60406f856895b89a",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "7715e07790ce22d897b3b7db5978d8d98ac647068025a1b643758126f672d9dc",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

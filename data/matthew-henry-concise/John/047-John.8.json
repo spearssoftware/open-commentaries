@@ -218,6 +218,40 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": "Chapter Outline",
+      "modern_text": "The Pharisees and the adulteress. (1-11)\n\nChrist's discourse with the Pharisees. (12-59)",
+      "modernizer_packet_hash": "36e313dad58125ad51509ea323eb1210d7733ea67a9863b501c00f1dfeaf01d1",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "c0d9657eb53df7756d4d9e71ed5835a9524094bcfb93e67f088b228d2c5c2a8c",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

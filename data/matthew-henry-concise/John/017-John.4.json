@@ -301,6 +301,45 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 2,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": "Chapter Outline",
+      "modern_text": "Christ's departure for Galilee. (1-3)\n\nHis discussion with the Samaritan woman. (4-26)\n\nThe effects of Christ's dealings with the woman of Samaria. (27-42)\n\nChrist heals the nobleman's son. (43-54)",
+      "modernizer_packet_hash": "e0793ab5e12dc9731c7a8999ed4771d00ecdcdd7368d58c50844bb103fb727a5",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "cf6aa9dc5041b5fef8b4c66204561d671dfa46738f8fe77b5101e52ec1bcb16d",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'discussion' renders 'discourse' (talk) without a change of meaning."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "'dealings' correctly avoids the drifted 'conversation' (in Henry's usage, conduct or intercourse with someone) and keeps the referents and the claim that it had effects."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

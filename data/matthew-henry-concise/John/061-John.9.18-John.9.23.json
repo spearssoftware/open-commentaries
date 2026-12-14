@@ -667,6 +667,75 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "The Pharisees hoped to disprove this remarkable miracle, but their hope was in vain. They expected a Messiah, but could not bear to think that this Jesus should be the one. This was because his precepts were all contrary to their traditions, and because they expected a Messiah in outward pomp and splendour. The fear of man brings a snare, Pr 29:25, and it often makes people deny and disown Christ and his truths and ways, and act against their consciences. The unlearned and poor, who are simple-hearted, readily draw the right conclusions from the evidence of the light of the gospel; but those whose desires go another way, though ever learning, never come to the knowledge of the truth.",
+      "modernizer_packet_hash": "87d1d3c202912d0f28724b802d94d2275b5fd9bd2a9653bb4803d93af2d784a6",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "630c0d049ef86ed1423b7657b814e2910f1d9ef779d7aac5a73e6fe5da46898b",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

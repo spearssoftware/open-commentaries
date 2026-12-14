@@ -601,6 +601,75 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "The malice of Christ's enemies is always against reason, and sometimes the fact that it is held back cannot be accounted for. Never did any man speak with the wisdom, power, and grace, the convincing clearness, and the sweetness with which Christ spoke. How sad that many who are restrained for a time, and who speak highly of the word of Jesus, quickly lose their convictions and go on in their sins! People are foolishly swayed by outward motives in matters of eternal importance; they are willing even to be damned for fashion's sake. As the wisdom of God often chooses things that men despise, so the folly of men commonly despises those whom God has chosen. The Lord brings forward his weak and timid disciples, and sometimes uses them to defeat the purposes of his enemies.",
+      "modernizer_packet_hash": "a2faa48bb7dc8c5ea06b958222f22d0defe35817fbc67afd991795831111148d",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "5be06056ff9170bc89c34e901b75c94704fb9c19191822ad2ebf9c7c32246e7b",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'the fact that it is held back cannot be accounted for' keeps 'the staying of it' and 'sometimes'."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "'How sad that ... !' keeps the exclamation of 'Alas', and 'quickly' keeps 'speedily'."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "'purposes' is the glossary replacement for 'designs'."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

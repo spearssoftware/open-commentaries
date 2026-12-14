@@ -944,6 +944,110 @@
           }
         ]
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "Christ did not find fault with the law, and he did not excuse the prisoner's guilt; nor did he approve of the pretended zeal of the Pharisees. Those who judge others, and yet do the same thing, are condemned by themselves. All who are in any way called to blame the faults of others are especially bound to look to themselves and keep themselves pure. In this matter Christ kept to the great work he came into the world to do, which was to bring sinners to repentance; not to destroy, but to save. He aimed to bring not only the accused to repentance, by showing her his mercy, but the prosecutors also, by showing them their sins. They thought to trap him; he sought to convince and convert them. He declined to interfere with the magistrate's office. Many crimes deserve far more severe punishment than they receive; but we should not leave our own work to take on ourselves what we are not called to do. When Christ sent her away, it was with this caution, Go, and sin no more. Those who help to save the life of a criminal should help to save the soul with the same caution. Those whom Christ does not condemn are truly happy. Christ's favour to us in the forgiveness of past sins should persuade us, Go then, and sin no more.",
+      "modernizer_packet_hash": "75a70da3d16aa761ca17f1ad3b843b225ecace18510901605347c57e99b1b6ca",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "d2e7046079da7001f53eedbbef0ad90972faf16ff0a5c89ae2d7ab0a5b2c669f",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "'especially bound to' renders Henry's 'especially concerned to' (it is their special duty). The strength is kept."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

@@ -439,6 +439,60 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": "Chapter Outline",
+      "modern_text": "Christ gives sight to one born blind. (1-7)\n\nThe account given by the blind man. (8-12)\n\nThe Pharisees question the man who had been blind. (13-17)\n\nThey ask about him. (18-23)\n\nThey cast him out. (24-34)\n\nChrist's words to the man who had been blind. (35-38)\n\nHe reproves the Pharisees. (39-41)",
+      "modernizer_packet_hash": "8af4eca8068fd42569d755cb4a2a3c9bc1005969125720e8c69ae147199b8d28",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "a287c81fcd8bd66c5814bd9964c4b3e50f7bae14f8088188615a94d59b9d7e79",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

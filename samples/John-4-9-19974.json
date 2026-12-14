@@ -1,0 +1,19 @@
+{
+  "book": "John",
+  "chapters": "4-9",
+  "percent": 20,
+  "seed": 19974,
+  "from": 47,
+  "sections": [
+    "matthew-henry-concise:John.4-John.4",
+    "matthew-henry-concise:John.5.17-John.5.23",
+    "matthew-henry-concise:John.6.22-John.6.27",
+    "matthew-henry-concise:John.6.28-John.6.35",
+    "matthew-henry-concise:John.6.52-John.6.59",
+    "matthew-henry-concise:John.7.40-John.7.53",
+    "matthew-henry-concise:John.8-John.8",
+    "matthew-henry-concise:John.8.1-John.8.11",
+    "matthew-henry-concise:John.9-John.9",
+    "matthew-henry-concise:John.9.18-John.9.23"
+  ]
+}

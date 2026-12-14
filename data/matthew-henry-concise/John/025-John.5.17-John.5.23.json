@@ -496,6 +496,65 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "The Divine power of the miracle proved Jesus to be the Son of God. He declared that he worked with his Father, and like his Father, as he saw fit. These long-standing enemies of Christ understood him, and they became more violent. They charged him not only with breaking the sabbath but with blasphemy, for calling God his own Father and making himself equal with God. But all things, both now and at the final judgment, are committed to the Son, on purpose so that all men might honour the Son, as they honour the Father. And every one who does not honour the Son in this way, whatever he may think or pretend, does not honour the Father who sent him.",
+      "modernizer_packet_hash": "6d0efc590354a9b360f31c683fad37f010ac3261b1bda21e28ea4f0efd1b6e95",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "2de5e7bdd7bb75f7bcfb8f9e3b7e3f937a37d4fba0cc627954bb15ddf08d7b7c",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "'long-standing enemies' renders Henry's 'ancient enemies' (old, long-time enemies) without narrowing or widening the group."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "'for calling God his own Father' keeps the ground of the charge that Henry gives with 'in calling'."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

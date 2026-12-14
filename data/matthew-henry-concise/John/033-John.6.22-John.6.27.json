@@ -445,6 +445,67 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "Instead of answering their question about how he came there, Jesus blamed them for asking. The utmost earnestness should be used in seeking salvation, in the use of the appointed means; yet it is to be sought only as the gift of the Son of man. The Father has sealed him, proved him to be God. He declared the Son of man to be the Son of God with power.",
+      "modernizer_packet_hash": "2882b064aef8446d6fd47cab4763234c5c80437fbc67bace37d51162b43c1ece",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "db1c613124e81f62b327070dd65e5ce960b1bf321f8bf58ed017dd8fb3b330a4",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "'The utmost earnestness should be used in seeking salvation, in the use of the appointed means' keeps the strength, the modality and the means. Adding 'the' before 'appointed means' does not change the meaning."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'The Father has sealed him, proved him to be God' matches Henry's apposition. The pronoun is not resolved to a name."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'should be used in seeking salvation, in the use of the appointed means' repeats 'use' and reads awkwardly.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
