@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.2.1-John.2.11",
+  "verifier": "claude",
+  "type": "added_explanation",
+  "packet_hash": "986b3c09c126e179891d0d7e744fe926de2b13f67472e98d582a3f224e526358",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"for in his day this was a courteous way to address a woman\": Henry gives no historical or cultural reason for the lack of disrespect. His only support is that Christ used the same word from the cross. This explanation and the causal \"for\" are added."
+    }
+  ]
+}
