@@ -1077,8 +1077,66 @@
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.99 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected)); want (lack, need); profession (profession of faith)"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Hope and Consolation of Israel\"; \"things in heaven and things on earth\"; \"the Hope and Consolation of Israel\""
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "See the nature of true Christianity: it is following Jesus, devoting ourselves to him and treading in his steps. Note the objection Nathanael made. All who want to profit by the word of God must beware of prejudices against places or denominations of men. They should examine for themselves, and they will sometimes find good where they expected none. Many people are kept from the ways of religion by the unreasonable prejudices they form. The best way to remove false ideas about religion is to try it. There was no guile in Nathanael. His profession of faith was not hypocritical. He was neither a pretender nor dishonest; he was a sound character, a really upright, godly man. Christ knows what men really are. Does He know us? Let us desire to know him. Let us seek and pray to be Israelites indeed, in whom is no guile; true Christians, approved by Christ himself. Some weak, imperfect, and sinful things are found in all, but hypocrisy is not part of a believer's character. Jesus saw what happened when Nathanael was under the fig tree. Probably he was then in fervent prayer, seeking direction about the Hope and Consolation of Israel, where no human eye saw him. This showed him that our Lord knew the secrets of his heart. Through Christ we have communion with, and benefit from, the holy angels; and things in heaven and things on earth are reconciled and united together.",
+      "modernizer_packet_hash": "631b16bfd673a60ba8b108d3b3322d2110f3a8cebd3e99c8759e68c09f4bc724",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -1088,11 +1146,12 @@
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",

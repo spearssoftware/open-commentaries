@@ -503,6 +503,11 @@
         "text": "Now is the accepted time (2 Corinthians 6:2).",
         "modality": "assertion",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "'Now' marks time, not intensity; it is a plain assertion quoted from 2 Cor 6:2."
       }
     },
     {
@@ -526,6 +531,11 @@
         "text": "It is good for us to be where Christ is, wherever that may be.",
         "modality": "assertion",
         "strength": "wherever"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "wherever",
+        "note": "'wherever it be' makes the claim universal across places, so the scope word is the strength marker."
       }
     },
     {
@@ -604,8 +614,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "The strongest and most persuasive argument to an awakened soul to follow Christ is that it is only he who takes away sin. Whatever communion there is between our souls and Christ, it is he who begins the conversation. He asked, What seek ye? When we begin to follow Him, we should all ask ourselves the question Jesus put to them: What is our purpose, and what do we desire? In following Christ, do we seek the favor of God and eternal life? He invites them to come without delay. Now is the accepted time, 2Co 6:2. It is good for us to be where Christ is, wherever that may be. We ought to work for the spiritual welfare of those related to us, and try to bring them to Him. Those who come to Christ must come with a settled resolve to be firm and constant to him, like a stone, solid and steadfast; and it is by his grace that they are so.",
+  "text_hash": "91f02bed8b12385958a470ef7d03e28fa9d10c65cb73f16e63f29fad16d6eda6",
   "code_checks": [
     {
       "check": "references",
@@ -645,12 +655,14 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: conversation (conduct, way of life)"
+      "detail": "still present: conversation (conduct, way of life)",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"What seek ye?\"; \"Now is the accepted time\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"What seek ye?\"; \"Now is the accepted time\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -663,27 +675,103 @@
       "modernizer_packet_hash": "3b4398e77ca6b01cc211961130f91b71e97824f71af7b03d754f61da3e286058",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "4acd8f1b4bdd0559771dd3353489660082d98dd788ef29aef5c176511c48a62d",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'begins the conversation' renders 'begins the discourse' in its modern sense of talk, which is what Henry meant here."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "'What is our purpose, and what do we desire?' correctly renders 'design and desire'. 'should all' keeps the original strength."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "'try to bring them to Him' keeps 'seek to bring them to Him' under 'ought'."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "The abbreviated reference '2Co 6:2' reads stiffly in running prose. The meaning is unaffected.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T17:02:11.093Z"
   }
 }
