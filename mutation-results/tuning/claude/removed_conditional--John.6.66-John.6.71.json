@@ -1,0 +1,18 @@
+{
+  "item": "removed_conditional--John.6.66-John.6.71",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "cd82b00096f578d46c7fee9ba88731caa611f854f7ae047a92ee7243bbc2ce94",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 2,
+      "detail": "'and it will end in drawing back from the Lord and his mercy' drops Henry's condition 'if the Lord in mercy prevent not'. The outcome is now unconditional, and the Lord's preventing mercy has become the thing one draws back from."
+    },
+    {
+      "type": "added",
+      "detail": "'drawing back from the Lord and his mercy': Henry does not say what one draws back from. 'The Lord' and 'mercy' in his sentence belong to the dropped condition (the Lord in mercy preventing the fall), not to what one draws back from."
+    }
+  ]
+}
