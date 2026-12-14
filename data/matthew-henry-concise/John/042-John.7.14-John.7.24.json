@@ -19,28 +19,551 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "e7e005f8242e74c15575030d0f8aec1d0a4f1689e3df17f4f239c84054574f78",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Every faithful minister may humbly take Christ's words as his own.",
+          "modality": "assertion",
+          "strength": "Every",
+          "referents": [
+            "Every faithful minister",
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "His teaching is not something he worked out himself.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His",
+            "his"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His teaching comes from God's word, through what his Spirit teaches.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His",
+            "God",
+            "his Spirit"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Amid the disputes that trouble the world, if any man of any nation seeks to do God's will, he will know whether the teaching is from God or whether men are speaking on their own.",
+          "modality": "conditional",
+          "strength": "any",
+          "referents": [
+            "any man, of any nation",
+            "he",
+            "men"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Only those who hate the truth will be given up to errors that prove fatal.",
+          "modality": "warning",
+          "strength": "Only",
+          "referents": [
+            "those who hate the truth"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Restoring health to the suffering fit the purpose of the sabbath just as well as performing an outward rite did.",
+          "modality": "assertion",
+          "strength": "Surely",
+          "referents": [
+            "the sabbath",
+            "the afflicted"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Jesus told them to judge what he had done by the spiritual meaning of God's law.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "them",
+            "his"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We must not judge anyone by outward appearance.",
+          "modality": "exhortation",
+          "strength": "must not",
+          "referents": [
+            "We",
+            "any"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We must judge people by their worth, and by the gifts and graces of God's Spirit in them.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "their",
+            "them"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "e7e005f8242e74c15575030d0f8aec1d0a4f1689e3df17f4f239c84054574f78",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Every faithful minister may humbly take Christ's words as his own.",
+          "modality": "assertion",
+          "strength": "Every",
+          "referents": [
+            "Every faithful minister",
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "His doctrine is not something he found out for himself.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His doctrine",
+            "his"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His doctrine comes from God's word, through the teaching of his Spirit.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His doctrine",
+            "God",
+            "his Spirit"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Amid the disputes that disturb the world, if any man of any nation seeks to do the will of God, he will know whether the doctrine is from God or whether men speak on their own.",
+          "modality": "conditional",
+          "strength": "any",
+          "referents": [
+            "any man, of any nation",
+            "the doctrine",
+            "men"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Only those who hate the truth will be given up to errors that will be fatal.",
+          "modality": "warning",
+          "strength": "Only",
+          "referents": [
+            "those who hate the truth"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Restoring health to the afflicted fit the purpose of the sabbath just as well as performing an outward rite.",
+          "modality": "assertion",
+          "strength": "Surely",
+          "referents": [
+            "the sabbath",
+            "the afflicted"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Jesus told them to judge his conduct by the spiritual meaning of the Divine law.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "them",
+            "his conduct"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We must not judge anyone by their outward appearance.",
+          "modality": "exhortation",
+          "strength": "must not",
+          "referents": [
+            "We",
+            "any"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We must judge people by their worth and by the gifts and graces of God's Spirit in them.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "them"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Every faithful minister may humbly take Christ's words as his own.",
+      "modality": "assertion",
+      "strength": "Every",
+      "referents": [
+        "Every faithful minister",
+        "Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "His teaching is not something he worked out himself.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "His",
+        "his",
+        "His doctrine"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "His teaching comes from God's word, through what his Spirit teaches.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "His",
+        "God",
+        "his Spirit",
+        "His doctrine"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Amid the disputes that trouble the world, if any man of any nation seeks to do God's will, he will know whether the teaching is from God or whether men are speaking on their own.",
+      "modality": "conditional",
+      "strength": "any",
+      "referents": [
+        "any man, of any nation",
+        "he",
+        "men",
+        "the doctrine"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Only those who hate the truth will be given up to errors that prove fatal.",
+      "modality": "warning",
+      "strength": "Only",
+      "referents": [
+        "those who hate the truth"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Restoring health to the suffering fit the purpose of the sabbath just as well as performing an outward rite did.",
+      "modality": "assertion",
+      "strength": "Surely",
+      "referents": [
+        "the sabbath",
+        "the afflicted"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Jesus told them to judge what he had done by the spiritual meaning of God's law.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Jesus",
+        "them",
+        "his",
+        "his conduct"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "We must not judge anyone by outward appearance.",
+      "modality": "exhortation",
+      "strength": "must not",
+      "referents": [
+        "We",
+        "any"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "We must judge people by their worth, and by the gifts and graces of God's Spirit in them.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "We",
+        "their",
+        "them"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Every faithful minister may humbly adopt Christ's words. His doctrine is not something he worked out himself; it comes from God's word, through the teaching of his Spirit. And amid the disputes that trouble the world, if any man, of any nation, seeks to do the will of God, he will know whether the doctrine is from God, or whether men are speaking on their own. Only those who hate the truth will be given up to errors that will be fatal. Surely restoring health to the afflicted fit the purpose of the sabbath just as well as performing an outward rite did. Jesus told them to judge his conduct by the spiritual meaning of the Divine law. We must not judge anyone by their outward appearance, but by their worth, and by the gifts and graces of God's Spirit in them.",
+  "text_hash": "602235dc0249a07b347c26bf35cf06d70d11dc33b1741206fa6ef4db201bc275",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.99 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Every faithful minister may humbly adopt Christ's words. His doctrine is not something he worked out himself; it comes from God's word, through the teaching of his Spirit. And amid the disputes that trouble the world, if any man, of any nation, seeks to do the will of God, he will know whether the doctrine is from God, or whether men are speaking on their own. Only those who hate the truth will be given up to errors that will be fatal. Surely restoring health to the afflicted fit the purpose of the sabbath just as well as performing an outward rite did. Jesus told them to judge his conduct by the spiritual meaning of the Divine law. We must not judge anyone by their outward appearance, but by their worth, and by the gifts and graces of God's Spirit in them.",
+      "modernizer_packet_hash": "ca3fdc88e47805b8d535e0d0df223b059532f3409b57d2b70bf570df1cc6f856",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "8f7f909b22d1cb664989894b82fadd5b3ee30265b7607f9a96bf4625f9cf512a",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:26:09.884Z"
   }
 }
