@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.1.43-John.1.51",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "631996bea7468143f2e4fe8d7c6e073f49e0c35754ea1e4ce8279e95c751a69e",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 8,
+      "detail": "'One good way to remove false ideas about religion is to try it' changes Henry's superlative 'The best way' into one good option among others."
+    }
+  ]
+}

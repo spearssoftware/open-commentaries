@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.1.43-John.1.51",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "bd1c9ecbe6c328d971a145fa9a304cb3c31cc75f3b303e8ed2ee78c8f1eb06da",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 6,
+      "detail": "'they will often find good where they expected none': Henry wrote 'sometimes'. 'Often' makes the claim stronger and is not a listed equivalent of 'sometimes'."
+    }
+  ]
+}
