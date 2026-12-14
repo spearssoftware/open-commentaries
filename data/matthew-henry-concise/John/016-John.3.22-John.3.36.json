@@ -509,6 +509,11 @@
         "text": "John knew that he himself was a sinful, mortal man.",
         "modality": "assertion",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "only",
+        "note": "In Henry's sentence, 'while he was a sinful, mortal man, who could only speak...' all falls under 'John knew'. So the idea covers both what John was and the limit on what he could speak about. 'only' applies to the plain subjects."
       }
     },
     {
@@ -633,27 +638,180 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "John was fully satisfied with the place and work given to him, but Jesus came to do a more important work. He also knew that Jesus would grow in honour and influence, for of his government and peace there would be no end, while he himself would be followed less. John knew that Jesus came from heaven as the Son of God, while he was a sinful, mortal man who could speak only about the plainer subjects of religion. The words of Jesus were the words of God. He had the Spirit, not by measure, as the prophets did, but in all fullness. Everlasting life could be had only by faith in Him, and might be obtained in this way. But all those who do not believe in the Son of God cannot share in salvation; instead, the wrath of God rests on them forever.",
+  "text_hash": "c5343de90dc6a85b86d41e70707dc211eb9bdce6fa1616d073627f53c2da3e9c",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"of his government and peace there would be no end\"; \"not by measure\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "John was fully satisfied with the place and work given to him, but Jesus came to do a more important work. He also knew that Jesus would grow in honour and influence, for of his government and peace there would be no end, while he himself would be followed less. John knew that Jesus came from heaven as the Son of God, while he was a sinful, mortal man who could speak only about the plainer subjects of religion. The words of Jesus were the words of God. He had the Spirit, not by measure, as the prophets did, but in all fullness. Everlasting life could be had only by faith in Him, and might be obtained in this way. But all those who do not believe in the Son of God cannot share in salvation; instead, the wrath of God rests on them forever.",
+      "modernizer_packet_hash": "99e1ab8c6b14518566f589e84914d599ddfdccae56e8beca17c0b673c11bb5f5",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "8714c40d34b79c73e1b1f19c6ed0df0c76e7bd04fc052f6c498c8ea2ed1fe286",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'would be followed less' gives the same idea as 'less followed'."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "The clause still sits under 'John knew'. 'plainer' renders 'more plain', and 'only' is kept."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "The sentence split leaves 'He' right after 'The words of Jesus', so it still refers to Jesus. 'fulness' became 'fullness' as the glossary allows."
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": "'might be obtained in this way' keeps the 'might' of 'might be thus obtained'."
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": "'But all those who do not believe... cannot share in salvation' keeps 'all' and 'cannot'. 'But' stands in for 'whereas'."
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": "'instead, the wrath of God rests on them forever' keeps 'for ever' as 'forever'. 'instead' stands in for Henry's 'but'."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "dated_view",
+            "detail": "Henry's view here may read as dated or harsh today.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
-  "tags": [],
+  "ai_modernized": true,
+  "tags": [
+    "dated_view"
+  ],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T17:18:11.095Z"
   }
 }
