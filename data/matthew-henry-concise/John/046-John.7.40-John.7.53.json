@@ -326,6 +326,11 @@
         "text": "No one ever spoke with the wisdom, power, grace, convincing clearness, and sweetness with which Christ spoke.",
         "modality": "assertion",
         "strength": "Never"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "never (Never any man)",
+        "note": "Henry states this as a flat fact about every man. 'Any man' is generic, so 'no man' and 'no one' mean the same thing here."
       }
     },
     {
@@ -349,6 +354,11 @@
         "text": "Sadly, many who are held back for a time and who speak highly of the word of Jesus soon lose their convictions and go on in their sins.",
         "modality": "assertion",
         "strength": "Alas"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "Alas; speedily",
+        "note": "This is an exclamation of grief ('Alas, that ... !') about what does happen. It is not a direct warning to the reader, and 'speedily' sets how fast they lose their convictions."
       }
     },
     {
@@ -388,6 +398,11 @@
         "text": "People are willing even to be damned for the sake of fashion.",
         "modality": "assertion",
         "strength": "even"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "even",
+        "note": "Henry describes people's folly as a fact. There is no warning form, and 'even' marks how extreme it is."
       }
     },
     {
@@ -468,8 +483,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "The malice of Christ's enemies is always against reason, and sometimes the fact that it is held back cannot be accounted for. Never did any man speak with the wisdom, power, and grace, the convincing clearness, and the sweetness with which Christ spoke. How sad that many who are restrained for a time, and who speak highly of the word of Jesus, quickly lose their convictions and go on in their sins! People are foolishly swayed by outward motives in matters of eternal importance; they are willing even to be damned for fashion's sake. As the wisdom of God often chooses things that men despise, so the folly of men commonly despises those whom God has chosen. The Lord brings forward his weak and timid disciples, and sometimes uses them to defeat the purposes of his enemies.",
+  "text_hash": "fa2685dcac72f54ef35c86d9e31e95c826b745eda2bbf6b6dfbc8d02f4cfac7f",
   "code_checks": [
     {
       "check": "references",
@@ -527,27 +542,86 @@
       "modernizer_packet_hash": "a2faa48bb7dc8c5ea06b958222f22d0defe35817fbc67afd991795831111148d",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "3d3b5a6e9caf4fed38350c80aabc337e5ba7e0dd6c00fc19a17afa7bbcbb4725",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:31:04.034Z"
   }
 }
