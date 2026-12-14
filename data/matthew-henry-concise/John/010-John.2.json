@@ -245,6 +245,40 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": "Chapter Outline",
+      "modern_text": "The miracle at Cana. (1-11)\n\nChrist drives the buyers and sellers out of the temple. (12-22)\n\nMany believe in Christ. (23-25)",
+      "modernizer_packet_hash": "6c2748268653369891d59c88333912caeab3b429bd811739828c360a665296a1",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "10dc0293cee516920991832545410da32d0d42593b9be991995c7140fa258ecc",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "\"drives ... out\" for \"casts ... out\" keeps the same meaning."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

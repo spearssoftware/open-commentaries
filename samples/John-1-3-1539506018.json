@@ -1,0 +1,12 @@
+{
+  "book": "John",
+  "chapters": "1-3",
+  "percent": 20,
+  "seed": 1539506018,
+  "from": 15,
+  "sections": [
+    "matthew-henry-concise:John.1.19-John.1.28",
+    "matthew-henry-concise:John.2-John.2",
+    "matthew-henry-concise:John.3.1-John.3.21"
+  ]
+}
