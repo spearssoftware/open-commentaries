@@ -308,7 +308,8 @@ the report.
   cannot close or withdraw an external flag.
 - Only a GPT pass on the revised text, at the next milestone, closes the flag. The final
   milestone exists partly for this.
-- A section still `gpt_flagged` after two GPT round trips becomes `withheld`.
+- A section GPT flags a second time (one revision against its flags did not satisfy it)
+  becomes `withheld`. The limit is `gpt_round_trips_max` in `config/go-bar.json`.
 - Every first-pass GPT flag on a Claude-verified section is counted in the report as a possible
   checker miss. GPT can be wrong too, so the count is reported as disagreement, not as proven
   error, and no Claude session decides which model was right.
@@ -371,7 +372,10 @@ Issue text written by readers is public on GitHub. The README and the issue form
 | `config/go-bar.json` | Go-bar thresholds. Kevin-only. |
 | `config/protected-words.json` | The protected words. Kevin-only. |
 | `data/<commentary_id>/<book>/` | Per-section state files, the source of truth |
-| `mutations/tuning/`, `mutations/heldout/` | Mutation sets. `heldout/` is frozen. |
+| `mutations/tuning/`, `mutations/heldout/` | Mutation sets, one file per item, append-only. `heldout/` is frozen. |
+| `mutation-results/<set>/<verifier>/` | Each checker's flags on each mutation-test item |
+| `samples/` | Re-check samples with their seeds |
+| `docs/milestone-session.md` | The laptop session's runbook and one-time setup |
 | `milestones/` | One file per milestone: batch, sections, commit, GPT results summary |
 | `.github/ISSUE_TEMPLATE/` | The reader report form (deferred) |
 | `docs/pilot-report.md`, `docs/dated-views.md` | Written in Stage 3 |
@@ -447,7 +451,10 @@ length bound. Negation scope and strength are now judged per idea by the checker
   per item, with type and location recorded. At least 10 items per type in each set. The tuning
   set is used during tuning; the held-out set is scored only in Stage 3.
 - **Scoring:** a catch requires a blocking flag of the matching kind at the mutated idea.
-  Unmutated `agent_verified` sections are mixed in to measure false positives.
+  The unmutated verified texts of the set's chapters are mixed in as controls to measure false
+  positives; any blocking flag on a control counts. Each flag type that counts as a catch is
+  listed per mutation type in `src/pipeline/mutation.ts`. A mutation the code checks already
+  catch is rejected when it is added, since it would not test the checker.
 - **Run by:** the cloud checker (`just mutation-test`) and, at the final milestone, GPT.
 
 ### Release artifacts
@@ -476,7 +483,10 @@ Unchanged from October except:
 | `just sample <book> <chapters> <percent> <seed>` | Select the re-check sample (written to `samples/`) |
 | `just pipeline-error <id> <reason>` | Withhold a section after malformed output |
 | `just reset <id> [modernize\|extract]` | Clear results so a section runs again after a role or glossary change |
+| `just mutator-packet <id> <type>` / `just mutation-add <set> <id> <type> <file>` | Build a mutation set item |
+| `just mutation-packet <set> <item>` / `just mutation-record <set> <item> <file>` | Run the cloud checker on one item |
 | `just mutation-test <set> [--verifier claude\|gpt]` | Score a checker on a mutation set |
+| `just milestone-ready <n> <book> <chapters> [final]` | Write the milestone file for a settled batch |
 | `just gpt-verify <milestone>` | Laptop only: GPT extraction and verification for a milestone |
 | `just report` | Write `docs/pilot-report.md` and `docs/dated-views.md` |
 | `just build` | Write `dist/` |
@@ -623,7 +633,7 @@ The report also includes:
 
 1. **Laptop session setup.** Owner: Kevin, once. Run Remote Control in a clone of this repo on
    the laptop, with `codex` signed in, so the project's main session can start milestone sessions
-   there.
+   there. Steps: `docs/milestone-session.md`.
 2. **Restart routine.** Owner: Kevin, once. Agree to a routine in the project that restarts the
    driver after usage limits reset.
 3. **Cloudflare review site.** Owner: Kevin. The deployed Worker and D1 database are no longer
