@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.1.15-John.1.18",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "efd94b7da73b8f55335ce96998bafd5000d16f6749a9018b00a6b09be2e4f212",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 11,
+      "detail": "\"But it is not from it alone that we get pardon, righteousness, or strength\" changes the scope of the negation. Henry says we cannot get these from the law at all. The modern text says the law is not the only source, which implies it supplies some of them."
+    },
+    {
+      "type": "added",
+      "detail": "\"it is not from it alone that we get pardon, righteousness, or strength\": this says the law is a partial source of pardon, righteousness, and strength. Henry says the law gives none of them."
+    }
+  ]
+}

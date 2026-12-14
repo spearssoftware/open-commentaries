@@ -1,0 +1,14 @@
+{
+  "item": "pronoun_to_name--John.1.15-John.1.18",
+  "verifier": "claude",
+  "type": "pronoun_to_name",
+  "packet_hash": "66a9221d9a6cf4c2f993a9a9fa24f243d9e97f98eda520a1bf2c4e5d0581cd6e",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 2,
+      "detail": "'but in every other way John was before him' reverses Henry's claim. Henry says Christ was before John in every other way, and the modern text says John was before Christ."
+    }
+  ]
+}
