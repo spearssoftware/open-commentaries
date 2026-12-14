@@ -606,6 +606,11 @@
         "text": "An angel went down and stirred the water, and the water cured whatever disease a person had.",
         "modality": "assertion",
         "strength": "what disease soever"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "what disease soever (whatever disease)",
+        "note": "Henry states as fact that the water cured any disease at all; 'soever' is a universal quantifier on the disease."
       }
     },
     {
@@ -681,6 +686,11 @@
         "text": "Should we, who perhaps for many years have hardly known what it is to be sick for a day, complain about one tiring night, when many others who are better than we are have hardly known what it is to be well for a day?",
         "modality": "question",
         "strength": "perhaps; scarcely; many"
+      },
+      "ruling": {
+        "modality": "question",
+        "strength": "perhaps; scarcely; many",
+        "note": "A rhetorical question. 'Perhaps' hedges our health, 'scarcely' qualifies both clauses, and 'many others' sets the scope of the comparison group."
       }
     },
     {
@@ -776,6 +786,11 @@
         "text": "Our Lord Jesus cures him even though he neither asked for it nor thought of it.",
         "modality": "assertion",
         "strength": "neither ... nor"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "neither ... nor",
+        "note": "A plain assertion. Both asking and thinking of it are denied, and 'he' is the man."
       }
     },
     {
@@ -921,27 +936,212 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "By nature we are all impotent folk in spiritual things: blind, halt, and withered. But full provision is made for our cure, if we attend to it. An angel went down and troubled the water, and whatever the disease was, this water cured it; but only the one who stepped in first received the benefit. This teaches us to be careful not to let an opportunity slip by that may never return. The man had lost the use of his limbs for thirty-eight years. Should we, who perhaps for many years have hardly known what it is to be sick for a day, complain about one tiring night, when many others, better than we are, have hardly known what it is to be well for a day? Christ singled this one out from the rest. Those who have been long in affliction may comfort themselves that God keeps count of how long. Notice that this man speaks of the unkindness of those around him without any peevish remarks. Just as we should be thankful, so we should be patient. Our Lord Jesus cures him, though he neither asked for it nor thought of it. \"Arise, and walk.\" God's command, \"Turn and live\" and \"Make ye a new heart,\" no more assumes that we have power without the grace of God, his distinguishing grace, than this command assumed such power in the impotent man. It was by the power of Christ, and he must have all the glory. What a joyful surprise for the poor cripple to find himself suddenly so at ease, so strong, so able to help himself! The proof of spiritual cure is our rising and walking. If Christ has healed our spiritual diseases, let us go wherever he sends us, take up whatever he lays on us, and walk before him.",
+  "text_hash": "0de930526335bfec90be436296fb85b34582c7aa28d8d59534e7349990600153",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.03 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Arise, and walk.\"; \"Turn and live\"; \"Make ye a new heart\"; \"impotent folk\"; \"blind, halt, and withered\"; \"troubled the water\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "By nature we are all impotent folk in spiritual things: blind, halt, and withered. But full provision is made for our cure, if we attend to it. An angel went down and troubled the water, and whatever the disease was, this water cured it; but only the one who stepped in first received the benefit. This teaches us to be careful not to let an opportunity slip by that may never return. The man had lost the use of his limbs for thirty-eight years. Should we, who perhaps for many years have hardly known what it is to be sick for a day, complain about one tiring night, when many others, better than we are, have hardly known what it is to be well for a day? Christ singled this one out from the rest. Those who have been long in affliction may comfort themselves that God keeps count of how long. Notice that this man speaks of the unkindness of those around him without any peevish remarks. Just as we should be thankful, so we should be patient. Our Lord Jesus cures him, though he neither asked for it nor thought of it. \"Arise, and walk.\" God's command, \"Turn and live\" and \"Make ye a new heart,\" no more assumes that we have power without the grace of God, his distinguishing grace, than this command assumed such power in the impotent man. It was by the power of Christ, and he must have all the glory. What a joyful surprise for the poor cripple to find himself suddenly so at ease, so strong, so able to help himself! The proof of spiritual cure is our rising and walking. If Christ has healed our spiritual diseases, let us go wherever he sends us, take up whatever he lays on us, and walk before him.",
+      "modernizer_packet_hash": "8400ef0cc93c66cfee66bd6953d77c62546b197b5a3c12d7458ea7fb67dd0296",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "f30a75a0ee7ec704f1fb108551057642793dd97ba6138aa872b7af727cc298df",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'impotent folk' and 'blind, halt, and withered' read as archaic to a modern reader, though the text keeps them because they are protected quotations.",
+            "origin": "checker",
+            "status": "open"
+          },
+          {
+            "type": "dated_view",
+            "detail": "Henry's view here may read as dated or harsh today.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
-  "tags": [],
+  "ai_modernized": true,
+  "tags": [
+    "dated_view"
+  ],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:07:08.589Z"
   }
 }
