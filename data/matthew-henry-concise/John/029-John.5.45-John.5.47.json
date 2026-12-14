@@ -251,27 +251,128 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Many trust in some form of doctrines or some parties, who no more grasp the real meaning of those doctrines, or the views of the persons whose names they bear, than the Jews grasped those of Moses. Let us search the Scriptures and pray over them, intent on finding eternal life. Let us notice how Christ is the great subject of them, and go to him daily for the life he gives.",
+  "text_hash": "d1f288644f1ca9204ff68816d446621401227d8950370502c7fdf8fb13f3f19e",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.97 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Many trust in some form of doctrines or some parties, who no more grasp the real meaning of those doctrines, or the views of the persons whose names they bear, than the Jews grasped those of Moses. Let us search the Scriptures and pray over them, intent on finding eternal life. Let us notice how Christ is the great subject of them, and go to him daily for the life he gives.",
+      "modernizer_packet_hash": "e927ebc2344db7f0924a8ebf2c8dfa23df716eca4da3a6804e1216b182039331",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "adc7a165294a4d496261fe65b86ca38ed9aa49fb726cdd13e40dfb6736bb7ac4",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'enter into' rendered as 'grasp'; same comparison and the same 'no more ... than' strength."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "'observe' rendered as 'notice'; 'them' still refers to the Scriptures."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "'daily apply to him' rendered as 'go to him daily'; 'bestows' as 'gives'."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'some form of doctrines' and 'the persons whose names they bear' are kept almost word for word from 1706 and read stiffly, though the meaning is unchanged.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T20:44:04.482Z"
   }
 }
