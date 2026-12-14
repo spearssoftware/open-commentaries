@@ -453,6 +453,11 @@
         "text": "The believer's times are better in God's hand than in the believer's own.",
         "modality": "assertion",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "'better there than in my own' is a plain comparative claim inside what the believer says. 'better' is part of the content, not a hedge or intensifier, and the modern text keeps it word for word."
       }
     },
     {
@@ -474,8 +479,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "If we knew Christ better, we would know the Father better. Those who will not learn from Christ become vain in their imaginations about God. Those who do not know his glory and grace do not know the Father who sent him. The time of our departure out of the world depends on God. Our enemies cannot bring it any sooner, and our friends cannot put it off any later, than the time appointed of the Father. Every true believer can look up and say with pleasure, My times are in thy hand, and better there than in my own. There is a time for all God's purposes.",
+  "text_hash": "403c263e50393b0ccf080f3865bfffbfc99f53ee70983dfbf021de4798dbceb3",
   "code_checks": [
     {
       "check": "references",
@@ -520,7 +525,8 @@
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"My times are in thy hand\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"My times are in thy hand\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -533,27 +539,88 @@
       "modernizer_packet_hash": "6855c88b686244fee211083312f3e8a129f5ee7e3f241bc2f3f1da4f05a6510f",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "808c06d5190bfd54eaf5693f7d00c72a9902407a1245e061fbcccb95f0c234bd",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'become vain in their imaginations' keeps an archaic KJV-style phrase that may be unclear to modern readers. The meaning is preserved.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:32:48.494Z"
   }
 }
