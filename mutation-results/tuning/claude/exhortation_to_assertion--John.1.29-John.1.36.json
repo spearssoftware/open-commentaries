@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.1.29-John.1.36",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "18e075248f41e25700300f6114f7943c7c4eff12ebb39e256fd829891eb814b1",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 15,
+      "detail": "\"Seeing Jesus taking away sin causes hatred of sin, and resolutions against it\" turns Henry's exhortation (\"See Jesus... and let that cause hatred of sin\") into a factual claim that seeing him always produces this hatred."
+    }
+  ]
+}

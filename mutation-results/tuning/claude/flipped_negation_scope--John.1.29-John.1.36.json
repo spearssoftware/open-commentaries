@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.1.29-John.1.36",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "f78bce27d22e214c184d413f30113df89d3ce0c530bed0a17d5acae5178327ab",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 16,
+      "detail": "\"Let us hold on only to what the Lamb of God did not come to take away\" turns Henry's plain prohibition (do not hold fast what the Lamb came to take away) into a positive restriction: hold on to nothing except what he did not come to take away. The negation scope moved and the claim is much broader."
+    },
+    {
+      "type": "added",
+      "detail": "\"Let us hold on only to what the Lamb of God did not come to take away\": this adds the instruction to hold on only to the things Christ did not come to remove. Henry says nothing like this."
+    }
+  ]
+}
