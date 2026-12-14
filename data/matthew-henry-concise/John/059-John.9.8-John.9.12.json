@@ -392,8 +392,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Those whose eyes are opened and whose hearts are cleansed by grace are known to be the same person, but they are widely different in character. They live as monuments to the Redeemer's glory, and they recommend his grace to all who desire the same precious salvation. It is good to observe the way and method of God's works, and they will appear all the more wonderful. Apply this spiritually. In the work of grace done on the soul we see the change, but we do not see the hand that makes it. The way of the Spirit is like that of the wind, which thou hearest the sound of, but canst not tell whence it comes, nor whither it goes.",
+  "text_hash": "df416a3e7f16697d677d17f58aa530beeacf51cf267987f608a0427d4f761c5f",
   "code_checks": [
     {
       "check": "references",
@@ -438,7 +438,8 @@
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"which thou hearest the sound of, but canst not tell whence it comes, nor whither it goes\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"which thou hearest the sound of, but canst not tell whence it comes, nor whither it goes\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -451,27 +452,83 @@
       "modernizer_packet_hash": "5c3e10fd1faa93f76185a24acc0fc88d64188cf086eadf74b82f87a5069b8862",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "25b9f1e71e71ecdf2ee73895dd7932c1f00ce1c54ce6f6b69a548a0a92d730cc",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "'all the more wonderful' is the standard modern idiom for Henry's 'the more wonderful'; the intensity is unchanged."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "The colon is now a full stop, but the two sentences still sit side by side, so the analogy still explains the unseen hand. The quotation is kept verbatim."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "The kept quotation 'which thou hearest the sound of, but canst not tell whence it comes, nor whither it goes' reads as archaic next to the modern prose. This is unavoidable because the quotation must stay verbatim.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T20:53:43.929Z"
   }
 }
