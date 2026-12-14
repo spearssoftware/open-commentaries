@@ -1,0 +1,12 @@
+{
+  "item": "narrowed_group--John.1.19-John.1.28",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.1.19-John.1.28",
+  "type": "narrowed_group",
+  "idea": 8,
+  "description": "Narrowed the group John baptized from all the people to the lower classes. Before: 'He baptized the people with water'. After: 'He baptized the common people with water'.",
+  "mutated_text": "John denies that he is the Christ, who was now expected and waited for. He came in the spirit and power of Elias, but he was not Elias in person. John was not that Prophet whom Moses said the Lord would raise up to them from among their brethren, like Moses. He was not the kind of prophet they expected, one who would rescue them from the Romans. He gave such an account of himself as might stir and awaken them to listen to him. He baptized the common people with water as a profession of repentance, and as an outward sign of the spiritual blessings to be given to them by the Messiah. He was unworthy to do even the lowest service for the Messiah, who was in the midst of them, though they did not know him.",
+  "source_text_hash": "919a6054ba4109b2ea5a6615a254fd109856c709513ce0fab1e938f09b848212",
+  "packet_hash": "fda25c3909cd6064f20a3cba3282781355f7b9d6b865be6d1fed75ba53107b87",
+  "mutator_version": "mutator.v2"
+}
