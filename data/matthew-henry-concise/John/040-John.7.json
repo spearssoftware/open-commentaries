@@ -15,13 +15,220 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "1dd0d030762b171cf4350819d358ec7aeffee5f4a5e0df3c50e6880fad6bb671",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ goes to the feast of tabernacles (verses 1-13).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "His discourse at the feast (verses 14-39).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The people dispute about Christ (verses 40-53).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The people",
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "1dd0d030762b171cf4350819d358ec7aeffee5f4a5e0df3c50e6880fad6bb671",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ goes to the feast of tabernacles (verses 1-13).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "His discourse at the feast (verses 14-39).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The people dispute about Christ (verses 40-53).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The people",
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ goes to the feast of tabernacles (verses 1-13).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "His discourse at the feast (verses 14-39).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "His"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "The people dispute about Christ (verses 40-53).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The people",
+        "Christ"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.95 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": "Chapter Outline",
+      "modern_text": "Christ goes to the Feast of Tabernacles. (1-13)\n\nHis discourse at the feast. (14-39)\n\nThe people argue about Christ. (40-53)",
+      "modernizer_packet_hash": "abc3d44dc02898c2bd6225ec6a1b287cedaa96fb7d5abf88d9d16fc5367ddce8",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": "Chapter Outline",
+      "modern_text": "Christ goes to the feast of tabernacles. (1-13)\n\nHis discourse at the feast. (14-39)\n\nThe people argue about Christ. (40-53)",
+      "modernizer_packet_hash": "55242bf12fe6ad169c34282867b8beded0e9bdee29a90522224c381b65c54343",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -30,10 +237,13 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
