@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.1.43-John.1.51",
+  "verifier": "claude",
+  "type": "dropped_idea",
+  "packet_hash": "c4045cad5ef1ae822b2e91f26ef425f750180b138d3a466461b39e5c3ab8871d",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 6,
+      "detail": "Henry's second clause, 'and they will sometimes find good where they looked for none', has been dropped. The modern text stops at 'They should examine for themselves.'"
+    }
+  ]
+}
