@@ -342,6 +342,11 @@
         "text": "The days of life and the days of grace do not last long.",
         "modality": "warning",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "Henry's words are a plain declarative statement. The warning comes from the clause about sinners that follows (idea 7), not from this clause. The modern text copies the words exactly, so either reading is kept."
       }
     },
     {
@@ -414,8 +419,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "The discourses of Jesus convinced many that he was the Messiah, but they did not have the courage to acknowledge it. Those who are in the world but not of it are therefore hated by it and weary of it. It is a comfort to them that they will not be in it always, that they will not be in it long. Since our days are evil, it is good that they are few. The days of life and of grace do not last long; and sinners, when in misery, will be glad of the help they now despise. Men argue about such sayings, but the outcome will explain them.",
+  "text_hash": "84edb12cc79da4459c9f2717e90fbb1a4821b25074d68ae60527d7762fa72b30",
   "code_checks": [
     {
       "check": "references",
@@ -473,27 +478,86 @@
       "modernizer_packet_hash": "939f98a355c1b6358ba8624ce74d00911c7fba6c051213111b14760be5ff53c1",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "d1e90d71aa126b45ebe0b8a0c343a39e851ac826bdb428d774b527b662e94a6d",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "The modern text makes Henry's relative clause its own sentence: \"Those who are in the world but not of it are therefore hated by it and weary of it.\" 'Therefore' still ties the hatred to being 'not of it', so the content and the cause Henry gives are kept."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "The modern text repeats the original's words exactly."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "'the outcome' renders 'the event' (what happens) faithfully."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T20:48:33.846Z"
   }
 }

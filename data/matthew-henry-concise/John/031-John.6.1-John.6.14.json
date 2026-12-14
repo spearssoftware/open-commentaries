@@ -373,13 +373,12 @@
     {
       "check": "length_ratio",
       "result": "pass",
-      "detail": "modern/original = 1.06 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+      "detail": "modern/original = 1.05 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
     },
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: end (purpose, goal (where Henry means purpose))",
-      "checker_ruling": "accepted"
+      "detail": "still present: end (purpose, goal (where Henry means purpose))"
     },
     {
       "check": "loose_quotations",
@@ -449,6 +448,17 @@
           }
         ]
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "John tells of the miracle of feeding the multitude because of its connection to the discourse that follows. Notice the effect this miracle had on the people. Even the common Jews expected the Messiah to come into the world and to be a great Prophet. The Pharisees despised them as people who did not know the law; but they knew most about Him who is the end of the law. Yet men may acknowledge Christ as that Prophet and still turn a deaf ear to him.",
+      "modernizer_packet_hash": "9d35c3f13295eb0991f8983b6fb9765fe46eb1b2157ddea449a66ac5635589fb",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
     }
   ],
   "external_flags": [],
