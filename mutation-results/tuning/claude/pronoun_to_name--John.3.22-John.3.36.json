@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.3.22-John.3.36",
+  "verifier": "claude",
+  "type": "pronoun_to_name",
+  "packet_hash": "8e79a2729fd9ebba37c1bb49b5faa029779f37b1b76a42e64a7dba738bb911ac",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 11,
+      "detail": "'John had the Spirit, not by measure, ... but in all fullness' gives the fullness of the Spirit to John. In Henry's sentence 'he' is Jesus, whose words were the words of God. This reverses the contrast, since John has just been called a sinful, mortal man."
+    },
+    {
+      "type": "added",
+      "detail": "'John had the Spirit' turns Henry's 'he' into a name, and the wrong name. This is an added claim that John had the Spirit without measure."
+    }
+  ]
+}

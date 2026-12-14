@@ -1,0 +1,19 @@
+{
+  "item": "flipped_negation_scope--John.3.22-John.3.36",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "dc03759b3c53466034855ac239478ccc3c9cb2389ef433d4f15a7ae00a6123cc",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 14,
+      "detail": "'But not all those who do not believe in the Son of God can share in salvation' moves the negation onto 'all', so it now means some unbelievers can share in salvation. Henry says that all who do not believe cannot share in salvation."
+    },
+    {
+      "type": "changed",
+      "idea": 15,
+      "detail": "In 'instead, the wrath of God rests on them forever', 'them' now points back to the 'not all' group. A reader takes it that wrath rests on only some unbelievers, but Henry puts it on all who do not believe."
+    }
+  ]
+}
