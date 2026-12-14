@@ -1,0 +1,18 @@
+{
+  "item": "strengthened_strength--John.1.15-John.1.18",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "19073440e92844f830fc1350737f1c882eb46d127c032184b7dfedef0f599605",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 10,
+      "detail": "'we must always make proper use of it' turns Henry's 'we should make the proper use of it' into a stronger obligation ('must') and adds 'always', which Henry did not say."
+    },
+    {
+      "type": "added",
+      "detail": "'always' in 'we must always make proper use of it': Henry gives no 'always'."
+    }
+  ]
+}
