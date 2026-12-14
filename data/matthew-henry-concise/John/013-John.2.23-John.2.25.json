@@ -17,28 +17,670 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "09546bd85c6535e8d9664dab5d6a13afd072b8c5fb9c46d604763c4df5fa3f33",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord knew all men: their nature, dispositions, affections and designs.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Our Lord",
+            "all men"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He knew them in a way that we do not know any man, not even ourselves.",
+          "modality": "assertion",
+          "strength": "not even",
+          "referents": [
+            "Our Lord",
+            "we",
+            "ourselves"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He knows his crafty enemies and all their secret plans.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "He",
+            "his crafty enemies"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He knows his false friends and what they really are.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "his false friends"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He knows who truly belong to him.",
+          "modality": "assertion",
+          "strength": "truly",
+          "referents": [
+            "He",
+            "who are truly his"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He knows both their uprightness and their weaknesses.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "their"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "We know what men do, but Christ knows what is in them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "We",
+            "men",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He tests the heart.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the heart"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Beware of a dead faith or a profession of religion that is only outward form.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "a dead faith",
+            "a formal profession"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Worldly, empty professors of religion are not to be trusted.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "carnal, empty professors"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "However much men deceive others or themselves, they cannot deceive the heart-searching God.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "men",
+            "others",
+            "themselves",
+            "the heart-searching God"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "09546bd85c6535e8d9664dab5d6a13afd072b8c5fb9c46d604763c4df5fa3f33",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord knew all people: their nature, dispositions, affections, and designs.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Our Lord",
+            "all men"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "We do not know any person the way he knows them, not even ourselves.",
+          "modality": "assertion",
+          "strength": "not even",
+          "referents": [
+            "we",
+            "any man",
+            "ourselves"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He knows his crafty enemies and all their secret plans.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "He",
+            "his crafty enemies"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He knows his false friends and what they are really like.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "his false friends"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He knows who truly belong to him.",
+          "modality": "assertion",
+          "strength": "truly",
+          "referents": [
+            "He",
+            "who are truly his"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He knows both their uprightness and their weaknesses.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "their"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "We know what people do, but Christ knows what is in them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "We",
+            "men",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He tests the heart.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Beware of a dead faith or a merely formal profession of religion.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "a dead faith",
+            "a formal profession"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Carnal, empty professors of religion are not to be trusted.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "carnal, empty professors"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "However much people deceive others or themselves, they cannot deceive the heart-searching God.",
+          "modality": "warning",
+          "strength": "however",
+          "referents": [
+            "men",
+            "others",
+            "themselves",
+            "the heart-searching God"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Our Lord knew all men: their nature, dispositions, affections and designs.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "Our Lord",
+        "all men"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "He knew them in a way that we do not know any man, not even ourselves.",
+      "modality": "assertion",
+      "strength": "not even",
+      "referents": [
+        "Our Lord",
+        "we",
+        "ourselves",
+        "any man"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "He knows his crafty enemies and all their secret plans.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "He",
+        "his crafty enemies"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "He knows his false friends and what they really are.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "his false friends"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "He knows who truly belong to him.",
+      "modality": "assertion",
+      "strength": "truly",
+      "referents": [
+        "He",
+        "who are truly his"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "He knows both their uprightness and their weaknesses.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "their"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "We know what men do, but Christ knows what is in them.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "We",
+        "men",
+        "Christ"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "He tests the heart.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "the heart"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Beware of a dead faith or a profession of religion that is only outward form.",
+      "modality": "warning",
+      "strength": "none",
+      "referents": [
+        "a dead faith",
+        "a formal profession"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Beware of a dead faith or a merely formal profession of religion.",
+        "modality": "exhortation",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "warning",
+        "strength": "none",
+        "note": "'Beware of' is a direct caution to the reader against a danger. It is a warning, not a general exhortation, and it has no intensifier."
+      }
+    },
+    {
+      "n": 10,
+      "text": "Worldly, empty professors of religion are not to be trusted.",
+      "modality": "warning",
+      "strength": "none",
+      "referents": [
+        "carnal, empty professors"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "However much men deceive others or themselves, they cannot deceive the heart-searching God.",
+      "modality": "assertion",
+      "strength": "cannot",
+      "referents": [
+        "men",
+        "others",
+        "themselves",
+        "the heart-searching God"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "However much people deceive others or themselves, they cannot deceive the heart-searching God.",
+        "modality": "warning",
+        "strength": "however"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "cannot",
+        "note": "Henry states as fact that men cannot impose on God. 'however' is concessive and not a strength marker. The warning comes from the preceding 'Beware' clause, not from this one."
+      }
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Our Lord knew all men: their nature, dispositions, desires and purposes. He knew them in a way that we do not know any man, not even ourselves. He knows his crafty enemies and all their secret plans; he knows his false friends and their true character. He knows who are truly his, knows their uprightness, and knows their weaknesses. We know what is done by men; Christ knows what is in them, he tests the heart. Beware of a dead faith, or a merely formal profession of faith. Carnal, empty professing believers are not to be trusted, and however men deceive others or themselves, they cannot deceive the heart-searching God.",
+  "text_hash": "b112774e8f6f8c00433d2eec16baa6e4d512d4b27b67abc9e4835f6a094af4f7",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.08 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: profession (profession of faith)",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Our Lord knew all men: their nature, dispositions, desires and purposes. He knew them in a way that we do not know any man, not even ourselves. He knows his crafty enemies and all their secret plans; he knows his false friends and their true character. He knows who are truly his, knows their uprightness, and knows their weaknesses. We know what is done by men; Christ knows what is in them, he tests the heart. Beware of a dead faith, or a merely formal profession of faith. Carnal, empty professing believers are not to be trusted, and however men deceive others or themselves, they cannot deceive the heart-searching God.",
+      "modernizer_packet_hash": "9466b56d8c0c3ad8e7ffa294af78578b1be7ca8d1a0285b078900cb85901a46c",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "fde7d025d02394f04ea952e7cf6adb9ec4bc94262d5dd0aa54703cbda40c9d49",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "'a merely formal profession of faith' gives Henry's 'formal profession' (a profession that is outward form only). 'merely' only spells out that sense."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "'impose on' is rendered as 'deceive', which is the correct sense. 'cannot' is kept."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'We know what is done by men' and 'Carnal, empty professing believers' read slightly stiff, but they are clear.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T17:13:08.081Z"
   }
 }

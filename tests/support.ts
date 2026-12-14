@@ -7,7 +7,7 @@ import {
   recordExtraction,
   recordModernization,
 } from "../src/pipeline/record.ts";
-import { settle } from "../src/pipeline/settle.ts";
+import { reset, settle } from "../src/pipeline/settle.ts";
 import { locate } from "../src/pipeline/store.ts";
 import type { SectionState } from "../src/types.ts";
 
@@ -30,9 +30,28 @@ const idea = (text: string, sentences: number[]) => ({
   sentences,
 });
 
+/** A copy of a section as ingest wrote it, whatever the pipeline has since recorded in data/. */
+export function pristine(s: SectionState): SectionState {
+  const copy = structuredClone(s);
+  reset(copy, "extract");
+  // Ingest writes no tags; every tag on disk was added by the pipeline.
+  copy.tags = [];
+  copy.provenance = {
+    ...copy.provenance,
+    role_versions: {},
+    prompt_versions: {},
+    glossary_hash: null,
+    modernizer_model: null,
+    checker_model: null,
+    gpt_model: null,
+    generated_at: null,
+  };
+  return copy;
+}
+
 /** A section with a two-idea ledger and no disputes. */
 export function extracted(id = "John.1.6-John.1.14"): SectionState {
-  const s = structuredClone(locate(id).state);
+  const s = pristine(locate(id).state);
   const reply = () => ({
     packet_hash: extractorPacket(s).hash,
     ideas: [idea("John came to bear witness to Jesus.", [0]), idea("Men's minds are dark.", [1])],

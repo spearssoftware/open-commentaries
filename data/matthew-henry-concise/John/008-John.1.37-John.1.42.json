@@ -26,29 +26,752 @@
       "inferred": false
     }
   ],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "What seek ye?",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "Now is the accepted time",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "1a5ba675442ff3473243b8274f477c5cddbf6845c04a17575592085f79bfc953",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "The strongest and most persuasive argument to an awakened soul to follow Christ is that he alone takes away sin.",
+          "modality": "assertion",
+          "strength": "strongest and most prevailing; only",
+          "referents": [
+            "an awakened soul",
+            "Christ",
+            "he"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Whatever communion there is between our souls and Christ, it is he who starts the conversation.",
+          "modality": "assertion",
+          "strength": "Whatever",
+          "referents": [
+            "our souls",
+            "Christ",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He asked them, What seek ye?",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "them"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "When we begin to follow him, we should all ask ourselves the question Jesus asked them: what do we intend and desire?",
+          "modality": "exhortation",
+          "strength": "all",
+          "referents": [
+            "we",
+            "Jesus",
+            "them",
+            "Him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "In following Christ, do we seek God's favour and eternal life?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ",
+            "God"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He invites them to come without delay.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Now is the accepted time (2 Corinthians 6:2).",
+          "modality": "assertion",
+          "strength": "Now",
+          "referents": [
+            "the accepted time"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "It is good for us to be where Christ is, wherever that may be.",
+          "modality": "assertion",
+          "strength": "wherever it be",
+          "referents": [
+            "us",
+            "Christ"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We ought to work for the spiritual welfare of those related to us.",
+          "modality": "exhortation",
+          "strength": "ought",
+          "referents": [
+            "We",
+            "those related to us"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We ought to try to bring those related to us to him.",
+          "modality": "exhortation",
+          "strength": "ought",
+          "referents": [
+            "We",
+            "those related to us",
+            "Him"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Those who come to Christ must come with a settled resolve to be firm and constant to him, like a stone, solid and steadfast.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those who come to Christ",
+            "him"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "It is by his grace that they are firm and constant.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his",
+            "they"
+          ],
+          "sentences": [
+            9
+          ]
+        }
+      ],
+      "quote_spans": [
+        "What seek ye?",
+        "Now is the accepted time"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "1a5ba675442ff3473243b8274f477c5cddbf6845c04a17575592085f79bfc953",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "The strongest and most compelling argument to persuade an awakened soul to follow Christ is that he alone takes away sin.",
+          "modality": "assertion",
+          "strength": "strongest and most prevailing; only",
+          "referents": [
+            "an awakened soul",
+            "Christ",
+            "he"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Whatever communion there is between our souls and Christ, it is he who starts the conversation.",
+          "modality": "assertion",
+          "strength": "Whatever",
+          "referents": [
+            "our souls",
+            "Christ",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He asked them, What seek ye?",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "them"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "When we begin to follow him, we should all ask ourselves the question Jesus asked them: what do we intend and desire?",
+          "modality": "exhortation",
+          "strength": "all",
+          "referents": [
+            "we",
+            "Jesus",
+            "them",
+            "Him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "In following Christ, are we seeking God's favour and eternal life?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ",
+            "God"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He invites them to come without delay.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Now is the accepted time (2 Corinthians 6:2).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Now"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "It is good for us to be where Christ is, wherever that may be.",
+          "modality": "assertion",
+          "strength": "wherever",
+          "referents": [
+            "us",
+            "Christ"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We ought to work for the spiritual welfare of those related to us.",
+          "modality": "exhortation",
+          "strength": "ought",
+          "referents": [
+            "We",
+            "those related to us"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We ought to try to bring those related to us to him.",
+          "modality": "exhortation",
+          "strength": "ought",
+          "referents": [
+            "We",
+            "them",
+            "Him"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Those who come to Christ must come firmly resolved to be steady and constant toward him, like a stone, solid and steadfast.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those who come to Christ",
+            "him"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "It is by his grace that they are firm and constant.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his",
+            "they"
+          ],
+          "sentences": [
+            9
+          ]
+        }
+      ],
+      "quote_spans": [
+        "What seek ye?",
+        "Now is the accepted time"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "The strongest and most persuasive argument to an awakened soul to follow Christ is that he alone takes away sin.",
+      "modality": "assertion",
+      "strength": "strongest and most prevailing; only",
+      "referents": [
+        "an awakened soul",
+        "Christ",
+        "he"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Whatever communion there is between our souls and Christ, it is he who starts the conversation.",
+      "modality": "assertion",
+      "strength": "Whatever",
+      "referents": [
+        "our souls",
+        "Christ",
+        "he"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "He asked them, What seek ye?",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "them"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "When we begin to follow him, we should all ask ourselves the question Jesus asked them: what do we intend and desire?",
+      "modality": "exhortation",
+      "strength": "all",
+      "referents": [
+        "we",
+        "Jesus",
+        "them",
+        "Him"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "In following Christ, do we seek God's favour and eternal life?",
+      "modality": "question",
+      "strength": "none",
+      "referents": [
+        "we",
+        "Christ",
+        "God"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "He invites them to come without delay.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "them"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Now is the accepted time (2 Corinthians 6:2).",
+      "modality": "assertion",
+      "strength": "Now",
+      "referents": [
+        "the accepted time",
+        "Now"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Now is the accepted time (2 Corinthians 6:2).",
+        "modality": "assertion",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "'Now' marks time, not intensity; it is a plain assertion quoted from 2 Cor 6:2."
+      }
+    },
+    {
+      "n": 8,
+      "text": "It is good for us to be where Christ is, wherever that may be.",
+      "modality": "assertion",
+      "strength": "wherever it be",
+      "referents": [
+        "us",
+        "Christ"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "It is good for us to be where Christ is, wherever that may be.",
+        "modality": "assertion",
+        "strength": "wherever"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "wherever",
+        "note": "'wherever it be' makes the claim universal across places, so the scope word is the strength marker."
+      }
+    },
+    {
+      "n": 9,
+      "text": "We ought to work for the spiritual welfare of those related to us.",
+      "modality": "exhortation",
+      "strength": "ought",
+      "referents": [
+        "We",
+        "those related to us"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "We ought to try to bring those related to us to him.",
+      "modality": "exhortation",
+      "strength": "ought",
+      "referents": [
+        "We",
+        "those related to us",
+        "Him",
+        "them"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "Those who come to Christ must come with a settled resolve to be firm and constant to him, like a stone, solid and steadfast.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "Those who come to Christ",
+        "him"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "It is by his grace that they are firm and constant.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "his",
+        "they"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "The strongest and most persuasive argument to an awakened soul to follow Christ is that it is only he who takes away sin. Whatever communion there is between our souls and Christ, it is he who begins the conversation. He asked, What seek ye? When we begin to follow Him, we should all ask ourselves the question Jesus put to them: What is our purpose, and what do we desire? In following Christ, do we seek the favor of God and eternal life? He invites them to come without delay. Now is the accepted time, 2Co 6:2. It is good for us to be where Christ is, wherever that may be. We ought to work for the spiritual welfare of those related to us, and try to bring them to Him. Those who come to Christ must come with a settled resolve to be firm and constant to him, like a stone, solid and steadfast; and it is by his grace that they are so.",
+  "text_hash": "91f02bed8b12385958a470ef7d03e28fa9d10c65cb73f16e63f29fad16d6eda6",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: conversation (conduct, way of life)",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"What seek ye?\"; \"Now is the accepted time\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "The strongest and most persuasive argument to an awakened soul to follow Christ is that it is only he who takes away sin. Whatever communion there is between our souls and Christ, it is he who begins the conversation. He asked, What seek ye? When we begin to follow Him, we should all ask ourselves the question Jesus put to them: What is our purpose, and what do we desire? In following Christ, do we seek the favor of God and eternal life? He invites them to come without delay. Now is the accepted time, 2Co 6:2. It is good for us to be where Christ is, wherever that may be. We ought to work for the spiritual welfare of those related to us, and try to bring them to Him. Those who come to Christ must come with a settled resolve to be firm and constant to him, like a stone, solid and steadfast; and it is by his grace that they are so.",
+      "modernizer_packet_hash": "3b4398e77ca6b01cc211961130f91b71e97824f71af7b03d754f61da3e286058",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "4acd8f1b4bdd0559771dd3353489660082d98dd788ef29aef5c176511c48a62d",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'begins the conversation' renders 'begins the discourse' in its modern sense of talk, which is what Henry meant here."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "'What is our purpose, and what do we desire?' correctly renders 'design and desire'. 'should all' keeps the original strength."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "'try to bring them to Him' keeps 'seek to bring them to Him' under 'ought'."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "The abbreviated reference '2Co 6:2' reads stiffly in running prose. The meaning is unaffected.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T17:02:11.093Z"
   }
 }

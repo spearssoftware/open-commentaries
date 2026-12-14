@@ -5,9 +5,10 @@ import { reconcile } from "../src/pipeline/ledger.ts";
 import { locate } from "../src/pipeline/store.ts";
 import { countPhrase, outsideQuotes } from "../src/pipeline/text.ts";
 import type { Extraction } from "../src/types.ts";
+import { pristine } from "./support.ts";
 
 const g = readGlossaries();
-const s = structuredClone(locate("John.1.6-John.1.14").state);
+const s = pristine(locate("John.1.6-John.1.14").state);
 const names = new Set(["nicodemus"]);
 const isName = (w: string) => names.has(w.toLowerCase());
 const failing = (text: string) =>
@@ -33,6 +34,15 @@ describe("code checks", () => {
     expect(detail?.detail).toContain("Nicodemus");
     expect(detail?.detail).toContain("Pharisaic");
     expect(detail?.detail).not.toContain("Because");
+  });
+
+  test("a plural possessive in the original covers the plain plural", () => {
+    const plural = {
+      ...s,
+      original_text: `He foretells his death by the Jews' malice. ${s.original_text}`,
+    };
+    const text = `He foretells his death through the malice of the Jews. ${s.original_text}`;
+    expect(blockingFailures(runCodeChecks(plural, text, g, isName))).toEqual([]);
   });
 
   test("a quotation must stay verbatim", () => {

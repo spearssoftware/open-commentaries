@@ -16,6 +16,7 @@ import { nextStep, pipelineError, reset, settle } from "../src/pipeline/settle.t
 import { locate } from "../src/pipeline/store.ts";
 import type { SectionState } from "../src/types.ts";
 import { validateSection } from "../src/validate.ts";
+import { pristine } from "./support.ts";
 
 const g = readGlossaries();
 const ctx: RecordContext = {
@@ -28,7 +29,7 @@ const ctx: RecordContext = {
 };
 const limits = { checkerRounds: 5, codeBlockedInARow: 3 };
 
-const fresh = (): SectionState => structuredClone(locate("John.1.6-John.1.14").state);
+const fresh = (): SectionState => pristine(locate("John.1.6-John.1.14").state);
 
 function valid(s: SectionState) {
   expect([...validateSection(s), ...invariantProblems(s)]).toEqual([]);
