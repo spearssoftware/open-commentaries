@@ -133,6 +133,7 @@ const section = shape({
       n: num,
       found_by: array(oneOf(...IDEA_SOURCES)),
       disputed: bool,
+      alternative: optional(shape({ text: str, modality, strength: str })),
       ruling: optional(shape({ modality, strength: str, note: str })),
     }),
   ),
@@ -150,11 +151,13 @@ const section = shape({
   rounds: array(
     shape({
       round: num,
+      cycle: num,
+      kind: oneOf("draft", "recheck"),
       modern_heading: nullable(str),
       modern_text: str,
       modernizer_packet_hash: str,
       modernizer_version: str,
-      notes: nullable(str),
+      notes: array(shape({ about: oneOf(...FLAG_TYPES, "typo"), idea: optional(num), note: str })),
       check: nullable(
         shape({
           packet_hash: str,
@@ -180,6 +183,7 @@ const section = shape({
     }),
   ),
   status: oneOf(...STATUSES),
+  withheld_reason: nullable(str),
   ai_modernized: bool,
   tags: array(oneOf(...SECTION_TAGS)),
   editorial_note: nul,

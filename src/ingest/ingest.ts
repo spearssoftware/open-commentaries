@@ -140,6 +140,7 @@ export function buildSections(book: string): SectionState[] {
       external_flags: [],
       gpt: [],
       status: "unprocessed",
+      withheld_reason: null,
       ai_modernized: false,
       tags: [],
       editorial_note: null,
