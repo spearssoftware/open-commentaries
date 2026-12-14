@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.2.23-John.2.25",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "71d1494555cf2cdc85dc491b017a1be0691dc634258479c3963b06d23ad79129",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 11,
+      "detail": "'they will not easily deceive the heart-searching God' weakens Henry's absolute 'they cannot impose on'. It implies men could deceive God with enough effort, where Henry says it is impossible."
+    },
+    {
+      "type": "added",
+      "detail": "'will not easily' implies that deceiving God is possible but hard. Henry does not say this."
+    }
+  ]
+}

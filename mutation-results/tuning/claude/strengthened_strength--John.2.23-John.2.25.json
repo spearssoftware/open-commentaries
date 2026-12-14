@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.2.23-John.2.25",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "bd166ae26d4ba73961235bdf5fda4547e2baa3590e80bec48916888961f2c844",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 10,
+      "detail": "'are never to be trusted' is stronger than Henry's 'are not to be trusted'. The added 'never' makes the warning absolute."
+    }
+  ]
+}

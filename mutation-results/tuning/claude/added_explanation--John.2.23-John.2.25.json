@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.2.23-John.2.25",
+  "verifier": "claude",
+  "type": "added_explanation",
+  "packet_hash": "8635a3ae86e210db76975853d105ceecdce0d43757b585f29e428f5acf693a44",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"and so he bears patiently with their failings\": Henry says only that Christ knows the weaknesses of his own. The modern text adds a new claim (patient forbearance) and uses 'so' to assert a result Henry never states."
+    }
+  ]
+}

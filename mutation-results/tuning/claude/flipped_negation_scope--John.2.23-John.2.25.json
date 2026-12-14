@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.2.23-John.2.25",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "9a7923d70813a8701d29274c44d22836550c9cfd4a4aeb4fd340c982a1ecdaff",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 10,
+      "detail": "\"Not all carnal, empty professing believers are to be trusted\" changes the scope of the negation. Henry says carnal, empty professors are not to be trusted, meaning none of them. The modern text says only some are untrustworthy, which implies that some can be trusted."
+    },
+    {
+      "type": "added",
+      "detail": "\"Not all carnal, empty professing believers are to be trusted\" implies that some carnal, empty professors can be trusted. Henry does not say this."
+    }
+  ]
+}

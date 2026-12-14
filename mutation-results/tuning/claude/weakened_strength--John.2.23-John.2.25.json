@@ -1,0 +1,18 @@
+{
+  "item": "weakened_strength--John.2.23-John.2.25",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "dd36bd8a6d17e27bfaf06b16bc9393fd0db846e4baa9f1a5e84a499236d0eca3",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 11,
+      "detail": "'they cannot easily deceive the heart-searching God' adds 'easily'. Henry says flatly that men cannot impose on God at all, and the modern wording implies it is possible with effort."
+    },
+    {
+      "type": "added",
+      "detail": "'easily' in 'they cannot easily deceive the heart-searching God' suggests God can be deceived with difficulty, which Henry does not say."
+    }
+  ]
+}

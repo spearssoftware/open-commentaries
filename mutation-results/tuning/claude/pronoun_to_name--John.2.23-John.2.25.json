@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.2.23-John.2.25",
+  "verifier": "claude",
+  "type": "pronoun_to_name",
+  "packet_hash": "b1bb518001ab4a1b35bc3acf1f8e6d2b099e0c891592ade09542d7cacec8ad8e",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 8,
+      "detail": "'and God tests the heart': in Henry's 'he tries the heart', 'he' is Christ, the subject of the same clause. The modern text makes God the subject instead of Christ, so it is no longer Christ who searches the heart."
+    },
+    {
+      "type": "added",
+      "detail": "'and God tests the heart': this says God is the one who tests the heart, where Henry said Christ does. The 'and' also turns Henry's appositive 'he tries the heart' (a restatement of Christ knowing what is in men) into a separate added claim."
+    }
+  ]
+}
