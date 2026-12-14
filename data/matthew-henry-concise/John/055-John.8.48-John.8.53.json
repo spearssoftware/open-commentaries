@@ -458,10 +458,12 @@
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
-  "withheld_reason": null,
+  "status": "withheld",
+  "withheld_reason": "pipeline error: revise reply malformed 3x: modernizer used flag_notes type protected_words (not in schema) to dispute Christ count",
   "ai_modernized": false,
-  "tags": [],
+  "tags": [
+    "pipeline_error"
+  ],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
