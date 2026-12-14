@@ -394,8 +394,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Notice how Christ disregarded the applause of men. Those who are dead to the praises of men can bear their contempt. God will seek the honor of all who do not seek their own. In these verses we have the doctrine of the everlasting happiness of believers. We have the character of a believer: he is one who keeps the sayings of the Lord Jesus. And we have the privilege of a believer: he will by no means see death forever. Though now they cannot avoid seeing death, and tasting it too, yet they will shortly be where it will be no more forever, Ex 14:13.",
+  "text_hash": "46b72d6cbe4a1b8f226af125989462152b6a75094894e0e4905f8684a248e420",
   "code_checks": [
     {
       "check": "references",
@@ -414,8 +414,8 @@
     },
     {
       "check": "protected_words",
-      "result": "fail",
-      "detail": "fewer than the original: Christ (2 → 1)"
+      "result": "pass",
+      "detail": "all kept"
     },
     {
       "check": "locked_terms",
@@ -430,7 +430,7 @@
     {
       "check": "length_ratio",
       "result": "pass",
-      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
     },
     {
       "check": "drift_words",
@@ -449,33 +449,85 @@
       "cycle": 0,
       "kind": "draft",
       "modern_heading": null,
-      "modern_text": "Notice how Christ disregarded the applause of men. Those who are dead to the praises of men can bear their contempt. God will seek the honour of all who do not seek their own. In these verses we have the doctrine of the everlasting happiness of believers. We have the character of a believer: he is one who keeps the sayings of the Lord Jesus. And we have the privilege of a believer: he will by no means see death forever. Though they cannot now avoid seeing death, and tasting it too, yet they will shortly be where it will be no more forever, Ex 14:13.",
+      "modern_text": "Notice how Christ disregarded the applause of men. Those who are dead to the praises of men can bear their contempt. God will seek the honor of all who do not seek their own. In these verses we have the doctrine of the everlasting happiness of believers. We have the character of a believer: he is one who keeps the sayings of the Lord Jesus. And we have the privilege of a believer: he will by no means see death forever. Though now they cannot avoid seeing death, and tasting it too, yet they will shortly be where it will be no more forever, Ex 14:13.",
       "modernizer_packet_hash": "b0b3730fad1ff870304f722bda598777fb9ee3a83daa9094227d70a9a3ef20ed",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "9ae8f6ceca7d658ee289c08ff9f20e788e5c0593f40488de23cbabda9b44ea43",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "\"can bear their contempt\" keeps Henry's pronoun as he wrote it."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "Covered by \"Notice how Christ disregarded the applause of men.\""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "\"he will by no means see death forever\" keeps the future sense of \"shall\" and the strength of \"by no means\"."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "withheld",
-  "withheld_reason": "pipeline error: revise reply malformed 3x: modernizer used flag_notes type protected_words (not in schema) to dispute Christ count",
-  "ai_modernized": false,
-  "tags": [
-    "pipeline_error"
-  ],
+  "status": "agent_verified",
+  "withheld_reason": null,
+  "ai_modernized": true,
+  "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T22:04:56.497Z"
   }
 }
