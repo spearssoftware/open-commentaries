@@ -21,8 +21,601 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "93cc3923db9bc26597acae916f3f18f5dbf046b46a1054213e3a41e4391f3f7f",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Many who hear the word of Christ do not understand it.",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "Many who hear the word of Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They do not understand it because they will not, that is, they are unwilling.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Yet we shall find one scripture explaining another.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "we",
+            "one scripture"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We shall find the blessed Spirit making the blessed Jesus known.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "we",
+            "the blessed Spirit",
+            "the blessed Jesus"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ is the Door.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "What greater security could the church of God have than that the Lord Jesus stands between it and all its enemies?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "the church of God",
+            "the Lord Jesus",
+            "all its enemies"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He is a door that is open for passing through and for communication.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "This passage gives plain directions for how to come into the fold.",
+          "modality": "assertion",
+          "strength": "plain",
+          "referents": [
+            "Here"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We must come in by Jesus Christ as the Door.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "Jesus Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We come in by faith in him as the great Mediator between God and man.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him",
+            "God",
+            "man"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We also have precious promises made to those who follow this direction.",
+          "modality": "promise",
+          "strength": "precious",
+          "referents": [
+            "we",
+            "those that observe this direction"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Christ takes all the care of his church, and of every believer, that a good shepherd takes of his flock.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ",
+            "his church",
+            "every believer"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He expects the church, and every believer, to wait on him and to stay in his pasture.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the church",
+            "every believer"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "93cc3923db9bc26597acae916f3f18f5dbf046b46a1054213e3a41e4391f3f7f",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Many who hear the word of Christ do not understand it.",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "Many who hear the word of Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They do not understand it because they are unwilling to.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "We shall find one scripture explaining another.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "we",
+            "one scripture",
+            "another"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The blessed Spirit makes the blessed Jesus known.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the blessed Spirit",
+            "the blessed Jesus"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ is the Door.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "What greater security does the church of God have than that the Lord Jesus stands between it and all its enemies?",
+          "modality": "question",
+          "strength": "all",
+          "referents": [
+            "the church of God",
+            "the Lord Jesus",
+            "all its enemies"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He is a door open for passage and communication.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Here are plain directions for how to come into the fold.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the fold"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We must come in by Jesus Christ as the Door.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "Jesus Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We come in by faith in him as the great Mediator between God and man.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him",
+            "God",
+            "man"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "There are precious promises to those who follow this direction.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "we",
+            "those that observe this direction"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Christ takes all the care of his church, and of every believer, that a good shepherd takes of his flock.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ",
+            "his church",
+            "every believer",
+            "a good shepherd"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He expects the church, and every believer, to wait on him and to keep within his pasture.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the church",
+            "every believer"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Many who hear the word of Christ do not understand it.",
+      "modality": "assertion",
+      "strength": "Many",
+      "referents": [
+        "Many who hear the word of Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "They do not understand it because they will not, that is, they are unwilling.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "they"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Yet we shall find one scripture explaining another.",
+      "modality": "promise",
+      "strength": "none",
+      "referents": [
+        "we",
+        "one scripture",
+        "another"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "We shall find the blessed Spirit making the blessed Jesus known.",
+      "modality": "promise",
+      "strength": "none",
+      "referents": [
+        "we",
+        "the blessed Spirit",
+        "the blessed Jesus"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "The blessed Spirit makes the blessed Jesus known.",
+        "modality": "assertion",
+        "strength": "none"
+      }
+    },
+    {
+      "n": 5,
+      "text": "Christ is the Door.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "What greater security could the church of God have than that the Lord Jesus stands between it and all its enemies?",
+      "modality": "question",
+      "strength": "none",
+      "referents": [
+        "the church of God",
+        "the Lord Jesus",
+        "all its enemies"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "What greater security does the church of God have than that the Lord Jesus stands between it and all its enemies?",
+        "modality": "question",
+        "strength": "all"
+      }
+    },
+    {
+      "n": 7,
+      "text": "He is a door that is open for passing through and for communication.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "This passage gives plain directions for how to come into the fold.",
+      "modality": "assertion",
+      "strength": "plain",
+      "referents": [
+        "Here",
+        "the fold"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Here are plain directions for how to come into the fold.",
+        "modality": "assertion",
+        "strength": "none"
+      }
+    },
+    {
+      "n": 9,
+      "text": "We must come in by Jesus Christ as the Door.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "we",
+        "Jesus Christ"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "We come in by faith in him as the great Mediator between God and man.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "him",
+        "God",
+        "man"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "We also have precious promises made to those who follow this direction.",
+      "modality": "promise",
+      "strength": "precious",
+      "referents": [
+        "we",
+        "those that observe this direction"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "There are precious promises to those who follow this direction.",
+        "modality": "promise",
+        "strength": "none"
+      }
+    },
+    {
+      "n": 12,
+      "text": "Christ takes all the care of his church, and of every believer, that a good shepherd takes of his flock.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "Christ",
+        "his church",
+        "every believer",
+        "a good shepherd"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "He expects the church, and every believer, to wait on him and to stay in his pasture.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "the church",
+        "every believer"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "He expects the church, and every believer, to wait on him and to keep within his pasture.",
+        "modality": "exhortation",
+        "strength": "none"
+      }
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -36,7 +629,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,
