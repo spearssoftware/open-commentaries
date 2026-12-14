@@ -34,6 +34,8 @@ const idea = (text: string, sentences: number[]) => ({
 export function pristine(s: SectionState): SectionState {
   const copy = structuredClone(s);
   reset(copy, "extract");
+  // Ingest writes no tags; every tag on disk was added by the pipeline.
+  copy.tags = [];
   copy.provenance = {
     ...copy.provenance,
     role_versions: {},
