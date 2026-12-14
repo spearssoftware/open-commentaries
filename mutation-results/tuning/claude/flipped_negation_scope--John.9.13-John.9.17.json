@@ -1,0 +1,14 @@
+{
+  "item": "flipped_negation_scope--John.9.13-John.9.17",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "86816ff4de58d21d7aa08982e0180ea59226a63857a0883d18c0530bd6920f0c",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 2,
+      "detail": "Henry wrote 'he would not seem to yield', meaning he refused to look as if he gave in to them. 'He would seem not to give in' changes this to how things appear ('it would look as though he did not give in') and drops Christ's deliberate refusal."
+    }
+  ]
+}

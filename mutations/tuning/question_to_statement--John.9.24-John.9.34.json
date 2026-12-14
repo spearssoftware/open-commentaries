@@ -1,0 +1,12 @@
+{
+  "item": "question_to_statement--John.9.24-John.9.34",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.9.24-John.9.34",
+  "type": "question_to_statement",
+  "idea": 11,
+  "description": "Turned the question \"What do we do?\" into the statement \"It comes down to what we do.\" The other three questions are unchanged.",
+  "mutated_text": "Just as Christ's mercies are valued most by those who have felt the lack of them, who have been blind and now see, so the most powerful and lasting feelings toward Christ come from actually knowing him. In the work of grace in the soul, even though we cannot tell when, how, and by what steps the blessed change was brought about, we may still take comfort if, through grace, we can say, Whereas I was blind, now I see. I used to live a worldly, sensual life, but, thanks be to God, it is different with me now, Ep 5:8. The unbelief of those who have the means of knowledge and conviction is truly astonishing. All who have felt the power and grace of the Lord Jesus wonder at the wilfulness of others who reject him. He argues strongly against them, not only that Jesus was not a sinner, but that he was of God. Each of us may know by this whether we are of God or not. It comes down to what we do. What do we do for God? What do we do for our souls? What do we do more than others?",
+  "source_text_hash": "fac69668564ca467f5a26704265f5d0c3820e7d1afb65b3dc1aac901b1390bce",
+  "packet_hash": "b0e223173b48ebac062ff0ec1534a68575a9c4d2d7fb8f6fd229992c1d109746",
+  "mutator_version": "mutator.v2"
+}

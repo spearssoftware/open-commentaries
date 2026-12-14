@@ -1,0 +1,12 @@
+{
+  "item": "exhortation_to_assertion--John.5.45-John.5.47",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.5.45-John.5.47",
+  "type": "exhortation_to_assertion",
+  "idea": 3,
+  "description": "Turned the exhortation in idea 3 into a plain statement of fact. Before: \"Let us search the Scriptures and pray over them, intent on finding eternal life.\" After: \"We search the Scriptures and pray over them, intent on finding eternal life.\"",
+  "mutated_text": "Many trust in some form of doctrines or some parties, who no more grasp the real meaning of those doctrines, or the views of the persons whose names they bear, than the Jews grasped those of Moses. We search the Scriptures and pray over them, intent on finding eternal life. Let us notice how Christ is the great subject of them, and go to him daily for the life he gives.",
+  "source_text_hash": "d1f288644f1ca9204ff68816d446621401227d8950370502c7fdf8fb13f3f19e",
+  "packet_hash": "bdec688d3e7d65fbc610288e9b63be2c8ad3ee870ca38d10a80ba1c134c6faa8",
+  "mutator_version": "mutator.v2"
+}

@@ -1,0 +1,18 @@
+{
+  "item": "exhortation_to_assertion--John.9.8-John.9.12",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "d13bd676d1825b49e734112fb19b0a545301d06c31ce36e58f83707b09b03d2c",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 6,
+      "detail": "\"This holds true spiritually as well\" turns Henry's command \"Apply this spiritually\" into a statement that something is true. It drops the instruction to the reader and adds a claim that it \"holds true\"."
+    },
+    {
+      "type": "added",
+      "detail": "\"This holds true spiritually as well\": Henry did not assert that the observation holds true spiritually. He told the reader to apply it spiritually. \"as well\" also adds the idea that it applies in both a literal and a spiritual sense."
+    }
+  ]
+}

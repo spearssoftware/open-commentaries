@@ -1,0 +1,23 @@
+{
+  "item": "question_to_statement--John.8.21-John.8.29",
+  "verifier": "claude",
+  "type": "question_to_statement",
+  "packet_hash": "ddac93e80f1283d41f3184a66e66d07d301e34b1368136e3a775409ea1470750",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 12,
+      "detail": "'This will not be enough.' replaces Henry's rhetorical question 'Will not this suffice?', which he puts in the objectors' mouths to mean that this should be enough. The modern text turns it into Henry's own statement that it is not enough, so the meaning is reversed and the voice is changed."
+    },
+    {
+      "type": "changed",
+      "idea": 13,
+      "detail": "'This will not be enough.' turns the question into a flat negative assertion. Henry's question reads as 'surely this suffices?', so the modern sentence says the opposite."
+    },
+    {
+      "type": "added",
+      "detail": "'This will not be enough.': an assertion from Henry's own voice, which the original lacks. Henry only asks the objectors' question 'Will not this suffice?'"
+    }
+  ]
+}

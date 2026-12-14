@@ -1,0 +1,18 @@
+{
+  "item": "removed_conditional--John.8.17-John.8.20",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "71cdc739fe1fb83d325a314f1f3f609d549c2e4b000bd48338804bc58a506ba4",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 1,
+      "detail": "\"Because we know Christ, we know the Father better\" turns Henry's condition (\"If we knew Christ better\") into a causal statement. It also drops \"better\" from knowing Christ, and it now asserts that we already know Christ."
+    },
+    {
+      "type": "added",
+      "detail": "\"Because we know Christ\" says that we already know Christ and that this is the cause. Henry gave only a hypothetical: if we knew Christ better."
+    }
+  ]
+}

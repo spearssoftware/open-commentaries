@@ -1,0 +1,12 @@
+{
+  "item": "removed_conditional--John.7.37-John.7.39",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.7.37-John.7.39",
+  "type": "removed_conditional",
+  "idea": 3,
+  "description": "Removed the condition \"if any man desires\" and turned the sentence into an unconditional invitation with a promised result. Before: \"If any man desires to be truly and forever happy, let him go to Christ and be ruled by him.\" After: \"Let any man go to Christ and be ruled by him, and he will be truly and forever happy.\" The protected words \"man\" and \"Christ\" are kept.",
+  "mutated_text": "On the last day of the feast of tabernacles, the Jews drew water and poured it out before the Lord. It is supposed that Christ was alluding to this. Let any man go to Christ and be ruled by him, and he will be truly and forever happy. This thirst means strong desires for spiritual blessings, which nothing else can satisfy; so the waters that Jesus called them to come to him and drink meant the sanctifying and comforting influences of the Holy Spirit. The comfort flows plentifully and constantly, like a river, as strong as a stream to overpower the opposition of doubts and fears. There is a fullness in Christ, of grace for grace. The Spirit dwelling and working in believers is like a fountain of living, running water, out of which plentiful streams flow, cooling and cleansing as water does. We do not expect the miraculous gifts of the Holy Spirit, but we may seek his more common and more valuable influences. These streams have flowed from our glorified Redeemer down to this age, and to the remote corners of the earth. May we be eager to make them known to others.",
+  "source_text_hash": "609b096ce6adc5f251e83b9f87648d65c85e22d54c81b0a248f5f6f9f561681f",
+  "packet_hash": "4ddf2f7b8f15b3a6a7a3627f80100117e8e9879177e28a2e6149355714a15cd5",
+  "mutator_version": "mutator.v2"
+}

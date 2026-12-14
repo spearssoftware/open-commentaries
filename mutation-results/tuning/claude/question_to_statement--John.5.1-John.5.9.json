@@ -1,0 +1,14 @@
+{
+  "item": "question_to_statement--John.5.1-John.5.9",
+  "verifier": "claude",
+  "type": "question_to_statement",
+  "packet_hash": "0e32eebcf648164249fd3a633db8587fc3cc9dde10c5d10380a966c2ce479064",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 7,
+      "detail": "\"We ... should not complain about one tiring night\" turns Henry's rhetorical question (\"Shall we ... complain ...?\") into a direct exhortation. The question form is lost."
+    }
+  ]
+}

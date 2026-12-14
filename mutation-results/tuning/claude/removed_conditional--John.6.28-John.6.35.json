@@ -1,0 +1,23 @@
+{
+  "item": "removed_conditional--John.6.28-John.6.35",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "cf0f4aff2afbc7a7b9dec2aa9ab2075a54b2fc83c948d3748935e1290e638ccb",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 3,
+      "detail": "'Through his grace we live a life of faith in the Son of God; holy dispositions follow' turns Henry's condition ('When by his grace we are enabled to live...') into a flat statement that we do live this life. It also drops 'enabled'."
+    },
+    {
+      "type": "form_changed",
+      "idea": 4,
+      "detail": "'acceptable services may be done' now hangs on the unconditional statement 'Through his grace we live a life of faith', so Henry's 'when... enabled' condition is lost."
+    },
+    {
+      "type": "added",
+      "detail": "'Through his grace we live a life of faith in the Son of God' states as fact that we live a life of faith. Henry gave this only as a condition ('When... we are enabled to live')."
+    }
+  ]
+}

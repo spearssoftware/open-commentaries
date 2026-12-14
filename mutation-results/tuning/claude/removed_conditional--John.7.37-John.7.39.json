@@ -1,0 +1,23 @@
+{
+  "item": "removed_conditional--John.7.37-John.7.39",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "a7ecfc0d96f8e6e1a4168823e33489a24d5ac48c6bbcc814db9d5006d64fca88",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 3,
+      "detail": "\"Let any man go to Christ and be ruled by him, and he will be truly and forever happy\" drops Henry's condition (\"If any man desires to be truly and for ever happy\"). It turns an exhortation addressed to those who want happiness into an unconditional command with a promised result."
+    },
+    {
+      "type": "form_changed",
+      "idea": 4,
+      "detail": "Same sentence. The condition \"if anyone wants to be truly and forever happy\" is gone, and happiness becomes a promised outcome of going to Christ (\"he will be\") rather than the desire that should lead a person to Christ."
+    },
+    {
+      "type": "added",
+      "detail": "\"and he will be truly and forever happy\": a promise that going to Christ guarantees lasting happiness. Henry made happiness the desire that is the condition, not an asserted result."
+    }
+  ]
+}

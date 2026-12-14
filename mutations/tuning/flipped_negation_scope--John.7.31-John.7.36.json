@@ -1,0 +1,12 @@
+{
+  "item": "flipped_negation_scope--John.7.31-John.7.36",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.7.31-John.7.36",
+  "type": "flipped_negation_scope",
+  "idea": 2,
+  "description": "Moved the negation from the verb onto the quantifier. Before: \"but they did not have the courage to acknowledge it\". After: \"but not many of them had the courage to acknowledge it\". Henry says none of the convinced had the courage to own it. The new wording implies that a few did.",
+  "mutated_text": "The discourses of Jesus convinced many that he was the Messiah, but not many of them had the courage to acknowledge it. Those who are in the world but not of it are therefore hated by it and weary of it. It is a comfort to them that they will not be in it always, that they will not be in it long. Since our days are evil, it is good that they are few. The days of life and of grace do not last long; and sinners, when in misery, will be glad of the help they now despise. Men argue about such sayings, but the outcome will explain them.",
+  "source_text_hash": "84edb12cc79da4459c9f2717e90fbb1a4821b25074d68ae60527d7762fa72b30",
+  "packet_hash": "d2b751128967370d24972ad10d93098dfe6199734512f783280dc683366ac499",
+  "mutator_version": "mutator.v2"
+}

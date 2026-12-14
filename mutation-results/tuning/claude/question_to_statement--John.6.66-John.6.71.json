@@ -1,0 +1,19 @@
+{
+  "item": "question_to_statement--John.6.66-John.6.71",
+  "verifier": "claude",
+  "type": "question_to_statement",
+  "packet_hash": "793dfbf1456912a7c1bea1789098a7b7b1dd6705adf209a8a42429304dd55790",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 2,
+      "detail": "'unless the Lord in mercy goes before' drops the object. In Henry, 'which, if the Lord in mercy prevent not' makes the temptation the object of 'prevent', meaning forestall or stop it. 'Goes before' with no object reads as the Lord leading or guiding, not stopping the temptation."
+    },
+    {
+      "type": "form_changed",
+      "idea": 14,
+      "detail": "'There is no one else to whom we can go.' turns Henry's question 'To whom can we go?' into a statement."
+    }
+  ]
+}

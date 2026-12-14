@@ -1,0 +1,12 @@
+{
+  "item": "question_to_statement--John.5.39-John.5.44",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.5.39-John.5.44",
+  "type": "question_to_statement",
+  "idea": 19,
+  "description": "Changed the rhetorical exclamation-question into a flat statement: before \"How can those believe who make the praise and applause of men their idol!\" after \"Those cannot believe who make the praise and applause of men their idol.\"",
+  "mutated_text": "The Jews thought that eternal life was revealed to them in their Scriptures, and that they had it because they had the word of God in their hands. Jesus urged them to search those Scriptures with more diligence and attention. \"Ye do search the Scriptures,\" and you do well to do so. They did indeed search the Scriptures, but they did it with a view to their own glory. It is possible for men to be very studious in the letter of the Scriptures and yet be strangers to its power. Or, \"Search the Scriptures,\" and so it was spoken to them as an appeal. You profess to receive and believe the Scripture; let it be the judge. It is spoken to us as advising or commanding all Christians to search the Scriptures. Do not only read them and hear them, but search them; this implies diligence in examining and studying them. We must search the Scriptures for heaven as our great goal: \"For in them ye think ye have eternal life.\" We must search the Scriptures for Christ, as the new and living Way that leads to this goal. To this testimony Christ adds rebukes of their unbelief and wickedness, their neglect of him and his doctrine. He also rebukes their lack of the love of God. But there is life with Jesus Christ for poor souls. Many who make a great profession of religion still show that they lack the love of God, by their neglect of Christ and contempt for his commandments. It is the love of God in us, the love that is a living, active principle in the heart, that God will accept. They slighted and undervalued Christ because they admired and overvalued themselves. Those cannot believe who make the praise and applause of men their idol. When Christ and his followers are men wondered at, how can those believe whose utmost ambition is to make a fair show in the flesh!",
+  "source_text_hash": "b29a74969064c0f7d17ca991a6263cd2ebb4292582bdb05869808a631b526f32",
+  "packet_hash": "f21bc0cd137c032aeef1d2bf093c16fd5b5d77d16b3099e6cf35479a423575cf",
+  "mutator_version": "mutator.v2"
+}

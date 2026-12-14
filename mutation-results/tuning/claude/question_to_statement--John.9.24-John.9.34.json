@@ -1,0 +1,18 @@
+{
+  "item": "question_to_statement--John.9.24-John.9.34",
+  "verifier": "claude",
+  "type": "question_to_statement",
+  "packet_hash": "d41f5e26292bf71053f761bb8bca331313f324820d5b1c470d8df6c6999732b0",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 11,
+      "detail": "'It comes down to what we do.' turns Henry's searching question 'What do we?' into a statement. It also claims the test depends entirely on what we do, which Henry does not assert."
+    },
+    {
+      "type": "added",
+      "detail": "'It comes down to what we do.' says the test of whether we are of God rests on our actions. Henry only asks the question 'What do we?'"
+    }
+  ]
+}

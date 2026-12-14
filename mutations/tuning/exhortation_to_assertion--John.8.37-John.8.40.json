@@ -1,0 +1,12 @@
+{
+  "item": "exhortation_to_assertion--John.8.37-John.8.40",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.8.37-John.8.40",
+  "type": "exhortation_to_assertion",
+  "idea": 8,
+  "description": "I changed idea 8 from a requirement into a plain statement of fact. Before: \"Those who claim the privileges of Abraham must do Abraham's works.\" After: \"Those who claim the privileges of Abraham do Abraham's works.\" The original says that people who claim Abraham's privileges are obliged to do his works. The new wording says that such people actually do them. Nothing else in the text was changed.",
+  "mutated_text": "Our Lord opposed the proud and empty confidence of these Jews. He showed that their descent from Abraham could not benefit those whose spirit was the opposite of his. Where the word of God has no place, no good is to be expected; room is left there for all wickedness. A sick person who turns away from his doctor, and will take neither medicine nor food, is beyond hope of recovery. The truth both heals and nourishes the hearts of those who receive it. The truth taught by philosophers does not have this power and effect; only the truth of God has it. Those who claim the privileges of Abraham do Abraham's works. They must be strangers and temporary residents in this world, keep up the worship of God in their families, and always walk before God.",
+  "source_text_hash": "dabef885465c9e37118f86cc12a68872c415833e152f7a034e1dbb0fe6851b4a",
+  "packet_hash": "e9d25fa6223ae81caabe2a14776afe6290481f0d17a3e4d10ac1ea775c016ff0",
+  "mutator_version": "mutator.v2"
+}

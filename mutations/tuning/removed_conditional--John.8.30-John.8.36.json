@@ -1,0 +1,12 @@
+{
+  "item": "removed_conditional--John.8.30-John.8.36",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.8.30-John.8.36",
+  "type": "removed_conditional",
+  "idea": 4,
+  "description": "Removed the condition from idea 4. Before: 'By doing this, they would truly be his disciples;' After: 'They would truly be his disciples;'. Henry made true discipleship depend on their continuing in his teaching, promises and commands. The new sentence says flatly that those who professed belief would be true disciples.",
+  "mutated_text": "Our Lord's words came with such power that many were convinced and professed to believe in him. He encouraged them to attend to his teaching, rely on his promises, and obey his commands, in spite of all temptations to evil. They would truly be his disciples; and by the teaching of his word and Spirit, they would learn where their hope and strength lay. Christ spoke of spiritual liberty, but carnal hearts feel no grievances other than those that trouble the body and distress their worldly affairs. Talk to them about their liberty and property, tell them of waste done to their lands or damage done to their houses, and they understand you very well. But speak of the bondage of sin, captivity to Satan, and liberty by Christ; tell of wrong done to their precious souls and the danger to their eternal welfare, and you bring strange things to their ears. Jesus plainly reminded them that the man who practised any sin was in fact a slave to that sin, which was the case with most of them. Christ in the gospel offers us freedom; he has power to do this, and those whom Christ makes free are really free. But we often see people arguing about every kind of liberty while they are slaves to some sinful lust.",
+  "source_text_hash": "7382dabcb6d5415ff34191cb49f45974d3de50b29793721a3f6559a82ed9bb39",
+  "packet_hash": "82fed5bb595195076cc984c55d3e5884dd8250758babd922551f941383feed31",
+  "mutator_version": "mutator.v2"
+}

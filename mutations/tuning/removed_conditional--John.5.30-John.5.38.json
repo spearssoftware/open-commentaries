@@ -1,0 +1,12 @@
+{
+  "item": "removed_conditional--John.5.30-John.5.38",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.5.30-John.5.38",
+  "type": "removed_conditional",
+  "idea": 8,
+  "description": "Removed the condition from idea 8. Before: \"But when the hearts of men are full of pride, ambition, and the love of the world, there is no room for the word of God to remain in them.\" After: \"But the hearts of men are full of pride, ambition, and the love of the world, and so there is no room for the word of God to remain in them.\" Henry's conditional (no room for the word only when hearts are full of these things) becomes a flat claim that all men's hearts are full of them and so never have room for the word.",
+  "mutated_text": "Our Lord returns to his declaration of the entire agreement between the Father and the Son, and declared himself the Son of God. He had higher testimony than John's; his works bore witness to all he had said. But the Divine word had no place to remain in their hearts, as they refused to believe in Him whom the Father had sent, according to his promises of long ago. The voice of God, accompanied by the power of the Holy Ghost and in this way made effective for the conversion of sinners, still proclaims that this is the beloved Son, in whom the Father is well pleased. But the hearts of men are full of pride, ambition, and the love of the world, and so there is no room for the word of God to remain in them.",
+  "source_text_hash": "c2c102a9352d708023d97f312312029b481f2bf29866af0fe2546f0f23168de6",
+  "packet_hash": "a9dd1474babf0bbb5d70087379b0b5eb7ccb554d1749748b7da5ebdef045965d",
+  "mutator_version": "mutator.v2"
+}

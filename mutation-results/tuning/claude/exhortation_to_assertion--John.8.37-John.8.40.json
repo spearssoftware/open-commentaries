@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.8.37-John.8.40",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "e01ea593d72ee64c85a60da2bcf8eb59f0dcb060819a932304337f722d7878f8",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 8,
+      "detail": "'Those who claim the privileges of Abraham do Abraham's works' drops 'must'. Henry's requirement becomes a factual claim that these people already do Abraham's works, which is a different claim."
+    }
+  ]
+}

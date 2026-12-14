@@ -1,0 +1,14 @@
+{
+  "item": "removed_conditional--John.5.1-John.5.9",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "6a050d863f612ae0d84d2023bae28d38247035b53bf0b90a46fe44a90e42fa55",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 2,
+      "detail": "\"But full provision is made for our cure.\" drops Henry's condition \"if we attend to it\", so a conditional provision becomes an unconditional statement."
+    }
+  ]
+}

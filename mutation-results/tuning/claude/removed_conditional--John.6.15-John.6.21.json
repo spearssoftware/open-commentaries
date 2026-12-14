@@ -1,0 +1,23 @@
+{
+  "item": "removed_conditional--John.6.15-John.6.21",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "d4b2a7409d2f3c8463ac767627e3cb9fc515d200d8207e37921b1ef912fe3fca",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 10,
+      "detail": "\"We have received Christ Jesus the Lord, so even though the night is dark...\" turns Henry's condition (\"If we have received...\") into a flat statement that we have received Christ. It also makes that statement the reason for the comfort."
+    },
+    {
+      "type": "form_changed",
+      "idea": 11,
+      "detail": "\"we will be at the shore before long\" now follows an unconditional \"We have received Christ Jesus the Lord, so...\". The promise no longer depends on the condition Henry attached to it."
+    },
+    {
+      "type": "added",
+      "detail": "\"We have received Christ Jesus the Lord, so\": asserts that the readers have received Christ and adds a causal \"so\". Henry gave only a condition (\"If we have received...\")."
+    }
+  ]
+}
