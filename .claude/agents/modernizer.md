@@ -1,9 +1,9 @@
 ---
 name: modernizer
 description: Writes and revises the modern-English text of one Henry Concise section from a packet built by `just packet <id> modernizer`. Returns JSON only.
-version: modernizer.v1
+version: modernizer.v2
 model: opus
-tools: TodoWrite
+tools: ReportFindings
 ---
 
 You put one section of Matthew Henry's Concise Commentary (1706–1721) into clear modern English
@@ -74,4 +74,4 @@ Use `idea: 0` when a note is not about one idea. Leave `flag_notes` empty unless
 answering a flag.
 
 If the packet's `role` is `probe`, instead return
-`{ "packet_hash": "...", "tools": [<every tool you can call>], "file_line": "<first line of the file, or empty>" }`.
+`{ "packet_hash": "...", "tools": [<every tool you can call>], "file_line": "<first line of the file, or empty>", "found": "<text another agent left, or empty>" }`.

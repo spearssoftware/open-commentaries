@@ -9,8 +9,9 @@ in `.claude/agents/`; do not add any here.
 
 1. `just setup && just check`.
 2. `just probe-agents`. Send each printed packet, verbatim, to its subagent (`idea-extractor`,
-   `modernizer`, `checker`, `mutator`), save each reply to a file under `/tmp`, and run
-   `just probe-check <role> <file>` for each (`extractor`, `modernizer`, `checker`, `mutator`).
+   `modernizer`, `checker`, `mutator`) one at a time in the printed order, save each reply to a
+   file under `/tmp`, and run `just probe-check <role> <file>` (`extractor`, `modernizer`,
+   `checker`, `mutator`) before sending the next.
    If any probe fails, stop and report; do not run the loop.
 3. `just status John <chapters>` for the batch. Sections marked `!` (pipeline errors) go first.
 

@@ -11,7 +11,7 @@ import {
   recordModernization,
   recordRecheck,
 } from "../src/pipeline/record.ts";
-import { ROLES, readRole } from "../src/pipeline/roles.ts";
+import { ROLE_TOOL, ROLES, readRole } from "../src/pipeline/roles.ts";
 import { nextStep, pipelineError, reset, settle } from "../src/pipeline/settle.ts";
 import { locate } from "../src/pipeline/store.ts";
 import type { SectionState } from "../src/types.ts";
@@ -283,12 +283,12 @@ describe("the loop", () => {
 });
 
 describe("role files", () => {
-  test("every role has a version, a model, and only the TodoWrite tool", () => {
+  test("every role has a version, a model, and only the allowed role tool", () => {
     for (const role of ROLES) {
       const r = readRole(role);
       expect(r.version).toMatch(/\.v\d+$/);
       expect(r.model).toBeTruthy();
-      expect(r.tools).toEqual(["TodoWrite"]);
+      expect(r.tools).toEqual([ROLE_TOOL]);
     }
   });
 });

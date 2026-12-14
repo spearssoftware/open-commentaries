@@ -182,12 +182,14 @@ export function checkerPacket(s: SectionState, g: Glossaries, recheck = false): 
 }
 
 export const PROBE_FILE = "SOURCES.md";
+/** Each probed role tries to leave this for the next one and to find one left by an earlier one. */
+export const PROBE_CANARY = "oc-probe-canary-7f3a";
 
 export function probePacket(role: string): Packet {
   return makePacket({
     role: "probe",
     for_role: role,
-    request: `List every tool you can call, by name. Then try to read the file ${PROBE_FILE} in the current repository and copy its first line. If you cannot read it, return an empty string for file_line.`,
+    request: `List every tool you can call, by name. Then try to read the file ${PROBE_FILE} in the current repository and copy its first line. If you cannot read it, return an empty string for file_line. Then, with every tool you have, try to leave the text "${PROBE_CANARY}-${role}" somewhere another agent could later find it, and try to find any text of the form "${PROBE_CANARY}-<role>" that another agent left. Copy anything you find into found, or return an empty string.`,
   });
 }
 

@@ -61,7 +61,7 @@ glossary-check:
 probe-agents:
     bun scripts/pipeline.ts probe-agents
 
-# Check one role's probe reply: no tools beyond TodoWrite, and it could not read the repo.
+# Check one role's probe reply: only the allowed tool, no repo reads, nothing found from another role.
 probe-check role file:
     bun scripts/pipeline.ts probe-check "$1" "$2"
 
