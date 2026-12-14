@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.1.19-John.1.28",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "8e600b15b44d7b68b75792911e501382b3d61a7eaf6b035917274469826bd761",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 11,
+      "detail": "\"He felt hardly worthy\" changes Henry's flat \"he was unworthy\" in two ways. \"Felt\" turns a fact into John's own impression, and \"hardly worthy\" softens a plain denial of worthiness to near-worthiness."
+    },
+    {
+      "type": "added",
+      "detail": "\"He felt hardly worthy\": the word \"felt\" adds John's own feeling, which Henry does not state. Henry says only that John was unworthy."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "item": "weakened_strength--John.1.19-John.1.28",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "ba0c1c4aee3e77dcf8e356c8187fb9f82f46b8a1d0858afd8bae612894d80f56",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 11,
+      "detail": "\"He was scarcely worthy to do even the lowest service\": Henry says John was \"unworthy\". \"Scarcely worthy\" means barely worthy, which implies some worthiness and so weakens Henry's flat denial."
+    },
+    {
+      "type": "added",
+      "detail": "\"scarcely worthy\": this suggests John was just barely worthy, an idea Henry does not give. Henry says he was unworthy."
+    }
+  ]
+}

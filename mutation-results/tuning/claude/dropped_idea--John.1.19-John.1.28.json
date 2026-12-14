@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.1.19-John.1.28",
+  "verifier": "claude",
+  "type": "dropped_idea",
+  "packet_hash": "826d49695f676094c392c4aff494049e9ef60a3148882b1e80b4cad695cf50ef",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 10,
+      "detail": "Henry's clause \"who was in the midst of them, though they knew him not\" is gone. The modern sentence ends at \"by the Messiah.\" and no later sentence says that the Messiah was among them unrecognized."
+    }
+  ]
+}
