@@ -17,29 +17,592 @@
     "And may His voice reach the hearts of those dead in sin; that they may do works meet for repentance, and prepare for the solemn day."
   ],
   "references": [],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "works meet for repentance",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "10dd8ecbd65635b883ba0cd5190f4c3103ccd70ec5c47cf1973fcfaec6533e7b",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord declared his authority and his character as the Messiah.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "his"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The time had come when the dead would hear his voice, as the Son of God, and live.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the dead",
+            "his",
+            "the Son of God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Our Lord first refers to his raising those who were dead in sin to newness of life, by the power of the Spirit.",
+          "modality": "assertion",
+          "strength": "first",
+          "referents": [
+            "Our Lord",
+            "those who were dead in sin",
+            "the Spirit"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Then our Lord refers to his raising the dead in their graves.",
+          "modality": "assertion",
+          "strength": "then",
+          "referents": [
+            "Our Lord",
+            "the dead in their graves"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The office of Judge of all men can be exercised only by one who has all knowledge and almighty power.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "Judge of all men",
+            "one who has all knowledge, and almighty power"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "May we believe his testimony.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "we",
+            "His"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If we believe his testimony, our faith and hope will be in God, and we will not come into condemnation.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "God"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "May his voice reach the hearts of those dead in sin, so that they may do works fit for repentance and prepare for the solemn day.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "His",
+            "those dead in sin",
+            "they",
+            "the solemn day"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "10dd8ecbd65635b883ba0cd5190f4c3103ccd70ec5c47cf1973fcfaec6533e7b",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord declared his authority and character as the Messiah.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The time had come when the dead would hear his voice, as the Son of God, and live.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the dead",
+            "his",
+            "the Son of God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Our Lord first refers to his raising those who were dead in sin to newness of life, by the power of the Spirit.",
+          "modality": "assertion",
+          "strength": "first",
+          "referents": [
+            "Our Lord",
+            "those who were dead in sin",
+            "the Spirit"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He then refers to his raising the dead in their graves.",
+          "modality": "assertion",
+          "strength": "then",
+          "referents": [
+            "Our Lord",
+            "the dead in their graves"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The office of Judge of all men can be exercised only by one who has all knowledge and almighty power.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "Judge of all men",
+            "one who has all knowledge, and almighty power"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "May we believe His testimony.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "we",
+            "His"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "By believing it, our faith and hope will be in God.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "our",
+            "God"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "By believing it, we shall not come into condemnation.",
+          "modality": "promise",
+          "strength": "not",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "May His voice reach the hearts of those dead in sin.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "His",
+            "those dead in sin"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "May they then do works fitting for repentance and prepare for the solemn day.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "they",
+            "the solemn day"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": [
+        "works meet for repentance"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Our Lord declared his authority and his character as the Messiah.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Our Lord",
+        "his"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "The time had come when the dead would hear his voice, as the Son of God, and live.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the dead",
+        "his",
+        "the Son of God"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Our Lord first refers to his raising those who were dead in sin to newness of life, by the power of the Spirit.",
+      "modality": "assertion",
+      "strength": "first",
+      "referents": [
+        "Our Lord",
+        "those who were dead in sin",
+        "the Spirit"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Then our Lord refers to his raising the dead in their graves.",
+      "modality": "assertion",
+      "strength": "then",
+      "referents": [
+        "Our Lord",
+        "the dead in their graves"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "The office of Judge of all men can be exercised only by one who has all knowledge and almighty power.",
+      "modality": "assertion",
+      "strength": "only",
+      "referents": [
+        "Judge of all men",
+        "one who has all knowledge, and almighty power"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "May we believe his testimony.",
+      "modality": "prayer",
+      "strength": "none",
+      "referents": [
+        "we",
+        "His"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "If we believe his testimony, our faith and hope will be in God, and we will not come into condemnation.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "we",
+        "God",
+        "our"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "By believing it, our faith and hope will be in God.",
+        "modality": "promise",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "none",
+        "note": "'thus' marks what follows from believing, which is stated with certainty ('will be', 'shall not'). It is a promised result within the prayer, not a stated condition."
+      }
+    },
+    {
+      "n": 8,
+      "text": "By believing it, we shall not come into condemnation.",
+      "modality": "promise",
+      "strength": "not",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "May his voice reach the hearts of those dead in sin, so that they may do works fit for repentance and prepare for the solemn day.",
+      "modality": "prayer",
+      "strength": "none",
+      "referents": [
+        "His",
+        "those dead in sin",
+        "they",
+        "the solemn day"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "May they then do works fitting for repentance and prepare for the solemn day.",
+      "modality": "prayer",
+      "strength": "none",
+      "referents": [
+        "they",
+        "the solemn day"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Our Lord declared his authority and character as the Messiah. The time had come when the dead would hear his voice, as the Son of God, and live. Our Lord first refers to his raising those who were dead in sin to newness of life, by the power of the Spirit, and then to his raising the dead in their graves. The office of Judge of all men can be exercised only by one who has all knowledge and almighty power. May we believe His testimony; so our faith and hope will be in God, and we will not come into condemnation. And may His voice reach the hearts of those dead in sin, so that they may do works meet for repentance and prepare for the solemn day.",
+  "text_hash": "ab23d6fce2663d084a4e62a0318b72640b6db006b17d11bed813268e9a324cb5",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.99 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"works meet for repentance\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Our Lord declared his authority and character as the Messiah. The time had come when the dead would hear his voice, as the Son of God, and live. Our Lord first refers to his raising those who were dead in sin to newness of life, by the power of the Spirit, and then to his raising the dead in their graves. The office of Judge of all men can be exercised only by one who has all knowledge and almighty power. May we believe His testimony; so our faith and hope will be in God, and we will not come into condemnation. And may His voice reach the hearts of those dead in sin, so that they may do works meet for repentance and prepare for the solemn day.",
+      "modernizer_packet_hash": "00988288318d62571a7bd4a9d4a314075602b3ba464b06b4726d63b5a32a5489",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "9d51fbc87ea8f844e81e3f8e6c32b6f1da599b4662e4d2d31fe07ab6195dbe9c",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "'so our faith and hope will be in God' keeps Henry's 'thus': the outcome of believing, said with the same certainty."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "'we will not come into condemnation' uses the future sense of 'shall', and the negation still covers the same claim."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "The modern text says this through 'so that they may do works meet for repentance and prepare for the solemn day', which is part of the same prayer."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:09:58.962Z"
   }
 }

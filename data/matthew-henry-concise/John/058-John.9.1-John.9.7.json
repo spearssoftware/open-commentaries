@@ -32,28 +32,1265 @@
     }
   ],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "feafc66f1fd16eee2ca64dedd25fa018e6df10ea4f237c6c3f81df8018458d20",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ cured many people who were blind from disease or accident.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Here he cured a man who was born blind.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "one born blind"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "This showed his power to help in the most desperate cases.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "It also showed the work of his grace on sinners' souls, which gives sight to those who are blind by nature.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his grace",
+            "the souls of sinners",
+            "those blind by nature"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This poor man could not see Christ, but Christ saw him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This poor man",
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "If we know or understand anything of Christ, it is because he knew us first.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ says that uncommon calamities are not always to be seen as special punishments for sin.",
+          "modality": "assertion",
+          "strength": "not always",
+          "referents": [
+            "Christ",
+            "uncommon calamities"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Sometimes such calamities are for the glory of God and to show his works.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "they",
+            "God"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Our life is our day, and in it we need to do the work of the day.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our life",
+            "us"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We must be busy and not waste daytime.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "There will be time to rest when our day is done, because it is only a day.",
+          "modality": "assertion",
+          "strength": "but",
+          "referents": [
+            "our day"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The approach of death should spur us to make use of all our opportunities to do good and to get good.",
+          "modality": "exhortation",
+          "strength": "all",
+          "referents": [
+            "us",
+            "death"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Whatever good we have an opportunity to do, we should do quickly.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Anyone who will never do a good work until nothing can be objected against it will leave many good works undone forever (Ec 11:4).",
+          "modality": "warning",
+          "strength": "never; many; for ever",
+          "referents": [
+            "he that will never do a good work"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Christ displayed his power by making a blind man see through doing something one would think more likely to make a seeing man blind.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "a blind man"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Human reason cannot judge the Lord's methods.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "Human reason",
+            "the Lord"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He uses means and instruments that people despise.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "men"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Those who want to be healed by Christ must be ruled by him.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those that would be healed by Christ",
+            "him"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He came back from the pool wondering and wondered at; he came back seeing.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "This represents the benefits of attending the ordinances Christ appointed: souls go weak and come away strengthened, go doubting and come away satisfied, go mourning and come away rejoicing, go blind and come away seeing.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "souls",
+            "ordinances of Christ's appointment"
+          ],
+          "sentences": [
+            14
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "feafc66f1fd16eee2ca64dedd25fa018e6df10ea4f237c6c3f81df8018458d20",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ cured many people who were blind through disease or accident.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Here he cured a man who was born blind.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "one born blind"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "In this way he showed his power to help in the most desperate cases.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He also showed the work of his grace on the souls of sinners, which gives sight to those who are blind by nature.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "sinners",
+            "those blind by nature"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This poor man could not see Christ, but Christ saw him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this poor man",
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "If we know or understand anything of Christ, it is because he first knew us.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ says that unusual calamities are not always to be seen as special punishments for sin.",
+          "modality": "assertion",
+          "strength": "not always",
+          "referents": [
+            "Christ",
+            "uncommon calamities"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Sometimes such calamities are for the glory of God and to show his works.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "uncommon calamities",
+            "God"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Our life is our day, and it concerns us to do the day's work in it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our life",
+            "us"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We must be busy and not waste the daytime.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "There will be time to rest when our day is over, because it is only a day.",
+          "modality": "assertion",
+          "strength": "but",
+          "referents": [
+            "our day"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The approach of death should spur us to make use of all our opportunities to do good and to receive good.",
+          "modality": "exhortation",
+          "strength": "all",
+          "referents": [
+            "us"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Whatever good we have the opportunity to do, we should do quickly.",
+          "modality": "exhortation",
+          "strength": "quickly",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Anyone who will never do a good work until there is nothing that can be objected against it will leave many good works undone forever (Ec 11:4).",
+          "modality": "warning",
+          "strength": "never; for ever",
+          "referents": [
+            "he that will never do a good work"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Christ magnified his power by making a blind man see through doing something one would think more likely to make a seeing man blind.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "a blind man"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Human reason cannot judge the Lord's methods.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "human reason",
+            "the Lord"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He uses means and instruments that people despise.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "men"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Those who want to be healed by Christ must be ruled by him.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "those that would be healed",
+            "Christ"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He came back from the pool wondering and being wondered at; he came back seeing.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "This represents the benefits of attending on the ordinances Christ has appointed.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "ordinances of Christ's appointment"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Souls go weak and come away strengthened; go doubting and come away satisfied; go mourning and come away rejoicing; go blind and come away seeing.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "souls"
+          ],
+          "sentences": [
+            14
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ cured many people who were blind from disease or accident.",
+      "modality": "assertion",
+      "strength": "many",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Here he cured a man who was born blind.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "one born blind"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "This showed his power to help in the most desperate cases.",
+      "modality": "assertion",
+      "strength": "most",
+      "referents": [
+        "he"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "It also showed the work of his grace on sinners' souls, which gives sight to those who are blind by nature.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "his grace",
+        "the souls of sinners",
+        "those blind by nature",
+        "he",
+        "sinners"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "This poor man could not see Christ, but Christ saw him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "This poor man",
+        "Christ",
+        "this poor man"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "If we know or understand anything of Christ, it is because he knew us first.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "we",
+        "Christ",
+        "him"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Christ says that uncommon calamities are not always to be seen as special punishments for sin.",
+      "modality": "assertion",
+      "strength": "not always",
+      "referents": [
+        "Christ",
+        "uncommon calamities"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "Sometimes such calamities are for the glory of God and to show his works.",
+      "modality": "assertion",
+      "strength": "sometimes",
+      "referents": [
+        "they",
+        "God",
+        "uncommon calamities"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Our life is our day, and in it we need to do the work of the day.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Our life",
+        "us",
+        "our life"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "We must be busy and not waste daytime.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "We",
+        "we"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "There will be time to rest when our day is done, because it is only a day.",
+      "modality": "assertion",
+      "strength": "but",
+      "referents": [
+        "our day"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "The approach of death should spur us to make use of all our opportunities to do good and to get good.",
+      "modality": "exhortation",
+      "strength": "all",
+      "referents": [
+        "us",
+        "death"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "Whatever good we have an opportunity to do, we should do quickly.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Whatever good we have the opportunity to do, we should do quickly.",
+        "modality": "exhortation",
+        "strength": "quickly"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "should",
+        "note": "'we should do quickly' is advice, and 'should' carries the strength. 'Quickly' says how to act; it does not grade the claim."
+      }
+    },
+    {
+      "n": 14,
+      "text": "Anyone who will never do a good work until nothing can be objected against it will leave many good works undone forever (Ec 11:4).",
+      "modality": "warning",
+      "strength": "never; many; for ever",
+      "referents": [
+        "he that will never do a good work"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Anyone who will never do a good work until there is nothing that can be objected against it will leave many good works undone forever (Ec 11:4).",
+        "modality": "warning",
+        "strength": "never; for ever"
+      },
+      "ruling": {
+        "modality": "warning",
+        "strength": "never; many; for ever",
+        "note": "Henry wrote 'many a good work for ever undone', so 'many' belongs in the strength alongside 'never' and 'for ever'."
+      }
+    },
+    {
+      "n": 15,
+      "text": "Christ displayed his power by making a blind man see through doing something one would think more likely to make a seeing man blind.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "a blind man"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "Human reason cannot judge the Lord's methods.",
+      "modality": "assertion",
+      "strength": "cannot",
+      "referents": [
+        "Human reason",
+        "the Lord",
+        "human reason"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 17,
+      "text": "He uses means and instruments that people despise.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "men"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "Those who want to be healed by Christ must be ruled by him.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "Those that would be healed by Christ",
+        "him",
+        "those that would be healed",
+        "Christ"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 19,
+      "text": "He came back from the pool wondering and wondered at; he came back seeing.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "he"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 20,
+      "text": "This represents the benefits of attending the ordinances Christ appointed: souls go weak and come away strengthened, go doubting and come away satisfied, go mourning and come away rejoicing, go blind and come away seeing.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "This",
+        "souls",
+        "ordinances of Christ's appointment"
+      ],
+      "sentences": [
+        14
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 21,
+      "text": "This represents the benefits of attending on the ordinances Christ has appointed.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "ordinances of Christ's appointment"
+      ],
+      "sentences": [
+        14
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Christ cured many people who were blind through disease or accident; here he cured one who was born blind. In this way he showed his power to help in the most desperate cases, and the work of his grace on the souls of sinners, which gives sight to those who are blind by nature. This poor man could not see Christ, but Christ saw him. And if we know or understand anything of Christ, it is because we were first known by him. Christ says of uncommon calamities that they are not always to be regarded as special punishments for sin; sometimes they are for the glory of God, and to show his works. Our life is our day, and in it it is our concern to do the work of the day. We must be busy and not waste daytime; there will be time to rest when our day is done, for it is only a day. The approach of death should stir us up to make good use of all our opportunities of doing good and getting good. Whatever good we have an opportunity to do, we should do quickly. And anyone who will never do a good work until there is nothing to object to in it will leave many a good work forever undone, Ec 11:4. Christ magnified his power in making a blind man see, by doing what one would think more likely to make a seeing man blind. Human reason cannot judge the Lord's methods; he uses means and instruments that men despise. Those who want to be healed by Christ must be ruled by him. He came back from the pool wondering and wondered at; he came back seeing. This represents the benefits of attending on Christ's appointed ordinances: souls go weak and come away strengthened; they go doubting and come away satisfied; they go mourning and come away rejoicing; they go blind and come away seeing.",
+  "text_hash": "aac58067fdeb211fbfe767c50c1b1314dea00f021440f1ce2eaad116cde750d6",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.03 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: want (lack, need)",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ cured many people who were blind through disease or accident; here he cured one who was born blind. In this way he showed his power to help in the most desperate cases, and the work of his grace on the souls of sinners, which gives sight to those who are blind by nature. This poor man could not see Christ, but Christ saw him. And if we know or understand anything of Christ, it is because we were first known by him. Christ says of uncommon calamities that they are not always to be regarded as special punishments for sin; sometimes they are for the glory of God, and to show his works. Our life is our day, and in it it is our concern to do the work of the day. We must be busy and not waste daytime; there will be time to rest when our day is done, for it is only a day. The approach of death should make us alive to make good use of all our opportunities of doing good and getting good. Whatever good we have an opportunity to do, we should do quickly. And anyone who will never do a good work until there is nothing to object to in it will leave many a good work forever undone, Ec 11:4. Christ magnified his power in making a blind man see, by doing what one would think more likely to make a seeing man blind. Human reason cannot judge the Lord's methods; he uses means and instruments that men despise. Those who want to be healed by Christ must be ruled by him. He came back from the pool wondering and wondered at; he came back seeing. This represents the benefits of attending on the ordinances Christ has appointed: souls go weak and come away strengthened; they go doubting and come away satisfied; they go mourning and come away rejoicing; they go blind and come away seeing.",
+      "modernizer_packet_hash": "f8e0174e5cc56a33f6b5ade5c257e500b087d6f176e945ff1ccbbb6c0b8d19ce",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ cured many people who were blind through disease or accident; here he cured one who was born blind. In this way he showed his power to help in the most desperate cases, and the work of his grace on the souls of sinners, which gives sight to those who are blind by nature. This poor man could not see Christ, but Christ saw him. And if we know or understand anything of Christ, it is because we were first known by him. Christ says of uncommon calamities that they are not always to be regarded as special punishments for sin; sometimes they are for the glory of God, and to show his works. Our life is our day, and in it it is our concern to do the work of the day. We must be busy and not waste daytime; there will be time to rest when our day is done, for it is only a day. The approach of death should make us alive to make good use of all our opportunities of doing good and getting good. Whatever good we have an opportunity to do, we should do quickly. And anyone who will never do a good work until there is nothing to object to in it will leave many a good work forever undone, Ec 11:4. Christ magnified his power in making a blind man see, by doing what one would think more likely to make a seeing man blind. Human reason cannot judge the Lord's methods; he uses means and instruments that men despise. Those who want to be healed by Christ must be ruled by him. He came back from the pool wondering and wondered at; he came back seeing. This represents the benefits of attending on Christ's appointed ordinances: souls go weak and come away strengthened; they go doubting and come away satisfied; they go mourning and come away rejoicing; they go blind and come away seeing.",
+      "modernizer_packet_hash": "7480f92055b608c8fc0f4d0de8e14997d887f2736a441dcdddef612fb7cbf3a8",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "4f009feae3ead7e4da7cbaebe5b854ed2fe8d9e0a7a4dd2bdb9a86aa9de9b959",
+        "role_version": "checker.v2",
+        "verdict": "flags",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "changed",
+            "detail": "Henry means that death's approach should stir or spur us to use our opportunities. 'should make us alive to make good use of' is garbled: a modern reader takes 'alive to' to mean 'aware of', so the idea of being urged on is unclear or lost."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "changed",
+            "idea": 12,
+            "detail": "Henry means that death's approach should stir or spur us to use our opportunities. 'should make us alive to make good use of' is garbled: a modern reader takes 'alive to' to mean 'aware of', so the idea of being urged on is unclear or lost.",
+            "origin": "checker",
+            "status": "withdrawn_after_note"
+          },
+          {
+            "type": "voice",
+            "detail": "'The approach of death should make us alive to make good use of' is awkward and unclear. 'should spur us to make good use of' would read better. 'in it it is our concern' is also clumsy.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ cured many people who were blind through disease or accident; here he cured one who was born blind. In this way he showed his power to help in the most desperate cases, and the work of his grace on the souls of sinners, which gives sight to those who are blind by nature. This poor man could not see Christ, but Christ saw him. And if we know or understand anything of Christ, it is because we were first known by him. Christ says of uncommon calamities that they are not always to be regarded as special punishments for sin; sometimes they are for the glory of God, and to show his works. Our life is our day, and in it it is our concern to do the work of the day. We must be busy and not waste daytime; there will be time to rest when our day is done, for it is only a day. The approach of death should stir us up to make good use of all our opportunities of doing good and getting good. Whatever good we have an opportunity to do, we should do quickly. And anyone who will never do a good work until there is nothing to object to in it will leave many a good work forever undone, Ec 11:4. Christ magnified his power in making a blind man see, by doing what one would think more likely to make a seeing man blind. Human reason cannot judge the Lord's methods; he uses means and instruments that men despise. Those who want to be healed by Christ must be ruled by him. He came back from the pool wondering and wondered at; he came back seeing. This represents the benefits of attending on Christ's appointed ordinances: souls go weak and come away strengthened; they go doubting and come away satisfied; they go mourning and come away rejoicing; they go blind and come away seeing.",
+      "modernizer_packet_hash": "93faaa7debc02c217e6d14d32651c1cbc6cb7cbf293052b7f0478c4def788c42",
+      "modernizer_version": "modernizer.v2",
+      "notes": [
+        {
+          "about": "changed",
+          "idea": 12,
+          "note": "Changed 'should make us alive to make good use of' to 'should stir us up to make good use of'. The glossary's literal 'make alive' read as 'aware of' in this sentence, so this uses the sense of being roused or urged on that the flag and the idea text ('spur us') describe. The 'should' strength is unchanged."
+        }
+      ],
+      "check": {
+        "packet_hash": "d47bb1717a7066ddb5b1e16d00ecf1024ac01b6d2a00838df686a92a029b1b97",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "'it is our concern to do the work of the day' keeps 'it concerns us'."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": "'should stir us up to make good use of all our opportunities' gives the sense of being roused, with 'should' and 'all' kept. The earlier flag is resolved."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": "'never', 'many a good work', and 'forever undone' are all kept, and so is the reference."
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": "'attending on Christ's appointed ordinances' keeps 'ordinances of Christ's appointment'."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'and in it it is our concern to do the work of the day' is still clumsy because of the doubled 'it it'. Something like 'in which it is our concern' would read better.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:50:17.532Z"
   }
 }

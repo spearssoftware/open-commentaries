@@ -15,29 +15,520 @@
     "In the work of grace wrought upon the soul we see the change, but we see not the hand that makes it: the way of the Spirit is like that of the wind, which thou hearest the sound of, but canst not tell whence it comes, nor whither it goes."
   ],
   "references": [],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "which thou hearest the sound of, but canst not tell whence it comes, nor whither it goes",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "8b73855a8038232396eff9ac900b9041467e24349dd68b740f7d996ffb27a696",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Those whose eyes are opened and whose hearts are cleansed by grace are known to be the same person, but they are widely different in character.",
+          "modality": "assertion",
+          "strength": "widely",
+          "referents": [
+            "Those whose eyes are opened, and whose hearts are cleansed by grace"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Such people live as monuments to the Redeemer's glory.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Those whose eyes are opened, and whose hearts are cleansed by grace",
+            "the Redeemer"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Such people recommend his grace to all who desire the same precious salvation.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Those whose eyes are opened, and whose hearts are cleansed by grace",
+            "his grace",
+            "all who desire the same precious salvation"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "It is good to observe the way and method of God's works.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "God's works"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "If we observe the way and method of God's works, they will appear the more wonderful.",
+          "modality": "conditional",
+          "strength": "the more",
+          "referents": [
+            "they",
+            "God's works"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Apply this spiritually.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "this"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "In the work of grace done on the soul we see the change, but we do not see the hand that makes it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the work of grace",
+            "the soul",
+            "we",
+            "the hand that makes it"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The way of the Spirit is like that of the wind: you hear its sound, but cannot tell where it comes from or where it goes.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the way of the Spirit",
+            "the wind",
+            "thou"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": [
+        "which thou hearest the sound of, but canst not tell whence it comes, nor whither it goes"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "8b73855a8038232396eff9ac900b9041467e24349dd68b740f7d996ffb27a696",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Those whose eyes are opened and whose hearts are cleansed by grace are known to be the same person, but are widely different in character.",
+          "modality": "assertion",
+          "strength": "widely",
+          "referents": [
+            "Those whose eyes are opened, and whose hearts are cleansed by grace"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Such people live as monuments to the Redeemer's glory.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Those whose eyes are opened",
+            "the Redeemer"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Such people recommend his grace to all who desire the same precious salvation.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Those whose eyes are opened",
+            "his grace",
+            "all who desire the same precious salvation"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "It is good to observe the way and method of God's works.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "God's works"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "If we observe the way and method of God's works, they will appear the more wonderful.",
+          "modality": "conditional",
+          "strength": "the more",
+          "referents": [
+            "they",
+            "God's works"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Apply this spiritually.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "this"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "In the work of grace done on the soul we see the change, but we do not see the hand that makes it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "the work of grace",
+            "the soul",
+            "the hand that makes it"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The way of the Spirit is like that of the wind: you hear its sound, but cannot tell where it comes from or where it goes.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the way of the Spirit",
+            "the wind",
+            "thou"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": [
+        "which thou hearest the sound of, but canst not tell whence it comes, nor whither it goes"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Those whose eyes are opened and whose hearts are cleansed by grace are known to be the same person, but they are widely different in character.",
+      "modality": "assertion",
+      "strength": "widely",
+      "referents": [
+        "Those whose eyes are opened, and whose hearts are cleansed by grace"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Such people live as monuments to the Redeemer's glory.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Those whose eyes are opened, and whose hearts are cleansed by grace",
+        "the Redeemer",
+        "Those whose eyes are opened"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Such people recommend his grace to all who desire the same precious salvation.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "Those whose eyes are opened, and whose hearts are cleansed by grace",
+        "his grace",
+        "all who desire the same precious salvation",
+        "Those whose eyes are opened"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "It is good to observe the way and method of God's works.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "God's works"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "If we observe the way and method of God's works, they will appear the more wonderful.",
+      "modality": "conditional",
+      "strength": "the more",
+      "referents": [
+        "they",
+        "God's works"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Apply this spiritually.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "this"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "In the work of grace done on the soul we see the change, but we do not see the hand that makes it.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the work of grace",
+        "the soul",
+        "we",
+        "the hand that makes it"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "The way of the Spirit is like that of the wind: you hear its sound, but cannot tell where it comes from or where it goes.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the way of the Spirit",
+        "the wind",
+        "thou"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Those whose eyes are opened and whose hearts are cleansed by grace are known to be the same person, but they are widely different in character. They live as monuments to the Redeemer's glory, and they recommend his grace to all who desire the same precious salvation. It is good to observe the way and method of God's works, and they will appear all the more wonderful. Apply this spiritually. In the work of grace done on the soul we see the change, but we do not see the hand that makes it. The way of the Spirit is like that of the wind, which thou hearest the sound of, but canst not tell whence it comes, nor whither it goes.",
+  "text_hash": "df416a3e7f16697d677d17f58aa530beeacf51cf267987f608a0427d4f761c5f",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.03 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"which thou hearest the sound of, but canst not tell whence it comes, nor whither it goes\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Those whose eyes are opened and whose hearts are cleansed by grace are known to be the same person, but they are widely different in character. They live as monuments to the Redeemer's glory, and they recommend his grace to all who desire the same precious salvation. It is good to observe the way and method of God's works, and they will appear all the more wonderful. Apply this spiritually. In the work of grace done on the soul we see the change, but we do not see the hand that makes it. The way of the Spirit is like that of the wind, which thou hearest the sound of, but canst not tell whence it comes, nor whither it goes.",
+      "modernizer_packet_hash": "5c3e10fd1faa93f76185a24acc0fc88d64188cf086eadf74b82f87a5069b8862",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "25b9f1e71e71ecdf2ee73895dd7932c1f00ce1c54ce6f6b69a548a0a92d730cc",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "'all the more wonderful' is the standard modern idiom for Henry's 'the more wonderful'; the intensity is unchanged."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "The colon is now a full stop, but the two sentences still sit side by side, so the analogy still explains the unseen hand. The quotation is kept verbatim."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "The kept quotation 'which thou hearest the sound of, but canst not tell whence it comes, nor whither it goes' reads as archaic next to the modern prose. This is unavoidable because the quotation must stay verbatim.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T20:53:43.929Z"
   }
 }

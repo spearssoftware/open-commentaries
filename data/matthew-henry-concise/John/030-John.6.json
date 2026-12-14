@@ -17,28 +17,349 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
-  "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "95bb7dab5cd63796cb8fbc3016c33a01fd23ceb12292a61be77a82a22969944d",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Five thousand are fed by a miracle (verses 1-14).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Five thousand"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Jesus walks on the sea (verses 15-21).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He points people to spiritual food (verses 22-27).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "His discourse with the multitude (verses 28-65).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His",
+            "the multitude"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Many of the disciples go back (verses 66-71).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Many of disciples"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "95bb7dab5cd63796cb8fbc3016c33a01fd23ceb12292a61be77a82a22969944d",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Five thousand people are fed by a miracle (verses 1-14).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Five thousand"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Jesus walks on the sea (verses 15-21).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He points people to spiritual food (verses 22-27).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "His conversation with the crowd (verses 28-65).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His",
+            "the multitude"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Many of the disciples turn back (verses 66-71).",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "Many of disciples"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Five thousand are fed by a miracle (verses 1-14).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Five thousand"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Jesus walks on the sea (verses 15-21).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Jesus"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "He points people to spiritual food (verses 22-27).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "His discourse with the multitude (verses 28-65).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "His",
+        "the multitude"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Many of the disciples go back (verses 66-71).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Many of disciples"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Many of the disciples turn back (verses 66-71).",
+        "modality": "assertion",
+        "strength": "Many"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "many",
+        "note": "Henry's 'Many of disciples go back' is a plain statement with the quantifier 'many'. 'Go back' and 'turn back' mean the same thing here. The modern text keeps 'Many' and 'go back'."
+      }
+    }
+  ],
+  "modern_heading": "Chapter Outline",
+  "modern_text": "Five thousand are fed by a miracle. (1-14)\n\nJesus walks on the sea. (15-21)\n\nHe points to spiritual food. (22-27)\n\nHis discourse with the multitude. (28-65)\n\nMany of the disciples go back. (66-71)",
+  "text_hash": "d4d2d10f9affa19175d170ff1243aff7ff2661b916412d31b1052b82a0873cee",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.04 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": "Chapter Outline",
+      "modern_text": "Five thousand are fed by a miracle. (1-14)\n\nJesus walks on the sea. (15-21)\n\nHe points to spiritual food. (22-27)\n\nHis discourse with the multitude. (28-65)\n\nMany of the disciples go back. (66-71)",
+      "modernizer_packet_hash": "10743323b8cbab687d4c16de3a83a7532927b057e62d4053a10d0da7b1437b07",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "6cfb6bcbac831efdf3f6855ee197c9c50af223ed0bf0ce579b57647a0bfeb0db",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T20:41:38.911Z"
   }
 }

@@ -45,30 +45,650 @@
       "kjv_text": null,
       "bsb_text": null,
       "bsb_note": null
+    },
+    {
+      "span": "I am Jesus whom thou persecutest",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "7af395162a0fb3b93922d4c4eb1de91c5e75c6eebcfdf10939cd8977aa58777c",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ's disciples were here doing their duty.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's disciples"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ was praying for them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "them"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Yet even so, they were in distress.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Even where there is an interest in Christ, there may be dangers and troubles in this present time.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "an interest in Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Clouds and darkness often surround the children of the light and of the day.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "the children of the light and of the day"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They see Jesus walking on the sea.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Even when comfort and deliverance are approaching, they are often so misunderstood that they become a cause of fear.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "the approaches of comfort and deliverance"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Nothing is more powerful to convince sinners than the word \"I am Jesus whom thou persecutest.\"",
+          "modality": "assertion",
+          "strength": "Nothing is more powerful",
+          "referents": [
+            "sinners"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Nothing is more powerful to comfort saints than the word \"I am Jesus whom thou lovest.\"",
+          "modality": "assertion",
+          "strength": "nothing more powerful",
+          "referents": [
+            "saints"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "If we have received Christ Jesus the Lord, then even though the night is dark and the wind high, we may comfort ourselves.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ Jesus the Lord"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "If we have received Christ Jesus the Lord, we shall reach the shore before long.",
+          "modality": "promise",
+          "strength": "before long",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": [
+        "see Jesus walking on the sea",
+        "I am Jesus whom thou persecutest",
+        "I am Jesus whom thou lovest."
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "7af395162a0fb3b93922d4c4eb1de91c5e75c6eebcfdf10939cd8977aa58777c",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Here Christ's disciples were doing their duty.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's disciples"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ was praying for them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "them"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Even so, they were in distress.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "There may be dangers and troubles in this present time even where there is an interest in Christ.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "an interest in Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Clouds and darkness often surround the children of the light and of the day.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "the children of the light and of the day"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They see Jesus walking on the sea.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Even the coming of comfort and deliverance is often so misunderstood that it becomes a cause of fear.",
+          "modality": "assertion",
+          "strength": "Even; often",
+          "referents": [
+            "the approaches of comfort and deliverance"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Nothing is more powerful to convince sinners than the word, \"I am Jesus whom thou persecutest.\"",
+          "modality": "assertion",
+          "strength": "Nothing is more powerful",
+          "referents": [
+            "sinners"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Nothing is more powerful to comfort saints than this, \"I am Jesus whom thou lovest.\"",
+          "modality": "assertion",
+          "strength": "nothing more powerful",
+          "referents": [
+            "saints"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "If we have received Christ Jesus the Lord, then even though the night is dark and the wind high, we may comfort ourselves.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ Jesus the Lord"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "If we have received Christ Jesus the Lord, we shall be at the shore before long.",
+          "modality": "promise",
+          "strength": "shall",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": [
+        "see Jesus walking on the sea",
+        "am Jesus whom thou persecutest",
+        "I am Jesus whom thou persecutest",
+        "I am Jesus whom thou lovest."
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ's disciples were here doing their duty.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ's disciples"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Christ was praying for them.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "them"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Yet even so, they were in distress.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "they"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Even where there is an interest in Christ, there may be dangers and troubles in this present time.",
+      "modality": "assertion",
+      "strength": "may",
+      "referents": [
+        "an interest in Christ"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Clouds and darkness often surround the children of the light and of the day.",
+      "modality": "assertion",
+      "strength": "often",
+      "referents": [
+        "the children of the light and of the day"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "They see Jesus walking on the sea.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "They",
+        "Jesus"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Even when comfort and deliverance are approaching, they are often so misunderstood that they become a cause of fear.",
+      "modality": "assertion",
+      "strength": "often",
+      "referents": [
+        "the approaches of comfort and deliverance"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Even the coming of comfort and deliverance is often so misunderstood that it becomes a cause of fear.",
+        "modality": "assertion",
+        "strength": "Even; often"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "even; often",
+        "note": "Henry asserts that even comfort and deliverance coming near are often so mistaken that they cause fear. 'Even' is his intensifier and 'often' is his hedge."
+      }
+    },
+    {
+      "n": 8,
+      "text": "Nothing is more powerful to convince sinners than the word \"I am Jesus whom thou persecutest.\"",
+      "modality": "assertion",
+      "strength": "Nothing is more powerful",
+      "referents": [
+        "sinners"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Nothing is more powerful to comfort saints than the word \"I am Jesus whom thou lovest.\"",
+      "modality": "assertion",
+      "strength": "nothing more powerful",
+      "referents": [
+        "saints"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "If we have received Christ Jesus the Lord, then even though the night is dark and the wind high, we may comfort ourselves.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "we",
+        "Christ Jesus the Lord"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "If we have received Christ Jesus the Lord, we shall reach the shore before long.",
+      "modality": "promise",
+      "strength": "before long",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "If we have received Christ Jesus the Lord, we shall be at the shore before long.",
+        "modality": "promise",
+        "strength": "shall"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "shall (future); before long",
+        "note": "'We shall be at the shore before long' is a confident promise that depends on having received Christ. Here 'shall' means simple future, not obligation."
+      }
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Here Christ's disciples were doing their duty, and Christ was praying for them; yet they were in distress. There may be dangers and troubles in this present time, even where there is a share in Christ. Clouds and darkness often surround the children of the light and of the day. They see Jesus walking on the sea. Even the approaches of comfort and deliverance are often so misunderstood that they become a cause of fear. Nothing is more powerful to convince sinners than that word, \"I am Jesus whom thou persecutest;\" nothing is more powerful to comfort saints than this, \"I am Jesus whom thou lovest.\" If we have received Christ Jesus the Lord, then even though the night is dark and the wind high, we may comfort ourselves: we will be at the shore before long.",
+  "text_hash": "857464a3d5700d09dd14055cb1171f46427d9b4bdfa33c17439256d59da7fbdc",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"am Jesus whom thou persecutest\"; \"I am Jesus whom thou lovest.\"; \"I am Jesus whom thou persecutest\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Here Christ's disciples were doing their duty, and Christ was praying for them; yet they were in distress. There may be dangers and troubles in this present time, even where there is a share in Christ. Clouds and darkness often surround the children of the light and of the day. They see Jesus walking on the sea. Even the approaches of comfort and deliverance are often so misunderstood that they become a cause of fear. Nothing is more powerful to convince sinners than that word, \"I am Jesus whom thou persecutest;\" nothing is more powerful to comfort saints than this, \"I am Jesus whom thou lovest.\" If we have received Christ Jesus the Lord, then even though the night is dark and the wind high, we may comfort ourselves: we will be at the shore before long.",
+      "modernizer_packet_hash": "d0b3268177e490079d6467134bbf280735b9277fe3cc59e865adc7f2a346c5f6",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "70d48e26ce95e4fb42e03cc882413ef1bf29755a715dedeccb457eb31cabca60",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "\"There may be dangers and troubles in this present time, even where there is a share in Christ\": the 'may' modality is kept, and 'share' is the glossary replacement for 'interest'. 'Even' only makes explicit the concession already in Henry's 'where there is an interest in Christ'."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "\"Even the approaches of comfort and deliverance are often so misunderstood that they become a cause of fear\": 'even' and 'often' are both kept, and 'misunderstood' renders 'mistaken'."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "\"we will be at the shore before long\": 'will' is the future sense of 'shall' given in the glossary, and the condition is kept."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:17:11.544Z"
   }
 }

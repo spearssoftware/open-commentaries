@@ -67,30 +67,1133 @@
       "kjv_text": "And all that dwell upon the earth shall worship him, whose names are not written in the book of life of the Lamb slain from the foundation of the world.",
       "bsb_text": "And all who dwell on the earth will worship the beast — all whose names have not been written from the foundation of the world in the Book of Life belonging to the Lamb who was slain.",
       "bsb_note": null
+    },
+    {
+      "span": "the First and the Last",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "Sun of Righteousness",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "Wisdom, Righteousness, Sanctification, and Redemption",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "I AM",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "know not God, and obey not the gospel",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "24bda51d9fbbbf00715ab8f6ab60dd998949b14bad83e756b7d32b8c95bfa4e8",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ and all who are his depend on God for honour.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ",
+            "all that are his",
+            "God"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Men may be able to argue about God and yet not know him.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "Men",
+            "God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Those who do not know God and those who do not obey the gospel of Christ are put together (2 Thessalonians 1:8).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Such as know not God, and obey not the gospel of Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "All who rightly know anything of Christ earnestly desire to know more of him.",
+          "modality": "assertion",
+          "strength": "All",
+          "referents": [
+            "All who rightly know anything of Christ",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Those who see the dawn of the light of the Sun of Righteousness wish to see his rising.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Those who discern the dawn",
+            "the Sun of Righteousness"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ said, \"Before Abraham was, I AM.\"",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "I"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "This saying shows Abraham to be a creature and our Lord to be the Creator.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Abraham",
+            "our Lord"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Therefore he could rightly make himself greater than Abraham.",
+          "modality": "assertion",
+          "strength": "well",
+          "referents": [
+            "he",
+            "Abraham"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "I AM is the name of God (Exodus 3:14), and it speaks of his self-existence.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "his"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He is the First and the Last, always the same (Revelation 1:8).",
+          "modality": "assertion",
+          "strength": "ever",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "So he existed not only before Abraham but before all worlds (Proverbs 8:23; John 1:1).",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "he",
+            "Abraham"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "As Mediator, he was the appointed Messiah long before Abraham, the Lamb slain from the foundation of the world (Revelation 13:8).",
+          "modality": "assertion",
+          "strength": "long",
+          "referents": [
+            "he",
+            "Abraham"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Before Abraham, the Lord Jesus was made by God Wisdom, Righteousness, Sanctification, and Redemption to Adam, Abel, and all who lived and died by faith in him.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "The Lord Jesus",
+            "Adam",
+            "Abel",
+            "all that lived and died by faith in him"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "The Jews were about to stone Jesus for blasphemy, but he withdrew.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Jews",
+            "Jesus",
+            "he"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "By his miraculous power he passed through them unhurt.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Let us steadfastly profess what we know and believe about God.",
+          "modality": "exhortation",
+          "strength": "stedfastly",
+          "referents": [
+            "us",
+            "God"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "If we are heirs of Abraham's faith, we shall rejoice in looking forward to the day when the Saviour will appear in glory, to the confusion of his enemies, and to complete the salvation of all who believe in him.",
+          "modality": "conditional",
+          "strength": "shall",
+          "referents": [
+            "we",
+            "heirs of Abraham's faith",
+            "the Saviour",
+            "his enemies",
+            "all who believe in him"
+          ],
+          "sentences": [
+            12
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Before Abraham was, I AM.",
+        "Lamb slain from the foundation of the world",
+        "the First and the Last",
+        "Sun of Righteousness",
+        "Wisdom, Righteousness, Sanctification, and Redemption"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "24bda51d9fbbbf00715ab8f6ab60dd998949b14bad83e756b7d32b8c95bfa4e8",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ and all who are his depend on God for honour.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ",
+            "all that are his",
+            "God"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "People may be able to argue about God and still not know him.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "Men",
+            "God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Those who do not know God and those who do not obey the gospel of Christ are put together in Scripture (2 Thessalonians 1:8).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Such as know not God, and obey not the gospel of Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "All who rightly know anything of Christ earnestly want to know more of him.",
+          "modality": "assertion",
+          "strength": "All",
+          "referents": [
+            "All who rightly know anything of Christ",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Those who see the dawn of the light of the Sun of Righteousness wish to see him rise.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Those who discern the dawn",
+            "the Sun of Righteousness"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ says, \"Before Abraham was, I AM.\"",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Abraham",
+            "I"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "This saying shows Abraham to be a creature and our Lord to be the Creator.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Abraham",
+            "our Lord"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Therefore he could rightly make himself greater than Abraham.",
+          "modality": "assertion",
+          "strength": "well",
+          "referents": [
+            "he",
+            "Abraham"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "I AM is the name of God (Exodus 3:14) and expresses his self-existence.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "his"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He is the First and the Last, always the same (Revelation 1:8).",
+          "modality": "assertion",
+          "strength": "ever",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "So he existed not only before Abraham but before all worlds (Proverbs 8:23; John 1:1).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "Abraham"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "As Mediator he was the appointed Messiah long before Abraham, the Lamb slain from the foundation of the world (Revelation 13:8).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "Abraham"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Before Abraham, the Lord Jesus was made by God Wisdom, Righteousness, Sanctification, and Redemption to Adam, Abel, and all who lived and died by faith in him.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "The Lord Jesus",
+            "God",
+            "Adam",
+            "Abel",
+            "all that lived and died by faith in him"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "The Jews were about to stone Jesus for blasphemy, but he withdrew.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Jews",
+            "Jesus",
+            "he"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "By his miraculous power he passed through them unhurt.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Let us steadfastly profess what we know and believe about God.",
+          "modality": "exhortation",
+          "strength": "stedfastly",
+          "referents": [
+            "us",
+            "God"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "If we are heirs of Abraham's faith, we shall rejoice in looking forward to the day when the Saviour will appear in glory, to the confusion of his enemies and to complete the salvation of all who believe in him.",
+          "modality": "conditional",
+          "strength": "shall",
+          "referents": [
+            "we",
+            "heirs of Abraham's faith",
+            "the Saviour",
+            "his enemies",
+            "all who believe in him"
+          ],
+          "sentences": [
+            12
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Before Abraham was, I AM.",
+        "Lamb slain from the foundation of the world",
+        "I AM",
+        "Sun of Righteousness",
+        "the First and the Last",
+        "know not God, and obey not the gospel",
+        "Wisdom, Righteousness, Sanctification, and Redemption"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ and all who are his depend on God for honour.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "Christ",
+        "all that are his",
+        "God"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Men may be able to argue about God and yet not know him.",
+      "modality": "assertion",
+      "strength": "may",
+      "referents": [
+        "Men",
+        "God"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Those who do not know God and those who do not obey the gospel of Christ are put together (2 Thessalonians 1:8).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Such as know not God, and obey not the gospel of Christ"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "All who rightly know anything of Christ earnestly desire to know more of him.",
+      "modality": "assertion",
+      "strength": "All",
+      "referents": [
+        "All who rightly know anything of Christ",
+        "Christ"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Those who see the dawn of the light of the Sun of Righteousness wish to see his rising.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Those who discern the dawn",
+        "the Sun of Righteousness"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Christ said, \"Before Abraham was, I AM.\"",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "I",
+        "Abraham"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "This saying shows Abraham to be a creature and our Lord to be the Creator.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Abraham",
+        "our Lord"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "Therefore he could rightly make himself greater than Abraham.",
+      "modality": "assertion",
+      "strength": "well",
+      "referents": [
+        "he",
+        "Abraham"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "I AM is the name of God (Exodus 3:14), and it speaks of his self-existence.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "God",
+        "his"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "He is the First and the Last, always the same (Revelation 1:8).",
+      "modality": "assertion",
+      "strength": "ever",
+      "referents": [
+        "he"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "So he existed not only before Abraham but before all worlds (Proverbs 8:23; John 1:1).",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "he",
+        "Abraham"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "So he existed not only before Abraham but before all worlds (Proverbs 8:23; John 1:1).",
+        "modality": "assertion",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "all",
+        "note": "'before all worlds' is a plain assertion. The universal 'all' carries the weight of the claim (beyond Abraham, before every world), so it should be kept."
+      }
+    },
+    {
+      "n": 12,
+      "text": "As Mediator, he was the appointed Messiah long before Abraham, the Lamb slain from the foundation of the world (Revelation 13:8).",
+      "modality": "assertion",
+      "strength": "long",
+      "referents": [
+        "he",
+        "Abraham"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "As Mediator he was the appointed Messiah long before Abraham, the Lamb slain from the foundation of the world (Revelation 13:8).",
+        "modality": "assertion",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "long",
+        "note": "A plain assertion. 'long before Abraham' adds temporal intensity, and the text must keep it."
+      }
+    },
+    {
+      "n": 13,
+      "text": "Before Abraham, the Lord Jesus was made by God Wisdom, Righteousness, Sanctification, and Redemption to Adam, Abel, and all who lived and died by faith in him.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "The Lord Jesus",
+        "Adam",
+        "Abel",
+        "all that lived and died by faith in him",
+        "God"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "The Jews were about to stone Jesus for blasphemy, but he withdrew.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The Jews",
+        "Jesus",
+        "he"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "By his miraculous power he passed through them unhurt.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "them"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "Let us steadfastly profess what we know and believe about God.",
+      "modality": "exhortation",
+      "strength": "stedfastly",
+      "referents": [
+        "us",
+        "God"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 17,
+      "text": "If we are heirs of Abraham's faith, we shall rejoice in looking forward to the day when the Saviour will appear in glory, to the confusion of his enemies, and to complete the salvation of all who believe in him.",
+      "modality": "conditional",
+      "strength": "shall",
+      "referents": [
+        "we",
+        "heirs of Abraham's faith",
+        "the Saviour",
+        "his enemies",
+        "all who believe in him"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Christ and all who are his depend on God for honour. Men may be able to argue about God and yet may not know him. Those who know not God, and obey not the gospel of Christ, are put together, 2Th 1:8. All who rightly know anything of Christ earnestly desire to know more of him. Those who see the dawn of the light of the Sun of Righteousness wish to see his rising. \"Before Abraham was, I AM.\" This shows Abraham to be a creature and our Lord to be the Creator; so he might, with good reason, make himself greater than Abraham. I AM is the name of God, Ex 3:14; it speaks of his self-existence. He is the First and the Last, always the same, Re 1:8. So he was not only before Abraham, but before all worlds, Pr 8:23; Joh 1:1. As Mediator, he was the appointed Messiah long before Abraham, the Lamb slain from the foundation of the world, Re 13:8. Before Abraham, the Lord Jesus was made by God Wisdom, Righteousness, Sanctification, and Redemption to Adam, to Abel, and to all who lived and died by faith in him. The Jews were about to stone Jesus for blasphemy, but he withdrew; by his miraculous power he passed through them unhurt. Let us steadfastly profess what we know and believe about God. And if we are heirs of Abraham's faith, we will rejoice in looking forward to the day when the Saviour will appear in glory, to the confusion of his enemies, and to complete the salvation of all who believe in him.",
+  "text_hash": "f3a462a202a22b42ab1e6b0c4515c96c3c43c3c4d705330cdebdeec1905aa6a6",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Before Abraham was, I AM.\"; \"the First and the Last\"; \"Sun of Righteousness\"; \"Wisdom, Righteousness, Sanctification, and Redemption\"; \"I AM\"; \"know not God, and obey not the gospel\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ and all who are his depend on God for honour. Men may be able to argue about God and yet may not know him. Those who know not God, and obey not the gospel of Christ, are put together, 2Th 1:8. All who rightly know anything of Christ earnestly desire to know more of him. Those who see the dawn of the light of the Sun of Righteousness wish to see his rising. \"Before Abraham was, I AM.\" This shows Abraham to be a creature and our Lord to be the Creator; so he might well make himself greater than Abraham. I AM is the name of God, Ex 3:14; it speaks of his self-existence. He is the First and the Last, always the same, Re 1:8. So he was not only before Abraham, but before all worlds, Pr 8:23; Joh 1:1. As Mediator, he was the appointed Messiah long before Abraham, the Lamb slain from the foundation of the world, Re 13:8. Before Abraham, the Lord Jesus was made by God Wisdom, Righteousness, Sanctification, and Redemption to Adam, to Abel, and to all who lived and died by faith in him. The Jews were about to stone Jesus for blasphemy, but he withdrew; by his miraculous power he passed through them unhurt. Let us steadfastly profess what we know and believe about God. And if we are heirs of Abraham's faith, we will rejoice in looking forward to the day when the Saviour will appear in glory, to the confusion of his enemies, and to complete the salvation of all who believe in him.",
+      "modernizer_packet_hash": "ec231a7a83832720ecad56934737cb6f8b10891df0bf7b3ea29a1bb163067848",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "91caa3bfea43432a1605968772f10c25b6ffd4dd193c54f8c87a466ebbce8293",
+        "role_version": "checker.v2",
+        "verdict": "flags",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "changed",
+            "detail": "\"so he might well make himself greater than Abraham\": in modern English 'might well' usually means 'quite possibly'. Henry's 'well, therefore, might he' means he could rightly, with good reason, make himself greater. The claim that he was justified now reads as a guess about what was likely."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "changed",
+            "idea": 8,
+            "detail": "\"so he might well make himself greater than Abraham\": in modern English 'might well' usually means 'quite possibly'. Henry's 'well, therefore, might he' means he could rightly, with good reason, make himself greater. The claim that he was justified now reads as a guess about what was likely.",
+            "origin": "checker",
+            "status": "closed"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ and all who are his depend on God for honour. Men may be able to argue about God and yet may not know him. Those who know not God, and obey not the gospel of Christ, are put together, 2Th 1:8. All who rightly know anything of Christ earnestly desire to know more of him. Those who see the dawn of the light of the Sun of Righteousness wish to see his rising. \"Before Abraham was, I AM.\" This shows Abraham to be a creature and our Lord to be the Creator; so he might, with good reason, make himself greater than Abraham. I AM is the name of God, Ex 3:14; it speaks of his self-existence. He is the First and the Last, always the same, Re 1:8. So he was not only before Abraham, but before all worlds, Pr 8:23; Joh 1:1. As Mediator, he was the appointed Messiah long before Abraham, the Lamb slain from the foundation of the world, Re 13:8. Before Abraham, the Lord Jesus was made by God Wisdom, Righteousness, Sanctification, and Redemption to Adam, to Abel, and to all who lived and died by faith in him. The Jews were about to stone Jesus for blasphemy, but he withdrew; by his miraculous power he passed through them unhurt. Let us steadfastly profess what we know and believe about God. And if we are heirs of Abraham's faith, we will rejoice in looking forward to the day when the Saviour will appear in glory, to the confusion of his enemies, and to complete the salvation of all who believe in him.",
+      "modernizer_packet_hash": "3002238288f3797a823a0bd5c7527073df66520d1faa7671dd5fe9a4bc54f3e3",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "f8b652cb65a626c27a7d485cdfc8cef70993409c05a6dcb505abf29d9671310a",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "\"so he might, with good reason, make himself greater than Abraham\" now says he was justified, which is Henry's 'well might he'. The earlier 'might well' problem is fixed."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": "'shall' is a future here, so 'will' is the right equivalent, and the condition is kept."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "\"Those who know not God, and obey not the gospel of Christ\" keeps archaic negation outside the quotation itself and reads stiffly.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:46:26.975Z"
   }
 }

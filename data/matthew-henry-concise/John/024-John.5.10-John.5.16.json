@@ -17,29 +17,613 @@
     "And if such afflictions are severe, how dreadful will be the everlasting punishment of the wicked!"
   ],
   "references": [],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "Go, and sin no more",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "148d0d68aeeacae3345001240d116c6c9bf937e89a5604f97ea408dabd395783",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "People who have been relieved of the punishment of sin are in danger of going back to sin once the terror and restraint are over, unless God's grace dries up the source.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "Those eased of the punishment of sin",
+            "Divine grace"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The misery believers are healed from warns us to sin no more, because we have felt the sting of sin.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "believers",
+            "us"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Every providence says this: Go, and sin no more.",
+          "modality": "exhortation",
+          "strength": "every",
+          "referents": [
+            "every providence"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ saw that it was necessary to give this caution.",
+          "modality": "assertion",
+          "strength": "necessary",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "It is common for people to promise much when they are sick, to do only some of it when newly recovered, and after a while to forget all of it.",
+          "modality": "assertion",
+          "strength": "common; all",
+          "referents": [
+            "people"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ spoke of the wrath to come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the wrath to come"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The wrath to come is beyond comparison worse than the many hours, even weeks and years, of pain that some wicked men suffer as a result of their unlawful indulgences.",
+          "modality": "warning",
+          "strength": "beyond compare",
+          "referents": [
+            "the wrath to come",
+            "some wicked men"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If such afflictions are severe, the everlasting punishment of the wicked will be dreadful indeed.",
+          "modality": "conditional",
+          "strength": "how dreadful",
+          "referents": [
+            "such afflictions",
+            "the wicked"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Go, and sin no more"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "148d0d68aeeacae3345001240d116c6c9bf937e89a5604f97ea408dabd395783",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Those who have been freed from the punishment of sin are in danger of going back to sin once the terror and restraint are over.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "Those eased of the punishment of sin"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They will return to sin unless Divine grace dries up the fountain.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "Those eased of the punishment of sin",
+            "Divine grace"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Having felt the pain of sin, the misery that believers are made whole from warns us to sin no more.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "believers",
+            "us"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Every providence says, Go, and sin no more.",
+          "modality": "assertion",
+          "strength": "every",
+          "referents": [
+            "every providence"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ saw that it was necessary to give this caution.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "It is common for people to promise much when they are sick, to do only some of it when newly recovered, and after a while to forget all of it.",
+          "modality": "assertion",
+          "strength": "common; all",
+          "referents": [
+            "people"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ spoke of the wrath to come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the wrath to come"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Some wicked men suffer many hours, even weeks and years, of pain as a result of their unlawful indulgences.",
+          "modality": "assertion",
+          "strength": "some",
+          "referents": [
+            "some wicked men"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The wrath to come is beyond compare worse than that pain.",
+          "modality": "warning",
+          "strength": "beyond compare",
+          "referents": [
+            "the wrath to come"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If such afflictions are severe, how dreadful the everlasting punishment of the wicked will be!",
+          "modality": "warning",
+          "strength": "how dreadful",
+          "referents": [
+            "such afflictions",
+            "the wicked"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Go, and sin no more"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "People who have been relieved of the punishment of sin are in danger of going back to sin once the terror and restraint are over, unless God's grace dries up the source.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "Those eased of the punishment of sin",
+        "Divine grace"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Those who have been freed from the punishment of sin are in danger of going back to sin once the terror and restraint are over.",
+        "modality": "warning",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "warning",
+        "strength": "none",
+        "note": "A warning (\"are in danger of\") limited by the exception clause \"unless Divine grace dries up the fountain\". The condition belongs to the warning."
+      }
+    },
+    {
+      "n": 2,
+      "text": "They will return to sin unless Divine grace dries up the fountain.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "Those eased of the punishment of sin",
+        "Divine grace"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "The misery believers are healed from warns us to sin no more, because we have felt the sting of sin.",
+      "modality": "warning",
+      "strength": "none",
+      "referents": [
+        "believers",
+        "us"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Every providence says this: Go, and sin no more.",
+      "modality": "exhortation",
+      "strength": "every",
+      "referents": [
+        "every providence"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Every providence says, Go, and sin no more.",
+        "modality": "assertion",
+        "strength": "every"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "every",
+        "note": "Henry states what every providence says (\"This is the voice of every providence\"). The exhortation sits only inside the quoted words."
+      }
+    },
+    {
+      "n": 5,
+      "text": "Christ saw that it was necessary to give this caution.",
+      "modality": "assertion",
+      "strength": "necessary",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Christ saw that it was necessary to give this caution.",
+        "modality": "assertion",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "necessary",
+        "note": "A plain statement of fact, with \"necessary\" as part of what it says."
+      }
+    },
+    {
+      "n": 6,
+      "text": "It is common for people to promise much when they are sick, to do only some of it when newly recovered, and after a while to forget all of it.",
+      "modality": "assertion",
+      "strength": "common; all",
+      "referents": [
+        "people"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Christ spoke of the wrath to come.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "the wrath to come"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "The wrath to come is beyond comparison worse than the many hours, even weeks and years, of pain that some wicked men suffer as a result of their unlawful indulgences.",
+      "modality": "warning",
+      "strength": "beyond compare",
+      "referents": [
+        "the wrath to come",
+        "some wicked men"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Some wicked men suffer many hours, even weeks and years, of pain as a result of their unlawful indulgences.",
+        "modality": "assertion",
+        "strength": "some"
+      },
+      "ruling": {
+        "modality": "warning",
+        "strength": "beyond compare",
+        "note": "The comparison is given as a statement but works as a warning about the wrath to come. That some wicked men suffer such pain is assumed, with \"some\" as the scope."
+      }
+    },
+    {
+      "n": 9,
+      "text": "The wrath to come is beyond compare worse than that pain.",
+      "modality": "warning",
+      "strength": "beyond compare",
+      "referents": [
+        "the wrath to come"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "If such afflictions are severe, the everlasting punishment of the wicked will be dreadful indeed.",
+      "modality": "conditional",
+      "strength": "how dreadful",
+      "referents": [
+        "such afflictions",
+        "the wicked"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "If such afflictions are severe, how dreadful the everlasting punishment of the wicked will be!",
+        "modality": "warning",
+        "strength": "how dreadful"
+      },
+      "ruling": {
+        "modality": "warning",
+        "strength": "how dreadful",
+        "note": "An exclamation built on an if-clause, made to warn. The modern text keeps both the if-clause and the exclamation."
+      }
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Those eased of the punishment of sin are in danger of returning to sin when the terror and restraint are over, unless Divine grace dries up the fountain. The misery that believers are made whole from warns us to sin no more, now that we have felt the sting of sin. This is what every providence says: Go, and sin no more. Christ saw it was necessary to give this caution, for it is common for people to promise much when they are sick, to do only some of it when newly recovered, and after a while to forget all of it. Christ spoke of the wrath to come, which is beyond compare worse than the many hours, indeed weeks and years, of pain that some wicked men have to suffer as a result of their unlawful indulgences. And if such afflictions are severe, how dreadful the everlasting punishment of the wicked will be!",
+  "text_hash": "23e2880272bde273ba60fc024a3efde2c9e84126d5854616df522eea189735fb",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.03 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Go, and sin no more\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Those eased of the punishment of sin are in danger of returning to sin when the terror and restraint are over, unless Divine grace dries up the fountain. The misery that believers are made whole from warns us to sin no more, now that we have felt the sting of sin. This is what every providence says: Go, and sin no more. Christ saw it was necessary to give this caution, for it is common for people to promise much when they are sick, to do only some of it when newly recovered, and after a while to forget all of it. Christ spoke of the wrath to come, which is beyond compare worse than the many hours, indeed weeks and years, of pain that some wicked men have to suffer as a result of their unlawful indulgences. And if such afflictions are severe, how dreadful the everlasting punishment of the wicked will be!",
+      "modernizer_packet_hash": "7ebfa91e8af8ebbbee27c967c502c98028f83a0cfcb47ba1ffbcd0b76b6fb369",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "4ef868c56fddfd99ec7ba23d7011df8e31d923c1c018aa8928300f065ff36c2e",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "\"now that we have felt the sting of sin\" carries Henry's participial \"having felt the smart of sin\" without adding anything new."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "\"to do only some of it\" and \"forget all of it\" keep Henry's \"perform only something\" and \"forget all\". The promise is the implied object in Henry too."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:09:24.120Z"
   }
 }

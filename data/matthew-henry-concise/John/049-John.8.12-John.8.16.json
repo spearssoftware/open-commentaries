@@ -27,30 +27,702 @@
       "kjv_text": "Who is the image of the invisible God, the firstborn of every creature:",
       "bsb_text": "The Son is the image of the invisible God, the firstborn over all creation.",
       "bsb_note": null
+    },
+    {
+      "span": "Light of the world",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "God is light",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "light came into the world",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "shall not walk in darkness",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "52935ed0f8a630815a78ee1a88dd1451bc8ac85bf4ed3b7971adb3ee5c0303bb",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ is the Light of the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "God is light.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ is the image of the invisible God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Just as one sun gives light to the whole world, so one Christ gives light to the whole world, and no more than one is needed.",
+          "modality": "assertion",
+          "strength": "no more",
+          "referents": [
+            "one sun",
+            "one Christ",
+            "the whole world"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The world would be a dark dungeon without the sun.",
+          "modality": "assertion",
+          "strength": "What a",
+          "referents": [
+            "the world",
+            "the sun"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The world would likewise be a dark dungeon without Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "Jesus"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Light came into the world by Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "light",
+            "the world"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Those who follow Christ shall not walk in darkness.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "Those who follow Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They shall not be left without the truths needed to keep them from error that destroys.",
+          "modality": "promise",
+          "strength": "necessary",
+          "referents": [
+            "They",
+            "them"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "They shall not be left without the directions in the way of duty needed to keep them from sin that condemns.",
+          "modality": "promise",
+          "strength": "necessary",
+          "referents": [
+            "They",
+            "them"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Light of the world",
+        "God is light",
+        "image of the invisible God",
+        "light came into the world",
+        "shall not walk in darkness"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "52935ed0f8a630815a78ee1a88dd1451bc8ac85bf4ed3b7971adb3ee5c0303bb",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ is the Light of the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "God is light.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ is the image of the invisible God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Just as one sun gives light to the whole world, one Christ gives light to the whole world.",
+          "modality": "assertion",
+          "strength": "whole",
+          "referents": [
+            "one sun",
+            "one Christ",
+            "the whole world"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "No more than one Christ is needed.",
+          "modality": "assertion",
+          "strength": "no more",
+          "referents": [
+            "one Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "How dark a dungeon the world would be without the sun!",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the world",
+            "the sun"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The world would be just as dark without Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "Jesus"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Light came into the world by Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "the world"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Those who follow Christ will not walk in darkness.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "Those who follow Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They will not be left without the truths needed to keep them from destroying error.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "They"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "They will not be left without the directions in the way of duty needed to keep them from condemning sin.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "They"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Light of the world",
+        "God is light",
+        "image of the invisible God",
+        "shall not walk in darkness"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ is the Light of the world.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "God is light.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "God"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Christ is the image of the invisible God.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "God"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Just as one sun gives light to the whole world, so one Christ gives light to the whole world, and no more than one is needed.",
+      "modality": "assertion",
+      "strength": "no more",
+      "referents": [
+        "one sun",
+        "one Christ",
+        "the whole world"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Just as one sun gives light to the whole world, one Christ gives light to the whole world.",
+        "modality": "assertion",
+        "strength": "whole"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "whole",
+        "note": "The sentence is an analogy: one sun lights the whole world, and so does one Christ. \"There needs no more\" is a separate clause, already covered by idea 5, so idea 4's own strength is \"whole\"."
+      }
+    },
+    {
+      "n": 5,
+      "text": "No more than one Christ is needed.",
+      "modality": "assertion",
+      "strength": "no more",
+      "referents": [
+        "one Christ"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "The world would be a dark dungeon without the sun.",
+      "modality": "assertion",
+      "strength": "What a",
+      "referents": [
+        "the world",
+        "the sun"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "How dark a dungeon the world would be without the sun!",
+        "modality": "assertion",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "What a",
+        "note": "This is an exclamatory assertion, and \"What a\" gives it emphasis. The modern text keeps the exclamation, so it is faithful under either reading."
+      }
+    },
+    {
+      "n": 7,
+      "text": "The world would likewise be a dark dungeon without Jesus.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "it",
+        "Jesus"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "Light came into the world by Jesus.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Jesus",
+        "light",
+        "the world"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Those who follow Christ shall not walk in darkness.",
+      "modality": "promise",
+      "strength": "none",
+      "referents": [
+        "Those who follow Christ"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "They shall not be left without the truths needed to keep them from error that destroys.",
+      "modality": "promise",
+      "strength": "necessary",
+      "referents": [
+        "They",
+        "them"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "They will not be left without the truths needed to keep them from destroying error.",
+        "modality": "promise",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "necessary",
+        "note": "Henry explicitly says \"truths which are necessary\". \"Destroying error\" can be read either way, and the modern text keeps his wording, so the ambiguity is unchanged."
+      }
+    },
+    {
+      "n": 11,
+      "text": "They shall not be left without the directions in the way of duty needed to keep them from sin that condemns.",
+      "modality": "promise",
+      "strength": "necessary",
+      "referents": [
+        "They",
+        "them"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "They will not be left without the directions in the way of duty needed to keep them from condemning sin.",
+        "modality": "promise",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "necessary",
+        "note": "Henry says \"necessary to keep them from condemning sin\". The modern text keeps the wording and its ambiguity."
+      }
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Christ is the Light of the world. God is light, and Christ is the image of the invisible God. One sun gives light to the whole world; so does one Christ, and no more is needed. What a dark dungeon the world would be without the sun! It would be the same without Jesus, by whom light came into the world. Those who follow Christ shall not walk in darkness. They will not be left without the truths that are necessary to keep them from destroying error, nor without the directions in the way of duty that are necessary to keep them from condemning sin.",
+  "text_hash": "ad76ea458ea8813ffeed978cce3c47a4bdae6fd4c0219922fcb4376b310c9625",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.04 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Light of the world\"; \"God is light\"; \"light came into the world\"; \"shall not walk in darkness\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ is the Light of the world. God is light, and Christ is the image of the invisible God. One sun gives light to the whole world; so does one Christ, and no more is needed. What a dark dungeon the world would be without the sun! It would be the same without Jesus, by whom light came into the world. Those who follow Christ shall not walk in darkness. They will not be left without the truths that are necessary to keep them from destroying error, nor without the directions in the way of duty that are necessary to keep them from condemning sin.",
+      "modernizer_packet_hash": "3a8f6eaee7c90603b1d0831c9681c8ae550772e6f56c0025a6d058ec4998016e",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "efc194a0230239ff00d9c9fe82e6e7b3e3cf3ea419193a64af8a6cbf90655f7d",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "\"One sun gives light to the whole world; so does one Christ, and no more is needed\" matches the analogy and its scope exactly."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "\"no more is needed\" is the same as \"there needs no more\"."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "The exclamation is kept: \"What a dark dungeon the world would be without the sun!\""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "\"It would be the same without Jesus\" keeps the unresolved \"it\" and the comparison to the dungeon."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "\"shall not walk in darkness\" is kept word for word."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "\"will not be left without the truths that are necessary to keep them from destroying error\": \"shall\" here is future, so \"will\" is right. \"necessary\" and the ambiguous \"destroying error\" are kept."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "\"nor without the directions in the way of duty that are necessary to keep them from condemning sin\": same content and strength. \"condemning sin\" is kept as ambiguous as Henry left it."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:32:48.037Z"
   }
 }

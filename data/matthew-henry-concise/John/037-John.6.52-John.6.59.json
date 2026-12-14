@@ -20,29 +20,760 @@
     "We live by him, as the members by the head, the branches by the root: because he lives we shall live also."
   ],
   "references": [],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "Christ and him crucified",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "God manifest in the flesh",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "because he lives we shall live also",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "3bdcf81b72174c76d8c3cf1e00dd5bb1cb09ca6085e5e5411936f8662ca95419",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "The flesh and blood of the Son of man stand for the Redeemer in human nature: Christ and him crucified.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Son of man",
+            "the Redeemer",
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They also stand for the redemption he worked out, with all its precious benefits: pardon of sin, acceptance with God, the way to the throne of grace, the promises of the covenant, and eternal life.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "him",
+            "the redemption"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "These benefits are called the flesh and blood of Christ because they were bought by the breaking of his body and the shedding of his blood.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "these",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "They are also called so because they are food and drink to our souls.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "our souls"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Eating this flesh and drinking this blood means believing in Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We share in Christ and his benefits by faith.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The soul that rightly knows its condition and its needs finds in the Redeemer, God manifest in the flesh, whatever can calm the conscience and promote true holiness.",
+          "modality": "conditional",
+          "strength": "whatever",
+          "referents": [
+            "the soul",
+            "the redeemer"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Meditating on the cross of Christ gives life to our repentance, love, and gratitude.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "our"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We live by him as our bodies live by our food.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We live by him as the limbs live by the head and the branches by the root.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "him"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Because he lives, we shall live also.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "he",
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Christ and him crucified",
+        "God manifest in the flesh",
+        "because he lives we shall live also"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "3bdcf81b72174c76d8c3cf1e00dd5bb1cb09ca6085e5e5411936f8662ca95419",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "The flesh and blood of the Son of man stand for the Redeemer in human nature: Christ and him crucified.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Son of man",
+            "the Redeemer",
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The flesh and blood of the Son of man also stand for the redemption he worked out, with all its precious benefits: pardon of sin, acceptance with God, the way to the throne of grace, the promises of the covenant, and eternal life.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "him",
+            "the redemption"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "These are called Christ's flesh and blood because they were bought by the breaking of his body and the shedding of his blood.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "These",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "They are also called his flesh and blood because they are food and drink to our souls.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "our souls"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Eating this flesh and drinking this blood mean believing in Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We share in Christ and his benefits by faith.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "We",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The soul that rightly knows its state and needs finds in the Redeemer, God manifest in the flesh, whatever can calm the conscience and promote true holiness.",
+          "modality": "assertion",
+          "strength": "whatever",
+          "referents": [
+            "The soul",
+            "the redeemer"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Meditating on the cross of Christ gives life to our repentance, love, and gratitude.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "our"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We live by him, as our bodies live by our food.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "We",
+            "him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We live by him, as the limbs live by the head and the branches by the root.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "We",
+            "him"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Because he lives, we shall live also.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "he",
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Christ and him crucified",
+        "God manifest in the flesh",
+        "because he lives we shall live also"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "The flesh and blood of the Son of man stand for the Redeemer in human nature: Christ and him crucified.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Son of man",
+        "the Redeemer",
+        "Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "They also stand for the redemption he worked out, with all its precious benefits: pardon of sin, acceptance with God, the way to the throne of grace, the promises of the covenant, and eternal life.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "him",
+        "the redemption"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "These benefits are called the flesh and blood of Christ because they were bought by the breaking of his body and the shedding of his blood.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "these",
+        "Christ",
+        "These"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "They are also called so because they are food and drink to our souls.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "they",
+        "our souls"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Eating this flesh and drinking this blood means believing in Christ.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "We share in Christ and his benefits by faith.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "we",
+        "Christ",
+        "We"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "The soul that rightly knows its condition and its needs finds in the Redeemer, God manifest in the flesh, whatever can calm the conscience and promote true holiness.",
+      "modality": "conditional",
+      "strength": "whatever",
+      "referents": [
+        "the soul",
+        "the redeemer",
+        "The soul"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "The soul that rightly knows its state and needs finds in the Redeemer, God manifest in the flesh, whatever can calm the conscience and promote true holiness.",
+        "modality": "assertion",
+        "strength": "whatever"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "whatever",
+        "note": "Henry asserts this of a restricted subject ('the soul that rightly knows its state and wants'). The relative clause limits who it applies to; it does not make the statement a condition. The modern text keeps the restriction word for word."
+      }
+    },
+    {
+      "n": 8,
+      "text": "Meditating on the cross of Christ gives life to our repentance, love, and gratitude.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "our"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "We live by him as our bodies live by our food.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "we",
+        "him",
+        "We"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "We live by him as the limbs live by the head and the branches by the root.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "we",
+        "him",
+        "We"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "Because he lives, we shall live also.",
+      "modality": "promise",
+      "strength": "none",
+      "referents": [
+        "he",
+        "we"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "The flesh and blood of the Son of man stand for the Redeemer in the nature of man; Christ and him crucified, and the redemption worked out by him, with all the precious benefits of redemption: pardon of sin, acceptance with God, the way to the throne of grace, the promises of the covenant, and eternal life. These are called the flesh and blood of Christ because they are bought by the breaking of his body and the shedding of his blood. They are also called so because they are food and drink to our souls. Eating this flesh and drinking this blood mean believing in Christ. We share in Christ and his benefits by faith. The soul that rightly knows its state and needs finds in the Redeemer, God manifest in the flesh, whatever can calm the conscience and promote true holiness. Meditating on the cross of Christ gives life to our repentance, love, and gratitude. We live by him, as our bodies live by our food. We live by him, as the limbs live by the head and the branches by the root: because he lives we shall live also.",
+  "text_hash": "ec5853490c9bfb14cc0e18b6a7112ac1e10727e262a2ae5ed594702e5bba6fa1",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.02 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Christ and him crucified\"; \"God manifest in the flesh\"; \"because he lives we shall live also\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "The flesh and blood of the Son of man stand for the Redeemer in the nature of man; Christ and him crucified, and the redemption worked out by him, with all the precious benefits of redemption: pardon of sin, acceptance with God, the way to the throne of grace, the promises of the covenant, and eternal life. These are called the flesh and blood of Christ because they are bought by the breaking of his body and the shedding of his blood. They are also called so because they are food and drink to our souls. Eating this flesh and drinking this blood mean believing in Christ. We share in Christ and his benefits by faith. The soul that rightly knows its state and needs finds in the Redeemer, God manifest in the flesh, whatever can calm the conscience and promote true holiness. Meditating on the cross of Christ gives life to our repentance, love, and gratitude. We live by him, as our bodies live by our food. We live by him, as the limbs live by the head and the branches by the root: because he lives we shall live also.",
+      "modernizer_packet_hash": "98cc6c27cb419ce1aeb94b9ea3c6dec5fee343b76123888b60406f856895b89a",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "5236f56421b5eed00914474c886569e80305ec7c0e22c21c7bf2e54b3cb805ef",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "The flesh and blood of the Son of man stand for the Redeemer in the nature of man; Christ and him crucified, and the redemption worked out by him, with all the precious benefits of redemption: pardon of sin, acceptance with God, the way to the throne of grace, the promises of the covenant, and eternal life. These are called the flesh and blood of Christ because they are bought by the breaking of his body and the shedding of his blood. They are also called so because they are food and drink to our souls. Eating this flesh and drinking this blood mean believing in Christ. We share in Christ and his benefits by faith. The soul that rightly knows its state and needs finds in the Redeemer, God manifest in the flesh, whatever can calm the conscience and promote true holiness. Meditating on the cross of Christ gives life to our repentance, love, and gratitude. We live by him, as our bodies live by our food. We live by him, as the limbs live by the head and the branches by the root: because he lives we shall live also.",
+      "modernizer_packet_hash": "98cc6c27cb419ce1aeb94b9ea3c6dec5fee343b76123888b60406f856895b89a",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "7715e07790ce22d897b3b7db5978d8d98ac647068025a1b643758126f672d9dc",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:19:51.809Z"
   }
 }

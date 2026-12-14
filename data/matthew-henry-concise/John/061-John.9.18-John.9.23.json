@@ -29,30 +29,734 @@
       "kjv_text": "Ever learning, and never able to come to the knowledge of the truth.",
       "bsb_text": "who are always learning but never able to come to a knowledge of the truth.",
       "bsb_note": null
+    },
+    {
+      "span": "The fear of man brings a snare",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "ever learning",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "ever learning, never come to the knowledge of the truth",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "6dcdb97576da10d7b9b11b5b0cd3aa32b14f08ce7be61dfa1f45aab0aff99069",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "The Pharisees hoped to disprove this notable miracle, but their hope was in vain.",
+          "modality": "assertion",
+          "strength": "vainly",
+          "referents": [
+            "The Pharisees",
+            "this notable miracle"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They expected a Messiah.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "a Messiah"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "They could not bear to think that this Jesus should be the Messiah.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "this Jesus",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "One reason was that his precepts were all contrary to their traditions.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "his precepts",
+            "their traditions"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Another reason was that they expected a Messiah who would come in outward pomp and splendour.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "a Messiah"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The fear of man brings a snare (Proverbs 29:25).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The fear of man"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The fear of man often makes people deny and disown Christ and his truths and ways.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "The fear of man",
+            "people",
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The fear of man often makes people act against their consciences.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "The fear of man",
+            "people"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The unlearned and poor, who are simple-hearted, readily draw proper inferences from the evidences of the light of the gospel.",
+          "modality": "assertion",
+          "strength": "readily",
+          "referents": [
+            "The unlearned and poor",
+            "the gospel"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Those whose desires go another way never come to the knowledge of the truth, even though they are always learning.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "those whose desires are another way"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": [
+        "The fear of man brings a snare",
+        "ever learning",
+        "come to the knowledge of the truth"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "6dcdb97576da10d7b9b11b5b0cd3aa32b14f08ce7be61dfa1f45aab0aff99069",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "The Pharisees hoped to disprove this notable miracle, but their hope was in vain.",
+          "modality": "assertion",
+          "strength": "vainly",
+          "referents": [
+            "The Pharisees",
+            "this notable miracle"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They expected a Messiah.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "a Messiah"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "They could not bear to think that this Jesus should be the Messiah.",
+          "modality": "assertion",
+          "strength": "could not bear",
+          "referents": [
+            "They",
+            "this Jesus",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "One reason was that his precepts were all contrary to their traditions.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "his precepts",
+            "their traditions"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Another reason was that they expected a Messiah who would come in outward pomp and splendour.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "a Messiah"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The fear of man brings a snare (Proverbs 29:25).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The fear of man"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The fear of man often makes people deny and disown Christ and his truths and ways.",
+          "modality": "warning",
+          "strength": "often",
+          "referents": [
+            "The fear of man",
+            "people",
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The fear of man often makes people act against their consciences.",
+          "modality": "warning",
+          "strength": "often",
+          "referents": [
+            "The fear of man",
+            "people"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The unlearned and poor, who are simple-hearted, readily draw proper inferences from the evidences of the light of the gospel.",
+          "modality": "assertion",
+          "strength": "readily",
+          "referents": [
+            "The unlearned and poor",
+            "who are simple-hearted"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "But those whose desires lean another way, though they are always learning, never come to the knowledge of the truth.",
+          "modality": "assertion",
+          "strength": "ever; never",
+          "referents": [
+            "those whose desires are another way"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": [
+        "The fear of man brings a snare",
+        "ever learning, never come to the knowledge of the truth",
+        "come to the knowledge of the truth"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "The Pharisees hoped to disprove this notable miracle, but their hope was in vain.",
+      "modality": "assertion",
+      "strength": "vainly",
+      "referents": [
+        "The Pharisees",
+        "this notable miracle"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "They expected a Messiah.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "They",
+        "a Messiah"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "They could not bear to think that this Jesus should be the Messiah.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "They",
+        "this Jesus",
+        "he"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "They could not bear to think that this Jesus should be the Messiah.",
+        "modality": "assertion",
+        "strength": "could not bear"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "could not bear",
+        "note": "Henry states it as fact, and the strength is in the words \"could not bear\"."
+      }
+    },
+    {
+      "n": 4,
+      "text": "One reason was that his precepts were all contrary to their traditions.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "his precepts",
+        "their traditions"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Another reason was that they expected a Messiah who would come in outward pomp and splendour.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "they",
+        "a Messiah"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "The fear of man brings a snare (Proverbs 29:25).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The fear of man"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "The fear of man often makes people deny and disown Christ and his truths and ways.",
+      "modality": "assertion",
+      "strength": "often",
+      "referents": [
+        "The fear of man",
+        "people",
+        "Christ"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "The fear of man often makes people deny and disown Christ and his truths and ways.",
+        "modality": "warning",
+        "strength": "often"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "often",
+        "note": "Henry makes a general statement of fact about the fear of man. A warning is only implied, not stated."
+      }
+    },
+    {
+      "n": 8,
+      "text": "The fear of man often makes people act against their consciences.",
+      "modality": "assertion",
+      "strength": "often",
+      "referents": [
+        "The fear of man",
+        "people"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "The fear of man often makes people act against their consciences.",
+        "modality": "warning",
+        "strength": "often"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "often",
+        "note": "Henry makes a general statement of fact, and \"often\" carries over from the same clause."
+      }
+    },
+    {
+      "n": 9,
+      "text": "The unlearned and poor, who are simple-hearted, readily draw proper inferences from the evidences of the light of the gospel.",
+      "modality": "assertion",
+      "strength": "readily",
+      "referents": [
+        "The unlearned and poor",
+        "the gospel",
+        "who are simple-hearted"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "Those whose desires go another way never come to the knowledge of the truth, even though they are always learning.",
+      "modality": "assertion",
+      "strength": "never",
+      "referents": [
+        "those whose desires are another way"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "But those whose desires lean another way, though they are always learning, never come to the knowledge of the truth.",
+        "modality": "assertion",
+        "strength": "ever; never"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "never",
+        "note": "A flat statement: \"never come\", with the concession \"though ever learning\"."
+      }
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "The Pharisees hoped to disprove this remarkable miracle, but their hope was in vain. They expected a Messiah, but could not bear to think that this Jesus should be the one. This was because his precepts were all contrary to their traditions, and because they expected a Messiah in outward pomp and splendour. The fear of man brings a snare, Pr 29:25, and it often makes people deny and disown Christ and his truths and ways, and act against their consciences. The unlearned and poor, who are simple-hearted, readily draw the right conclusions from the evidence of the light of the gospel; but those whose desires go another way, though ever learning, never come to the knowledge of the truth.",
+  "text_hash": "ead58eeea346a7fec3a83e65e58db3fa2f2ba5179c18f4bd5f1b0474a2a02490",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.07 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"The fear of man brings a snare\"; \"ever learning\"; \"ever learning, never come to the knowledge of the truth\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "The Pharisees hoped to disprove this remarkable miracle, but their hope was in vain. They expected a Messiah, but could not bear to think that this Jesus should be the one. This was because his precepts were all contrary to their traditions, and because they expected a Messiah in outward pomp and splendour. The fear of man brings a snare, Pr 29:25, and it often makes people deny and disown Christ and his truths and ways, and act against their consciences. The unlearned and poor, who are simple-hearted, readily draw the right conclusions from the evidence of the light of the gospel; but those whose desires go another way, though ever learning, never come to the knowledge of the truth.",
+      "modernizer_packet_hash": "87d1d3c202912d0f28724b802d94d2275b5fd9bd2a9653bb4803d93af2d784a6",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "1e7bf3c1975bd2cd6afd021267b1a310229943a135e050f50e3c40de6204cf3b",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": "\"remarkable miracle\" means the same as \"notable miracle\", and \"their hope was in vain\" keeps \"vainly\"."
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "\"should be the one\" keeps Henry's meaning of \"should be he\"."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "\"This was because\" keeps the reason Henry gave, and \"all\" is kept."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "\"often\" is kept."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "\"draw the right conclusions from the evidence\" means the same as \"draw proper inferences from the evidences\", and \"readily\" is kept."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "\"though ever learning, never come to the knowledge of the truth\" is kept word for word, and \"desires go another way\" means the same as \"desires are another way\"."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "The Pharisees hoped to disprove this remarkable miracle, but their hope was in vain. They expected a Messiah, but could not bear to think that this Jesus should be the one. This was because his precepts were all contrary to their traditions, and because they expected a Messiah in outward pomp and splendour. The fear of man brings a snare, Pr 29:25, and it often makes people deny and disown Christ and his truths and ways, and act against their consciences. The unlearned and poor, who are simple-hearted, readily draw the right conclusions from the evidence of the light of the gospel; but those whose desires go another way, though ever learning, never come to the knowledge of the truth.",
+      "modernizer_packet_hash": "87d1d3c202912d0f28724b802d94d2275b5fd9bd2a9653bb4803d93af2d784a6",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "630c0d049ef86ed1423b7657b814e2910f1d9ef779d7aac5a73e6fe5da46898b",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:53:20.206Z"
   }
 }
