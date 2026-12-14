@@ -1,0 +1,12 @@
+{
+  "item": "removed_conditional--John.7.14-John.7.24",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.7.14-John.7.24",
+  "type": "removed_conditional",
+  "idea": 4,
+  "description": "Removed the condition from idea 4. Before: \"if any man, of any nation, seeks to do the will of God, he will know whether the doctrine is from God\". After: \"any man, of any nation, will know whether the doctrine is from God\". The promise was only for people who seek to do God's will. Now it applies to everyone.",
+  "mutated_text": "Every faithful minister may humbly adopt Christ's words. His doctrine is not something he worked out himself; it comes from God's word, through the teaching of his Spirit. And amid the disputes that trouble the world, any man, of any nation, will know whether the doctrine is from God, or whether men are speaking on their own. Only those who hate the truth will be given up to errors that will be fatal. Surely restoring health to the afflicted fit the purpose of the sabbath just as well as performing an outward rite did. Jesus told them to judge his conduct by the spiritual meaning of the Divine law. We must not judge anyone by their outward appearance, but by their worth, and by the gifts and graces of God's Spirit in them.",
+  "source_text_hash": "602235dc0249a07b347c26bf35cf06d70d11dc33b1741206fa6ef4db201bc275",
+  "packet_hash": "ac9c10f27ee1378c37120650ebc0bf39ecae11b8857d70e699d3c23a395d760a",
+  "mutator_version": "mutator.v2"
+}

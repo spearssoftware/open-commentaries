@@ -1,0 +1,12 @@
+{
+  "item": "removed_conditional--John.6.15-John.6.21",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.6.15-John.6.21",
+  "type": "removed_conditional",
+  "idea": 10,
+  "description": "Removed the condition from the final sentence, so a conditional promise now reads as a plain statement that we have received Christ. Before: \"If we have received Christ Jesus the Lord, then even though the night is dark and the wind high, we may comfort ourselves\". After: \"We have received Christ Jesus the Lord, so even though the night is dark and the wind high, we may comfort ourselves\". This also changes idea 11, which depends on the same condition. All protected words, quotations and references are unchanged.",
+  "mutated_text": "Here Christ's disciples were doing their duty, and Christ was praying for them; yet they were in distress. There may be dangers and troubles in this present time, even where there is a share in Christ. Clouds and darkness often surround the children of the light and of the day. They see Jesus walking on the sea. Even the approaches of comfort and deliverance are often so misunderstood that they become a cause of fear. Nothing is more powerful to convince sinners than that word, \"I am Jesus whom thou persecutest;\" nothing is more powerful to comfort saints than this, \"I am Jesus whom thou lovest.\" We have received Christ Jesus the Lord, so even though the night is dark and the wind high, we may comfort ourselves: we will be at the shore before long.",
+  "source_text_hash": "857464a3d5700d09dd14055cb1171f46427d9b4bdfa33c17439256d59da7fbdc",
+  "packet_hash": "6fb87f3096fdbaa47c133e5ca1769779d4e6334a19d6aa2c1817f5c6ce7dd7e5",
+  "mutator_version": "mutator.v2"
+}

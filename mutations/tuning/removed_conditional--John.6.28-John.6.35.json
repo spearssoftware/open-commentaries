@@ -1,0 +1,12 @@
+{
+  "item": "removed_conditional--John.6.28-John.6.35",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.6.28-John.6.35",
+  "type": "removed_conditional",
+  "idea": 3,
+  "description": "Removed the condition on ideas 3-4 so that it reads as a plain statement that we live a life of faith. Before: \"When his grace enables us to live a life of faith in the Son of God, holy dispositions follow, and acceptable services may be done.\" After: \"Through his grace we live a life of faith in the Son of God; holy dispositions follow, and acceptable services may be done.\"",
+  "mutated_text": "Constant exercise of faith in Christ is the most important and the most difficult part of the obedience required from us as sinners seeking salvation. Through his grace we live a life of faith in the Son of God; holy dispositions follow, and acceptable services may be done. God, even his Father, who gave their fathers that food from heaven to support their natural lives, now gave them the true Bread for the salvation of their souls. Coming to Jesus and believing on him mean the same thing. Christ shows that he is the true Bread. He is to the soul what bread is to the body: he nourishes and supports the spiritual life. He is the Bread of God: bread which the Father gives, which he has made to be the food of our souls. Bread nourishes only through the powers of a living body; but Christ is himself living Bread, and nourishes by his own power. The doctrine of Christ crucified is as strengthening and comforting to a believer now as it ever was. He is the Bread which came down from heaven. This shows the Divinity of Christ's person and his authority, and also the Divine origin of all the good that flows to us through him. May we say with understanding and earnestness, Lord, evermore give us this Bread.",
+  "source_text_hash": "7e47c2bcc79dfeb4f0dc4a6aafc809fcd5e49107f71ffa884e50e1b6eb993949",
+  "packet_hash": "fc2f44171359e0af2701e47d6cd072a08d4c97974676ada95a31e9e3e03fc3c4",
+  "mutator_version": "mutator.v2"
+}

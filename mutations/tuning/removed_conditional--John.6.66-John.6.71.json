@@ -1,0 +1,12 @@
+{
+  "item": "removed_conditional--John.6.66-John.6.71",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.6.66-John.6.71",
+  "type": "removed_conditional",
+  "idea": 2,
+  "description": "Removed the condition from idea 2. Before: \"and unless the Lord in mercy goes before, it will end in drawing back.\" After: \"and it will end in drawing back from the Lord and his mercy.\" The temptation now always ends in drawing back; the exception for the Lord's preventing mercy is gone. The words \"Lord\" and \"mercy\" stay in the sentence, so the protected-word count does not change.",
+  "mutated_text": "When we allow hard thoughts about the words and works of Jesus into our minds, we enter into temptation, and it will end in drawing back from the Lord and his mercy. The corrupt and wicked heart of man often makes the very thing that is the greatest comfort an occasion for taking offence. In the discourse just before, our Lord had promised eternal life to his followers. The disciples held on to that plain saying and resolved to cling to him, while others held on to the hard sayings and forsook him. Christ's doctrine is the word of eternal life, therefore we must live and die by it. If we forsake Christ, we forsake our own mercies. They believed that this Jesus was the Messiah promised to their fathers, the Son of the living God. When we are tempted to backslide or turn away, it is good to remember first principles and to keep to them. And let us always remember our Lord's searching question: Shall we go away and forsake our Redeemer? To whom can we go? He alone can give salvation through the forgiveness of sins. And this alone brings confidence, comfort, and joy, and makes fear and despondency flee away. It gains the only solid happiness in this world, and opens a way to the happiness of the next.",
+  "source_text_hash": "6bc275d57518f088d18278f010cfe4e3c50914bf5d4d1c60113043af18fb39f8",
+  "packet_hash": "3f6e021062bddbc84a4f8666a47c0469213465f8a22af35e2ca02819f835c188",
+  "mutator_version": "mutator.v2"
+}
