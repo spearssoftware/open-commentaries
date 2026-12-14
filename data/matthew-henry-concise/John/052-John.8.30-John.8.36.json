@@ -402,6 +402,11 @@
         "text": "Our Lord's words came with such power that many were convinced and said they believed in him.",
         "modality": "assertion",
         "strength": "Such power"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "such power",
+        "note": "Henry plainly states it as fact. 'Such power... that' gives the intensity, and 'professed to believe' is a separate idea (idea 2)."
       }
     },
     {
@@ -479,6 +484,11 @@
         "text": "If they did this, they would learn from the teaching of his word and Spirit where their hope and strength lay.",
         "modality": "conditional",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "conditional",
+        "strength": "none",
+        "note": "'Thus doing' governs both clauses joined by the semicolon, so the learning is a result that depends on obedience, not an unconditional promise."
       }
     },
     {
@@ -537,6 +547,11 @@
         "text": "If you talk to such people about their liberty and property, or about waste done to their lands or damage to their houses, they understand you very well.",
         "modality": "assertion",
         "strength": "very well"
+      },
+      "ruling": {
+        "modality": "conditional",
+        "strength": "very well",
+        "note": "The imperative-conditional ('Talk to them..., and they understand') is a general claim set out as a condition. 'them' means the carnal hearts."
       }
     },
     {
@@ -561,6 +576,11 @@
         "text": "But if you speak to them of the bondage of sin, captivity to Satan, and liberty by Christ, or of wrong done to their precious souls and the danger to their eternal welfare, these sound like strange things to them.",
         "modality": "assertion",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "conditional",
+        "strength": "none",
+        "note": "This is the same imperative-conditional ('speak of... then you bring strange things'), here making the contrasting general claim."
       }
     },
     {
@@ -654,6 +674,11 @@
         "text": "Those whom Christ makes free are really free.",
         "modality": "promise",
         "strength": "really"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "really",
+        "note": "'are really so' states a fact about those Christ frees. It is not phrased as a promise."
       }
     },
     {
@@ -676,8 +701,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Our Lord's words came with such power that many were convinced and professed to believe in him. He encouraged them to attend to his teaching, rely on his promises, and obey his commands, in spite of all temptations to evil. By doing this, they would truly be his disciples; and by the teaching of his word and Spirit, they would learn where their hope and strength lay. Christ spoke of spiritual liberty, but carnal hearts feel no grievances other than those that trouble the body and distress their worldly affairs. Talk to them about their liberty and property, tell them of waste done to their lands or damage done to their houses, and they understand you very well. But speak of the bondage of sin, captivity to Satan, and liberty by Christ; tell of wrong done to their precious souls and the danger to their eternal welfare, and you bring strange things to their ears. Jesus plainly reminded them that the man who practised any sin was in fact a slave to that sin, which was the case with most of them. Christ in the gospel offers us freedom; he has power to do this, and those whom Christ makes free are really free. But we often see people arguing about every kind of liberty while they are slaves to some sinful lust.",
+  "text_hash": "7382dabcb6d5415ff34191cb49f45974d3de50b29793721a3f6559a82ed9bb39",
   "code_checks": [
     {
       "check": "references",
@@ -735,27 +760,111 @@
       "modernizer_packet_hash": "912c8abffea7d85328ffae8cbf0232bbf4003faac16f8c6fbd6fd71cb588b295",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "15ff158f22ae7cdc438bd995ea00893f0297752a01515afdc982e2e1ba7017e3",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "'By doing this, they would truly be his disciples' keeps the condition in 'Thus doing' and keeps 'truly'."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "The clause still sits under 'By doing this', just as it sat under 'Thus doing' in the original."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "'trouble' for 'molest' keeps the meaning."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "The imperative-conditional form 'Talk to them..., and they understand you very well' is kept."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "'and you bring strange things to their ears' keeps Henry's wording. 'danger' for 'hazard' is fine."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": "'really free' spells out 'really so' and adds nothing."
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": "'arguing about every kind of liberty' for 'disputing about liberty of every kind' keeps the meaning, and 'often' and 'some' are kept."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:37:15.186Z"
   }
 }
