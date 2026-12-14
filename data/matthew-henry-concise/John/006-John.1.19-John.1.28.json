@@ -567,8 +567,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "John denies that he is the Christ, who was now expected and waited for. He came in the spirit and power of Elias, but he was not Elias in person. John was not that Prophet whom Moses said the Lord would raise up to them from among their brethren, like Moses. He was not the kind of prophet they expected, one who would rescue them from the Romans. He gave such an account of himself as might stir and awaken them to listen to him. He baptized the people with water as a profession of repentance, and as an outward sign of the spiritual blessings to be given to them by the Messiah. He was unworthy to do even the lowest service for the Messiah, who was in the midst of them, though they did not know him.",
+  "text_hash": "919a6054ba4109b2ea5a6615a254fd109856c709513ce0fab1e938f09b848212",
   "code_checks": [
     {
       "check": "references",
@@ -608,12 +608,14 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: profession (profession of faith)"
+      "detail": "still present: profession (profession of faith)",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"that Prophet\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"that Prophet\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -694,7 +696,7 @@
             "idea": 11,
             "detail": "\"The Messiah was in the midst of them, though they did not know him, and he was unworthy to do even the lowest service for him.\" The Messiah is now the subject of the sentence, so \"he was unworthy\" most naturally reads as the Messiah being unworthy. In Henry's relative clause (\"to whom he was unworthy\") it is clearly John who is unworthy.",
             "origin": "checker",
-            "status": "open"
+            "status": "closed"
           },
           {
             "type": "voice",
@@ -714,14 +716,77 @@
       "modernizer_packet_hash": "aacb9e4997db27abed3984c97ab556006b09f26a5b7ae4ffa80b2f7dd0646253",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "7b185134385b0429876fcf487a9d27ba355b02b0d5ebf6ebcce63cdcb6fd13d0",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "\"like Moses\" names the referent of Henry's \"like unto him\". The antecedent is unambiguously Moses, and the idea text uses the same wording."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "Earlier referent flag resolved. \"He was unworthy to do even the lowest service for the Messiah\" now has John as the subject, and the Messiah is named as the one served. The clause order changed, but the meaning did not."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
@@ -736,6 +801,6 @@
     "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T17:00:02.036Z"
   }
 }
