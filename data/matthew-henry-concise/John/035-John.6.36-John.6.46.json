@@ -27,28 +27,603 @@
       "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "8eec529f0ce54e94fb67659b3f370d58161673dac6a6c81cc0552ae7dd9f9f61",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "When the Holy Spirit teaches men to discover their guilt, their danger, and the remedy, this makes them willing and glad to come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "men",
+            "the Holy Spirit"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "That same discovery makes men willing to give up everything that hinders them from applying to him for salvation.",
+          "modality": "assertion",
+          "strength": "every thing",
+          "referents": [
+            "men",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Father's will is that not one of those given to the Son should be rejected or lost by him.",
+          "modality": "assertion",
+          "strength": "not one",
+          "referents": [
+            "the Father",
+            "the Son",
+            "those who were given to the Son",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "No one will come until Divine grace has subdued his heart and partly changed it.",
+          "modality": "assertion",
+          "strength": "no one",
+          "referents": [
+            "no one",
+            "Divine grace",
+            "his heart"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Therefore no one who comes will ever be cast out.",
+          "modality": "promise",
+          "strength": "no one; ever",
+          "referents": [
+            "no one who comes"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The gospel finds no one willing to be saved in the humbling, holy way it makes known.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the gospel",
+            "none"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "But God draws people by his word and the Holy Ghost.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "his word",
+            "the Holy Ghost"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Man's duty is to hear and learn, that is, to receive the grace offered and consent to the promise.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "man"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "No one had seen the Father except his beloved Son.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Father",
+            "his beloved Son"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Jews must expect to be taught by his inward power on their minds, by his word, and by the ministers he sent among them.",
+          "modality": "assertion",
+          "strength": "must",
+          "referents": [
+            "the Jews",
+            "his",
+            "the ministers whom he sent"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": [
+        "word and the Holy Ghost"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "8eec529f0ce54e94fb67659b3f370d58161673dac6a6c81cc0552ae7dd9f9f61",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Through the teaching of the Holy Spirit, people discover their guilt, their danger, and their remedy.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "men",
+            "the Holy Spirit"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "This discovery makes people willing and glad to come, and to give up everything that keeps them from turning to him for salvation.",
+          "modality": "assertion",
+          "strength": "every thing",
+          "referents": [
+            "men",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Father's will is that not one of those who were given to the Son should be rejected or lost by him.",
+          "modality": "assertion",
+          "strength": "not one",
+          "referents": [
+            "The Father",
+            "the Son",
+            "those who were given to the Son",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "No one will come until Divine grace has subdued his heart and partly changed it.",
+          "modality": "assertion",
+          "strength": "No one",
+          "referents": [
+            "No one",
+            "Divine grace",
+            "his heart"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Therefore no one who comes will ever be cast out.",
+          "modality": "promise",
+          "strength": "no one; ever",
+          "referents": [
+            "no one who comes"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The gospel finds no one willing to be saved in the humbling, holy way that it makes known.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The gospel",
+            "none"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "But God draws people with his word and the Holy Ghost.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "his word",
+            "the Holy Ghost"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Man's duty is to hear and learn, that is, to receive the grace offered and to consent to the promise.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "man"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "No one had seen the Father except his beloved Son.",
+          "modality": "assertion",
+          "strength": "None",
+          "referents": [
+            "the Father",
+            "his beloved Son"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Jews must expect to be taught by his inward power on their minds, by his word, and by the ministers he sent among them.",
+          "modality": "assertion",
+          "strength": "must",
+          "referents": [
+            "the Jews",
+            "his",
+            "the ministers whom he sent among them"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": [
+        "word and the Holy Ghost"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "When the Holy Spirit teaches men to discover their guilt, their danger, and the remedy, this makes them willing and glad to come.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "men",
+        "the Holy Spirit"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "That same discovery makes men willing to give up everything that hinders them from applying to him for salvation.",
+      "modality": "assertion",
+      "strength": "every thing",
+      "referents": [
+        "men",
+        "him"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "The Father's will is that not one of those given to the Son should be rejected or lost by him.",
+      "modality": "assertion",
+      "strength": "not one",
+      "referents": [
+        "the Father",
+        "the Son",
+        "those who were given to the Son",
+        "him",
+        "The Father"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "No one will come until Divine grace has subdued his heart and partly changed it.",
+      "modality": "assertion",
+      "strength": "no one",
+      "referents": [
+        "no one",
+        "Divine grace",
+        "his heart",
+        "No one"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Therefore no one who comes will ever be cast out.",
+      "modality": "promise",
+      "strength": "no one; ever",
+      "referents": [
+        "no one who comes"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "The gospel finds no one willing to be saved in the humbling, holy way it makes known.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the gospel",
+        "none",
+        "The gospel"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "But God draws people by his word and the Holy Ghost.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "God",
+        "his word",
+        "the Holy Ghost"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "Man's duty is to hear and learn, that is, to receive the grace offered and consent to the promise.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "man"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "No one had seen the Father except his beloved Son.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Father",
+        "his beloved Son"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "The Jews must expect to be taught by his inward power on their minds, by his word, and by the ministers he sent among them.",
+      "modality": "assertion",
+      "strength": "must",
+      "referents": [
+        "the Jews",
+        "his",
+        "the ministers whom he sent",
+        "the ministers whom he sent among them"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "The revelation of their guilt, danger, and remedy, by the teaching of the Holy Spirit, makes men willing and glad to come, and to give up everything that hinders them from applying to him for salvation. The Father's will is that not one of those who were given to the Son should be rejected or lost by him. No one will come until Divine grace has subdued his heart and partly changed it; therefore no one who comes will ever be cast out. The gospel finds no one willing to be saved in the humbling, holy way made known in it; but God draws with his word and the Holy Ghost, and man's duty is to hear and learn, that is, to receive the grace offered and consent to the promise. No one had seen the Father except his beloved Son; and the Jews must expect to be taught by his inward power on their minds, by his word, and by the ministers he sent among them.",
+  "text_hash": "e35b3571794ebc7e8b08f9254986e3a5cfe22e1c1b2694acc53c27a84a28267f",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.99 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "The revelation of their guilt, danger, and remedy, by the teaching of the Holy Spirit, makes men willing and glad to come, and to give up everything that hinders them from applying to him for salvation. The Father's will is that not one of those who were given to the Son should be rejected or lost by him. No one will come until Divine grace has subdued his heart and partly changed it; therefore no one who comes will ever be cast out. The gospel finds no one willing to be saved in the humbling, holy way made known in it; but God draws with his word and the Holy Ghost, and man's duty is to hear and learn, that is, to receive the grace offered and consent to the promise. No one had seen the Father except his beloved Son; and the Jews must expect to be taught by his inward power on their minds, by his word, and by the ministers he sent among them.",
+      "modernizer_packet_hash": "84549fd1296c81bd325f883bd98bab65616ccb52e1160c73004755e1e3195028",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "517d7a7807c59b5b9c877e984b880d6369d6eb19466857d7afcb7ac6e9cd39f4",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": "'discovery' became 'revelation', which matches the glossary's drifted-word sense ('reveal, make known'). The agent, the Holy Spirit, is kept."
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'everything that hinders them from applying to him' adds an implied object ('them'). Strength and referent ('him') are unchanged."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "'subdued his heart and partly changed it' is the same as 'subdued, and in part changed his heart'."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "The 'therefore' and 'no one ... ever' are kept."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'way made known in it' matches 'manner, made known therein'."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "The quotation 'word and the Holy Ghost' is kept word for word."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "'must expect' is kept, and the three means are kept. 'the ministers he sent' is the same as 'the ministers whom he sent'."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:19:51.373Z"
   }
 }
