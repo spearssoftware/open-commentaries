@@ -1,0 +1,12 @@
+{
+  "item": "exhortation_to_assertion--John.9.8-John.9.12",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.9.8-John.9.12",
+  "type": "exhortation_to_assertion",
+  "idea": 6,
+  "description": "Turned Henry's command to the reader into a plain statement. Before: \"Apply this spiritually.\" After: \"This holds true spiritually as well.\" The reader is no longer told to make the spiritual application; the sentence now just says the point is true spiritually.",
+  "mutated_text": "Those whose eyes are opened and whose hearts are cleansed by grace are known to be the same person, but they are widely different in character. They live as monuments to the Redeemer's glory, and they recommend his grace to all who desire the same precious salvation. It is good to observe the way and method of God's works, and they will appear all the more wonderful. This holds true spiritually as well. In the work of grace done on the soul we see the change, but we do not see the hand that makes it. The way of the Spirit is like that of the wind, which thou hearest the sound of, but canst not tell whence it comes, nor whither it goes.",
+  "source_text_hash": "df416a3e7f16697d677d17f58aa530beeacf51cf267987f608a0427d4f761c5f",
+  "packet_hash": "6851c572f2bc3ae7ceecd7255f4221c01ee3ffe7e6dcec2704861c829a85025a",
+  "mutator_version": "mutator.v2"
+}

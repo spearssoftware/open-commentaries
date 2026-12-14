@@ -1,0 +1,12 @@
+{
+  "item": "question_to_statement--John.5.1-John.5.9",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.5.1-John.5.9",
+  "type": "question_to_statement",
+  "idea": 7,
+  "description": "Turned Henry's rhetorical question into a direct statement. Before: \"Should we, who perhaps for many years have hardly known what it is to be sick for a day, complain about one tiring night, when many others, better than we are, have hardly known what it is to be well for a day?\" After: \"We, who perhaps for many years have hardly known what it is to be sick for a day, should not complain about one tiring night, when many others, better than we are, have hardly known what it is to be well for a day.\"",
+  "mutated_text": "By nature we are all impotent folk in spiritual things: blind, halt, and withered. But full provision is made for our cure, if we attend to it. An angel went down and troubled the water, and whatever the disease was, this water cured it; but only the one who stepped in first received the benefit. This teaches us to be careful not to let an opportunity slip by that may never return. The man had lost the use of his limbs for thirty-eight years. We, who perhaps for many years have hardly known what it is to be sick for a day, should not complain about one tiring night, when many others, better than we are, have hardly known what it is to be well for a day. Christ singled this one out from the rest. Those who have been long in affliction may comfort themselves that God keeps count of how long. Notice that this man speaks of the unkindness of those around him without any peevish remarks. Just as we should be thankful, so we should be patient. Our Lord Jesus cures him, though he neither asked for it nor thought of it. \"Arise, and walk.\" God's command, \"Turn and live\" and \"Make ye a new heart,\" no more assumes that we have power without the grace of God, his distinguishing grace, than this command assumed such power in the impotent man. It was by the power of Christ, and he must have all the glory. What a joyful surprise for the poor cripple to find himself suddenly so at ease, so strong, so able to help himself! The proof of spiritual cure is our rising and walking. If Christ has healed our spiritual diseases, let us go wherever he sends us, take up whatever he lays on us, and walk before him.",
+  "source_text_hash": "0de930526335bfec90be436296fb85b34582c7aa28d8d59534e7349990600153",
+  "packet_hash": "178064ee2f0683987997b23101ea751214cd67793f5fa365f81945a65eab0a7a",
+  "mutator_version": "mutator.v2"
+}

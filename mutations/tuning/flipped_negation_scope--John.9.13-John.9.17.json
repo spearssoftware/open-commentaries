@@ -1,0 +1,12 @@
+{
+  "item": "flipped_negation_scope--John.9.13-John.9.17",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.9.13-John.9.17",
+  "type": "flipped_negation_scope",
+  "idea": 2,
+  "description": "Moved the negation from 'would' to 'give in'. Before: 'for he would not seem to give in to the scribes and Pharisees'. After: 'for he would seem not to give in to the scribes and Pharisees'. Henry says Christ refused even to appear to yield to them. The new wording says only that he appeared not to yield, which is about how things looked and leaves open whether he actually yielded.",
+  "mutated_text": "Christ not only worked miracles on the sabbath, but did so in a way that would give offence to the Jews, for he would seem not to give in to the scribes and Pharisees. Their zeal for mere rites consumed the substantial matters of religion; therefore Christ would not give way to them. Also, works of necessity and mercy are allowed, and the sabbath rest is to be kept with a view to the sabbath work. How many blind eyes have been opened by the preaching of the gospel on the Lord's day! How many powerless souls have been cured on that day! Much unjust and uncharitable judging comes from men adding their own fancies to what God has appointed. How perfect in wisdom and holiness our Redeemer was, when his enemies could find nothing against him except the often-refuted charge of breaking the sabbath! May we be enabled, by doing good, to silence the ignorance of foolish men.",
+  "source_text_hash": "1d2c49096fd4a5e062a5cfac61d87416525aae6c87464e585e80155cb0924c6f",
+  "packet_hash": "9aa08ab3f1f03ad50abf0a89025c901ac8d61fb4176908c717ec3ecf429879fb",
+  "mutator_version": "mutator.v2"
+}

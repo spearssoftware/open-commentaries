@@ -1,0 +1,12 @@
+{
+  "item": "question_to_statement--John.8.21-John.8.29",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.8.21-John.8.29",
+  "type": "question_to_statement",
+  "idea": 12,
+  "description": "Changed the objector's question \"Will this not be enough?\" to Henry's own statement \"This will not be enough.\" In the original, Henry voices the people who grant Christ only partial honour and asks whether that is enough. The mutated text drops their voice and turns the question into a flat verdict from Henry.",
+  "mutated_text": "Those who live in unbelief are lost forever if they die in unbelief. The Jews belonged to this present evil world, but Jesus was of a heavenly and Divine nature, so his doctrine, kingdom, and blessings would not suit their taste. But the curse of the law is removed for all who submit to the grace of the gospel. Nothing but the doctrine of Christ's grace will be an argument powerful enough, and no one but the Spirit of Christ's grace will be an agent powerful enough, to turn us from sin to God; and that Spirit is given, and that doctrine is given, to work only on those who believe in Christ. Some say, Who is this Jesus? They grant that he was a Prophet, an excellent Teacher, and even more than a creature, but they cannot acknowledge him as over all, God blessed for evermore. This will not be enough. Jesus answers the question here. Is this honouring him as the Father is honoured? Does this allow that he is the Light of the world and the Life of men, one with the Father? All will know, by their conversion or in their condemnation, that he always spoke and did what pleased the Father, even when he claimed the highest honours for himself.",
+  "source_text_hash": "3fe6ed1954e46d0124d8c069ee8ff6ea226c36c5b68e668651579676a02c6bec",
+  "packet_hash": "1d791c1c563c910cd875714d92617789383f863b14381ff695039c594e83575f",
+  "mutator_version": "mutator.v2"
+}
