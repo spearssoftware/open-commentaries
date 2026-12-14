@@ -26,9 +26,900 @@
     "Has Christ healed our spiritual diseases, let us go wherever he sends us, and take up whatever he lays upon us; and walk before him."
   ],
   "references": [],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "Arise, and walk.",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "Turn and live",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "Make ye a new heart",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "impotent folk",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "blind, halt, and withered",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "troubled the water",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "23a929a112d3161267118a51c3858e8a38104fcb9133b3f70fc04beedb0b2e70",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "By nature we are all helpless in spiritual things: blind, lame, and withered.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "We"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "But full provision is made for our cure, if we attend to it.",
+          "modality": "conditional",
+          "strength": "full",
+          "referents": [
+            "our",
+            "we"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "An angel went down and stirred the water, and the water cured whatever disease a person had.",
+          "modality": "assertion",
+          "strength": "soever",
+          "referents": [
+            "An angel",
+            "this water"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Only the one who stepped in first was helped.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "he that first stepped in"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This teaches us to take care not to let slip an opportunity that may never come again.",
+          "modality": "exhortation",
+          "strength": "never",
+          "referents": [
+            "us",
+            "a season"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The man had been unable to use his limbs for thirty-eight years.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The man"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Should we, who perhaps for many years have hardly known what it is to be sick for a day, complain of one tiring night, when many others who are better than we are have hardly known what it is to be well for a day?",
+          "modality": "question",
+          "strength": "perhaps; scarcely",
+          "referents": [
+            "we",
+            "many others, better than we"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ picked out this one man from the rest.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "this one"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Those who have suffered a long time may take comfort that God keeps count of how long.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "Those long in affliction",
+            "God"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "This man speaks of the unkindness of the people around him without any bitter complaint.",
+          "modality": "assertion",
+          "strength": "without any",
+          "referents": [
+            "this man",
+            "those about him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Just as we should be thankful, we should also be patient.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Our Lord Jesus cures him even though the man neither asked for it nor thought of it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord Jesus",
+            "him",
+            "he"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Jesus tells him: \"Arise, and walk.\"",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord Jesus",
+            "him"
+          ],
+          "sentences": [
+            9,
+            10
+          ]
+        },
+        {
+          "text": "God's commands \"Turn and live\" and \"Make ye a new heart\" do not assume we have power without God's grace, his distinguishing grace, any more than this command assumed the helpless man had such power.",
+          "modality": "assertion",
+          "strength": "no more",
+          "referents": [
+            "God's command",
+            "us",
+            "the impotent man"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "It was by the power of Christ that the man was healed.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Christ must have all the glory.",
+          "modality": "assertion",
+          "strength": "must; all",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "What a joyful surprise it was for the poor cripple to find himself suddenly so comfortable, so strong, and so able to help himself!",
+          "modality": "assertion",
+          "strength": "so",
+          "referents": [
+            "the poor cripple"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "The proof of a spiritual cure is that we rise and walk.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "If Christ has healed our spiritual diseases, let us go wherever he sends us, take up whatever he lays on us, and walk before him.",
+          "modality": "conditional",
+          "strength": "wherever; whatever",
+          "referents": [
+            "Christ",
+            "us",
+            "he"
+          ],
+          "sentences": [
+            14
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Arise, and walk.",
+        "Turn and live",
+        "Make ye a new heart"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "23a929a112d3161267118a51c3858e8a38104fcb9133b3f70fc04beedb0b2e70",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "By nature we are all helpless in spiritual things: blind, lame, and withered.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "We"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "If we pay attention to it, full provision has been made for our cure.",
+          "modality": "conditional",
+          "strength": "full",
+          "referents": [
+            "our",
+            "we"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "An angel went down and stirred the water, and the water cured whatever disease a person had.",
+          "modality": "assertion",
+          "strength": "what disease soever",
+          "referents": [
+            "An angel",
+            "the water"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Only the person who stepped in first was helped.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "he that first stepped in"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This teaches us to take care not to let slip an opportunity that may never come back.",
+          "modality": "exhortation",
+          "strength": "never",
+          "referents": [
+            "us",
+            "a season"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The man had been unable to use his limbs for thirty-eight years.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The man"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Should we, who perhaps for many years have hardly known what it is to be sick for a day, complain about one tiring night, when many others who are better than we are have hardly known what it is to be well for a day?",
+          "modality": "question",
+          "strength": "perhaps; scarcely; many",
+          "referents": [
+            "we",
+            "many others, better than we"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ picked out this one man from the rest.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "this one"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Those who have suffered long may take comfort that God keeps count of how long.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "Those long in affliction",
+            "God"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "This man speaks of the unkindness of the people around him without any bitter complaint.",
+          "modality": "assertion",
+          "strength": "without any",
+          "referents": [
+            "this man",
+            "those about him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Just as we should be thankful, we should also be patient.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Our Lord Jesus cures him even though he neither asked for it nor thought of it.",
+          "modality": "assertion",
+          "strength": "neither ... nor",
+          "referents": [
+            "Our Lord Jesus",
+            "him",
+            "he"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Christ's command to the man: \"Arise, and walk.\"",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Arise, and walk"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "God's commands, \"Turn and live\" and \"Make ye a new heart,\" do not assume that we have power without God's grace, his distinguishing grace, any more than this command assumed that the helpless man had such power.",
+          "modality": "assertion",
+          "strength": "no more",
+          "referents": [
+            "God's command",
+            "us",
+            "the impotent man"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "The cure was by the power of Christ, and he must have all the glory.",
+          "modality": "assertion",
+          "strength": "must; all",
+          "referents": [
+            "Christ",
+            "he"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "What a joyful surprise it was to the poor crippled man to find himself suddenly so comfortable, so strong, and so able to help himself!",
+          "modality": "assertion",
+          "strength": "so",
+          "referents": [
+            "the poor cripple",
+            "himself"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "The proof of a spiritual cure is our rising and walking.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "If Christ has healed our spiritual diseases, let us go wherever he sends us, take up whatever he lays on us, and walk before him.",
+          "modality": "conditional",
+          "strength": "wherever; whatever",
+          "referents": [
+            "Christ",
+            "he",
+            "us"
+          ],
+          "sentences": [
+            14
+          ]
+        }
+      ],
+      "quote_spans": [
+        "impotent folk",
+        "blind, halt, and withered",
+        "troubled the water",
+        "Arise, and walk.",
+        "Turn and live",
+        "Make ye a new heart"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "By nature we are all helpless in spiritual things: blind, lame, and withered.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "We"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "But full provision is made for our cure, if we attend to it.",
+      "modality": "conditional",
+      "strength": "full",
+      "referents": [
+        "our",
+        "we"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "An angel went down and stirred the water, and the water cured whatever disease a person had.",
+      "modality": "assertion",
+      "strength": "soever",
+      "referents": [
+        "An angel",
+        "this water",
+        "the water"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "An angel went down and stirred the water, and the water cured whatever disease a person had.",
+        "modality": "assertion",
+        "strength": "what disease soever"
+      }
+    },
+    {
+      "n": 4,
+      "text": "Only the one who stepped in first was helped.",
+      "modality": "assertion",
+      "strength": "only",
+      "referents": [
+        "he that first stepped in"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "This teaches us to take care not to let slip an opportunity that may never come again.",
+      "modality": "exhortation",
+      "strength": "never",
+      "referents": [
+        "us",
+        "a season"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "The man had been unable to use his limbs for thirty-eight years.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The man"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Should we, who perhaps for many years have hardly known what it is to be sick for a day, complain of one tiring night, when many others who are better than we are have hardly known what it is to be well for a day?",
+      "modality": "question",
+      "strength": "perhaps; scarcely",
+      "referents": [
+        "we",
+        "many others, better than we"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Should we, who perhaps for many years have hardly known what it is to be sick for a day, complain about one tiring night, when many others who are better than we are have hardly known what it is to be well for a day?",
+        "modality": "question",
+        "strength": "perhaps; scarcely; many"
+      }
+    },
+    {
+      "n": 8,
+      "text": "Christ picked out this one man from the rest.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "this one"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Those who have suffered a long time may take comfort that God keeps count of how long.",
+      "modality": "promise",
+      "strength": "none",
+      "referents": [
+        "Those long in affliction",
+        "God"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "This man speaks of the unkindness of the people around him without any bitter complaint.",
+      "modality": "assertion",
+      "strength": "without any",
+      "referents": [
+        "this man",
+        "those about him"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "Just as we should be thankful, we should also be patient.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "Our Lord Jesus cures him even though the man neither asked for it nor thought of it.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Our Lord Jesus",
+        "him",
+        "he"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Our Lord Jesus cures him even though he neither asked for it nor thought of it.",
+        "modality": "assertion",
+        "strength": "neither ... nor"
+      }
+    },
+    {
+      "n": 13,
+      "text": "Jesus tells him: \"Arise, and walk.\"",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Our Lord Jesus",
+        "him"
+      ],
+      "sentences": [
+        9,
+        10
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "Christ's command to the man: \"Arise, and walk.\"",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Arise, and walk"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "God's commands \"Turn and live\" and \"Make ye a new heart\" do not assume we have power without God's grace, his distinguishing grace, any more than this command assumed the helpless man had such power.",
+      "modality": "assertion",
+      "strength": "no more",
+      "referents": [
+        "God's command",
+        "us",
+        "the impotent man"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "It was by the power of Christ that the man was healed.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 17,
+      "text": "Christ must have all the glory.",
+      "modality": "assertion",
+      "strength": "must; all",
+      "referents": [
+        "he",
+        "Christ"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "What a joyful surprise it was for the poor cripple to find himself suddenly so comfortable, so strong, and so able to help himself!",
+      "modality": "assertion",
+      "strength": "so",
+      "referents": [
+        "the poor cripple",
+        "himself"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 19,
+      "text": "The proof of a spiritual cure is that we rise and walk.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "our"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 20,
+      "text": "If Christ has healed our spiritual diseases, let us go wherever he sends us, take up whatever he lays on us, and walk before him.",
+      "modality": "conditional",
+      "strength": "wherever; whatever",
+      "referents": [
+        "Christ",
+        "us",
+        "he"
+      ],
+      "sentences": [
+        14
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -42,7 +933,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

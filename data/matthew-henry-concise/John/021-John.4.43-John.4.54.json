@@ -30,28 +30,1046 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "8660577ebae06b6ec36239f970073e5f03516c772dd3f50d4a6a3794bdd09434",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "The father was a nobleman, yet his son was sick.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the father",
+            "the son"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Honours and titles do not protect anyone from sickness and death.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "honours and titles"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The greatest men must go to God themselves.",
+          "modality": "assertion",
+          "strength": "must",
+          "referents": [
+            "the greatest men"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The greatest men must become beggars before God.",
+          "modality": "assertion",
+          "strength": "must",
+          "referents": [
+            "the greatest men"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The nobleman did not stop asking until his request was granted.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the nobleman"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "At first, though, he showed how weak his faith in Christ's power was.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "It is hard for us to convince ourselves that distance in time and place does not hinder the knowledge, mercy, and power of our Lord Jesus.",
+          "modality": "assertion",
+          "strength": "hard",
+          "referents": [
+            "ourselves",
+            "our Lord Jesus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Christ gave an answer of peace.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "When Christ says that the soul lives, his saying so makes it alive.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the soul"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The father went his way, and this showed that his faith was sincere.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the father",
+            "his"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Being satisfied, he did not hurry home that night but returned as someone whose mind was at ease.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "His servants met him with the news that the child had recovered.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his servants",
+            "him",
+            "the child"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Good news will meet those who hope in God's word.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "those that hope in God's word"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Carefully comparing the works of Jesus with his word will confirm our faith.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "Jesus",
+            "our faith"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Bringing the cure to the family brought salvation to it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the family"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "In this way, experiencing the power of one word of Christ may settle Christ's authority in the soul.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "Christ",
+            "the soul"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "The whole family believed as well.",
+          "modality": "assertion",
+          "strength": "whole",
+          "referents": [
+            "the whole family"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "The miracle made Jesus dear to them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the miracle",
+            "Jesus",
+            "them"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "The knowledge of Christ still spreads through families.",
+          "modality": "assertion",
+          "strength": "still",
+          "referents": [
+            "the knowledge of Christ",
+            "families"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Men find health and salvation for their souls.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "men",
+            "their souls"
+          ],
+          "sentences": [
+            17
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "8660577ebae06b6ec36239f970073e5f03516c772dd3f50d4a6a3794bdd09434",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "The father was a nobleman, yet his son was sick.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the father",
+            "the son"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Honours and titles do not protect anyone from sickness and death.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "honours and titles"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Even the greatest men must go to God themselves.",
+          "modality": "assertion",
+          "strength": "must",
+          "referents": [
+            "the greatest men"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The greatest men must become beggars before God.",
+          "modality": "assertion",
+          "strength": "must",
+          "referents": [
+            "the greatest men"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The nobleman did not stop asking until his request was granted.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the nobleman"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "But at first he showed how weak his faith in Christ's power was.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "It is hard for us to believe that distance of time and place does not hinder our Lord Jesus' knowledge, mercy, and power.",
+          "modality": "assertion",
+          "strength": "hard",
+          "referents": [
+            "ourselves",
+            "our Lord Jesus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Christ gave an answer of peace.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "When Christ says that the soul lives, his saying makes it alive.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the soul"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The father went his way, and this showed that his faith was sincere.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the father"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Being satisfied, he did not hurry home that night, but went back with a mind at ease.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "His servants met him with news that the child had recovered.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his servants",
+            "the child"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Good news will meet those who hope in God's word.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "those that hope in God's word"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Carefully comparing what Jesus does with what he says will strengthen our faith.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "the works of Jesus",
+            "his word",
+            "our faith"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Bringing the cure to the family brought salvation to it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the family"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "So experiencing the power of one word of Christ may establish Christ's authority in the soul.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "Christ",
+            "the soul"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "The whole family believed as well.",
+          "modality": "assertion",
+          "strength": "whole",
+          "referents": [
+            "the whole family"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "The miracle made Jesus dear to them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the miracle",
+            "Jesus",
+            "them"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "The knowledge of Christ still spreads through families.",
+          "modality": "assertion",
+          "strength": "still",
+          "referents": [
+            "the knowledge of Christ",
+            "families"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Men find health and salvation for their souls.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "men"
+          ],
+          "sentences": [
+            17
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "The father was a nobleman, yet his son was sick.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the father",
+        "the son"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Honours and titles do not protect anyone from sickness and death.",
+      "modality": "assertion",
+      "strength": "no",
+      "referents": [
+        "honours and titles"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "The greatest men must go to God themselves.",
+      "modality": "assertion",
+      "strength": "must",
+      "referents": [
+        "the greatest men"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "The greatest men must become beggars before God.",
+      "modality": "assertion",
+      "strength": "must",
+      "referents": [
+        "the greatest men"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "The nobleman did not stop asking until his request was granted.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the nobleman"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "At first, though, he showed how weak his faith in Christ's power was.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "Christ"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "It is hard for us to convince ourselves that distance in time and place does not hinder the knowledge, mercy, and power of our Lord Jesus.",
+      "modality": "assertion",
+      "strength": "hard",
+      "referents": [
+        "ourselves",
+        "our Lord Jesus"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "Christ gave an answer of peace.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "When Christ says that the soul lives, his saying so makes it alive.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "the soul"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "The father went his way, and this showed that his faith was sincere.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the father",
+        "his"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "Being satisfied, he did not hurry home that night but returned as someone whose mind was at ease.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "His servants met him with the news that the child had recovered.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "his servants",
+        "him",
+        "the child"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "Good news will meet those who hope in God's word.",
+      "modality": "promise",
+      "strength": "will",
+      "referents": [
+        "those that hope in God's word"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "Carefully comparing the works of Jesus with his word will confirm our faith.",
+      "modality": "promise",
+      "strength": "will",
+      "referents": [
+        "Jesus",
+        "our faith",
+        "the works of Jesus",
+        "his word"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "Bringing the cure to the family brought salvation to it.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the family"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "In this way, experiencing the power of one word of Christ may settle Christ's authority in the soul.",
+      "modality": "assertion",
+      "strength": "may",
+      "referents": [
+        "Christ",
+        "the soul"
+      ],
+      "sentences": [
+        14
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 17,
+      "text": "The whole family believed as well.",
+      "modality": "assertion",
+      "strength": "whole",
+      "referents": [
+        "the whole family"
+      ],
+      "sentences": [
+        15
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "The miracle made Jesus dear to them.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the miracle",
+        "Jesus",
+        "them"
+      ],
+      "sentences": [
+        16
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 19,
+      "text": "The knowledge of Christ still spreads through families.",
+      "modality": "assertion",
+      "strength": "still",
+      "referents": [
+        "the knowledge of Christ",
+        "families"
+      ],
+      "sentences": [
+        17
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 20,
+      "text": "Men find health and salvation for their souls.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "men",
+        "their souls"
+      ],
+      "sentences": [
+        17
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "The father was a nobleman, yet his son was sick. Honours and titles are no protection from sickness and death. The greatest men must go to God themselves; they must become beggars. The nobleman did not stop asking until he succeeded. But at first he revealed the weakness of his faith in the power of Christ. It is hard to convince ourselves that distance in time and place is no hindrance to the knowledge, mercy, and power of our Lord Jesus. Christ gave an answer of peace. When Christ says that the soul lives, Christ's saying so makes it alive. The father went his way, which showed that his faith was sincere. Being satisfied, he did not hurry home that night, but returned as someone at ease in his own mind. His servants met him with the news that the child had recovered. Good news will meet those who hope in God's word. Carefully comparing the works of Jesus with his word will confirm our faith. And bringing the cure to the family brought salvation to it. In this way, experiencing the power of one word of Christ may settle the authority of Christ in the soul. The whole family believed as well. The miracle made Jesus dear to them. The knowledge of Christ still spreads through families, and men find health and salvation for their souls.",
+  "text_hash": "7ed9ede9346916554bf5bb5fee94c5ae2a04e95a270dd2b573bcd6b634f404e5",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.02 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "The father was a nobleman, yet his son was sick. Honours and titles are no protection from sickness and death. The greatest men must go to God themselves; they must become beggars. The nobleman did not stop asking until he succeeded. But at first he revealed the weakness of his faith in the power of Christ. It is hard to convince ourselves that distance in time and place is no hindrance to the knowledge, mercy, and power of our Lord Jesus. Christ gave an answer of peace. When Christ says that the soul lives, his saying so makes it alive. The father went his way, which showed that his faith was sincere. Being satisfied, he did not hurry home that night, but returned as someone at ease in his own mind. His servants met him with the news that the child had recovered. Good news will meet those who hope in God's word. Carefully comparing the works of Jesus with his word will confirm our faith. And bringing the cure to the family brought salvation to it. In this way, experiencing the power of one word of Christ may settle the authority of Christ in the soul. The whole family believed as well. The miracle made Jesus dear to them. The knowledge of Christ still spreads through families, and men find health and salvation for their souls.",
+      "modernizer_packet_hash": "949897b11b85a2ee8d8f7aeedad9afb6de531539fb7c8248cec727ef08141693",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "The father was a nobleman, yet his son was sick. Honours and titles are no protection from sickness and death. The greatest men must go to God themselves; they must become beggars. The nobleman did not stop asking until he succeeded. But at first he revealed the weakness of his faith in the power of Christ. It is hard to convince ourselves that distance in time and place is no hindrance to the knowledge, mercy, and power of our Lord Jesus. Christ gave an answer of peace. When Christ says that the soul lives, Christ's saying so makes it alive. The father went his way, which showed that his faith was sincere. Being satisfied, he did not hurry home that night, but returned as someone at ease in his own mind. His servants met him with the news that the child had recovered. Good news will meet those who hope in God's word. Carefully comparing the works of Jesus with his word will confirm our faith. And bringing the cure to the family brought salvation to it. In this way, experiencing the power of one word of Christ may settle the authority of Christ in the soul. The whole family believed as well. The miracle made Jesus dear to them. The knowledge of Christ still spreads through families, and men find health and salvation for their souls.",
+      "modernizer_packet_hash": "f045f7158f62ded21c666cea8a46c11946361e3a8d25f27f20f24abb551487b6",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "53be09fb58707cb81a616233c8efbe37acc25d3938c4dd0f317c3c9dffe47fc1",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:05:18.606Z"
   }
 }
