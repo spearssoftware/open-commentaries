@@ -337,8 +337,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "John tells of the miracle of feeding the multitude because of its connection to the discourse that follows. Notice the effect this miracle had on the people. Even the common Jews expected the Messiah to come into the world and to be a great Prophet. The Pharisees despised them as people who did not know the law; but they knew most about Him who is the end of the law. Yet men may acknowledge Christ as that Prophet and still turn a deaf ear to him.",
+  "text_hash": "4f807b22965e70fd3b59fbc7ffdf5ef58c10a8e66e368cac7ffff9ef430370a6",
   "code_checks": [
     {
       "check": "references",
@@ -378,7 +378,8 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: end (purpose, goal (where Henry means purpose))"
+      "detail": "still present: end (purpose, goal (where Henry means purpose))",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
@@ -444,7 +445,7 @@
             "idea": 5,
             "detail": "\"looked down on them\" is softer than Henry's \"despised them\". Despising means contempt, while looking down on only means regarding as inferior. Use \"despised\" or \"held them in contempt\".",
             "origin": "checker",
-            "status": "open"
+            "status": "closed"
           }
         ]
       }
@@ -458,14 +459,57 @@
       "modernizer_packet_hash": "9d35c3f13295eb0991f8983b6fb9765fe46eb1b2157ddea449a66ac5635589fb",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "1e644dbcf60fe70ce728faddbee5e8542005ac80b2d5c7cd68aa85dc4dc4482d",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "Earlier flag resolved: the text now reads \"despised them\", which keeps Henry's contempt."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
@@ -480,6 +524,6 @@
     "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T20:49:04.364Z"
   }
 }
