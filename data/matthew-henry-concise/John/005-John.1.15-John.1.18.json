@@ -28,10 +28,777 @@
       "kjv_text": "Not purloining, but shewing all good fidelity; that they may adorn the doctrine of God our Saviour in all things.",
       "bsb_text": "not stealing from them, but showing all good faith, so that in every respect they will adorn the teaching about God our Savior.",
       "bsb_note": null
+    },
+    {
+      "span": "even grace",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "even grace,",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "holy, just, and good",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "d4a49da066829130c0846466880a80e7a095b9a0cf3c2641785cc797394e4b6a",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "In the order of time and in starting his work, Christ came after John.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "John"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "In every other way Christ was before John.",
+          "modality": "assertion",
+          "strength": "every",
+          "referents": [
+            "Christ",
+            "he",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "This expression shows that Jesus existed before he appeared on earth as a man.",
+          "modality": "assertion",
+          "strength": "clearly",
+          "referents": [
+            "Jesus",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "All fulness dwells in him.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Only from his fulness do fallen sinners have, and will receive, by faith, everything that makes them wise, strong, holy, useful, and happy.",
+          "modality": "assertion",
+          "strength": "alone; all",
+          "referents": [
+            "fallen sinners",
+            "them"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Everything we receive through Christ is summed up in one word: grace.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "our",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We have received \"even grace,\" a gift so great, so rich, and so invaluable.",
+          "modality": "assertion",
+          "strength": "so great, so rich, so invaluable",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "This grace is God's good will toward us and God's good work in us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "grace",
+            "God",
+            "us"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The law of God is holy, just, and good.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the law of God"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "We should make proper use of the law.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we",
+            "it"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "We cannot get pardon, righteousness, or strength from the law.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "it"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The law teaches us to adorn the doctrine of God our Saviour.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "us"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The law cannot take the place of that doctrine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "that doctrine"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "No mercy comes from God to sinners except through Jesus Christ.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "God",
+            "sinners",
+            "Jesus Christ"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "As no mercy comes except through Christ, so no one can come to the Father except by him.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "no man",
+            "the Father",
+            "him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "No one can know God except as he is made known in the only begotten and beloved Son.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "no man",
+            "God",
+            "he",
+            "the only begotten and beloved Son"
+          ],
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "quote_spans": [
+        "even grace",
+        "adorn the doctrine of God our Saviour"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "d4a49da066829130c0846466880a80e7a095b9a0cf3c2641785cc797394e4b6a",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "In order of time and in starting his work, Christ came after John.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "John"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "In every other way, Christ was before John.",
+          "modality": "assertion",
+          "strength": "every",
+          "referents": [
+            "Christ",
+            "John",
+            "he",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The expression clearly shows that Jesus existed before he appeared on earth as a man.",
+          "modality": "assertion",
+          "strength": "clearly",
+          "referents": [
+            "The expression",
+            "Jesus",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "All fullness lives in him.",
+          "modality": "assertion",
+          "strength": "All",
+          "referents": [
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "From that fullness alone, fallen sinners have, and will receive, by faith, everything that makes them wise, strong, holy, useful, and happy.",
+          "modality": "promise",
+          "strength": "alone; all",
+          "referents": [
+            "fallen sinners",
+            "them"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Everything we receive from Christ is summed up in one word: grace.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Our receivings",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We have received \"even grace,\" a gift so great, so rich, and so invaluable.",
+          "modality": "assertion",
+          "strength": "so great, so rich, so invaluable",
+          "referents": [
+            "we",
+            "grace"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "This grace is God's good will toward us and God's good work in us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "grace",
+            "God",
+            "us"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "God's law is holy, just, and good.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The law of God"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "We should use the law properly.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we",
+            "it"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "But we cannot get pardon, righteousness, or strength from the law.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "we",
+            "it"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The law teaches us to adorn the doctrine of God our Saviour.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "It",
+            "us"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "But the law cannot take the place of that doctrine.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "it",
+            "that doctrine"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "No mercy comes from God to sinners except through Jesus Christ.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "God",
+            "sinners",
+            "Jesus Christ"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Just as no mercy comes except through Jesus Christ, no one can come to the Father except by him.",
+          "modality": "assertion",
+          "strength": "no man",
+          "referents": [
+            "no man",
+            "the Father",
+            "him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "No one can know God except as he is made known in the only begotten and beloved Son.",
+          "modality": "assertion",
+          "strength": "no man",
+          "referents": [
+            "no man",
+            "God",
+            "he",
+            "the only begotten and beloved Son"
+          ],
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "quote_spans": [
+        "even grace,",
+        "adorn the doctrine of God our Saviour",
+        "holy, just, and good"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "In the order of time and in starting his work, Christ came after John.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "John"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "In every other way Christ was before John.",
+      "modality": "assertion",
+      "strength": "every",
+      "referents": [
+        "Christ",
+        "he",
+        "him",
+        "John"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "This expression shows that Jesus existed before he appeared on earth as a man.",
+      "modality": "assertion",
+      "strength": "clearly",
+      "referents": [
+        "Jesus",
+        "he",
+        "The expression"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "All fulness dwells in him.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "him"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Only from his fulness do fallen sinners have, and will receive, by faith, everything that makes them wise, strong, holy, useful, and happy.",
+      "modality": "assertion",
+      "strength": "alone; all",
+      "referents": [
+        "fallen sinners",
+        "them"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "From that fullness alone, fallen sinners have, and will receive, by faith, everything that makes them wise, strong, holy, useful, and happy.",
+        "modality": "promise",
+        "strength": "alone; all"
+      }
+    },
+    {
+      "n": 6,
+      "text": "Everything we receive through Christ is summed up in one word: grace.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "our",
+        "Christ",
+        "Our receivings"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "We have received \"even grace,\" a gift so great, so rich, and so invaluable.",
+      "modality": "assertion",
+      "strength": "so great, so rich, so invaluable",
+      "referents": [
+        "we",
+        "grace"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "This grace is God's good will toward us and God's good work in us.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "grace",
+        "God",
+        "us"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "The law of God is holy, just, and good.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the law of God",
+        "The law of God"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "We should make proper use of the law.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "we",
+        "it"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "We cannot get pardon, righteousness, or strength from the law.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "we",
+        "it"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "But we cannot get pardon, righteousness, or strength from the law.",
+        "modality": "assertion",
+        "strength": "cannot"
+      }
+    },
+    {
+      "n": 12,
+      "text": "The law teaches us to adorn the doctrine of God our Saviour.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "it",
+        "us",
+        "It"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "The law cannot take the place of that doctrine.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "it",
+        "that doctrine"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "But the law cannot take the place of that doctrine.",
+        "modality": "assertion",
+        "strength": "cannot"
+      }
+    },
+    {
+      "n": 14,
+      "text": "No mercy comes from God to sinners except through Jesus Christ.",
+      "modality": "assertion",
+      "strength": "no",
+      "referents": [
+        "God",
+        "sinners",
+        "Jesus Christ"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "As no mercy comes except through Christ, so no one can come to the Father except by him.",
+      "modality": "assertion",
+      "strength": "no",
+      "referents": [
+        "no man",
+        "the Father",
+        "him"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Just as no mercy comes except through Jesus Christ, no one can come to the Father except by him.",
+        "modality": "assertion",
+        "strength": "no man"
+      }
+    },
+    {
+      "n": 16,
+      "text": "No one can know God except as he is made known in the only begotten and beloved Son.",
+      "modality": "assertion",
+      "strength": "no",
+      "referents": [
+        "no man",
+        "God",
+        "he",
+        "the only begotten and beloved Son"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "No one can know God except as he is made known in the only begotten and beloved Son.",
+        "modality": "assertion",
+        "strength": "no man"
+      }
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -45,7 +812,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

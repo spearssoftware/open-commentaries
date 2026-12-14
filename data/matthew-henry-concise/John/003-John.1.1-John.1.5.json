@@ -677,6 +677,11 @@
         "text": "We pray this so that we may walk in this Light, and so be made wise unto salvation by faith in Jesus Christ.",
         "modality": "exhortation",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "without ceasing",
+        "note": "The whole sentence is governed by 'Let us pray without ceasing'. Walking in the Light and being made wise unto salvation are the purposes of that prayer, so the exhortation and its intensity cover the whole sentence."
       }
     },
     {
@@ -699,27 +704,169 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "The plainest reason why the Son of God is called the Word seems to be this: as our words explain our minds to others, so the Son of God was sent to reveal his Father's mind to the world. What the evangelist says of Christ proves that he is God. He asserts his existence in the beginning, and his coexistence with the Father. The Word was with God. All things were made by him, and not as an instrument. Without him was not any thing made that was made, from the highest angel to the lowest worm. This shows how well qualified he was for the work of our redemption and salvation. The light of reason, as well as the life of the senses, comes from him and depends on him. This eternal Word, this true Light, shines, but the darkness comprehends it not. Let us pray without ceasing that our eyes may be opened to see this Light, that we may walk in it, and so be made wise unto salvation by faith in Jesus Christ.",
+  "text_hash": "5dd2126af54ea39fbfc8480617811cb6e0b8b055a6ebfc7037c6a82469ad4c04",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.98 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"The Word was with God\"; \"All things were made by him\"; \"in the beginning\"; \"true Light\"; \"the darkness comprehends it not\"; \"pray without ceasing\"; \"wise unto salvation\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "The plainest reason why the Son of God is called the Word seems to be this: as our words explain our minds to others, so the Son of God was sent to reveal his Father's mind to the world. What the evangelist says of Christ proves that he is God. He asserts his existence in the beginning, and his coexistence with the Father. The Word was with God. All things were made by him, and not as an instrument. Without him was not any thing made that was made, from the highest angel to the lowest worm. This shows how well qualified he was for the work of our redemption and salvation. The light of reason, as well as the life of the senses, comes from him and depends on him. This eternal Word, this true Light, shines, but the darkness comprehends it not. Let us pray without ceasing that our eyes may be opened to see this Light, that we may walk in it, and so be made wise unto salvation by faith in Jesus Christ.",
+      "modernizer_packet_hash": "2baa1b7c61c2ec6fa16d89d36b84e9b8f934faffdac60bba9a97612e665a5f25",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "b6bdae49b3cc5197cae27d98cd6168af9ba96938d632d9ea2296946b2b738efb",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "'lowest worm' renders 'meanest worm' (mean = lowly) without change of sense."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "'life of the senses' and 'comes from' keep Henry's 'life of sense' and 'is derived from'."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": "Keeps the exhortation, 'without ceasing', both purpose clauses, and 'so' for 'thus'."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "The quoted phrases 'Without him was not any thing made that was made' and 'comprehends it not' read archaically, but they are kept quotations.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T16:51:01.634Z"
   }
 }
