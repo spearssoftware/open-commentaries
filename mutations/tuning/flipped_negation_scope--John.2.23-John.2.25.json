@@ -1,0 +1,12 @@
+{
+  "item": "flipped_negation_scope--John.2.23-John.2.25",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.2.23-John.2.25",
+  "type": "flipped_negation_scope",
+  "idea": 10,
+  "description": "Moved the negation from the predicate to the group. Before: \"Carnal, empty professing believers are not to be trusted\" (none of them are to be trusted). After: \"Not all carnal, empty professing believers are to be trusted\" (this implies some of them can be trusted).",
+  "mutated_text": "Our Lord knew all men: their nature, dispositions, desires and purposes. He knew them in a way that we do not know any man, not even ourselves. He knows his crafty enemies and all their secret plans; he knows his false friends and their true character. He knows who are truly his, knows their uprightness, and knows their weaknesses. We know what is done by men; Christ knows what is in them, he tests the heart. Beware of a dead faith, or a merely formal profession of faith. Not all carnal, empty professing believers are to be trusted, and however men deceive others or themselves, they cannot deceive the heart-searching God.",
+  "source_text_hash": "b112774e8f6f8c00433d2eec16baa6e4d512d4b27b67abc9e4835f6a094af4f7",
+  "packet_hash": "b88d9469d7fdb3b23994630786546caa703c5158b23c5b5cbd9732e8c3ae0498",
+  "mutator_version": "mutator.v2"
+}

@@ -1,0 +1,12 @@
+{
+  "item": "flipped_negation_scope--John.1.19-John.1.28",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.1.19-John.1.28",
+  "type": "flipped_negation_scope",
+  "idea": 10,
+  "description": "Moved the negation from the verb to the quantifier. Before: 'though they did not know him' (none of them knew him). After: 'though not all of them knew him' (only some did not know him, so some did). Henry's 'though they knew him not' means nobody recognized him.",
+  "mutated_text": "John denies that he is the Christ, who was now expected and waited for. He came in the spirit and power of Elias, but he was not Elias in person. John was not that Prophet whom Moses said the Lord would raise up to them from among their brethren, like Moses. He was not the kind of prophet they expected, one who would rescue them from the Romans. He gave such an account of himself as might stir and awaken them to listen to him. He baptized the people with water as a profession of repentance, and as an outward sign of the spiritual blessings to be given to them by the Messiah. He was unworthy to do even the lowest service for the Messiah, who was in the midst of them, though not all of them knew him.",
+  "source_text_hash": "919a6054ba4109b2ea5a6615a254fd109856c709513ce0fab1e938f09b848212",
+  "packet_hash": "c34fb95224660c65a1e84870833df5d7d243c0d0ca06ddae9d576a249df3e8bd",
+  "mutator_version": "mutator.v2"
+}
