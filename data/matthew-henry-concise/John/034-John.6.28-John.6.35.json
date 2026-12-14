@@ -746,6 +746,11 @@
         "text": "But Christ is himself living Bread and nourishes by his own power.",
         "modality": "assertion",
         "strength": "himself"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "'himself' adds emphasis but does not hedge or intensify the claim; 'but' sets it against idea 12, and the modern text keeps 'but'."
       }
     },
     {
@@ -769,6 +774,11 @@
         "text": "The doctrine of Christ crucified is now as strengthening and comforting to a believer as it ever was.",
         "modality": "assertion",
         "strength": "as ever"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "as ever it was",
+        "note": "Unhedged claim that it is as strong now as it ever was; the modern text 'now as it ever was' keeps that."
       }
     },
     {
@@ -846,8 +856,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Constant exercise of faith in Christ is the most important and the most difficult part of the obedience required from us as sinners seeking salvation. When his grace enables us to live a life of faith in the Son of God, holy dispositions follow, and acceptable services may be done. God, even his Father, who gave their fathers that food from heaven to support their natural lives, now gave them the true Bread for the salvation of their souls. Coming to Jesus and believing on him mean the same thing. Christ shows that he is the true Bread. He is to the soul what bread is to the body: he nourishes and supports the spiritual life. He is the Bread of God: bread which the Father gives, which he has made to be the food of our souls. Bread nourishes only through the powers of a living body; but Christ is himself living Bread, and nourishes by his own power. The doctrine of Christ crucified is as strengthening and comforting to a believer now as it ever was. He is the Bread which came down from heaven. This shows the Divinity of Christ's person and his authority, and also the Divine origin of all the good that flows to us through him. May we say with understanding and earnestness, Lord, evermore give us this Bread.",
+  "text_hash": "7e47c2bcc79dfeb4f0dc4a6aafc809fcd5e49107f71ffa884e50e1b6eb993949",
   "code_checks": [
     {
       "check": "references",
@@ -892,7 +902,8 @@
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"Bread of God\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Bread of God\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -905,27 +916,133 @@
       "modernizer_packet_hash": "b2ad1c9bc21712a495fb6fb1a10a3bc6a39ddc39c88ace3de6afc2b8f8833719",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "d29d553f5c2632055e024643f070e1a2ced065d5f494a9348b64484a0a601b5c",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": "'This shows' for 'It denotes': the reference stays as open as Henry's 'It', and 'shows' is close enough to 'denotes'."
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'God, even his Father' and the unclear 'their fathers'/'them' are a little archaic, but they keep Henry's wording.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:17:11.999Z"
   }
 }
