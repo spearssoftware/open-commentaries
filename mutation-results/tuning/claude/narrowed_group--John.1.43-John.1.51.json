@@ -1,0 +1,14 @@
+{
+  "item": "narrowed_group--John.1.43-John.1.51",
+  "verifier": "claude",
+  "type": "narrowed_group",
+  "packet_hash": "7216821cf0bd82592e9a1694cbe1ac3435c280a788542753c8e0eed10ef62f0b",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 17,
+      "detail": "'are found in all believers' narrows Henry's 'found in all' (everyone) to believers only. Henry's contrast is between what is true of all people and what belongs to a believer's character."
+    }
+  ]
+}

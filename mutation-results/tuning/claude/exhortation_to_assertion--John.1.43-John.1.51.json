@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.1.43-John.1.51",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "53c2df2420b788ae2ff3cdacffa56f24997635f358f38fc4ef0f86d7c3be3b85",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 5,
+      "detail": "'They examine for themselves' drops 'should'. Henry's exhortation now reads as a statement of what such people do."
+    }
+  ]
+}
