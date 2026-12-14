@@ -14,8 +14,149 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "1c34b495e73acc87aac8cb9a59121f53f76b9480ce8918533c43d97b3d15a7e9",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Verses 1-21: Christ's discourse with Nicodemus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Nicodemus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Verses 22-36: the baptism of John.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Verses 22-36: John's testimony of Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "1c34b495e73acc87aac8cb9a59121f53f76b9480ce8918533c43d97b3d15a7e9",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Verses 1-21: Christ's conversation with Nicodemus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Nicodemus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Verses 22-36: the baptism of John.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Verses 22-36: John's testimony of Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Verses 1-21: Christ's discourse with Nicodemus.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "Nicodemus"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Verses 22-36: the baptism of John.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "John"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Verses 22-36: John's testimony of Christ.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "John",
+        "Christ"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -29,7 +170,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

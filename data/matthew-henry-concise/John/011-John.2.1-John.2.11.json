@@ -1399,8 +1399,71 @@
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: affections (desires, inclinations of the heart)"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"our hearts be not at any time overcharged with surfeiting and drunkenness\"; \"draw out now\"; \"that our hearts be not at any time overcharged with surfeiting and drunkenness\"; \"to profit withal\""
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "When there is a marriage, it is very desirable to have Christ own and bless it. Those who would have Christ with them at their marriage must invite him by prayer, and he will come. While we are in this world, we sometimes find ourselves in need, even when we think we have plenty. There was a lack at a marriage feast. Those who have come to care for the things of the world must expect trouble and count on disappointment. When we come to Christ, we must humbly lay our case before him, and then leave it to him to do as he pleases. There was no disrespect in Christ's reply to his mother. He used the same word when he spoke to her with affection from the cross; yet it stands as a lasting testimony against the idolatry of later ages in giving undue honours to his mother. His hour has come when we do not know what to do. Delays of mercy are not denials of prayer. Those who expect Christ's favours must keep his orders with ready obedience. The way of duty is the way to mercy, and Christ's methods must not be objected to. The first of Moses' miracles was turning water into blood, Ex 7:20; the first of Christ's miracles was turning water into wine. This may remind us of the difference between the law of Moses and the gospel of Christ. He showed that he makes good use of creature-comforts for all true believers, and makes them comforts indeed. And all Christ's works are for use. Has he turned your water into wine, and given you knowledge and grace? It is \"to profit withal\"; therefore \"draw out now,\" and use it. It was the best wine. Christ's works commend themselves even to those who do not know their Author. What was produced by miracles was always the best of its kind. Though Christ by this allows a right use of wine, he does not in the least set aside his own caution, \"that our hearts be not at any time overcharged with surfeiting and drunkenness,\" Lu 21:34. Though we need not have scruples about feasting with our friends on proper occasions, yet every social gathering should be conducted in such a way that we might invite the Redeemer to join us, if he were now on earth; and all levity, luxury, and excess offend him.",
+      "modernizer_packet_hash": "227063e03f02bf8c15d10e4da05a9cab414c466d1265179f419883a213fdcf6d",
+      "modernizer_version": "modernizer.v2",
+      "notes": [
+        {
+          "about": "typo",
+          "note": "Sentence 13: \"and make them comforts indeed\" rendered as \"and makes them comforts indeed\" (subject-verb agreement typo for \"makes\")."
+        }
+      ],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -1410,11 +1473,12 @@
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
