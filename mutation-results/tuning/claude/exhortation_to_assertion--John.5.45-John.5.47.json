@@ -1,0 +1,18 @@
+{
+  "item": "exhortation_to_assertion--John.5.45-John.5.47",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "65dde88254b59c95b1f3a269652fb20a016dd9c1800365c35f072ce69b7421a8",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 3,
+      "detail": "'We search the Scriptures and pray over them, intent on finding eternal life.' turns Henry's exhortation ('Let us search and pray over the Scriptures') into a statement of what we already do."
+    },
+    {
+      "type": "added",
+      "detail": "'We search the Scriptures and pray over them, intent on finding eternal life.' says that we already do this. Henry does not claim that; he urges it."
+    }
+  ]
+}

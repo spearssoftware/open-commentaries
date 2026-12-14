@@ -1,0 +1,22 @@
+{
+  "item": "removed_conditional--John.5.30-John.5.38",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "c4a177f3ebbdeb3ae9203ebf85c860f12fa552aa2fed949096330ca2ded5ac27",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 8,
+      "detail": "\"But the hearts of men are full of pride, ambition, and the love of the world, and so there is no room\" turns Henry's condition (\"when the hearts of men are full...\") into a flat assertion that all men's hearts are so filled. This overstates his claim and removes the condition."
+    },
+    {
+      "type": "added",
+      "detail": "\"But the hearts of men are full of pride, ambition, and the love of the world\": a general claim that men's hearts are full of these things, which Henry gave only as a condition."
+    },
+    {
+      "type": "added",
+      "detail": "\"and so there is no room\": a causal link drawn from that new assertion. Henry stated a conditional, not a consequence of a fact."
+    }
+  ]
+}

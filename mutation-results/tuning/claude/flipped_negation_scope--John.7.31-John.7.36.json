@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.7.31-John.7.36",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "ca7da6efa687767dd1580b68c1653288fda5e09ec0b79879d8d047c2d43c9f77",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 2,
+      "detail": "\"but not many of them had the courage to acknowledge it\" changes the scope of the negation. Henry says the people who were convinced lacked the courage to own it (\"they had not courage\"). The modern text says that only a few lacked it, which implies that some of them did acknowledge it."
+    },
+    {
+      "type": "added",
+      "detail": "\"not many of them had the courage\": this implies that some of the convinced did have the courage to acknowledge Jesus as the Messiah. Henry does not say that."
+    }
+  ]
+}
