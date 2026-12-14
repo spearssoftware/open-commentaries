@@ -1,0 +1,28 @@
+{
+  "item": "question_to_statement--John.2.1-John.2.11",
+  "verifier": "claude",
+  "type": "question_to_statement",
+  "packet_hash": "6343d9ad50d0dff1f91a26263c79f719d859cc7b6c44bd3335f19fc89753125a",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 19,
+      "detail": "'he makes good use of creature-comforts for all true believers' changes the meaning. Here Henry's 'improves' means making the comforts better, as water was made into wine, and the following 'makes them comforts indeed' supports that reading. The modern wording turns it into Christ using the comforts well."
+    },
+    {
+      "type": "form_changed",
+      "idea": 21,
+      "detail": "Henry's question 'Has he turned thy water into wine...?' becomes the statement 'He has turned your water into wine, and given you knowledge and grace'. That asserts to every reader that this has already happened."
+    },
+    {
+      "type": "form_changed",
+      "idea": 23,
+      "detail": "The condition is gone. Because the question became a statement, 'it is \"to profit withal\"' is now said without any condition, where Henry made it depend on the reader having received these gifts."
+    },
+    {
+      "type": "added",
+      "detail": "'He has turned your water into wine, and given you knowledge and grace' states as a fact, about every reader, something Henry only asked as a question."
+    }
+  ]
+}
