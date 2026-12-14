@@ -43,11 +43,24 @@ export const CATCHES: Record<MutationType, FlagType[]> = {
 
 export const MUTATION_SETS = ["tuning", "heldout"] as const;
 export type MutationSet = (typeof MUTATION_SETS)[number];
-/** John chapters each set is drawn from. */
+/**
+ * John chapters each set's mutated items are drawn from. Tuning reaches into John 4–9 for types
+ * that John 1–3 has too few places for; a section with an item in one set is refused by the other,
+ * so the held-out set stays independent of what tuning saw.
+ */
 export const SET_CHAPTERS: Record<MutationSet, [number, number]> = {
+  tuning: [1, 9],
+  heldout: [4, 21],
+};
+/** John chapters each set's controls (unmutated verified sections) are drawn from. */
+export const CONTROL_CHAPTERS: Record<MutationSet, [number, number]> = {
   tuning: [1, 3],
   heldout: [4, 21],
 };
+const otherSet = (set: MutationSet): MutationSet => (set === "tuning" ? "heldout" : "tuning");
+/** Sections with an item in the given set. */
+export const sectionsIn = (set: MutationSet, root = ROOT): Set<string> =>
+  new Set(readItems(set, root).map((i) => i.section));
 export const MIN_PER_TYPE = 10;
 export const VERIFIERS = ["claude", "gpt"] as const;
 export type Verifier = (typeof VERIFIERS)[number];
@@ -117,10 +130,14 @@ export function makeItem(
   g: Glossaries,
   mutatorVersion: string,
   isName?: (w: string) => boolean,
+  root = ROOT,
 ): MutationItem {
   const [lo, hi] = SET_CHAPTERS[set];
   if (s.chapter < lo || s.chapter > hi) {
     throw new Error(`${s.id}: the ${set} set is drawn from John ${lo}–${hi}`);
+  }
+  if (sectionsIn(otherSet(set), root).has(s.id)) {
+    throw new Error(`${s.id}: already used by the ${otherSet(set)} set; pick another section`);
   }
   const packet = mutatorPacket(s, type);
   const out = validated<MutatorOutput>("mutator", output, packet.hash);
@@ -187,7 +204,8 @@ export const controlId = (s: SectionState) => `control--${s.id.split(":")[1] ?? 
 
 /**
  * Every item to score: the set's mutations plus controls, which are the unmutated verified texts
- * of the chapters the set was drawn from. Sorted by a hash so controls are mixed in.
+ * of the set's control chapters that hold one of its items, leaving out sections the other set
+ * uses. Sorted by a hash so controls are mixed in.
  */
 export function testItems(
   set: MutationSet,
@@ -214,8 +232,17 @@ export function testItems(
     return { item: i.item, section, text: i.mutated_text, type: i.type, idea: i.idea };
   });
   const chapters = new Set(out.map((o) => o.section.chapter));
+  const [lo, hi] = CONTROL_CHAPTERS[set];
+  const usedElsewhere = sectionsIn(otherSet(set), root);
   for (const s of sections) {
-    if (verified(s) && s.modern_text && chapters.has(s.chapter)) {
+    if (
+      verified(s) &&
+      s.modern_text &&
+      chapters.has(s.chapter) &&
+      s.chapter >= lo &&
+      s.chapter <= hi &&
+      !usedElsewhere.has(s.id)
+    ) {
       out.push({ item: controlId(s), section: s, text: s.modern_text, type: null, idea: 0 });
     }
   }
