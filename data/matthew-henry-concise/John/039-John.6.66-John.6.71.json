@@ -492,6 +492,11 @@
         "text": "Unless the Lord in mercy prevents it, that temptation will end in drawing back.",
         "modality": "conditional",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "conditional",
+        "strength": "will",
+        "note": "Henry writes 'will end in drawing back': a definite outcome unless the Lord prevents it, so the strength is 'will', not 'none'."
       }
     },
     {
@@ -778,8 +783,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "When we allow hard thoughts about the words and works of Jesus into our minds, we enter into temptation, and unless the Lord in mercy goes before, it will end in drawing back. The corrupt and wicked heart of man often makes the very thing that is the greatest comfort an occasion for taking offence. In the discourse just before, our Lord had promised eternal life to his followers. The disciples held on to that plain saying and resolved to cling to him, while others held on to the hard sayings and forsook him. Christ's doctrine is the word of eternal life, therefore we must live and die by it. If we forsake Christ, we forsake our own mercies. They believed that this Jesus was the Messiah promised to their fathers, the Son of the living God. When we are tempted to backslide or turn away, it is good to remember first principles and to keep to them. And let us always remember our Lord's searching question: Shall we go away and forsake our Redeemer? To whom can we go? He alone can give salvation through the forgiveness of sins. And this alone brings confidence, comfort, and joy, and makes fear and despondency flee away. It gains the only solid happiness in this world, and opens a way to the happiness of the next.",
+  "text_hash": "6bc275d57518f088d18278f010cfe4e3c50914bf5d4d1c60113043af18fb39f8",
   "code_checks": [
     {
       "check": "references",
@@ -819,7 +824,8 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected)); end (purpose, goal (where Henry means purpose))"
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected)); end (purpose, goal (where Henry means purpose))",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
@@ -837,27 +843,133 @@
       "modernizer_packet_hash": "7f038e8f62276e4128f84116289b3c310b233fdf17a566fea2d8bf1b3e649088",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "cbd29d9ce7e0a673d174c9212f8620992bb6d90c0d7fa5c32485e10ba5b2c986",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'unless the Lord in mercy goes before, it will end in drawing back' follows the glossary's sense of 'prevent'. It keeps the condition and the 'will'. Henry's object ('which', the temptation) is now only implied, which affects clarity but not meaning."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'while others' for 'when others' keeps the same contrast at the same time."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": "'always' is a listed equivalent of 'ever'."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'unless the Lord in mercy goes before' is unclear because it lacks an object; 'goes before it' would read better.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T21:23:24.519Z"
   }
 }
