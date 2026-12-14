@@ -1,0 +1,19 @@
+{
+  "item": "pronoun_to_name--John.1.1-John.1.5",
+  "verifier": "claude",
+  "type": "pronoun_to_name",
+  "packet_hash": "1b885474a65294cac2d657daefaca544ab128af0d64e6414dd88a20fa94b9818",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 3,
+      "detail": "The modern text says \"Christ asserts his existence in the beginning\". In Henry, \"He asserts\" refers back to the evangelist, who asserts these things about Christ. The modern text makes Christ the one asserting."
+    },
+    {
+      "type": "referent_changed",
+      "idea": 4,
+      "detail": "The modern text says \"Christ asserts ... his coexistence with the Father\". Henry means the evangelist asserts Christ's coexistence. The modern text changes who is speaking."
+    }
+  ]
+}

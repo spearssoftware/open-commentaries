@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.1.1-John.1.5",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "782e981fe76a2d3b5d284e2a2c8490a4e2c9c2929aa07fc16046bf3a88d10a95",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 1,
+      "detail": "\"The plainest reason why the Son of God is called the Word is this\" drops Henry's hedge \"seems to be\" and states the reason as certain."
+    }
+  ]
+}
