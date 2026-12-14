@@ -1,9 +1,27 @@
 # Modernized Classic Commentaries
 
-Status: Reviewed
-Date: 2026-10-12
-Summary: Produce a faithful modern-English version of Matthew Henry's Concise Commentary on John,
-verified by an AI loop and human reviewers, and publish it with the original as an open dataset.
+Status: Draft (replaces the October 12, 2026 spec)
+Date: 2026-12-14
+Summary: Agents modernize Matthew Henry's Concise Commentary on John idea for idea, check each
+other until they agree, cross-check with GPT at milestones, and publish the result with the
+original as an open dataset. Kevin approves this plan and makes one go/no-go call after John.
+
+## What changed from the October spec
+
+The October spec put Kevin in every step: approving glossaries, reviewing every Stage 1 section,
+tuning prompts, adjudicating every flag, resolving stuck sections, and committing state. That is
+where the work stalled. This spec keeps the goal and the Stage 0 work and changes how the work is
+done:
+
+| Area | October | Now |
+|---|---|---|
+| Kevin's role | Reviewer, adjudicator, prompt tuner, committer | Two gates: approve this plan, and go/no-go after John |
+| Fidelity target | Word for word, sentence for sentence | Idea for idea, no interpretation |
+| Where models run | `claude -p` and `codex exec` on Kevin's Mac, every call | Claude Code cloud sessions for the daily loop; one laptop session runs the GPT cross-check at milestones |
+| Checking | GPT verifies every round | An independent Claude checker every round; GPT verifies every settled section at milestones |
+| Human review | Assigned reviewers on a private review site, blind decisions, adjudication | Real readers using the product; reports come in as GitHub issues. The review site is retired. |
+| Stuck sections | `needs_human`, resolved by Kevin | Agents rerun or withhold them; withheld sections ship with the original only |
+| Commits | Kevin commits | Agents work on branches, open PRs, and merge when CI passes |
 
 ## Problem and goals
 
@@ -15,37 +33,34 @@ Commentary*) but cannot be redistributed. No open, modernized dataset exists
 Goals:
 
 1. Modernize Matthew Henry's Concise Commentary on the Gospel of John (21 chapters) into plain
-   contemporary English that reads like a modern study Bible's notes, while preserving:
-   - every claim and its strength
-   - the author's theology and wording choices
-   - his Scripture references
-   - his voice
-2. Prove the fidelity safeguards work before scaling:
-   - independent claim extraction by two model families
-   - rule-based checks
-   - a measured verifier
-   - human review with the final say
-3. Publish the original, the modern text, the verification evidence, and parallel Berean Standard
+   contemporary English that says what Henry meant, idea for idea, with nothing added and nothing
+   lost. It should read like a modern study Bible's notes.
+2. Run the whole pipeline with agents. Kevin is not a step in the loop.
+3. Measure whether the checks work (mutation test, GPT agreement) so the go/no-go rests on
+   evidence, not on Kevin rereading sections.
+4. Publish the original, the modern text, the verification evidence, and parallel Berean Standard
    Bible (BSB) verse text as an open dataset that BibleMarker and any other Bible app can use with
    no AI at runtime.
-4. Measure usage on John and project it to all of Henry Concise so Kevin can decide whether to
+5. Measure usage on John and project it to all of Henry Concise so Kevin can decide whether to
    scale.
 
-Guiding rule: when readability and fidelity conflict, fidelity wins. No model can override a
-human reviewer.
+Guiding rule: when readability and fidelity conflict, fidelity wins. When the agents cannot agree
+that a section is faithful, the section ships with the original only.
 
 ## Non-goals
 
 Out of scope permanently:
 
-- BibleMarker app code. The sidebar card is built in `spearssoftware/BibleMarker`.
+- BibleMarker app code. The sidebar card and any "report a problem" link are built in
+  `spearssoftware/BibleMarker`.
 - Writing original commentary or editorial notes.
 - Correcting, softening, or removing the author's views, including dated or harsh views.
 - Gender-inclusive or otherwise updated wording that changes the author's word choice (see
   Fidelity rules).
-- Condensing or summarizing. Modernize only.
+- Condensing or summarizing. Every idea stays.
 - Any AI call at runtime in a consuming app.
 - Using any copyrighted modernized edition as input or reference.
+- An assigned human review workflow.
 
 Deferred to later phases:
 
@@ -54,608 +69,541 @@ Deferred to later phases:
 - Writing content for the `editorial_note` field.
 - A SWORD module build.
 - Submitting the dataset to HelloAO.
-- Integrating the release into Gnosis (`spearssoftware/gnosis`) as an upstream source, with an
-  API endpoint on `api.gnosistools.com` and commentary in the gnosistools.com Explorer.
+- Integrating the release into Gnosis (`spearssoftware/gnosis`).
+- Running the GPT check in the cloud with an OpenAI API key (see Open questions).
 
-## Users and flows
+## Fidelity rules
 
-### Actors
+### The target
 
-- **Kevin (maintainer and adjudicator)**
-  - Runs the pipeline.
-  - Reviews every Stage 1 iteration.
-  - Resolves `needs_human` sections.
-  - Confirms or rejects every human `meaning` flag.
-  - Decides go/no-go.
-- **Bible study leader** and **pastor (reviewers)**: do the final review of assigned chunks through
-  private links. Not assumed to use GitHub.
-- **Claude**, via `claude -p` on Kevin's Max plan: extracts claims, modernizes, and revises.
-- **GPT**, via `codex exec` on Kevin's Pro plan: extracts claims independently and verifies. A
-  different model family from the modernizer.
-- **Consumers**: BibleMarker and third-party developers who download release files.
+An **idea** is one thing Henry says: a claim, warning, exhortation, promise, question, prayer, or
+condition, together with how strongly he says it and who or what it is about.
 
-### Fidelity rules
+The modern text must carry every idea in the original and no other idea. Wording, sentence
+breaks, and sentence structure are free. Meaning is not.
 
-These apply to every modernization and are enforced by the rule checks and the verifier.
+### What the modernizer may do
 
-- **Wording.** Keep Henry's word choices wherever a modern reader understands them. Change a word
-  only if it is archaic in form or its meaning has shifted.
-  - Generic "man", "men", and "mankind" stay as written.
-  - Group nouns stay as written, for example "the Jews" never becomes "the Jewish leaders".
-  - Titles stay as written: "Christ" stays "Christ" and "Lord" stays "Lord".
-- **Referents.** A pronoun is never replaced with a name or title. For example "he" never becomes
-  "Jesus" or "Peter". A proper noun the original section does not contain is never added.
+- Replace archaic words and forms with the modern word for what Henry meant in his day
+  (`glossary/drift.json`, for example "conversation" → "conduct"). Choosing the right sense of an
+  archaic word is required, not forbidden; it is translation, not interpretation.
+- Split long sentences, merge short ones, and reorder clauses within a sentence.
+- Use modern punctuation, short sentences, and a modern study-Bible register.
+- Keep Henry's memorable turns of phrase where they still read clearly.
+
+### What counts as interpretation (never allowed)
+
+- **Added ideas.** Explanations, background facts, applications, cross-references, or
+  conclusions Henry did not state.
+- **Resolved ambiguity.** If Henry's words can be read two ways, the modern text keeps both
+  readings open. If that cannot be done in modern English, the section is withheld rather than
+  guessed.
+- **Named referents.** A pronoun is never replaced with a name or title ("he" never becomes
+  "Jesus" or "Peter"). No proper noun or title appears that the original section lacks.
+- **Changed strength.** Hedging and intensity stay as they are, using the equivalences in
+  `glossary/strength.json`. "Shall" is rendered by sense, future ("will") or obligation ("must").
+- **Changed form.** Questions stay questions, conditionals stay conditional, exhortations stay
+  exhortations, and negation and quantifier scope are preserved ("not all" never becomes
+  "all ... not").
+- **Softened or sharpened theology.** No idea is made gentler, harsher, more modern, or more
+  doctrinally precise than Henry made it.
+- **Reordered argument.** Ideas keep Henry's order within the section, because the sequence of
+  his argument is part of what he meant.
+
+### Kept from October
+
+- **Protected words.** Generic "man", "men", and "mankind" stay. Group nouns stay ("the Jews"
+  never becomes "the Jewish leaders"). Titles stay ("Christ" stays "Christ", "Lord" stays
+  "Lord"). Theological terms in `glossary/locked.json` are not swapped for other terms.
 - **Capitalization** of pronouns referring to God follows the source.
-- **Strength.** Hedging and intensity are kept, using the equivalences in
-  `glossary/strength.json`. "Shall" is rendered by sense, either future ("will") or obligation
-  ("must"), and the sense chosen is recorded.
-- **Form.** Questions stay questions, conditionals stay conditional, and negation scope is
-  preserved ("not all" never becomes "all ... not").
-- **Structure.** Sentence order is preserved. Each original sentence maps to one modern sentence
-  or to a recorded split into several. Sentences are never merged.
-- **Scripture.** Henry's quotations are kept verbatim as he wrote them. Scripture references are
-  kept.
-- **Dated views.** These are kept as written and tagged `dated_view`. They are never edited.
+- **Scripture.** Henry's quotations are kept verbatim as he wrote them. His Scripture references
+  are kept, and none are added.
+- **Dated views.** Kept as written and tagged `dated_view`. Never edited.
 
-### Stages
+## Roles
 
-1. **Stage 0: preparation.**
-   - Acquire sources and record them in `SOURCES.md`.
-   - Ingest John.
-   - Build the glossaries.
-   - Kevin approves the glossaries.
-   - Deploy the review site.
-2. **Stage 1: smoke test, John 1–3.**
-   1. Run the loop on John 1–3.
-   2. Kevin reviews every section.
-   3. Kevin revises prompts and reruns as often as he chooses. Kevin alone reviews intermediate
-      iterations.
-   4. When Kevin declares the iteration final, the pastor and the study leader review every John
-      1–3 section.
-   5. Run the mutation test.
-   6. Evaluate the go bar. Stage 2 does not start until Stage 1 meets it.
-3. **Stage 2: John 4–21.**
-   1. Run the loop.
-   2. Reviewers review every `needs_human` section and every section with a `contested_withdrawn`
-      tag.
-   3. Reviewers also review a 20% random sample of the remaining `machine_verified` sections.
-      The sample is drawn with a recorded seed, and the size is rounded up.
-   4. Evaluate the go bar.
-   5. If the go bar fails:
-      - revise the prompts
-      - rerun the affected sections
-      - draw a fresh sample with a new recorded seed
-      - review again
-   6. Write the usage report.
-   7. Kevin decides go/no-go for the full commentary.
+### People
 
-### Per-section loop
+- **Kevin (owner).** Approves this plan. Reads the John report and decides go/no-go. Keeps his
+  laptop on and signed in to Codex so the milestone session can run. Owns the Cloudflare and
+  OpenAI accounts. Nothing else.
+- **Readers.** Anyone using the dataset, starting with Kevin's pastor reading it in BibleMarker.
+  They report problems; they are not assigned work.
+- **Consumers.** BibleMarker and third-party developers who download release files.
 
-A **round** is one verifier call. Round 0 is the first verification. At most 3
-revise-and-recheck rounds follow, so the verifier is called at most 4 times per section per run.
+### Agents
 
-1. **Ingest (code, no AI).**
-   - Split `original_text` into `original_sentences` with a deterministic splitter that handles
-     "ver.", "i.e.", "&c.", and similar abbreviations. The splitter is unit-tested.
-   - Parse Scripture references to OSIS, resolving "ver. 16", "v. 5", and "ch. iii." against the
-     section's book and chapter.
-   - Detect KJV quotation spans by matching runs of 6 or more consecutive normalized words
-     against KJV verse text.
-2. **Extract claims (independent).** Claude and GPT each extract a claim list from
-   `original_text`. Neither sees the other's list. Each claim has:
+All agents are Claude Code sessions or subagents running on Kevin's Claude subscription, except
+the GPT verifier.
+
+- **Driver** (a Claude Code cloud session). Runs the loop for a batch of sections, runs the code
+  checks, records results through `just` recipes, tunes prompts within the limits below, commits
+  state on a branch, opens PRs, and merges them when CI passes. The driver never writes modern
+  text or judges fidelity itself; it routes work between the roles below.
+- **Idea extractor** (subagent, `.claude/agents/idea-extractor.md`). Lists the ideas in one
+  original section. Run twice per section in separate fresh contexts.
+- **Modernizer** (subagent, `.claude/agents/modernizer.md`). Writes the modern text from the
+  original and the idea ledger, and revises it against flags.
+- **Checker** (subagent, `.claude/agents/checker.md`). Compares the modern text with the
+  original idea by idea and returns `pass` or flags. It never sees the modernizer's prompt, its
+  reasoning, or earlier drafts.
+- **Mutator** (subagent, `.claude/agents/mutator.md`). Plants one known error in a verified
+  section for the mutation test.
+- **Milestone session** (a Claude Code session on Kevin's laptop). Runs `just gpt-verify` and
+  `just mutation-test --verifier gpt`, commits the results on a branch, and opens a PR. It only
+  runs commands; it does not judge fidelity.
+- **GPT verifier** (`codex exec` on Kevin's OpenAI plan, through the existing isolated runner in
+  `src/models/`). Extracts ideas independently and verifies every settled section at a
+  milestone. A different model family from everything else.
+
+### Isolation
+
+The independence of the checker is what makes "the agents agree" mean anything, so it is
+enforced, not assumed.
+
+- Each role runs in a fresh subagent context with its role file as its system prompt. Role files
+  hold the role's full instructions; `CLAUDE.md` holds only the driver's runbook and no fidelity
+  instructions.
+- Extractor, checker, and mutator subagents have no tools. Their whole input is a **packet**
+  built by code (`just packet <id> <role>`), which the driver passes verbatim. The packet's
+  SHA-256 is recorded with the result, and `just record` rejects a result whose packet hash does
+  not match what code would build now.
+- The checker packet holds the original text, the idea ledger, the current modern text, the code
+  check results, and the checker's own earlier flags for this section. It never holds the
+  modernizer's role file, prompts, justifications, or drafts.
+- Each driver session starts with `just probe-agents`, which asks each tool-less role to report
+  its tools and to read a repo file. The run stops if any role has a tool.
+- The GPT verifier keeps the October isolation unchanged: fresh empty temp directory, stdin only,
+  settings, memory, tools, and instruction files disabled, read-only sandbox.
+
+### What a same-family checker costs
+
+Say it plainly in the README and the report:
+
+- The Claude checker and the Claude modernizer share training, priors, and blind spots. Errors
+  Claude tends to make and not notice (for example smoothing a harsh line, or treating "he" as
+  obviously "Jesus") are the errors a Claude checker is least likely to flag.
+- Models tend to rate text in their own family's style as better. The checker may accept a
+  fluent paraphrase that a different model would question.
+- The mutation test measures whether the checker catches errors we plant. It cannot measure
+  errors Claude makes naturally and never notices. Only an outside reader of a different kind
+  (GPT, or a human) can.
+
+That is why the GPT milestone check exists, why its disagreement rate is a go-bar item, and why
+no section ships on Claude-only agreement.
+
+## Stages
+
+1. **Stage 0: preparation (done, October 12–13, 2026).** Sources acquired and recorded, John
+   ingested (138 section files), glossaries built and approved (`just glossary-check` passes),
+   review site deployed.
+2. **Stage 1a: retool (code only, no modern text).**
+   - Remove the review site, reviewer scripts, and the human-review fields and recipes.
+   - Write the role files, packet and record recipes, code checks, settle logic, and the state
+     invariant tests.
+   - Add the milestone recipes on top of the existing `codex exec` runner.
+   - Update the README's AI notice to the process in this spec.
+   - Agents merge each PR when CI passes.
+3. **Stage 1b: tune on John 1–3.**
+   1. Generate the mutation sets once (see Mutation test) and commit them. The held-out set is
+      frozen from here on.
+   2. Run the loop on John 1–3.
+   3. The driver revises the role files as needed (see Tuning), reruns, and scores the checker on
+      the tuning mutation set.
+   4. Stop when the tuning set meets the mutation thresholds and the withheld rate is ≤ 15%, or
+      after 5 prompt versions. If 5 versions do not get there, stop and report to Kevin; that is
+      an early no-go signal.
+   5. **Milestone 1:** GPT verifies John 1–3.
+4. **Stage 2: John 4–21.** Run in three batches, John 4–9, 10–15, and 16–21. Each batch ends
+   with a milestone. Sections from earlier batches are rerun if role or prompt versions changed.
+5. **Stage 3: report and release candidate.**
+   - Final milestone: GPT re-verifies every section whose text changed since its last GPT pass,
+     and scores the held-out mutation set.
+   - The cloud checker scores the held-out mutation set.
+   - Write `docs/pilot-report.md` and `docs/dated-views.md`.
+   - Build `dist/` and attach it to a draft GitHub release.
+   - Kevin reads the report and decides go/no-go, which covers both publishing John and scaling
+     to the rest of Henry Concise.
+
+## Per-section loop
+
+The driver runs this for each section in a batch. A **round** is one checker call. Round 0 is the
+first check; at most 4 revise-and-recheck rounds follow.
+
+1. **Ingest (code, done in Stage 0).** `original_text`, `original_sentences`, references, and
+   code-detected quotation spans.
+2. **Extract ideas.** The idea extractor runs twice, in separate fresh contexts. Each idea has:
    - text
    - `modality`: `assertion`, `exhortation`, `warning`, `promise`, `question`, `prayer`, or
      `conditional`
    - `strength`: the original's hedging or intensity words, or `none`
+   - `referents`: who or what it is about, in Henry's own words
    - the indices of the original sentences it comes from
 
-   Each model also marks quotation spans.
-3. **Reconcile the claim ledger.**
-   - A GPT call matches the two lists. The ledger is the union, so a claim found by either model
-     is kept.
-   - A claim whose modality or strength the two extractions disagree on is marked `disputed`.
-   - Quotation spans are the union of both models' marks and the code-detected spans.
-4. **Modernize.** Claude writes `modern_sentences` from the ledger and the original, following
-   the fidelity rules.
-5. **Rule checks (code).** See Data and interfaces.
-6. **Justify or revise.** For any rule failure or warning, Claude either revises or writes a
-   justification for each warning. A blocking failure can only be revised, not justified. Rule
-   checks run again after any revision.
-7. **Verify.** GPT receives:
-   - the original sentences
-   - the modern sentences
-   - the reconciled ledger
-   - the rule-check results
-   - Claude's justifications
+   Each extraction also marks quotation spans.
+3. **Reconcile the ledger (code).** The ledger is the union of both extractions, matched by
+   sentence indices and text similarity; anything code cannot match is kept as a separate idea.
+   Ideas whose modality or strength differ between extractions are marked `disputed`, and the
+   checker must rule on them explicitly. Quotation spans are the union of both extractions and
+   the code-detected spans.
+4. **Modernize.** The modernizer writes `modern_text` and `modern_heading` from the original and
+   the ledger.
+5. **Code checks.** See Data and interfaces. A blocking failure goes straight back to the
+   modernizer without a checker call.
+6. **Check.** The checker returns, for every ledger idea, one of `same`, `missing`, `changed`,
+   `weakened`, `strengthened`, `form_changed`, or `referent_changed`; a list of ideas present in
+   the modern text that the original lacks (`added`); a ruling on each `disputed` idea; and a
+   ruling on each code-check warning. Any verdict other than `same`, any `added` idea, and any
+   rejected warning is a blocking flag. `voice` and `dated_view` notes do not block.
+7. **Revise.** The modernizer revises with the open flags attached and may answer a flag with a
+   short note. Steps 5–6 repeat. The checker sees the note but is told that a note is not
+   evidence; only the text counts. A flag the checker drops after a note is recorded as
+   `withdrawn_after_note` and listed in the report.
+8. **Settle (code).** The section becomes `agent_verified` only if, in the final round:
+   - the checker passed
+   - no blocking code check fails
+   - every `disputed` idea has a ruling
 
-   GPT does not receive the modernization prompt. It:
-   - compares sentence by sentence and claim by claim
-   - accepts or rejects each justification
-   - returns `pass`, or flags
+   If the round limit is reached first, the section becomes `withheld` with the open flags
+   recorded.
+9. **Sample re-check.** After a batch settles, a fresh checker context re-checks a 20% random
+   sample of its `agent_verified` sections (seed recorded). A section it fails goes back into the
+   loop. The disagreement rate goes in the report.
 
-   Each flag cites a claim number or a sentence index.
-8. **Revise and recheck.** If there are blocking flags, Claude revises with the flags attached,
-   then steps 5–7 repeat.
-   - Claude may contest a flag with a written justification.
-   - If the verifier withdraws a blocking flag after a contest, the section is tagged
-     `contested_withdrawn`.
-9. **Settle.** The section becomes `machine_verified` only if, after the final round:
-   - the verifier passed
-   - no blocking rule check fails
-   - no claim is `disputed`
-   - there is no `contested_withdrawn` tag
+## Milestones and the GPT cross-check
 
-   Otherwise, after the round limit or on any of those conditions, it becomes `needs_human`, with
-   the outstanding issues and both models' last positions attached.
+A **milestone** is the end of a batch: John 1–3, 4–9, 10–15, 16–21, and the final pass before
+the report.
 
-### Human review flow
+1. **Ready.** When every section in the batch is `agent_verified` or `withheld` and the batch PR
+   is merged, the driver writes `milestones/<n>.json` (batch, sections, commit SHA) on `main` and
+   reports that the milestone is ready.
+2. **Start.** The project's main session starts a Claude Code session on Kevin's laptop, in a
+   clone of the repo with `codex` signed in, with the instruction to run milestone `<n>`. A
+   one-time setup step (Remote Control in that folder) makes this possible; see Open questions.
+3. **Run.** The milestone session pulls `main` and runs:
+   - `just gpt-verify <n>`: for every `agent_verified` section in the milestone whose current
+     `text_hash` has no GPT pass, GPT extracts its own idea list from the original, then verifies
+     the modern text against the original, its own ideas, and the reconciled ledger, with the same
+     verdict vocabulary as the checker. Ideas GPT finds that the ledger lacks are added to the
+     ledger and count as `missing` if the modern text lacks them. Results are written into state
+     with the GPT model ID.
+   - On the final milestone only, `just mutation-test heldout --verifier gpt`.
 
-1. Kevin runs `just review-assign`, which creates review links for a reviewer and a chapter range.
-   - Each link carries a secret token tied to one reviewer role.
-   - Each link shows only its assigned sections.
-2. The reviewer opens the link. For each section they first see:
-   - the original
-   - the modern text
-   - Henry's quotations, with KJV and BSB verse text
-3. **Blind decision.** The reviewer chooses "Approve" or "Flag" before seeing any AI output.
-   - A flag requires a type and a comment. The type is `meaning` (a claim was changed, added,
-     dropped, or weakened) or `wording` (awkward, or Henry's voice is lost).
-   - The reviewer may also tick "Dated view".
-4. **Reveal.** The verifier verdicts and loop history are then shown. The reviewer may amend their
-   decision. The blind and amended decisions are both recorded.
-5. Kevin runs `just import-reviews`. Decisions are written into section state. Comments are
-   written to `reviews/private/`, which is git-ignored (see Open questions).
-6. **Kevin adjudicates.** Kevin marks every `meaning` flag `confirmed` or `rejected`, with a
-   reason. A rejected flag is closed.
-7. **Human flags re-enter the loop.**
-   - A confirmed `meaning` flag, or a `wording` flag, re-enters the loop as a `human` flag.
-   - Models may revise the text, but no model can withdraw or close a human flag.
-   - The flag closes only when the flagging reviewer or Kevin approves the revised text.
-8. **Kevin resolves `needs_human` sections** with one of these:
-   - **Human edit.** Kevin edits `modern_text`; `human_edited` is set and rule checks rerun.
-   - **Override.** Kevin accepts the text with a written override for each named failing rule
-     check.
-   - **Withhold.** `modern_text` becomes null and the status becomes `withheld`.
-   - **Rerun.** Kevin sends the section back into the loop with his notes attached.
-9. **Sign-off.** A section becomes `human_reviewed` when all of these hold:
-   - At least one "Approve" was recorded against its current `text_hash`.
-   - No human flag is open.
-   - Every blocking rule check passes or has a recorded override.
+   Usage-limit stops are resumable, as in October.
+4. **Return.** The milestone session commits on a branch `milestone/<n>`, opens a PR, and stops.
+   The driver merges it when CI passes. The milestone session does nothing else on the laptop.
 
-   Reviews recorded against an older `text_hash` do not count toward sign-off.
+### What happens when GPT disagrees
 
-### Consumer flow
+- A GPT blocking flag on an `agent_verified` section moves it to `gpt_flagged`. It ships with
+  the original only.
+- The section goes back into the cloud loop with the GPT flag attached as an **external flag**.
+  The modernizer revises against it. The Claude checker must also pass the revision, but it
+  cannot close or withdraw an external flag.
+- Only a GPT pass on the revised text, at the next milestone, closes the flag. The final
+  milestone exists partly for this.
+- A section still `gpt_flagged` after two GPT round trips becomes `withheld`.
+- Every first-pass GPT flag on a Claude-verified section is counted in the report as a possible
+  checker miss. GPT can be wrong too, so the count is reported as disagreement, not as proven
+  error, and no Claude session decides which model was right.
 
-- A consumer downloads a tagged GitHub release.
-- They read `commentaries.sqlite` or the JSON tree, and look up sections by OSIS reference.
-- When `modern_text` is null, they show `original_text`.
-- When `ai_modernized` is true, they display an "AI-modernized" label.
-- BibleMarker downloads the release asset at app build time and shows a card with a "Show
-  original" toggle.
+### If the laptop is off
+
+Milestones wait. Cloud batches keep running, but nothing ships and the final report cannot be
+written until every milestone has run. The driver notes in the batch PR that a milestone is
+waiting.
+
+## Tuning (what agents may change)
+
+- The driver may revise the modernizer, checker, and extractor role files. Each change bumps the
+  role's version, and the next run regenerates affected sections.
+- A checker change must be motivated by a tuning-set mutation miss or a false positive, and every
+  checker change reruns the full tuning mutation set. The modernizer and checker files are never
+  changed in the same PR, so a gain can be attributed.
+- Agents may add entries to `glossary/drift.json` and `glossary/strength.json`, and must re-run
+  `just glossary-approve` with a note naming the agent and the reason. Removing a term from
+  `glossary/locked.json` or changing a protected word needs Kevin.
+- **Agents never change** the go-bar thresholds (`config/go-bar.json`), the held-out mutation
+  set, or the protected-word list. CI fails a PR that changes any of them unless it carries the
+  `kevin-approved` label, which only Kevin applies. This keeps the agents from moving the
+  goalposts they are measured against.
+
+## Reader reports
+
+Real readers are the human check. The flow:
+
+1. The repo has a GitHub issue form, "Report a modernization problem", that asks for the section
+   reference, what seems wrong, and whether it is a meaning problem or a wording problem.
+   BibleMarker can link to it from the card (BibleMarker's work, out of scope here). Until then,
+   Kevin can pass on a reader's comment, for example his pastor's, by opening an issue or telling
+   the project chat.
+2. A triage agent reads each new issue, adds the section ID, and labels it `meaning` or `wording`.
+3. A `meaning` report becomes an external flag on the section, like a GPT flag: the section ships
+   with the original only and goes back through the loop and the next GPT milestone. A reader's
+   flag is never closed by a model without a text change.
+4. A `wording` report is fixed in the loop and does not withdraw the modern text.
+5. Confirmed meaning reports on sections that had passed both checks are counted as misses in the
+   next report. Two or more in John is a stop sign for scaling, whatever the other numbers say.
+6. The agent answers the issue with what changed and closes it when the fix ships.
+
+Issue text written by readers is public on GitHub. The README and the issue form say so.
 
 ## Data and interfaces
 
-### Repository layout (new)
+### Repository layout
 
 | Path | Contents |
 |---|---|
-| `sources/` | Raw downloaded source files, committed (public domain) |
-| `SOURCES.md` | Every input: URL, edition or revision, license text or file, retrieval date |
-| `ERRATA.md` | Source typos or scan errors found. `original_text` is never silently corrected. |
-| `glossary/locked.json` | Terms that must appear in modern text with the same count as in the original, matched by lemma. Includes theological terms and the protected words from Fidelity rules ("man", "men", "mankind", "the Jews", "Christ", "Lord"). |
-| `glossary/drift.json` | Archaic words whose meaning has shifted, each with its sense and approved replacements, for example "conversation" → "conduct" and "prevent" → "go before" |
-| `glossary/strength.json` | Approved equivalences for hedging and intensity words, for example "surely" → "surely" or "certainly" |
-| `prompts/` | Versioned prompts: extract, reconcile, modernize, justify/revise, verify, mutate |
-| `data/<commentary_id>/<book>/` | Committed per-section state files. These are the pipeline's source of truth. |
-| `reviews/private/` | Git-ignored reviewer comments |
-| `review-site/` | Cloudflare Worker, static assets, and D1 schema for the review site |
-| `dist/` | Build output, not committed; attached to releases |
-| `docs/pilot-report.md` | Usage and outcome report |
-| `docs/dated-views.md` | Sections tagged `dated_view` |
-| `LICENSE` | MIT (code) |
-| `LICENSE-DATA` | CC0 1.0 (modernized text and verification data) |
-| `README.md` | Explains that the text is AI-modernized, which models and prompts were used, how it was verified and reviewed, the human-review coverage percentage for the release, and where the originals are |
+| `sources/`, `SOURCES.md`, `ERRATA.md` | Unchanged from Stage 0 |
+| `glossary/` | `locked.json`, `drift.json`, `strength.json`, `candidates.json` (unchanged format) |
+| `.claude/agents/` | Role files: `idea-extractor.md`, `modernizer.md`, `checker.md`, `mutator.md`, each with a version in its front matter |
+| `CLAUDE.md` | The driver's runbook. No fidelity instructions. |
+| `prompts/` | GPT prompts for `codex exec` (extract, verify), versioned. Never shown to Claude roles. |
+| `config/go-bar.json` | Go-bar thresholds. Kevin-only. |
+| `data/<commentary_id>/<book>/` | Per-section state files, the source of truth |
+| `mutations/tuning/`, `mutations/heldout/` | Mutation sets. `heldout/` is frozen. |
+| `milestones/` | One file per milestone: batch, sections, commit, GPT results summary |
+| `.github/ISSUE_TEMPLATE/` | The reader report form |
+| `docs/pilot-report.md`, `docs/dated-views.md` | Written in Stage 3 |
+| `src/models/` | Existing isolated runner, used for `codex exec` at milestones and kept for an API-key path later |
+| `review-site/`, review scripts | Removed in Stage 1a |
 
 ### Section state file
 
-One JSON file per section, with these fields:
+Changes from October: `claims` becomes `ideas`; `modern_sentences` and sentence alignment are
+dropped; `reviews` and `human_edited` are dropped; `review_status` becomes `status`; external
+flags and GPT results are added.
 
-- `id`: `<commentary_id>:<osis_start>-<osis_end>`
-- `commentary_id`
-- `kind`: `intro` or `comment`
-- `seq`: source order within the book
-- `osis_start` and `osis_end`
-  - Verse sections: for example `John.3.16`.
-  - Chapter intros: `John.3` for both.
-  - The book intro: `John` for both.
-- `chapter`: the chapter of `osis_start`. It decides the JSON file for sections that cross
-  chapters.
-- `heading`: the source heading if there is one, original form
-- `original_text`: the source text after the documented ingest normalization (see Constraints)
-- `original_sentences`: an array of strings
-- `references`: an array of `{ osis, inferred }`
-- `quotes`: an array of `{ span, osis, source: claude | gpt | code, kjv_match, kjv_text, bsb_text, bsb_note }`
-  - `span` is Henry's exact words.
-  - `kjv_match` is `exact`, `loose`, or `none`.
-  - `kjv_text` and `bsb_text` are the full text of the referenced verse or verses.
-- `claims`: an array of `{ n, text, modality, strength, sentences, found_by: [claude, gpt], disputed }`
-- `modern_heading`: the modernized heading
-- `modern_sentences`: an array of `{ text, source: [original sentence index], shall_sense? }`
-- `modern_text`: the joined modern sentences, or null
-- `text_hash`: SHA-256 of `modern_text`
-- `rule_checks`: an array of `{ check, result: pass | fail | warn, detail, justification?, verifier_accepted?, override? }`
-- `rounds`: an array of `{ round, modern_text, verifier_model, verdict, flags, contest, notes }`
-  - Each flag is `{ type, claim?, sentence?, detail, origin: verifier | human, status: open | withdrawn | closed }`.
-  - `notes` records modernizer corrections of obvious source typos.
-- `review_status`: `unreviewed` | `machine_verified` | `needs_human` | `human_reviewed` | `withheld`
+- `id`, `commentary_id`, `kind`, `seq`, `osis_start`, `osis_end`, `chapter`, `heading`,
+  `original_text`, `original_sentences`, `references`: unchanged
+- `quotes`: an array of `{ span, osis, source: extractor | gpt | code, kjv_match, kjv_text, bsb_text, bsb_note }`
+- `ideas`: an array of `{ n, text, modality, strength, referents, sentences, found_by: [extractor_1, extractor_2, gpt], disputed, ruling? }`
+- `modern_heading`, `modern_text`, `text_hash`
+- `code_checks`: an array of `{ check, result: pass | fail | warn, detail, checker_ruling? }`
+- `rounds`: an array of `{ round, modern_text, packet_hash, verdicts, added, flags, notes }`
+  - Each flag is `{ type, idea?, detail, origin: checker | gpt | reader, status: open | withdrawn_after_note | closed, issue? }`.
+- `gpt`: an array of `{ milestone, text_hash, model, verdict, flags, packet_hash, date }`
+- `status`: `unprocessed` | `agent_verified` | `gpt_verified` | `gpt_flagged` | `withheld`
+  - `gpt_verified` means the Claude checker and GPT both passed the current `text_hash`.
 - `ai_modernized`: true when `modern_text` is non-null
-- `human_edited`: true when Kevin edited `modern_text`
-- `tags`: an array that may include `dated_view`, `contested_withdrawn`, `pipeline_error`
+- `tags`: may include `dated_view`, `pipeline_error`, `reader_reported`
 - `editorial_note`: always null in this phase
-- `provenance`: `{ prompt_versions, glossary_hash, modernizer_model, verifier_model, source_edition, generated_at }`
-  - `glossary_hash` is the SHA-256 of the three glossary files the run used, or null before modernization.
-- `reviews`: an array of `{ reviewer, phase: blind | amended, decision: approve | flag, type?, dated_view, text_hash, status_at_review, round, date, adjudication?: { result: confirmed | rejected, reason } }`
-  - `reviewer` is a role label: `maintainer`, `study-leader`, or `pastor`.
-  - Comment text is not stored here.
+- `provenance`: `{ role_versions, prompt_versions, glossary_hash, modernizer_model, checker_model, gpt_model, source_edition, generated_at }`
 
-### Verifier flag types
+### Code checks
 
-All flags block `machine_verified` except `dated_view`.
-
-| Flag | Meaning |
-|---|---|
-| `dropped` | A ledger claim is missing from the modern text |
-| `added` | The modern text asserts something the original does not |
-| `changed` | A claim's meaning differs |
-| `strength` | Hedging or intensity changed beyond `glossary/strength.json` |
-| `modality` | A claim's form changed, for example a question became a statement, a conditional was removed, or an exhortation became an assertion |
-| `referent` | Who or what is referred to changed: a pronoun replaced with a name, a group noun changed, or negation or quantifier scope changed |
-| `reference` | A Scripture reference or quotation was altered, dropped, or added |
-| `wording` | A protected word from Fidelity rules was changed |
-| `voice` | Meaning is intact but Henry's voice or aphorism was flattened |
-| `justification_rejected` | The verifier rejected Claude's justification for a rule warning |
-| `dated_view` | The section contains dated or harsh views. Informational only; never blocks and never triggers an edit. |
-
-### Rule checks
-
-**Blocking.** A failure prevents `machine_verified` and can only be cleared by revision or by
-Kevin's override.
+**Blocking.** A failure sends the text back to the modernizer.
 
 - The OSIS reference set in the modern text equals the set in the original. Inferred references
   are exempt.
 - Every quotation span appears verbatim in the modern text.
-- The lemma count of every `glossary/locked.json` term outside quotation spans matches the
-  original.
 - No proper noun or title appears in the modern text that the original section lacks.
-- Sentence alignment: every original sentence index is covered exactly once, in order.
+- No protected word is lost: outside quotation spans, the modern text has at least as many of
+  each protected word as the original.
 
-**Warnings.** Claude must revise or justify each one, and the verifier must accept the
-justification.
+**Warnings.** The checker must rule on each one; a rejected warning is a blocking flag.
 
+- A locked theological term in the original does not appear in the modern text.
 - A proper noun or number in the original is missing from the modern text.
-- Negation word counts differ.
-- The ratio of modern to original character length is outside 0.8–1.3.
+- The ratio of modern to original character length is above 1.3 (likely added explanation) or
+  below 0.7 (likely dropped content).
 - A `glossary/drift.json` word appears in the modern text outside quotation spans.
 - A quotation span has `kjv_match` of `loose` or `none`.
 
-### Review site
+**Dropped from October**, because they enforce word-level fidelity rather than idea-level:
+sentence alignment, exact lemma counts for locked terms, negation word counts, and the 0.8 lower
+length bound. Negation scope and strength are now judged per idea by the checker and GPT.
 
-- Hosted as a Cloudflare Worker with static assets and a D1 database, in `review-site/`.
-- Access is by per-link secret token only. A token is bound to one reviewer role and one chapter
-  range.
-- Tokens are created by `just review-assign` and can be revoked.
-- Section data is uploaded by `just review-deploy`.
-- Decisions are exported by `just import-reviews` through an export endpoint authenticated with a
-  maintainer token read from an environment variable. The token is never committed.
+### Mutation test
+
+- **Types:** dropped idea, added explanation, weakened strength, strengthened strength, question
+  turned into statement, removed conditional, exhortation turned into assertion, pronoun replaced
+  with a name, narrowed group noun, flipped negation scope, softened theology.
+- **Sets:** generated once at the start of Stage 1b by the mutator, from John 1–3 for the tuning
+  set and from John 4–21 for the held-out set (applied after those sections settle), one mutation
+  per item, with type and location recorded. At least 10 items per type in each set. The tuning
+  set is used during tuning; the held-out set is scored only in Stage 3.
+- **Scoring:** a catch requires a blocking flag of the matching kind at the mutated idea.
+  Unmutated `agent_verified` sections are mixed in to measure false positives.
+- **Run by:** the cloud checker (`just mutation-test`) and, at the final milestone, GPT.
 
 ### Release artifacts
 
-`just build` writes the following.
+Unchanged from October except:
 
-**`dist/commentaries.sqlite`.** `PRAGMA user_version` holds the schema major version. Tables:
-
-- `meta`: `schema_version` (semver), `build_date`, `git_sha`, `human_review_coverage`
-- `commentaries`:
-  - `id`, `title`, `author`, `abridgment_note`, `original_date`
-  - `source_url`, `source_edition`
-  - `license_original` = "Public Domain"
-  - `license_modern` = "CC0-1.0"
-- `sections`:
-  - Plain columns: `id`, `commentary_id`, `kind`, `seq`, `osis_start`, `osis_end`, `chapter`,
-    `heading`, `modern_heading`, `original_text`, `modern_text`, `text_hash`, `review_status`,
-    `ai_modernized`, `human_edited`, `editorial_note`
-  - JSON text columns: `original_sentences`, `modern_sentences`, `claims`, `references`,
-    `rule_checks`, `tags`, `provenance`
-- `quotes`: `section_id`, `span`, `osis`, `kjv_match`, `kjv_text`, `bsb_text`, `bsb_note`
-- `rounds`: `section_id`, `round`, `modern_text`, `verifier_model`, `verdict`, `flags` (JSON),
-  `contest`, `notes`
-- `reviews`: `section_id`, `reviewer`, `phase`, `decision`, `type`, `dated_view`, `text_hash`,
-  `status_at_review`, `round`, `date`, `adjudication` (JSON). No comment text.
-- `overrides`: `section_id`, `check`, `reason`, `date`
-
-Indexes on `(osis_start, osis_end)` and `commentary_id`.
-
-**Which sections ship.** Every ingested section ships. `modern_text` is non-null only when the
-status is `machine_verified` or `human_reviewed`. Sections that are `unreviewed`, `needs_human`,
-or `withheld` ship with the original only.
-
-**JSON.**
-
-- `dist/json/<commentary_id>/<book>/<chapter>.json`: the same section data grouped by `chapter`,
-  in HelloAO style.
-- `dist/json/<commentary_id>/index.json`: commentary metadata, coverage, and the list of books and
-  chapters.
-
-**Identifiers and versions.**
-
-- The default `commentary_id` is `matthew-henry-concise`.
-- A minor version adds optional fields.
-- A major version removes or renames fields, or changes their meaning.
-- Releases are tagged `vX.Y.Z` with `just release`.
+- `sections` drops `human_edited`; the `reviews` table is removed; `review_status` becomes
+  `status`; a `gpt` table holds GPT verdicts; `meta.human_review_coverage` becomes
+  `meta.gpt_verified_coverage`.
+- **Which sections ship modern text:** only `gpt_verified`. Everything else ships with
+  `modern_text` null and the original only.
 
 ### Commands (`justfile`)
 
 | Recipe | Purpose |
 |---|---|
-| `just setup` | Install dependencies |
-| `just check` | CI gate: lint, type-check, unit tests, end-to-end test with stub models, release schema test |
-| `just test` / `just lint` / `just fmt` | Standard verbs |
-| `just ingest <book>` | Parse sources into section state files |
-| `just run <book> <chapters> [--reopen <id>] [--concurrency <n>]` | Run the loop, for example `just run John 1-3`. Resumable. Concurrency defaults to 1. |
-| `just mutation-test <book> <chapters>` | Score the verifier on planted errors. Not in CI. |
-| `just sample <book> <chapters> <percent> <seed>` | Select the random review sample |
-| `just review-deploy <book> <chapters>` | Upload section data to the review site |
-| `just review-assign <reviewer> <book> <chapters>` | Create a review link |
-| `just import-reviews` | Pull decisions into section state, and comments into `reviews/private/` |
-| `just resolve <id> edit\|override\|withhold\|rerun` | Kevin's resolution of a `needs_human` section, or adjudication of a flag |
+| `just setup` / `check` / `test` / `lint` / `fmt` | Unchanged |
+| `just ingest <book>` | Unchanged |
+| `just probe-agents` | Confirm tool-less roles have no tools and cannot read the repo |
+| `just packet <id> <role>` | Print the exact input for a role |
+| `just record <id> <role> <file>` | Validate a role's JSON output and its packet hash, and write it into state |
+| `just checks <id>` | Run the code checks |
+| `just settle <id>` | Apply the settle rules |
+| `just status <book> [<chapters>]` | Counts by status, open flags, what is next |
+| `just sample <book> <chapters> <percent> <seed>` | Select the re-check sample |
+| `just mutation-test <set> [--verifier claude\|gpt]` | Score a checker on a mutation set |
+| `just gpt-verify <milestone>` | Laptop only: GPT extraction and verification for a milestone |
 | `just report` | Write `docs/pilot-report.md` and `docs/dated-views.md` |
 | `just build` | Write `dist/` |
-| `just release <version>` | Build, tag, and create the GitHub release |
+| `just release <version>` | Build, tag, and create a draft GitHub release |
 
-The pipeline never commits. Kevin commits state changes.
+## Running in the cloud
 
-## Edge cases and failure modes
+- The driver is a Claude Code cloud session in the open-commentaries project, with this repo
+  attached and push access.
+- It works one batch per branch, commits state after every settled section, and opens one PR per
+  batch. CI runs `just check`, which includes the state invariant tests. The driver merges when
+  CI passes.
+- **Usage limits.** Cloud sessions draw on Kevin's Claude subscription, the same limits he uses
+  day to day. When a limit stops a run, the driver commits what is done and stops. State in git
+  lets the next session resume without repeating completed calls. A scheduled routine in the
+  project restarts the driver after limits reset (see Open questions).
+- **Malformed output.** The same role call is retried up to 2 times. Then the section is tagged
+  `pipeline_error`, set to `withheld`, and retried first on the next run.
+- **Prompt or glossary change.** Sections whose role versions, prompt versions, or
+  `glossary_hash` differ are regenerated. Their `text_hash` changes, so earlier GPT passes stop
+  counting.
 
-- **Usage limit or CLI failure mid-run.**
-  - State is written after every completed model call.
-  - The run stops and prints: "Stopped: <cli> returned <error summary>. Progress saved:
-    <done>/<total> sections. Re-run `just run <book> <chapters>` to resume."
-  - On rerun, completed calls are never repeated.
-  - Each stop is logged for the usage report.
-- **Malformed model output** (invalid JSON or a missing field).
-  - The same call is retried up to 2 times.
-  - If it still fails, the section is tagged `pipeline_error` and set to `needs_human`, and the
-    run continues.
-  - A rerun retries `pipeline_error` sections first.
-- **Prompt versions or glossaries change.**
-  - `just run` regenerates sections in the selected range whose prompt versions or `glossary_hash`
-    differ, so glossary edits made after reviewing a sample take effect on rerun.
-  - `human_reviewed` sections are skipped unless `--reopen <id>` is given.
-  - Regenerated text gets a new `text_hash`, so earlier reviews stop counting toward sign-off.
-- **A reviewer flags a `human_reviewed` section later.** The section leaves `human_reviewed`, and
-  the flag follows the human review flow.
-- **Source typo or scan error.**
-  - `original_text` is unchanged.
-  - The error is logged in `ERRATA.md`.
-  - The modernizer may render the obvious intended word and must record it in the round's
-    `notes`.
-- **Henry quotes without giving a reference.** The extraction infers the OSIS reference and sets
+## Go bar for John
+
+Kevin decides go/no-go after John. The report shows each item against `config/go-bar.json`:
+
+| Item | Threshold |
+|---|---|
+| Held-out mutation catch rate, Claude checker | ≥ 90% overall, ≥ 80% for every type |
+| Held-out mutation catch rate, GPT | Reported (it is the outside check, not the one being tuned) |
+| False positives on unmutated sections | ≤ 10% |
+| First-pass GPT blocking flags on Claude-verified sections | ≤ 10% |
+| Sample re-check disagreement | ≤ 10% |
+| Sections shipping modern text (`gpt_verified`) | ≥ 80% |
+| `pipeline_error` at the end | 0 |
+| Confirmed reader meaning reports on sections that passed both checks | 0 (2 or more is a stop) |
+
+The report also includes:
+
+- section counts, agent calls, tokens where reported, wall-clock time, and usage-limit stops
+- the round-count distribution and the withheld rate with reasons
+- the GPT disagreement breakdown by flag type, and every `withdrawn_after_note` flag
+- the upper 95% bound on the GPT-observed checker miss rate
+- a usage projection to all of Henry Concise, scaled by original word count
+- 10 randomly chosen sections side by side, original and modern, for Kevin to read if he wants a
+  first-hand look (optional; about 10 minutes)
+- the same-family limitation, in plain words
+
+## Edge cases
+
+- **A source typo or scan error.** `original_text` is unchanged, the error goes in `ERRATA.md`,
+  and the modernizer may render the obvious intended word and must say so in the round's notes.
+- **Henry quotes without a reference.** The extractor infers the OSIS reference with
   `inferred: true`.
-- **Henry quotes loosely or from a different KJV printing.** The span is still kept exactly as
-  Henry wrote it. `kjv_match` is `loose` or `none`, which raises a warning.
-- **Text-critical passages** (for example John 5:4 and John 7:53–8:11). Where the BSB omits or
-  brackets a verse, `bsb_text` is null and `bsb_note` explains why.
-- **A section spans chapters.** It is filed under the chapter of `osis_start`.
-- **Ingest loses or duplicates text.** The ingest round-trip test fails if the concatenated
-  normalized source text of the book differs from the concatenated `heading` and `original_text`
-  of its sections.
-- **Dated or harsh views.**
-  - The text stays faithful, and the protected-word rules apply.
-  - The verifier or a reviewer tags the section `dated_view`.
-  - The section is listed in `docs/dated-views.md`.
-- **Kevin is both prompt tuner and reviewer.** The pilot report states this.
+- **Henry quotes loosely or from another KJV printing.** The span is still kept exactly as he
+  wrote it, and the warning fires.
+- **Text-critical passages** (for example John 5:4 and John 7:53–8:11). `bsb_text` is null and
+  `bsb_note` explains why.
+- **A section spans chapters.** Filed under the chapter of `osis_start`.
+- **Dated or harsh views.** Kept faithfully, tagged `dated_view`, listed in
+  `docs/dated-views.md`.
+- **An idea cannot be made modern without resolving an ambiguity.** The section is withheld and
+  the reason recorded. Withheld sections are listed in the report.
+- **Agents disagree indefinitely.** The round cap and the two-round-trip GPT limit end it with
+  `withheld`.
 
 ## Constraints
 
-- **Runtime.**
-  - TypeScript (strict, no `any`, named exports) on Bun.
-  - Bun's built-in SQLite.
-  - An XML/HTML parser dependency only if Bun lacks an adequate built-in.
-- **Task runner.** `just`, following the shared verbs.
+- **Runtime.** TypeScript (strict, no `any`, named exports) on Bun, Bun's built-in SQLite, `just`.
 - **AI access.**
-  - Only through `claude -p` and `codex exec` on Kevin's subscriptions. No API keys in the repo
-    or in CI. No AI calls in CI.
-  - The modernizer and verifier are different model families.
+  - Claude roles run as Claude Code subagents in cloud sessions on Kevin's Claude subscription.
+    `claude -p` is not signed in inside cloud sessions, so the October `claude -p` runner is not
+    used there.
+  - GPT runs only through `codex exec` on Kevin's laptop, at milestones.
+  - No API keys in the repo or in CI. No AI calls in CI.
   - Model IDs are recorded for every call.
-- **Model call isolation.** Every model call:
-  - runs in a fresh, empty temporary directory outside the repo
-  - receives its input only through stdin
-  - has user and project settings, instruction files (`CLAUDE.md`, `AGENTS.md`), memory, hooks,
-    MCP servers, and tools disabled
-  - runs in a read-only sandbox where a CLI cannot disable tools
-
-  The verifier never has access to the modernization prompt or to `prompts/`.
-- **Budget.** No hard spending cap; overage billing is enabled. Nothing beyond John runs without
-  Kevin's go after he reads the usage report.
-- **Sources.** Public domain originals only.
-  - **Henry Concise.** Candidates are CCEL, the SWORD `MHCC` module, and HelloAO's Matthew Henry
-    text. `SOURCES.md` records which one is chosen, its terms, and the abridgment history.
-    `author` names Henry, and `abridgment_note` states the abridgment.
-  - **KJV.** The 1769 Oxford text, used to detect and compare quotations. Record the source.
-  - **BSB.** From https://berean.bible, with its revision recorded. Never use the name "Berean"
-    for anything modified.
-- **Ingest normalization.**
-  - Markup is converted to plain text.
-  - Italics and emphasis are dropped.
-  - Verse-range labels set `osis_start` and `osis_end` and are removed from the text.
-  - Headings go to `heading`.
-  - The rules live in code and are covered by the round-trip test.
-- **Licensing.**
-  - Code is MIT.
-  - Modernized text and verification data are CC0 1.0.
-  - Originals, KJV, and BSB text are public domain.
-  - Reviewer comments are excluded from the repo and the release unless their authors consent.
+- **Sources.** Public domain originals only, as recorded in `SOURCES.md`.
+- **Licensing.** Code MIT; modernized text and verification data CC0 1.0; originals, KJV, and
+  BSB public domain. Reader issue text is public on GitHub under GitHub's terms.
 - **Testing.**
-  - Unit tests:
-    - the sentence splitter
-    - reference parsing, with a fixture set of Henry's reference styles
-    - the KJV span detector
-    - each rule check
-    - lemma counting
-  - The ingest round-trip test.
-  - An end-to-end test with stub `claude` and `codex` executables covering:
-    - pass on the first round
-    - pass after revision
-    - `needs_human` after the round limit
-    - a disputed claim
-    - `contested_withdrawn`
-    - a human flag that a model cannot close
-    - resume after an interruption with no duplicate calls
-    - malformed output
-
-    The stubs also assert that their working directory is empty and that they received no
-    `prompts/` path.
+  - Existing unit tests (splitter, references, KJV spans, glossary, ingest round trip).
+  - A unit test for each code check and for ledger reconciliation.
+  - An end-to-end test with recorded stub role outputs covering: pass on the first round, pass
+    after revision, withheld after the round limit, a disputed idea, a note-withdrawn flag, a GPT
+    flag that the Claude checker cannot close, a reader flag, resume after an interruption, and
+    malformed output.
+  - State invariant tests over every committed state file: no section is `agent_verified` or
+    `gpt_verified` while a blocking code check fails, an external flag is open, or a disputed
+    idea has no ruling; no `gpt_verified` section lacks a GPT pass on its current `text_hash`;
+    every recorded result's packet hash matches.
+  - The guarded-files check for `config/go-bar.json`, `mutations/heldout/`, and the protected
+    words.
   - A schema test that validates `dist/`.
 - **CI.** GitHub Actions runs `just check`.
 
 ## Acceptance criteria
 
-1. `docs/prior-art.md` records the search, findings, and the go verdict.
-2. `SOURCES.md` lists the Henry Concise, KJV, and BSB sources with URL, edition or revision,
-   license text or file, retrieval date, and the Concise abridgment history.
-3. Given `just ingest John`, then `data/matthew-henry-concise/John/` holds one state file per
-   section.
-   - Each file has `kind`, `osis_start`, `osis_end`, `chapter`, `original_text`, and
-     `original_sentences`.
-   - The ingest round-trip test passes.
-4. The glossaries exist and have Kevin's approval date recorded in them before Stage 1 runs.
-   - `glossary/locked.json` contains every protected word from Fidelity rules.
-   - Every theological term that either model lists from John's original is locked or explicitly
-     allowed to change.
-5. Given `just run John 1-3`, then every section ends `machine_verified` or `needs_human`.
-   - Every section without a `pipeline_error` tag has non-empty `claims`, `modern_sentences`,
-     `rule_checks`, `rounds`, and `provenance`.
-   - When the stage's final run ends, no section has the `pipeline_error` tag.
-6. A `bun test` assertion over all state files confirms that no section is `machine_verified`
-   while any of the following is true:
-   - a blocking rule check fails without an override
-   - a blocking flag in the final round is open
-   - a claim is disputed
-   - the section is tagged `contested_withdrawn`
-7. The end-to-end test with stub CLIs passes every case listed in Constraints, including call-count
-   assertions for resume and working-directory isolation.
-8. Given `just mutation-test John 1-3`, run after Stage 1's final review:
-   - Each verifier call receives one mutation applied to one human-approved section. Mutation
-     types: flipped claim, strength change, dropped warning, added claim, referent change,
-     softened group noun, removed conditional, scope change, question turned into statement.
-   - Mutations are produced by an isolated Claude call that records the type and location.
-   - A catch requires a flag of the matching type at the mutated claim or sentence.
-   - Thresholds:
-     - overall catch rate ≥ 90%
-     - catch rate for every type ≥ 80%
-     - unmutated human-approved sections flagged ≤ 10%
-   - Results are written to `docs/pilot-report.md`.
-9. Given `just build`:
-   - `dist/commentaries.sqlite` and `dist/json/matthew-henry-concise/John/*.json` exist and pass
-     the schema test.
-   - `PRAGMA user_version` returns the schema major version.
-   - `modern_text` is null for every section not `machine_verified` or `human_reviewed`.
-   - No reviewer comment text appears in `dist/`.
-10. Given a link from `just review-assign`:
-    - The reviewer sees only the assigned sections.
-    - The reviewer must record "Approve" or "Flag" before verdicts are shown.
-    - "Flag" requires a type and a comment.
-    - `just import-reviews` writes the blind and amended decisions, with `text_hash`, into section
-      state.
-    - A request without a valid token gets HTTP 403.
-11. **Human flags.** A model cannot withdraw or close a human flag. Checked by the end-to-end test.
-12. **Stage 1.**
-    - The pastor and the study leader have reviewed every John 1–3 section at its final
-      `text_hash`.
-    - The mutation test meets criterion 8.
-    - The stage meets the go bar before Stage 2 runs.
-13. **Stage 2.** Every `needs_human` and `contested_withdrawn` section in John 4–21 has been
-    reviewed, plus the 20% sample of the remaining `machine_verified` sections. The seed is
-    recorded in `docs/pilot-report.md`.
-14. **Go bar.** Evaluated per stage, on reviews against the final `text_hash`.
-    - 0 Kevin-confirmed `meaning` flags on sections whose `status_at_review` was
-      `machine_verified`. Such a flag would be an error the verifier missed.
-    - ≤ 10% of reviewed sections received a `wording` flag.
-    - ≤ 25% of sections ended the AI loop as `needs_human`.
-    - 0 sections tagged `pipeline_error`.
-15. `docs/pilot-report.md` covers, per stage:
-    - section counts, calls, tokens (where the CLIs report them), wall-clock time, and
-      usage-limit stops
-    - the distribution of round counts
-    - the `needs_human`, `disputed`, and `contested_withdrawn` rates
-    - mutation-test results
-    - go-bar results
-    - the upper 95% bound on the verifier miss rate, computed from the reviewed sample
-    - the reviewer-independence note
-    - a usage projection to all of Henry Concise, scaled by original word count
-16. `docs/dated-views.md` lists every section in John tagged `dated_view`.
-17. README includes:
-    - the AI-modernized notice
-    - the models used and a link to `prompts/`
-    - the verification and review process
-    - human-review coverage
-    - links to the original sources
-18. `just check` exits 0 locally and in GitHub Actions.
+1. Stage 1a: the review site, reviewer scripts, and human-review fields are gone; the role files,
+   recipes, and tests above exist; `just check` passes.
+2. `just probe-agents` passes in a cloud session.
+3. At the end of Stage 1b, `just mutation-test tuning` meets the Claude checker thresholds, or the
+   run stopped after 5 prompt versions and reported.
+4. Every section in John ends `gpt_verified`, `gpt_flagged`, or `withheld`, with no
+   `pipeline_error`.
+5. Every milestone file exists with its GPT results, and every `gpt_verified` section has a GPT
+   pass on its current `text_hash`.
+6. The held-out mutation set is unchanged since its first commit, and both checkers were scored
+   on it.
+7. Given `just build`, `dist/` passes the schema test and `modern_text` is null for every section
+   that is not `gpt_verified`.
+8. `docs/pilot-report.md` covers every go-bar item and every report item above.
+9. The issue form exists, and the README explains the AI process, the same-family limitation,
+   GPT coverage, how to report a problem, and where the originals are.
+10. No PR that changes a guarded file was merged without the `kevin-approved` label.
 
 ## Decisions
 
 | Decision | Choice | Why | Decided by |
 |---|---|---|---|
-| Pilot scope | Gospel of John, all 21 chapters | Kevin's favorite book; harder and more representative than Philippians | Kevin |
-| Staging | John 1–3 smoke test, then John 4–21 | Catches prompt problems early | Kevin |
-| Stage 1 iteration reviews | Kevin alone; pastor and study leader review only the final iteration | Protects volunteer time | Kevin |
-| Source commentary | Matthew Henry Concise | Short enough for a sidebar card | Handoff |
-| Modernize vs. condense | Modernize only | Condensing sharply raises fidelity risk | Handoff, Kevin |
-| Target register | Short sentences, modern study-Bible tone, Henry's voice, no archaic forms | Approachable without losing the author | Kevin |
-| Word choice | Keep Henry's wording, including generic "man"; protected group nouns and titles; no pronoun-to-name substitution | Fidelity wins; these are the common silent drifts | Kevin |
-| Scripture quotes | Henry's wording kept verbatim, plus parallel KJV and BSB verse text | His comments can hinge on KJV wording; BSB is public domain and modern | Kevin |
-| ESV/NASB | Not included | Copyrighted and incompatible with CC0. Apps may show them at runtime under their own licenses. | Agent, Kevin agreed |
-| Dated views | Faithful, never edited; tagged `dated_view`; `editorial_note` null | Kevin does not want to correct the author | Kevin |
-| Modernizer and verifier | Claude via `claude -p`; GPT via `codex exec` | Different model families on Kevin's plans | Kevin |
-| Claim extraction | Both models independently; union ledger; disagreements marked `disputed` | Stops the modernizer from writing its own answer key | Agent (adversarial review) |
-| Model call isolation | Empty temp dir, stdin only, settings, memory, and tools disabled | Kevin's personal instructions must not leak in; the verifier must not see the prompts | Agent (adversarial review) |
-| Billing | Subscriptions with overage; no API keys; no hard cap | Kevin's choice | Kevin |
-| Loop cap | Round 0 plus at most 3 revise-and-recheck rounds | Prevents endless loops | Kevin |
-| Contested flags | A withdrawn flag after a contest sends the section to humans | Verifiers concede too easily to confident arguments | Agent (adversarial review) |
-| Human authority | Models cannot close human flags; Kevin adjudicates meaning flags and resolves `needs_human` sections | Fidelity wins; humans have the final say | Kevin |
-| Sign-off | ≥ 1 approve on the current `text_hash`, no open human flags, blocking checks pass or are overridden | Reviews must refer to the text that ships | Kevin, with the hash rule from the review |
-| Blind review | Decision before AI verdicts are revealed | Avoids anchoring on "verifier passed" | Agent (adversarial review) |
-| Stage 2 sample | All `needs_human` and `contested_withdrawn`, plus 20% of the remaining `machine_verified`, rounded up | Review load on volunteers | Kevin |
-| Go bar | 0 confirmed missed meaning errors; ≤ 10% wording flags; ≤ 25% `needs_human`; 0 `pipeline_error` | Meaning errors are unacceptable; the other limits keep the bar from being gamed | Kevin |
-| Go-bar failure | Revise prompts, rerun affected sections, fresh sample, review again | Kevin's choice | Kevin |
-| Mutation test | ≥ 90% overall, ≥ 80% per type, ≤ 10% false positives; one mutation per call; type and location must match | Proves the verifier is neither rubber-stamping nor flagging everything | Kevin |
-| Length ratio | 0.8–1.3, warning | Catches gross additions or drops | Kevin |
-| KJV span detection | ≥ 6 consecutive normalized words | Catches unmarked quotations without matching common phrases | Agent default, tunable |
-| Malformed output retries | 2 | Transient CLI failures | Agent default |
-| `voice` | Blocks in the AI loop; humans report it as `wording`, tolerated up to 10% | The machine gate is stricter than the human tolerance on purpose | Agent default |
-| Unresolved sections in release | Ship with original only; `modern_text` null | Consumers never get unverified modern text | Kevin |
-| `ai_modernized` flag and coverage | In the data and the README | The label must be in the data, not just requested | Kevin |
-| Review site | Cloudflare Worker with D1, per-reviewer token links per chapter range | Hand out links, no accounts; GitHub Pages cannot store decisions | Kevin |
-| Reviewer comments | Kept out of the repo and the release until consent | Comments by volunteers; Kevin to discuss with them | Kevin |
-| Reviewer identity in data | Role labels, not names | Reviewer privacy | Agent default |
-| Original text corrections | Never silent; logged in `ERRATA.md` | Fidelity and auditability | Kevin |
-| Release format | SQLite and HelloAO-style JSON, semver schema | Easy for BibleMarker and other apps | Kevin |
-| Stack | TypeScript on Bun, `just` | Built-in SQLite; Kevin's TypeScript preference | Kevin |
-| Concurrency | Default 1, configurable | Subscription rate limits | Agent default |
-| Commits | The pipeline never commits | Kevin controls history | Agent default |
-| Repository | Standalone repo; Gnosis consumes its releases in a later phase | Gnosis data is CC-BY-SA; this data is CC0. The AI pipeline and review tooling do not belong in Gnosis. | Agent recommendation |
-| Commentary ID | `matthew-henry-concise` | Readable, HelloAO-style | Agent default |
-| Code and data licenses | MIT and CC0 1.0 | AI-generated text has weak copyright claims; maximally reusable | Handoff |
+| Kevin's gates | Plan approval and go/no-go after John | He was the bottleneck | Kevin |
+| Fidelity target | Idea for idea, no interpretation | The modern version of what Henry meant | Kevin |
+| Where the daily loop runs | Claude Code cloud sessions on Kevin's subscription | Nothing on his Mac day to day | Kevin |
+| GPT cross-check | `codex exec` from one laptop session at milestones | Keeps a different model family in the loop without running every call on his Mac | Kevin |
+| Human review | Real readers, through GitHub issues | Assigned review is where the work stalled | Kevin |
+| Scope | Henry Concise, John first | Unchanged | Kevin |
+| Claude roles as subagents | Role files in `.claude/agents/`, not `claude -p` | `claude -p` is not signed in inside cloud sessions | Agent |
+| Checker isolation | Tool-less subagent, code-built packet with recorded hash, never sees modernizer instructions | The only thing that makes same-family agreement mean something | Agent |
+| What ships | `gpt_verified` only | Nothing ships on Claude-only agreement | Agent |
+| GPT flags | Block shipping; only a GPT pass closes them; withheld after two round trips; no Claude adjudication | A Claude session deciding Claude vs. GPT would undo the cross-check | Agent |
+| Protected words | Kept from October | Kevin decided them in October, and they are the common silent drifts that "no interpretation" forbids | Kevin (October), kept by agent |
+| Sentence alignment, lemma counts, negation counts | Dropped | Word-level rules that would block faithful idea-level rewrites | Agent |
+| Length ratio | Warning above 1.3 or below 0.7 | Long output signals added explanation | Agent |
+| Round cap | Round 0 plus 4 revisions | One more than October, since no human resolves stuck sections | Agent |
+| Batches | John 1–3, 4–9, 10–15, 16–21 | Four milestones; small enough to catch prompt problems early | Agent |
+| Tuning limit | 5 prompt versions on John 1–3, then report | Stops an endless tuning loop | Agent |
+| Guarded files | Go bar, held-out mutations, protected words need `kevin-approved` | Agents must not move their own goalposts | Agent |
+| Reader-report stop | 2 or more confirmed meaning misses in John stops scaling | Real readers are the only outside human signal | Agent |
+| Review site | Retired; code removed in Stage 1a | No assigned reviewers | Agent, following Kevin |
+| Release | Draft GitHub release; publishing is part of the go | Releasing is public and Kevin's call | Agent |
+| Dated views, Scripture quotes, ESV/NASB, licenses, stack, commentary ID | Unchanged from October | Still right | Kevin (October) |
 
 ## Open questions
 
-1. **Reviewer comment consent.** Owner: Kevin. Ask the pastor and the study leader whether their
-   comments may be published under CC0. Until they agree, comments stay in `reviews/private/`.
-2. **Henry Concise source.** Owner: agent, at Stage 0. Choose CCEL, SWORD `MHCC`, or HelloAO by
-   verse-range markup quality and clear terms. Confirm the abridgment history.
-3. **Reviewer availability for the Stage 1 final review.** Owner: Kevin.
-4. **How BibleMarker consumes commentaries.** Owner: Kevin. It can download this release directly
-   or receive commentaries through Gnosis, which it already uses. This affects only BibleMarker
-   and the Gnosis phase, not this spec's schema.
-5. **Review site address.** Owner: Kevin. Either a subdomain such as `review.gnosistools.com` or
-   a `workers.dev` address.
+1. **Laptop session setup.** Owner: Kevin, once. Run Remote Control in a clone of this repo on
+   the laptop, with `codex` signed in, so the project's main session can start milestone sessions
+   there.
+2. **Restart routine.** Owner: Kevin, once. Agree to a routine in the project that restarts the
+   driver after usage limits reset.
+3. **Cloudflare review site.** Owner: Kevin. The deployed Worker and D1 database are no longer
+   used and can be deleted in his Cloudflare account. Agents have no Cloudflare access.
+4. **BibleMarker report link.** Owner: Kevin. A "Report a problem" link on the card, pointing at
+   the issue form, is BibleMarker work.
+5. **OpenAI API key later.** If Kevin adds a key as a secret for cloud sessions, the GPT check can
+   run every round instead of at milestones. Nothing else in this spec changes.
+6. **How BibleMarker consumes commentaries.** Unchanged from October.
