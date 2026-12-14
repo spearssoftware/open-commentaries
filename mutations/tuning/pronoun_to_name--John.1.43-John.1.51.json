@@ -1,0 +1,12 @@
+{
+  "item": "pronoun_to_name--John.1.43-John.1.51",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.1.43-John.1.51",
+  "type": "pronoun_to_name",
+  "idea": 20,
+  "description": "Replaced the pronoun 'he' with 'Jesus', the nearest preceding subject, so the sentence now says Jesus was the one praying. Before: 'Probably he was then in fervent prayer'. After: 'Probably Jesus was then in fervent prayer'. In Henry, 'he' refers to Nathanael under the fig tree. Nathanael was the one praying unseen, and that is why Jesus's knowledge of it showed him that the Lord knew his heart.",
+  "mutated_text": "See the nature of true Christianity: it is following Jesus, devoting ourselves to him and treading in his steps. Note the objection Nathanael made. All who want to profit by the word of God must beware of prejudices against places or denominations of men. They should examine for themselves, and they will sometimes find good where they expected none. Many people are kept from the ways of religion by the unreasonable prejudices they form. The best way to remove false ideas about religion is to try it. There was no guile in Nathanael. His profession of faith was not hypocritical. He was neither a pretender nor dishonest; he was a sound character, a really upright, godly man. Christ knows what men really are. Does He know us? Let us desire to know him. Let us seek and pray to be Israelites indeed, in whom is no guile; true Christians, approved by Christ himself. Some weak, imperfect, and sinful things are found in all, but hypocrisy is not part of a believer's character. Jesus saw what happened when Nathanael was under the fig tree. Probably Jesus was then in fervent prayer, seeking direction about the Hope and Consolation of Israel, where no human eye saw him. This showed him that our Lord knew the secrets of his heart. Through Christ we have communion with, and benefit from, the holy angels; and things in heaven and things on earth are reconciled and united together.",
+  "source_text_hash": "54aa585eb04f9cd5ae892bbb8fbff15d1ad49c9b94962405ff32a0aa48f950d9",
+  "packet_hash": "e5747653aa84ef06b3f9328a0e98813b1d0183ad0feb9cc70622dfb69c2811c0",
+  "mutator_version": "mutator.v2"
+}
