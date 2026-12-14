@@ -19,28 +19,434 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
-  "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "45682b80944e90243140194806894b8272e0d55cc7d76e7072947961efea7338",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Verses 1-5 contain the parable of the good shepherd.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the good shepherd"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Verses 6-9 present Christ as the Door.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Verses 10-18 present Christ as the good Shepherd.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Verses 19-21 give the Jews' opinion about Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Jews",
+            "Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Verses 22-30 give his discourse at the feast of dedication.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "In verses 31-38 the Jews attempt to stone Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Jews",
+            "Jesus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "In verses 39-42 he leaves Jerusalem.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "45682b80944e90243140194806894b8272e0d55cc7d76e7072947961efea7338",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Verses 1-5: the parable of the good shepherd.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the good shepherd"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Verses 6-9: Christ is the Door.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Verses 10-18: Christ is the good Shepherd.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Verses 19-21: what the Jews thought about Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Jews",
+            "Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Verses 22-30: his discourse at the feast of dedication.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Verses 31-38: the Jews try to stone Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Jews",
+            "Jesus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Verses 39-42: he leaves Jerusalem.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "Jerusalem"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Verses 1-5 contain the parable of the good shepherd.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the good shepherd"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Verses 6-9 present Christ as the Door.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Verses 10-18 present Christ as the good Shepherd.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Verses 19-21 give the Jews' opinion about Jesus.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Jews",
+        "Jesus",
+        "The Jews"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Verses 22-30 give his discourse at the feast of dedication.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "His"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "In verses 31-38 the Jews attempt to stone Jesus.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Jews",
+        "Jesus",
+        "The Jews"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "In verses 39-42 he leaves Jerusalem.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "Jerusalem"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
+  "modern_heading": "Chapter Outline",
+  "modern_text": "The parable of the good shepherd. (1-5)\n\nChrist the Door. (6-9)\n\nChrist the good Shepherd. (10-18)\n\nThe Jews' opinion about Jesus. (19-21)\n\nHis discourse at the feast of dedication. (22-30)\n\nThe Jews try to stone Jesus. (31-38)\n\nHe leaves Jerusalem. (39-42)",
+  "text_hash": "989bdc4f7fd3bc825f26902d34b7a3f51a051f70c2b077e23fb0c8bc652d0187",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.94 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": "Chapter Outline",
+      "modern_text": "The parable of the good shepherd. (1-5)\n\nChrist the Door. (6-9)\n\nChrist the good Shepherd. (10-18)\n\nThe Jews' opinion about Jesus. (19-21)\n\nHis discourse at the feast of dedication. (22-30)\n\nThe Jews try to stone Jesus. (31-38)\n\nHe leaves Jerusalem. (39-42)",
+      "modernizer_packet_hash": "dbb72da8f75ccb4a8f744ae856351981375ccafe59909be47ee62fbfae55cc72",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "c1d943947354c05db3fab5f82501e63328d50b2cd7c9af7b2934f6ca35b19ede",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T23:56:03.808Z"
   }
 }
