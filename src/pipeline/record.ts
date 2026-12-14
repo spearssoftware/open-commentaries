@@ -47,7 +47,7 @@ interface ModernizerOutput {
   typo_notes: string;
   cannot_modernize: string;
 }
-interface CheckerOutput {
+export interface CheckerOutput {
   packet_hash: string;
   judgments: { idea: number; verdict: IdeaVerdict; detail: string }[];
   added: string[];
@@ -57,7 +57,11 @@ interface CheckerOutput {
   dated_view: boolean;
 }
 
-function validated<T>(role: keyof typeof OUTPUT_SCHEMAS, output: unknown, expectedHash: string): T {
+export function validated<T>(
+  role: keyof typeof OUTPUT_SCHEMAS,
+  output: unknown,
+  expectedHash: string,
+): T {
   const problems = validateJson(output, OUTPUT_SCHEMAS[role]);
   if (problems.length) throw new Error(`${role} output is malformed:\n${problems.join("\n")}`);
   const hash = (output as { packet_hash: string }).packet_hash;
@@ -160,7 +164,7 @@ const sameFlag = (
 ) => a.type === (b.type ?? b.about) && (a.idea ?? 0) === (b.idea ?? 0);
 
 /** Validates a checker's coverage, applies its rulings, and turns its verdicts into flags. */
-function judge(s: SectionState, out: CheckerOutput): Flag[] {
+export function judge(s: SectionState, out: CheckerOutput): Flag[] {
   const ideaNumbers = s.ideas.map((i) => i.n);
   const judged = out.judgments.map((j) => j.idea);
   const missing = ideaNumbers.filter((n) => !judged.includes(n));

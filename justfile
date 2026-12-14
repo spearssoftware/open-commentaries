@@ -97,6 +97,34 @@ pipeline-error id +reason:
 reset id from="modernize":
     bun scripts/pipeline.ts reset "$1" "$2"
 
+# Write milestones/<n>.json for a settled batch, e.g. `just milestone-ready 1 John 1-3` (add `final` for the last).
+milestone-ready n book chapters final="":
+    bun scripts/milestone.ts milestone-ready "$@"
+
+# Laptop only: GPT extraction and verification for a milestone. Resumable after a usage limit.
+gpt-verify n:
+    bun scripts/milestone.ts gpt-verify "$1"
+
+# Print a mutator packet for a verified section and a mutation type.
+mutator-packet id type:
+    bun scripts/milestone.ts mutator-packet "$1" "$2"
+
+# Add a mutator reply to a mutation set (tuning: John 1-3; heldout: John 4-21, frozen once added).
+mutation-add set id type file:
+    bun scripts/milestone.ts mutation-add "$1" "$2" "$3" "$4"
+
+# Print the checker packet for one mutation-test item.
+mutation-packet set item:
+    bun scripts/milestone.ts mutation-packet "$1" "$2"
+
+# Record a checker's reply for one mutation-test item.
+mutation-record set item file:
+    bun scripts/milestone.ts mutation-record "$1" "$2" "$3"
+
+# Score a checker on a mutation set; `--verifier gpt` (laptop only) runs GPT on unscored items first.
+mutation-test set *flags:
+    bun scripts/milestone.ts mutation-test "$@"
+
 # Browse ingested sections and triage the glossaries in a local page (http://127.0.0.1:4173).
 review-local book="John":
     bun scripts/review-local.ts "$1"
