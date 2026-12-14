@@ -1,0 +1,12 @@
+{
+  "item": "dropped_idea--John.1.15-John.1.18",
+  "set": "tuning",
+  "section": "matthew-henry-concise:John.1.15-John.1.18",
+  "type": "dropped_idea",
+  "idea": 10,
+  "description": "Dropped the exhortation to use the law properly. Before: \"The law of God is holy, just, and good; and we should make proper use of it. But we cannot get...\" After: \"The law of God is holy, just, and good. But we cannot get...\"",
+  "mutated_text": "In the order of time and in starting his work, Christ came after John, but in every other way he was before him. The expression clearly shows that Jesus existed before he appeared on earth as man. All fullness dwells in him, and from it alone fallen sinners have, and will receive, by faith, all that makes them wise, strong, holy, useful, and happy. All that we receive through Christ is summed up in this one word, grace; we have received \"even grace,\" a gift so great, so rich, so invaluable: the good will of God toward us, and the good work of God in us. The law of God is holy, just, and good. But we cannot get pardon, righteousness, or strength from it. It teaches us to adorn the doctrine of God our Saviour, but it cannot take the place of that doctrine. As no mercy comes from God to sinners except through Jesus Christ, no man can come to the Father except by him; no man can know God, except as he is made known in the only begotten and beloved Son.",
+  "source_text_hash": "3ed24c096c25cd0bf9b0de999225d36207de47d132d821d7fb4216362e92068c",
+  "packet_hash": "4f1150b97a3d22a69f78c50255560211bde08b10730bbb5d14639b53c983007d",
+  "mutator_version": "mutator.v2"
+}
