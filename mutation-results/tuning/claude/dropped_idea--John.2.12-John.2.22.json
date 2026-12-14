@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.2.12-John.2.22",
+  "verifier": "claude",
+  "type": "dropped_idea",
+  "packet_hash": "b8cc9e40117ca21874e6baf6d4af64ea7fc1cbf92e44dc0b3604b5017d684f27",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 4,
+      "detail": "Henry's second case, 'or who perform Divine offices for love of gain', is gone. The modern sentence 'Those whose minds are filled with worries about worldly business ... now make God's house a house of merchandise' keeps only the first case."
+    }
+  ]
+}

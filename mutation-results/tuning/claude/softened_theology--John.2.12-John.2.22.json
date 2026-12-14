@@ -1,0 +1,14 @@
+{
+  "item": "softened_theology--John.2.12-John.2.22",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "847e04118d8a28bc0287af270255462d32a33de174ea9b452b8663aaebd83c2e",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 9,
+      "detail": "'Christ was given his life back again' makes Christ passive, as if someone else gave him his life. Henry says 'Christ took again his own life', meaning he did it himself, which matches the previous sentence's 'by his own power'."
+    }
+  ]
+}
