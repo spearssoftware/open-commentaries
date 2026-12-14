@@ -79,6 +79,8 @@ export interface Idea extends ExtractedIdea {
   n: number;
   found_by: IdeaSource[];
   disputed: boolean;
+  /** For a disputed idea: the other extractor's reading. */
+  alternative?: Pick<ExtractedIdea, "text" | "modality" | "strength">;
   ruling?: IdeaRuling;
 }
 
@@ -153,14 +155,24 @@ export interface RoundCheck {
   flags: Flag[];
 }
 
+/** A modernizer's short note: an answer to one flag, or a source-typo correction. */
+export interface RoundNote {
+  about: FlagType | "typo";
+  idea?: number;
+  note: string;
+}
 export interface Round {
   round: number;
+  /** 0 for the first pass; each return from a GPT flag starts the next cycle. */
+  cycle: number;
+  /** `recheck` rounds are a fresh checker's sample re-check of settled text (spec step 9). */
+  kind: "draft" | "recheck";
   modern_heading: string | null;
   modern_text: string;
   modernizer_packet_hash: string;
   modernizer_version: string;
   /** The modernizer's short notes answering flags or recording typo corrections. */
-  notes: string | null;
+  notes: RoundNote[];
   /** Null until the checker has run on this text (a blocking code check skips it). */
   check: RoundCheck | null;
 }
@@ -211,6 +223,8 @@ export interface SectionState {
   external_flags: Flag[];
   gpt: GptPass[];
   status: Status;
+  /** Why a section is withheld; null otherwise. */
+  withheld_reason: string | null;
   ai_modernized: boolean;
   tags: SectionTag[];
   editorial_note: null;

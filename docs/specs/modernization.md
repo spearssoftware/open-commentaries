@@ -169,10 +169,13 @@ enforced, not assumed.
   SHA-256 is recorded with the result, and `just record` rejects a result whose packet hash does
   not match what code would build now.
 - The checker packet holds the original text, the idea ledger, the current modern text, the code
-  check results, and the checker's own earlier flags for this section. It never holds the
-  modernizer's role file, prompts, justifications, or drafts.
-- Each driver session starts with `just probe-agents`, which asks each tool-less role to report
-  its tools and to read a repo file. The run stops if any role has a tool.
+  check results, the checker's own earlier flags for this section, and the modernizer's short
+  notes on those flags, labeled as claims rather than evidence. It never holds the modernizer's
+  role file, its reasoning, or earlier drafts.
+- Each driver session starts with `just probe-agents`, which prints a probe packet asking each
+  tool-less role to list its tools and read a repo file; `just probe-check` checks each reply.
+  The run stops if any role has a tool beyond `TodoWrite` (listed only so the role file can
+  name an explicit, harmless allowlist) or can read the repo.
 - The GPT verifier keeps the October isolation unchanged: fresh empty temp directory, stdin only,
   settings, memory, tools, and instruction files disabled, read-only sandbox.
 
@@ -227,8 +230,10 @@ no section ships on Claude-only agreement.
 
 ## Per-section loop
 
-The driver runs this for each section in a batch. A **round** is one checker call. Round 0 is the
-first check; at most 4 revise-and-recheck rounds follow.
+The driver runs this for each section in a batch. A **round** is one modernizer draft and the checks
+on it; the round limit counts checker calls. Round 0 is the first check; at most 4
+revise-and-recheck rounds follow. Three drafts in a row that fail a blocking code check also
+withhold the section, so a draft the checker never sees cannot loop forever.
 
 1. **Ingest (code, done in Stage 0).** `original_text`, `original_sentences`, references, and
    code-detected quotation spans.
@@ -264,7 +269,7 @@ first check; at most 4 revise-and-recheck rounds follow.
    - no blocking code check fails
    - every `disputed` idea has a ruling
 
-   If the round limit is reached first, the section becomes `withheld` with the open flags
+   If a limit is reached first, the section becomes `withheld` with the open flags
    recorded.
 9. **Sample re-check.** After a batch settles, a fresh checker context re-checks a 20% random
    sample of its `agent_verified` sections (seed recorded). A section it fails goes back into the
@@ -382,11 +387,16 @@ flags and GPT results are added.
 - `id`, `commentary_id`, `kind`, `seq`, `osis_start`, `osis_end`, `chapter`, `heading`,
   `original_text`, `original_sentences`, `references`: unchanged
 - `quotes`: an array of `{ span, osis, source: extractor | gpt | code, kjv_match, kjv_text, bsb_text, bsb_note }`
-- `ideas`: an array of `{ n, text, modality, strength, referents, sentences, found_by: [extractor_1, extractor_2, gpt], disputed, ruling? }`
+- `ideas`: an array of `{ n, text, modality, strength, referents, sentences, found_by: [extractor_1, extractor_2, gpt], disputed, alternative?, ruling? }`
+  (`alternative` is the other extractor's reading of a disputed idea)
 - `modern_heading`, `modern_text`, `text_hash`
 - `code_checks`: an array of `{ check, result: pass | fail | warn, detail, checker_ruling? }`
 - `extractions`: each extractor's raw result `{ by, packet_hash, role_version, ideas, quote_spans }`, kept for audit and reconciliation
-- `rounds`: an array of `{ round, modern_heading, modern_text, modernizer_packet_hash, modernizer_version, notes, check }`
+- `rounds`: an array of `{ round, cycle, kind, modern_heading, modern_text, modernizer_packet_hash, modernizer_version, notes, check }`
+  - `cycle` is 0 at first and goes up by one for every GPT pass that flagged the section, so the
+    round limit applies to each return from GPT separately.
+  - `kind` is `draft`, or `recheck` for a sample re-check of settled text.
+  - `notes` is an array of `{ about: <flag type> | typo, idea?, note }`.
   - `check` is null when a blocking code check sent the text back without a checker call;
     otherwise `{ packet_hash, role_version, verdict, judgments, added, flags }`.
   - Each flag is `{ type, idea?, detail, origin: checker | gpt | reader, status: open | withdrawn_after_note | closed, issue? }`.
@@ -394,6 +404,9 @@ flags and GPT results are added.
   closes them.
 - `gpt`: an array of `{ milestone, text_hash, model, verdict, flags, packet_hash, date }`
 - `status`: `unprocessed` | `agent_verified` | `gpt_verified` | `gpt_flagged` | `withheld`
+  - An `agent_verified` section may still have an open outside flag: the Claude checker passed
+    a revision, and the flag waits for GPT at the next milestone.
+- `withheld_reason`: why a section is withheld, or null
   - `gpt_verified` means the Claude checker and GPT both passed the current `text_hash`.
 - `ai_modernized`: true when `modern_text` is non-null
 - `tags`: may include `dated_view`, `pipeline_error`, `reader_reported`
@@ -455,11 +468,14 @@ Unchanged from October except:
 | `just ingest <book>` | Unchanged |
 | `just probe-agents` | Confirm tool-less roles have no tools and cannot read the repo |
 | `just packet <id> <role>` | Print the exact input for a role |
+| `just probe-check <role> <file>` | Check one role's probe reply |
 | `just record <id> <role> <file>` | Validate a role's JSON output and its packet hash, and write it into state |
 | `just checks <id>` | Run the code checks |
 | `just settle <id>` | Apply the settle rules |
 | `just status <book> [<chapters>]` | Counts by status, open flags, what is next |
-| `just sample <book> <chapters> <percent> <seed>` | Select the re-check sample |
+| `just sample <book> <chapters> <percent> <seed>` | Select the re-check sample (written to `samples/`) |
+| `just pipeline-error <id> <reason>` | Withhold a section after malformed output |
+| `just reset <id> [modernize\|extract]` | Clear results so a section runs again after a role or glossary change |
 | `just mutation-test <set> [--verifier claude\|gpt]` | Score a checker on a mutation set |
 | `just gpt-verify <milestone>` | Laptop only: GPT extraction and verification for a milestone |
 | `just report` | Write `docs/pilot-report.md` and `docs/dated-views.md` |
@@ -548,9 +564,9 @@ The report also includes:
     flag that the Claude checker cannot close, a reader flag, resume after an interruption, and
     malformed output.
   - State invariant tests over every committed state file: no section is `agent_verified` or
-    `gpt_verified` while a blocking code check fails, an external flag is open, or a disputed
-    idea has no ruling; no `gpt_verified` section lacks a GPT pass on its current `text_hash`;
-    every recorded result's packet hash matches.
+    `gpt_verified` while a blocking code check fails or a disputed idea has no ruling; no
+    `gpt_verified` section has an open external flag or lacks a GPT pass on its current
+    `text_hash`. Packet hashes are checked when each result is recorded.
   - The guarded-files check for `config/go-bar.json`, `mutations/heldout/`, and the protected
     words.
   - A schema test that validates `dist/`.
