@@ -473,6 +473,11 @@
         "text": "Beware of a dead faith or a merely formal profession of religion.",
         "modality": "exhortation",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "warning",
+        "strength": "none",
+        "note": "'Beware of' is a direct caution to the reader against a danger. It is a warning, not a general exhortation, and it has no intensifier."
       }
     },
     {
@@ -515,12 +520,17 @@
         "text": "However much people deceive others or themselves, they cannot deceive the heart-searching God.",
         "modality": "warning",
         "strength": "however"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "cannot",
+        "note": "Henry states as fact that men cannot impose on God. 'however' is concessive and not a strength marker. The warning comes from the preceding 'Beware' clause, not from this one."
       }
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Our Lord knew all men: their nature, dispositions, desires and purposes. He knew them in a way that we do not know any man, not even ourselves. He knows his crafty enemies and all their secret plans; he knows his false friends and their true character. He knows who are truly his, knows their uprightness, and knows their weaknesses. We know what is done by men; Christ knows what is in them, he tests the heart. Beware of a dead faith, or a merely formal profession of faith. Carnal, empty professing believers are not to be trusted, and however men deceive others or themselves, they cannot deceive the heart-searching God.",
+  "text_hash": "b112774e8f6f8c00433d2eec16baa6e4d512d4b27b67abc9e4835f6a094af4f7",
   "code_checks": [
     {
       "check": "references",
@@ -560,7 +570,8 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: profession (profession of faith)"
+      "detail": "still present: profession (profession of faith)",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
@@ -578,27 +589,98 @@
       "modernizer_packet_hash": "9466b56d8c0c3ad8e7ffa294af78578b1be7ca8d1a0285b078900cb85901a46c",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "fde7d025d02394f04ea952e7cf6adb9ec4bc94262d5dd0aa54703cbda40c9d49",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "'a merely formal profession of faith' gives Henry's 'formal profession' (a profession that is outward form only). 'merely' only spells out that sense."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "'impose on' is rendered as 'deceive', which is the correct sense. 'cannot' is kept."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'We know what is done by men' and 'Carnal, empty professing believers' read slightly stiff, but they are clear.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T17:13:08.081Z"
   }
 }
