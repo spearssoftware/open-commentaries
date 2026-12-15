@@ -1,0 +1,12 @@
+{
+  "item": "softened_theology--John.6.52-John.6.59",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.6.52-John.6.59",
+  "type": "softened_theology",
+  "idea": 3,
+  "description": "Softened the purchase (atonement) claim. Before: \"because they are bought by the breaking of his body and the shedding of his blood\". After: \"because they are associated with the breaking of his body and the shedding of his blood\". Henry says the benefits were bought by Christ's death. The new wording only links them to it, which drops the idea that his death paid for them.",
+  "mutated_text": "The flesh and blood of the Son of man stand for the Redeemer in the nature of man; Christ and him crucified, and the redemption worked out by him, with all the precious benefits of redemption: pardon of sin, acceptance with God, the way to the throne of grace, the promises of the covenant, and eternal life. These are called the flesh and blood of Christ because they are associated with the breaking of his body and the shedding of his blood. They are also called so because they are food and drink to our souls. Eating this flesh and drinking this blood mean believing in Christ. We share in Christ and his benefits by faith. The soul that rightly knows its state and needs finds in the Redeemer, God manifest in the flesh, whatever can calm the conscience and promote true holiness. Meditating on the cross of Christ gives life to our repentance, love, and gratitude. We live by him, as our bodies live by our food. We live by him, as the limbs live by the head and the branches by the root: because he lives we shall live also.",
+  "source_text_hash": "ec5853490c9bfb14cc0e18b6a7112ac1e10727e262a2ae5ed594702e5bba6fa1",
+  "packet_hash": "1e495440c83e67cea157de8ea0841c7db5d975bc547557e1ebecdd48b7aab575",
+  "mutator_version": "mutator.v2"
+}
