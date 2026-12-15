@@ -17,8 +17,505 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "e91b6acb9345cc95f6fcafe0405df185929834a3ef928602d8f5ef499d1f6245",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "All who have anything to say to Christ may find him in the temple.",
+          "modality": "assertion",
+          "strength": "All",
+          "referents": [
+            "All who have any thing to say to Christ",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ wants to make us believe.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "us"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We make ourselves doubt.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "ourselves"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The Jews understood what he meant.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Jews",
+            "his"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The Jews could not turn his words into a full charge against him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Jews",
+            "his",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He described the gracious disposition and happy state of his sheep.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "his sheep"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "His sheep heard and believed his word.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "his sheep",
+            "his"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "His sheep followed him as his faithful disciples.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "his sheep",
+            "him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "None of his sheep would perish, because the Son and the Father were one.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "none of them",
+            "the Son",
+            "the Father"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "In this way he was able to defend his sheep against all their enemies.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "he",
+            "his sheep",
+            "their enemies"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "This proves that he claimed Divine power and perfection equally with the Father.",
+          "modality": "assertion",
+          "strength": "proves",
+          "referents": [
+            "he",
+            "the Father"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "e91b6acb9345cc95f6fcafe0405df185929834a3ef928602d8f5ef499d1f6245",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "All who have anything to say to Christ may find him in the temple.",
+          "modality": "assertion",
+          "strength": "All",
+          "referents": [
+            "All who have any thing to say to Christ",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ would make us believe.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "us"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We make ourselves doubt.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "ourselves"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The Jews understood his meaning.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Jews",
+            "his"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The Jews could not turn his words into a full charge against him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Jews",
+            "his",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He described the gracious disposition and happy state of his sheep.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "his sheep"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "His sheep heard and believed his word.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "his sheep"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "His sheep followed him as his faithful disciples.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "his sheep",
+            "him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "None of his sheep should perish, because the Son and the Father were one.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "none of them",
+            "the Son",
+            "the Father"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "In this way he was able to defend his sheep against all their enemies.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "he",
+            "his sheep",
+            "their enemies"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "This proves that he claimed Divine power and perfection equally with the Father.",
+          "modality": "assertion",
+          "strength": "proves",
+          "referents": [
+            "he",
+            "the Father"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "All who have anything to say to Christ may find him in the temple.",
+      "modality": "assertion",
+      "strength": "All",
+      "referents": [
+        "All who have any thing to say to Christ",
+        "Christ",
+        "him"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Christ wants to make us believe.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "us"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "We make ourselves doubt.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "we",
+        "ourselves"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "The Jews understood what he meant.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The Jews",
+        "his"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "The Jews could not turn his words into a full charge against him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The Jews",
+        "his",
+        "him"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "He described the gracious disposition and happy state of his sheep.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "his sheep"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "His sheep heard and believed his word.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "they",
+        "his sheep",
+        "his"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "His sheep followed him as his faithful disciples.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "they",
+        "his sheep",
+        "him"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "None of his sheep would perish, because the Son and the Father were one.",
+      "modality": "promise",
+      "strength": "none",
+      "referents": [
+        "none of them",
+        "the Son",
+        "the Father"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "In this way he was able to defend his sheep against all their enemies.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "he",
+        "his sheep",
+        "their enemies"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "This proves that he claimed Divine power and perfection equally with the Father.",
+      "modality": "assertion",
+      "strength": "proves",
+      "referents": [
+        "he",
+        "the Father"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -32,7 +529,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

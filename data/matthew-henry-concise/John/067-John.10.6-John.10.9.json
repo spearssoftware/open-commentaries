@@ -642,8 +642,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Many who hear the word of Christ do not understand it, because they refuse to. But we will find one scripture explaining another, and the blessed Spirit making the blessed Jesus known. Christ is the Door. And what greater security does the church of God have than that the Lord Jesus stands between it and all its enemies? He is a door open for passing through and for communication. Here are plain directions for how to come into the fold: we must come in by Jesus Christ as the Door, by faith in him as the great Mediator between God and man. Also, we have precious promises to those who follow this direction. Christ takes all the care of his church, and of every believer, that a good shepherd takes of his flock; and he expects the church, and every believer, to wait on him and to stay in his pasture.",
+  "text_hash": "8688a1343ab5d001443218d3dbd189d62d2632ff3ed0155b041072ebbf446b8d",
   "code_checks": [
     {
       "check": "references",
@@ -779,7 +779,7 @@
             "idea": 2,
             "detail": "Henry's \"because they will not\" means a deliberate refusal. \"because they do not want to\" turns that into a mere lack of desire, so the charge of wilful refusal is softened. \"because they refuse to\" would keep it.",
             "origin": "checker",
-            "status": "open"
+            "status": "closed"
           }
         ]
       }
@@ -793,14 +793,87 @@
       "modernizer_packet_hash": "a6248d40ad4531a67aab7a6e030f94f15c101b4897aacf099d15096acc5fcfab",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "be8b7de1d5a95bd92a9ee013d1c1b0f5a6adcfd3ec31227ec45673a1dfaffc6b",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "\"because they refuse to\" keeps the wilful refusal in \"because they will not\". The earlier flag is resolved."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "\"we will find\" still governs both clauses."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "The modern text joins Henry's fragment to the \"must\" sentence (\"as the Door, by faith in him\"). Henry's verbless fragment also explains how we must come in, so the meaning is the same."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
@@ -815,6 +888,6 @@
     "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T00:03:21.424Z"
   }
 }
