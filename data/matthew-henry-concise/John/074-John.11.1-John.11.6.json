@@ -30,28 +30,827 @@
       "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "252d4b8957c881b519eba3101bab6e3da941a8c66be0e2a57e9e29de4de192d2",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "It is nothing new for those whom Christ loves to be sick.",
+          "modality": "assertion",
+          "strength": "no new thing",
+          "referents": [
+            "those whom Christ loves"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Bodily illnesses correct the corruption of God's people.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "bodily distempers",
+            "God's people"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Bodily illnesses test the graces of God's people.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "bodily distempers",
+            "God's people"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He did not come to keep his people from these afflictions.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "his people"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He came to save them from their sins and from the wrath to come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "them"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Even so, we ought to go to Him on behalf of our friends and relatives when they are sick and afflicted.",
+          "modality": "exhortation",
+          "strength": "it behoves us",
+          "referents": [
+            "us",
+            "Him",
+            "our friends and relatives"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Let the fact that the darkest dealings of Providence are all for the glory of God reconcile us to them.",
+          "modality": "exhortation",
+          "strength": "all",
+          "referents": [
+            "us",
+            "the darkest dealings of Providence",
+            "God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Sickness, loss, and disappointment are for the glory of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "sickness, loss, disappointment"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "If God is glorified, we ought to be satisfied.",
+          "modality": "conditional",
+          "strength": "ought",
+          "referents": [
+            "God",
+            "we"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Jesus loved Martha, her sister, and Lazarus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "Martha",
+            "her sister",
+            "Lazarus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Families in which love and peace abound are greatly favoured.",
+          "modality": "assertion",
+          "strength": "greatly",
+          "referents": [
+            "the families"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Those whom Jesus loves, and who love him, are the most happy.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "those",
+            "Jesus"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Sadly, it is seldom true of every person, even in small families, that Jesus loves them and they love him.",
+          "modality": "assertion",
+          "strength": "Alas; seldom",
+          "referents": [
+            "every person",
+            "small families"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "God has gracious intentions even when he seems to delay.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "God",
+            "he"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "When the work of deliverance, whether temporal or spiritual, public or personal, is delayed, it is only waiting for the right time.",
+          "modality": "assertion",
+          "strength": "does but",
+          "referents": [
+            "the work of deliverance"
+          ],
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Jesus loved Martha, and her sister, and Lazarus"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "252d4b8957c881b519eba3101bab6e3da941a8c66be0e2a57e9e29de4de192d2",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "It is nothing new for those whom Christ loves to be sick.",
+          "modality": "assertion",
+          "strength": "no new thing",
+          "referents": [
+            "those whom Christ loves"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Bodily illnesses correct the corruption of God's people.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "bodily distempers",
+            "God's people"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Bodily illnesses test the graces of God's people.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "bodily distempers",
+            "God's people"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He did not come to keep his people from these afflictions.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "his people"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He came to save his people from their sins and from the wrath to come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "his people"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "All the same, we ought to go to Him on behalf of our friends and relatives when they are sick and afflicted.",
+          "modality": "exhortation",
+          "strength": "it behoves us",
+          "referents": [
+            "us",
+            "Him",
+            "our friends and relatives"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The fact that the darkest dealings of Providence are all for the glory of God should reconcile us to them.",
+          "modality": "exhortation",
+          "strength": "all",
+          "referents": [
+            "us",
+            "the darkest dealings of Providence",
+            "God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Sickness, loss, and disappointment are all for the glory of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "sickness, loss, disappointment"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "If God is glorified, we ought to be satisfied.",
+          "modality": "conditional",
+          "strength": "ought",
+          "referents": [
+            "God",
+            "we"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Jesus loved Martha, her sister, and Lazarus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "Martha",
+            "her sister",
+            "Lazarus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Families in which love and peace abound are greatly favored.",
+          "modality": "assertion",
+          "strength": "greatly",
+          "referents": [
+            "the families"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Those whom Jesus loves, and who love him, are the most happy.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "those",
+            "Jesus"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Sadly, it is seldom true of every person, even in small families, that Jesus loves them and they love him.",
+          "modality": "assertion",
+          "strength": "Alas; seldom",
+          "referents": [
+            "every person",
+            "small families"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "God has gracious intentions even when he seems to delay.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "God",
+            "he"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "When the work of deliverance, whether temporal or spiritual, public or personal, is delayed, it is only waiting for the right time.",
+          "modality": "assertion",
+          "strength": "does but",
+          "referents": [
+            "the work of deliverance"
+          ],
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Jesus loved Martha, and her sister, and Lazarus"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "It is nothing new for those whom Christ loves to be sick.",
+      "modality": "assertion",
+      "strength": "no new thing",
+      "referents": [
+        "those whom Christ loves"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Bodily illnesses correct the corruption of God's people.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "bodily distempers",
+        "God's people"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Bodily illnesses test the graces of God's people.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "bodily distempers",
+        "God's people"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "He did not come to keep his people from these afflictions.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "his people"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "He came to save them from their sins and from the wrath to come.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "them",
+        "his people"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Even so, we ought to go to Him on behalf of our friends and relatives when they are sick and afflicted.",
+      "modality": "exhortation",
+      "strength": "it behoves us",
+      "referents": [
+        "us",
+        "Him",
+        "our friends and relatives"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Let the fact that the darkest dealings of Providence are all for the glory of God reconcile us to them.",
+      "modality": "exhortation",
+      "strength": "all",
+      "referents": [
+        "us",
+        "the darkest dealings of Providence",
+        "God"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "Sickness, loss, and disappointment are for the glory of God.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "sickness, loss, disappointment"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "If God is glorified, we ought to be satisfied.",
+      "modality": "conditional",
+      "strength": "ought",
+      "referents": [
+        "God",
+        "we"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "Jesus loved Martha, her sister, and Lazarus.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Jesus",
+        "Martha",
+        "her sister",
+        "Lazarus"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "Families in which love and peace abound are greatly favoured.",
+      "modality": "assertion",
+      "strength": "greatly",
+      "referents": [
+        "the families"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "Those whom Jesus loves, and who love him, are the most happy.",
+      "modality": "assertion",
+      "strength": "most",
+      "referents": [
+        "those",
+        "Jesus"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "Sadly, it is seldom true of every person, even in small families, that Jesus loves them and they love him.",
+      "modality": "assertion",
+      "strength": "Alas; seldom",
+      "referents": [
+        "every person",
+        "small families"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "God has gracious intentions even when he seems to delay.",
+      "modality": "assertion",
+      "strength": "even",
+      "referents": [
+        "God",
+        "he"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "When the work of deliverance, whether temporal or spiritual, public or personal, is delayed, it is only waiting for the right time.",
+      "modality": "assertion",
+      "strength": "does but",
+      "referents": [
+        "the work of deliverance"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "It is nothing new for those whom Christ loves to be sick. Bodily illnesses correct the corruption of God's people and test their graces. He did not come to keep his people from these afflictions, but to save them from their sins and from the wrath to come. Even so, it is right for us to go to Him on behalf of our friends and relatives when they are sick and afflicted. Let this reconcile us to the darkest dealings of Providence: they are all for the glory of God. Sickness, loss, and disappointment are for the glory of God; and if God is glorified, we ought to be satisfied. Jesus loved Martha, and her sister, and Lazarus. Families in which love and peace abound are greatly favoured; but those whom Jesus loves, and who love him, are the most happy. Sadly, this is seldom the case with every person, even in small families. God has gracious intentions even when he seems to delay. When the work of deliverance, whether temporal or spiritual, public or personal, is delayed, it is only waiting for the right time.",
+  "text_hash": "f7a41ec510e7f0f06ba14984e12a296361945b4c43b1de37993fd8d1ae3df821",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "It is nothing new for those whom Christ loves to be sick. Bodily illnesses correct the corruption of God's people and test their graces. He did not come to keep his people from these afflictions, but to save them from their sins and from the wrath to come. Even so, it is right for us to go to Him on behalf of our friends and relatives when they are sick and afflicted. Let this reconcile us to the darkest dealings of Providence: they are all for the glory of God. Sickness, loss, and disappointment are for the glory of God; and if God is glorified, we ought to be satisfied. Jesus loved Martha, and her sister, and Lazarus. Families in which love and peace abound are greatly favoured; but those whom Jesus loves, and who love him, are the most happy. Sadly, this is seldom the case with every person, even in small families. God has gracious intentions even when he seems to delay. When the work of deliverance, whether temporal or spiritual, public or personal, is delayed, it is only waiting for the right time.",
+      "modernizer_packet_hash": "6bd182f6f965b96552340a61ca0e0e5f536e2e04eefcf9644847cba8bae1f528",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "89d1e361a5b5a3ab78c0503f29e084d0ccbf121e6e09179ba29023aa203ee5a1",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'it is right for us' is a listed glossary replacement for 'behoves' and keeps the sense of fitting duty."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": "'Sadly, this is seldom the case' keeps Henry's unresolved 'this' and his 'seldom ... every person'."
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T00:08:33.374Z"
   }
 }

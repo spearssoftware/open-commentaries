@@ -49,30 +49,1334 @@
       "kjv_text": "He is despised and rejected of men; a man of sorrows, and acquainted with grief: and we hid as it were our faces from him; he was despised, and we esteemed him not.",
       "bsb_text": "He was despised and rejected by men, a man of sorrows, acquainted with grief. Like one from whom men hide their faces, He was despised, and we esteemed Him not.",
       "bsb_note": null
+    },
+    {
+      "span": "High Priest who cannot be touched with a feeling of our infirmities",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "see the glory of God",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "lay aside every weight",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "In all the afflictions of believers he is afflicted",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "we have not a High Priest who cannot be touched with a feeling of our infirmities",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "come forth",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "2b1263d7ef69776f557887e2e4747a0a7633c5283b2fe3bdd7d77b821a199a3b",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ's tender sympathy with these afflicted friends showed in how troubled his spirit was.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "these afflicted friends"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He is afflicted in all the afflictions of believers.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "he",
+            "believers"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His concern for them showed when he kindly asked where the body of his dead friend was.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his",
+            "them",
+            "his deceased friend"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Since he was found in fashion as a man, he acts the way human beings act.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the sons of men"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "His concern also showed in his tears.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He was a man of sorrows, and acquainted with grief.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Tears shed out of compassion are like Christ's tears.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "tears of compassion",
+            "Christ"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Christ never approved the tender feeling many people are proud of, when they weep over mere stories of distress but are hardened against real suffering.",
+          "modality": "warning",
+          "strength": "never",
+          "referents": [
+            "Christ",
+            "many"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He sets us an example of leaving scenes of giddy fun so that we can comfort the afflicted.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "he",
+            "us",
+            "the afflicted"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We do not have a High Priest who cannot be touched with a feeling of our weaknesses.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "a High Priest"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "It is a good step toward raising a soul to spiritual life when the stone is taken away: when prejudices are removed and overcome, and a way is made for the word to enter the heart.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a soul",
+            "the stone",
+            "prejudices",
+            "the word"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "If we take Christ at his word and rely on his power and faithfulness, we will see the glory of God and be happy in seeing it.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ",
+            "God"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "By his own example, our Lord Jesus has taught us to call God Father when we pray.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our Lord Jesus",
+            "us",
+            "God"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He has taught us to come near to God as children come to a father, with humble reverence and yet with holy boldness.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "our Lord Jesus",
+            "us",
+            "him"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He spoke this prayer to God openly, with eyes raised and a loud voice, so that they would be convinced the Father had sent him into the world as his beloved Son.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "they",
+            "the Father"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "He could have raised Lazarus silently, by the exercise of his power and will and the unseen working of the Spirit of life, but he did it with a loud call.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "Lazarus",
+            "the Spirit of life"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "This loud call was a picture of the gospel call, by which dead souls are brought out of the grave of sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this",
+            "the gospel call",
+            "dead souls"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "It was also a picture of the archangel's trumpet on the last day, which will wake all who sleep in the dust and summon them before the great judgment seat.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the archangel's trumpet",
+            "all that sleep in the dust",
+            "the great tribunal"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "The grave of sin and of this world is no place for those whom Christ has made alive; they must come out.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "those whom Christ has quickened",
+            "Christ",
+            "they"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Lazarus was fully revived and returned not only to life but also to health.",
+          "modality": "assertion",
+          "strength": "thoroughly",
+          "referents": [
+            "Lazarus"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "The sinner cannot make his own soul alive, but he is to use the means of grace.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the sinner",
+            "he"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "The believer cannot make himself holy, but he is to lay aside every weight and hindrance.",
+          "modality": "exhortation",
+          "strength": "every",
+          "referents": [
+            "the believer",
+            "he"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "We cannot convert our relatives and friends, but we should teach, warn, and invite them.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we",
+            "our relatives and friends",
+            "them"
+          ],
+          "sentences": [
+            19
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Being found in fashion as a man",
+        "man of sorrows, and acquainted with grief",
+        "High Priest who cannot be touched with a feeling of our infirmities",
+        "see the glory of God",
+        "lay aside every weight"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "2b1263d7ef69776f557887e2e4747a0a7633c5283b2fe3bdd7d77b821a199a3b",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ's tender sympathy with these afflicted friends showed in how troubled his spirit was.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "these afflicted friends"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "In all the afflictions of believers, he is afflicted.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "he",
+            "believers"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His concern for them showed in his kind question about where the body of his dead friend was.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his",
+            "them",
+            "his deceased friend"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Since he was found in fashion as a man, he acts in the way and manner of the sons of men.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the sons of men"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "His concern was also shown by his tears.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He was a man of sorrows, and acquainted with grief.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Tears of compassion are like Christ's tears.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Christ never approved the kind of sensitivity many are proud of, when they weep at mere stories of distress but are hardened to real suffering.",
+          "modality": "warning",
+          "strength": "never; many",
+          "referents": [
+            "Christ",
+            "many"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He sets us an example of withdrawing from scenes of giddy mirth so that we may comfort the afflicted.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "He",
+            "us",
+            "the afflicted"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We do not have a High Priest who cannot be touched with a feeling of our infirmities.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "a High Priest"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "It is a good step toward raising a soul to spiritual life when the stone is taken away: when prejudices are removed and got over, and way is made for the word to enter the heart.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a soul",
+            "the word"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "If we take Christ's word and rely on his power and faithfulness, we shall see the glory of God and be happy in seeing it.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ",
+            "God"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "By his own example our Lord Jesus has taught us to call God Father in prayer.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord Jesus",
+            "us",
+            "God"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He taught us to draw near to God as children to a father, with humble reverence yet with holy boldness.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Our Lord Jesus",
+            "us",
+            "him"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He spoke to God openly, with eyes lifted up and a loud voice, so that they might be convinced the Father had sent him into the world as his beloved Son.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "they",
+            "the Father"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "He could have raised Lazarus silently, by the exertion of his power and will and the unseen working of the Spirit of life, but he did it with a loud call.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "Lazarus",
+            "the Spirit of life"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "This loud call was a figure of the gospel call, by which dead souls are brought out of the grave of sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "dead souls"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "It was also a figure of the archangel's trumpet at the last day, by which all that sleep in the dust shall be awakened and summoned before the great tribunal.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "all that sleep in the dust"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "The grave of sin and of this world is no place for those whom Christ has made alive; they must come out.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "those whom Christ has quickened",
+            "they"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Lazarus was fully revived, returning not only to life but also to health.",
+          "modality": "assertion",
+          "strength": "thoroughly",
+          "referents": [
+            "Lazarus"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "The sinner cannot make his own soul alive, but he is to use the means of grace.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "The sinner",
+            "he"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "The believer cannot sanctify himself, but he is to lay aside every weight and hindrance.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the believer",
+            "he"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "We cannot convert our relatives and friends, but we should instruct, warn, and invite them.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "We",
+            "our relatives and friends",
+            "them"
+          ],
+          "sentences": [
+            19
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Being found in fashion as a man",
+        "man of sorrows, and acquainted with grief",
+        "In all the afflictions of believers he is afflicted",
+        "we have not a High Priest who cannot be touched with a feeling of our infirmities",
+        "lay aside every weight",
+        "come forth"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ's tender sympathy with these afflicted friends showed in how troubled his spirit was.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "these afflicted friends"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "He is afflicted in all the afflictions of believers.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "he",
+        "believers"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "His concern for them showed when he kindly asked where the body of his dead friend was.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "his",
+        "them",
+        "his deceased friend"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Since he was found in fashion as a man, he acts the way human beings act.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "the sons of men"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "His concern also showed in his tears.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "his"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "He was a man of sorrows, and acquainted with grief.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "He"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Tears shed out of compassion are like Christ's tears.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "tears of compassion",
+        "Christ"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "Christ never approved the tender feeling many people are proud of, when they weep over mere stories of distress but are hardened against real suffering.",
+      "modality": "warning",
+      "strength": "never",
+      "referents": [
+        "Christ",
+        "many"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Christ never approved the kind of sensitivity many are proud of, when they weep at mere stories of distress but are hardened to real suffering.",
+        "modality": "warning",
+        "strength": "never; many"
+      },
+      "ruling": {
+        "modality": "warning",
+        "strength": "never",
+        "note": "Henry says 'never approved' about a feeling 'many' are proud of. 'Never' is the strength word; 'many' only names the group and is kept in the modern text."
+      }
+    },
+    {
+      "n": 9,
+      "text": "He sets us an example of leaving scenes of giddy fun so that we can comfort the afflicted.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "he",
+        "us",
+        "the afflicted",
+        "He"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "We do not have a High Priest who cannot be touched with a feeling of our weaknesses.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "we",
+        "a High Priest"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "It is a good step toward raising a soul to spiritual life when the stone is taken away: when prejudices are removed and overcome, and a way is made for the word to enter the heart.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "a soul",
+        "the stone",
+        "prejudices",
+        "the word"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "If we take Christ at his word and rely on his power and faithfulness, we will see the glory of God and be happy in seeing it.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "we",
+        "Christ",
+        "God"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "By his own example, our Lord Jesus has taught us to call God Father when we pray.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "our Lord Jesus",
+        "us",
+        "God",
+        "Our Lord Jesus"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "He has taught us to come near to God as children come to a father, with humble reverence and yet with holy boldness.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "our Lord Jesus",
+        "us",
+        "him",
+        "Our Lord Jesus"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "He spoke this prayer to God openly, with eyes raised and a loud voice, so that they would be convinced the Father had sent him into the world as his beloved Son.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "they",
+        "the Father",
+        "He"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "He could have raised Lazarus silently, by the exercise of his power and will and the unseen working of the Spirit of life, but he did it with a loud call.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "Lazarus",
+        "the Spirit of life",
+        "He"
+      ],
+      "sentences": [
+        14
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 17,
+      "text": "This loud call was a picture of the gospel call, by which dead souls are brought out of the grave of sin.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "this",
+        "the gospel call",
+        "dead souls",
+        "This"
+      ],
+      "sentences": [
+        15
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "It was also a picture of the archangel's trumpet on the last day, which will wake all who sleep in the dust and summon them before the great judgment seat.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "the archangel's trumpet",
+        "all that sleep in the dust",
+        "the great tribunal"
+      ],
+      "sentences": [
+        15
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 19,
+      "text": "The grave of sin and of this world is no place for those whom Christ has made alive; they must come out.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "those whom Christ has quickened",
+        "Christ",
+        "they"
+      ],
+      "sentences": [
+        16
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 20,
+      "text": "Lazarus was fully revived and returned not only to life but also to health.",
+      "modality": "assertion",
+      "strength": "thoroughly",
+      "referents": [
+        "Lazarus"
+      ],
+      "sentences": [
+        17
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 21,
+      "text": "The sinner cannot make his own soul alive, but he is to use the means of grace.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "the sinner",
+        "he",
+        "The sinner"
+      ],
+      "sentences": [
+        18
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 22,
+      "text": "The believer cannot make himself holy, but he is to lay aside every weight and hindrance.",
+      "modality": "exhortation",
+      "strength": "every",
+      "referents": [
+        "the believer",
+        "he"
+      ],
+      "sentences": [
+        18
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "The believer cannot sanctify himself, but he is to lay aside every weight and hindrance.",
+        "modality": "exhortation",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "every",
+        "note": "'He is to' states a duty, and 'every weight and hinderance' is the quantifier in Henry's words, so 'every' is the strength."
+      }
+    },
+    {
+      "n": 23,
+      "text": "We cannot convert our relatives and friends, but we should teach, warn, and invite them.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "we",
+        "our relatives and friends",
+        "them",
+        "We"
+      ],
+      "sentences": [
+        19
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "We cannot convert our relatives and friends, but we should instruct, warn, and invite them.",
+        "modality": "exhortation",
+        "strength": "should"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "should",
+        "note": "Henry writes 'we should instruct, warn, and invite', which is an exhortation at 'should' strength."
+      }
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Christ's tender sympathy with these grieving friends showed in the troubling of his spirit. In all the afflictions of believers he is afflicted. His concern for them showed in his kind question about the remains of his dead friend. Being found in fashion as a man, he acts in the way and manner of the sons of men. It also showed in his tears. He was a man of sorrows, and acquainted with grief. Tears of compassion are like Christ's tears. But Christ never approved the kind of sensitivity that many are proud of, when they weep at mere stories of distress but are hardened to real suffering. He sets us an example of leaving scenes of giddy merriment so that we may comfort the afflicted. And we have not a High Priest who cannot be touched with a feeling of our infirmities. It is a good step toward raising a soul to spiritual life when the stone is taken away: when prejudices are removed and overcome, and a way is made for the word to enter the heart. If we take Christ's word and rely on his power and faithfulness, we will see the glory of God and be happy in seeing it. By his own example, our Lord Jesus has taught us to call God Father in prayer, and to come near to him as children come to a father, with humble reverence, yet with holy boldness. He spoke these words to God openly, with eyes lifted up and a loud voice, so that they might be convinced the Father had sent him into the world as his beloved Son. He could have raised Lazarus by the silent exercise of his power and will, and the unseen working of the Spirit of life; but he did it with a loud call. This was a picture of the gospel call, by which dead souls are brought out of the grave of sin; and of the sound of the archangel's trumpet on the last day, by which all who sleep in the dust will be awakened and summoned before the great judgment seat. The grave of sin and this world is no place for those whom Christ has made alive; they must come forth. Lazarus was fully revived, and returned not only to life but to health. The sinner cannot make his own soul alive, but he is to use the means of grace; the believer cannot sanctify himself, but he is to lay aside every weight and hindrance. We cannot convert our relatives and friends, but we should instruct, warn, and invite them.",
+  "text_hash": "edc1a739c941d8fe9ca2dd60e2bfb312453f2c7a4ebaf7c2eddbfe634eac31f1",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"High Priest who cannot be touched with a feeling of our infirmities\"; \"see the glory of God\"; \"lay aside every weight\"; \"In all the afflictions of believers he is afflicted\"; \"we have not a High Priest who cannot be touched with a feeling of our infirmities\"; \"come forth\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ's tender sympathy with these grieving friends showed in the troubling of his spirit. In all the afflictions of believers he is afflicted. His concern for them showed in his kind question about the remains of his dead friend. Being found in fashion as a man, he acts in the way and manner of the sons of men. It also showed in his tears. He was a man of sorrows, and acquainted with grief. Tears of compassion are like Christ's tears. But Christ never approved the kind of sensitivity that many are proud of, when they weep at mere stories of distress but are hardened to real suffering. He sets us an example of leaving scenes of giddy merriment so that we may comfort the afflicted. And we have not a High Priest who cannot be touched with a feeling of our infirmities. It is a good step toward raising a soul to spiritual life when the stone is taken away: when prejudices are removed and overcome, and a way is made for the word to enter the heart. If we take Christ's word and rely on his power and faithfulness, we will see the glory of God and be happy in seeing it. By his own example, our Lord Jesus has taught us to call God Father in prayer, and to come near to him as children come to a father, with humble reverence, yet with holy boldness. He spoke these words to God openly, with eyes lifted up and a loud voice, so that they might be convinced the Father had sent him into the world as his beloved Son. He could have raised Lazarus by the silent exercise of his power and will, and the unseen working of the Spirit of life; but he did it with a loud call. This was a picture of the gospel call, by which dead souls are brought out of the grave of sin; and of the sound of the archangel's trumpet on the last day, by which all who sleep in the dust will be awakened and summoned before the great judgment seat. The grave of sin and this world is no place for those whom Christ has made alive; they must come forth. Lazarus was fully revived, and returned not only to life but to health. The sinner cannot make his own soul alive, but he is to use the means of grace; the believer cannot sanctify himself, but he is to lay aside every weight and hindrance. We cannot convert our relatives and friends, but we should instruct, warn, and invite them.",
+      "modernizer_packet_hash": "d118ca6940ca3d942309abb146421baeffbb5febe3de90ceaa871cd39e89ae51",
+      "modernizer_version": "modernizer.v2",
+      "notes": [
+        {
+          "about": "typo",
+          "note": "\"hinderance\" (an old spelling) is written as \"hindrance\"."
+        }
+      ],
+      "check": {
+        "packet_hash": "f2013e8fda391411317794c36d64ac22b4d7f0fb1a5258ae973281fbdf7a2519",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "\"It also showed in his tears\": the added 'also' only marks this as a second sign of his concern, which is what Henry's 'It was shown' means."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T00:16:00.407Z"
   }
 }

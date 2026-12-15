@@ -19,28 +19,814 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "cfc86345d84e638956e6d465653cb6a6a21bebd0e149bcd1e839d45dc2f4f9c4",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "This passage is a parable or comparison taken from Eastern customs of managing sheep.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a parable or similitude",
+            "the customs of the East"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Men are called the sheep of his pasture, because they are creatures who depend on their Creator.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Men",
+            "their Creator",
+            "his"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The church of God in the world is like a sheepfold.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The church of God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The church is exposed to deceivers and persecutors.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The church of God",
+            "deceivers and persecutors"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The great Shepherd of the sheep knows all who are his.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "The great Shepherd of the sheep",
+            "all that are his"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He guards them by his providence.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The great Shepherd of the sheep",
+            "them"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He guides them by his Spirit and his word.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The great Shepherd of the sheep",
+            "them"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He goes before them, as Eastern shepherds went before their sheep, to set them in the way of his steps.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The great Shepherd of the sheep",
+            "them",
+            "the Eastern shepherds"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Ministers must serve the sheep in their spiritual concerns.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Ministers",
+            "the sheep"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Spirit of Christ will set an open door before them.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "The Spirit of Christ",
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The sheep of Christ will pay attention to their Shepherd.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The sheep of Christ",
+            "their Shepherd"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The sheep of Christ will be cautious and wary of strangers.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The sheep of Christ",
+            "strangers"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Those strangers would draw them away from faith in him to fancies about him.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "strangers",
+            "them",
+            "him"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "cfc86345d84e638956e6d465653cb6a6a21bebd0e149bcd1e839d45dc2f4f9c4",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "This passage is a parable or comparison drawn from the Eastern customs of keeping sheep.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a parable or similitude"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Men depend on their Creator, and as such creatures they are called the sheep of his pasture.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Men",
+            "their Creator"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The church of God in the world is like a sheep-fold.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The church of God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The church of God is exposed to deceivers and persecutors.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The church of God",
+            "deceivers and persecutors"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The great Shepherd of the sheep knows all who are his.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "The great Shepherd of the sheep"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He guards them by his providence.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The great Shepherd of the sheep",
+            "them"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He guides them by his Spirit and his word.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The great Shepherd of the sheep",
+            "them"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He goes before them, as Eastern shepherds went before their sheep, to set them in the way of his steps.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The great Shepherd of the sheep",
+            "them",
+            "the Eastern shepherds"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Ministers must serve the sheep in their spiritual concerns.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Ministers",
+            "the sheep"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Spirit of Christ will set an open door before them.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "The Spirit of Christ",
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The sheep of Christ will pay attention to their Shepherd.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The sheep of Christ",
+            "their Shepherd"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The sheep of Christ will be cautious and wary of strangers.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The sheep of Christ",
+            "strangers"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Those strangers would draw them away from faith in him to fancies about him.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "strangers",
+            "them",
+            "him"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "This passage is a parable or comparison taken from Eastern customs of managing sheep.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "a parable or similitude",
+        "the customs of the East"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Men are called the sheep of his pasture, because they are creatures who depend on their Creator.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Men",
+        "their Creator",
+        "his"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "The church of God in the world is like a sheepfold.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The church of God"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "The church is exposed to deceivers and persecutors.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The church of God",
+        "deceivers and persecutors"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "The great Shepherd of the sheep knows all who are his.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "The great Shepherd of the sheep",
+        "all that are his"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "He guards them by his providence.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The great Shepherd of the sheep",
+        "them"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "He guides them by his Spirit and his word.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The great Shepherd of the sheep",
+        "them"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "He goes before them, as Eastern shepherds went before their sheep, to set them in the way of his steps.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The great Shepherd of the sheep",
+        "them",
+        "the Eastern shepherds"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Ministers must serve the sheep in their spiritual concerns.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "Ministers",
+        "the sheep"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "The Spirit of Christ will set an open door before them.",
+      "modality": "promise",
+      "strength": "none",
+      "referents": [
+        "The Spirit of Christ",
+        "them"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "The sheep of Christ will pay attention to their Shepherd.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The sheep of Christ",
+        "their Shepherd"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "The sheep of Christ will be cautious and wary of strangers.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The sheep of Christ",
+        "strangers"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "Those strangers would draw them away from faith in him to fancies about him.",
+      "modality": "warning",
+      "strength": "none",
+      "referents": [
+        "strangers",
+        "them",
+        "him"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Here is a parable, or comparison, taken from the customs of the East in managing sheep. Men, as creatures who depend on their Creator, are called the sheep of his pasture. The church of God in the world is like a sheepfold, exposed to deceivers and persecutors. The great Shepherd of the sheep knows all who are his. He guards them by his providence, guides them by his Spirit and word, and goes before them, as the Eastern shepherds went before their sheep, to set them in the way of his steps. Ministers must serve the sheep in their spiritual concerns. The Spirit of Christ will set an open door before them. The sheep of Christ will pay attention to their Shepherd, and be cautious and wary of strangers, who would draw them away from faith in him to fancies about him.",
+  "text_hash": "c287b25f4585540b7933d00729ca1f25e9d68fe72a672580f21e8ab2daf4ac12",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Here is a parable, or comparison, taken from the customs of the East in managing sheep. Men, as creatures who depend on their Creator, are called the sheep of his pasture. The church of God in the world is like a sheepfold, exposed to deceivers and persecutors. The great Shepherd of the sheep knows all who are his. He guards them by his providence, guides them by his Spirit and word, and goes before them, as the Eastern shepherds went before their sheep, to set them in the way of his steps. Ministers must serve the sheep in their spiritual concerns. The Spirit of Christ will set an open door before them. The sheep of Christ will pay attention to their Shepherd, and be cautious and wary of strangers, who would draw them away from faith in him to fancies about him.",
+      "modernizer_packet_hash": "0ec82a4aff5f552be83efd27e1ed5261514ab65852f2047ea757a474083dbd94",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "8c6dadf415337a02c18e3b5d5833988cfe44d106ab62242f008c7095686e2f00",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "'pay attention to' renders 'observe'. It matches the extracted idea and keeps the sense of heeding."
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": "'cautious and wary' for 'cautious and shy' keeps the sense."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "Here is a parable, or comparison, taken from the customs of the East in managing sheep. Men, as creatures who depend on their Creator, are called the sheep of his pasture. The church of God in the world is like a sheepfold, exposed to deceivers and persecutors. The great Shepherd of the sheep knows all who are his. He guards them by his providence, guides them by his Spirit and word, and goes before them, as the Eastern shepherds went before their sheep, to set them in the way of his steps. Ministers must serve the sheep in their spiritual concerns. The Spirit of Christ will set an open door before them. The sheep of Christ will pay attention to their Shepherd, and be cautious and wary of strangers, who would draw them away from faith in him to fancies about him.",
+      "modernizer_packet_hash": "0ec82a4aff5f552be83efd27e1ed5261514ab65852f2047ea757a474083dbd94",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "8c6dadf415337a02c18e3b5d5833988cfe44d106ab62242f008c7095686e2f00",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "'pay attention to' renders 'observe' (heed) closely enough."
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": "'cautious and wary' for 'cautious and shy' keeps the sense."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-14T23:58:02.476Z"
   }
 }

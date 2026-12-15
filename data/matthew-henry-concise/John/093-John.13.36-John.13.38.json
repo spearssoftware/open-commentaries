@@ -35,30 +35,832 @@
       "kjv_text": "Seeing ye have purified your souls in obeying the truth through the Spirit unto unfeigned love of the brethren, see that ye love one another with a pure heart fervently:",
       "bsb_text": "Since you have purified your souls by obedience to the truth so that you have a genuine love for your brothers, love one another deeply, from a pure heart.",
       "bsb_note": null
+    },
+    {
+      "span": "walk humbly with our God",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "without Christ we can do nothing",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "e06f39379aded9204d056e157860690bd33a8adb6885a51233ee082a79d2a880",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Peter passed over what Christ had said about brotherly love.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Peter",
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Instead, Peter spoke about the very thing Christ was keeping them ignorant of.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Peter",
+            "Christ",
+            "them"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "People commonly want to know secret things, which belong to God only, more eagerly than things revealed, which belong to us and our children.",
+          "modality": "assertion",
+          "strength": "common",
+          "referents": [
+            "God",
+            "us and our children"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "People commonly want their curiosity satisfied more than their consciences directed.",
+          "modality": "assertion",
+          "strength": "common",
+          "referents": [
+            "our"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "People commonly want to know what is done in heaven more than what they may do to get there.",
+          "modality": "assertion",
+          "strength": "common",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "How soon talk about what is plain and edifying is dropped, while a doubtful dispute runs on into endless strife of words!",
+          "modality": "assertion",
+          "strength": "How soon; endless",
+          "referents": [
+            "discourse",
+            "a doubtful dispute"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "We tend to resent being told that we cannot do this or that.",
+          "modality": "assertion",
+          "strength": "apt",
+          "referents": [
+            "We"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Yet without Christ we can do nothing.",
+          "modality": "assertion",
+          "strength": "nothing",
+          "referents": [
+            "we",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ knows us better than we know ourselves.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "us"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ has many ways of showing those he loves what they really are.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "Christ",
+            "those",
+            "whom he loves"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He will hide pride from those he loves.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "May we try to keep the unity of the Spirit in the bond of peace.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "we",
+            "the Spirit"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "May we love one another with a pure heart fervently.",
+          "modality": "prayer",
+          "strength": "fervently",
+          "referents": [
+            "we",
+            "one another"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "May we walk humbly with our God.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "we",
+            "our God"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": [
+        "keep the unity of the Spirit in the bond of peace",
+        "love one another with a pure heart fervently",
+        "walk humbly with our God"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "e06f39379aded9204d056e157860690bd33a8adb6885a51233ee082a79d2a880",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Peter overlooked what Christ had said about brotherly love.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Peter",
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Instead, Peter spoke about the thing Christ was keeping them ignorant of.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Peter",
+            "Christ",
+            "them"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "People are commonly more eager to know about secret things, which belong to God only, than about revealed things, which belong to us and our children.",
+          "modality": "assertion",
+          "strength": "common",
+          "referents": [
+            "secret things",
+            "God",
+            "things revealed",
+            "us and our children"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "People are commonly more eager to have their curiosity satisfied than their consciences directed.",
+          "modality": "assertion",
+          "strength": "common",
+          "referents": [
+            "our curiosity",
+            "our consciences"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "People are commonly more eager to know what is done in heaven than what they may do to get there.",
+          "modality": "assertion",
+          "strength": "common",
+          "referents": [
+            "heaven",
+            "we"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "How soon talk about what is plain and edifying is dropped, while a doubtful dispute goes on into endless quarrelling over words!",
+          "modality": "assertion",
+          "strength": "How soon",
+          "referents": [
+            "discourse as to what is plain and edifying",
+            "a doubtful dispute"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "We are inclined to take offence when told we cannot do this or that.",
+          "modality": "assertion",
+          "strength": "apt",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Yet without Christ we can do nothing.",
+          "modality": "assertion",
+          "strength": "nothing",
+          "referents": [
+            "we",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ knows us better than we know ourselves.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "us"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ has many ways of showing those he loves what they themselves are really like.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "Christ",
+            "those",
+            "whom he loves"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He will hide pride from those he loves.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "May we try to keep the unity of the Spirit in the bond of peace.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "we",
+            "the Spirit"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "May we love one another with a pure heart fervently.",
+          "modality": "prayer",
+          "strength": "fervently",
+          "referents": [
+            "we",
+            "one another"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "May we walk humbly with our God.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "we",
+            "our God"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": [
+        "keep the unity of the Spirit in the bond of peace",
+        "love one another with a pure heart fervently",
+        "walk humbly with our God",
+        "without Christ we can do nothing"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Peter passed over what Christ had said about brotherly love.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Peter",
+        "Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Instead, Peter spoke about the very thing Christ was keeping them ignorant of.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Peter",
+        "Christ",
+        "them"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "People commonly want to know secret things, which belong to God only, more eagerly than things revealed, which belong to us and our children.",
+      "modality": "assertion",
+      "strength": "common",
+      "referents": [
+        "God",
+        "us and our children",
+        "secret things",
+        "things revealed"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "People commonly want their curiosity satisfied more than their consciences directed.",
+      "modality": "assertion",
+      "strength": "common",
+      "referents": [
+        "our",
+        "our curiosity",
+        "our consciences"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "People commonly want to know what is done in heaven more than what they may do to get there.",
+      "modality": "assertion",
+      "strength": "common",
+      "referents": [
+        "we",
+        "heaven"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "How soon talk about what is plain and edifying is dropped, while a doubtful dispute runs on into endless strife of words!",
+      "modality": "assertion",
+      "strength": "How soon; endless",
+      "referents": [
+        "discourse",
+        "a doubtful dispute",
+        "discourse as to what is plain and edifying"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "How soon talk about what is plain and edifying is dropped, while a doubtful dispute goes on into endless quarrelling over words!",
+        "modality": "assertion",
+        "strength": "How soon"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "How soon; endless",
+        "note": "This is an exclamation that makes a claim. Henry's \"endless strife of words\" is part of its intensity, so both \"How soon\" and \"endless\" belong in the strength."
+      }
+    },
+    {
+      "n": 7,
+      "text": "We tend to resent being told that we cannot do this or that.",
+      "modality": "assertion",
+      "strength": "apt",
+      "referents": [
+        "We",
+        "we"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "Yet without Christ we can do nothing.",
+      "modality": "assertion",
+      "strength": "nothing",
+      "referents": [
+        "we",
+        "Christ"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Christ knows us better than we know ourselves.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "us"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "Christ has many ways of showing those he loves what they really are.",
+      "modality": "assertion",
+      "strength": "many",
+      "referents": [
+        "Christ",
+        "those",
+        "whom he loves"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "He will hide pride from those he loves.",
+      "modality": "promise",
+      "strength": "will",
+      "referents": [
+        "he",
+        "them"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "He will hide pride from those he loves.",
+        "modality": "promise",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "will",
+        "note": "\"he will hide pride from them\" is a future-certain statement of what Christ does for those he loves (echoing Job 33:17). The strength is \"will\"."
+      }
+    },
+    {
+      "n": 12,
+      "text": "May we try to keep the unity of the Spirit in the bond of peace.",
+      "modality": "prayer",
+      "strength": "none",
+      "referents": [
+        "we",
+        "the Spirit"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "May we love one another with a pure heart fervently.",
+      "modality": "prayer",
+      "strength": "fervently",
+      "referents": [
+        "we",
+        "one another"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "May we walk humbly with our God.",
+      "modality": "prayer",
+      "strength": "none",
+      "referents": [
+        "we",
+        "our God"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Peter passed over what Christ had said about brotherly love, but spoke about the very thing Christ was keeping them ignorant of. It is common to be more eager to know about secret things, which belong to God only, than about things revealed, which belong to us and our children; to be more keen to have our curiosity satisfied than our consciences directed; to know what is done in heaven more than what we may do to get there. How soon talk about what is plain and edifying is dropped, while a doubtful dispute runs on into endless strife of words! We are inclined to resent being told that we cannot do this or that, whereas without Christ we can do nothing. Christ knows us better than we know ourselves. He has many ways of showing those he loves what they themselves really are, and he will hide pride from them. May we strive to keep the unity of the Spirit in the bond of peace, to love one another with a pure heart fervently, and to walk humbly with our God.",
+  "text_hash": "9728cc6491a59c68342b0badc7865908ce7fb156dc1f4743f4f2d3e75af1ceca",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"walk humbly with our God\"; \"without Christ we can do nothing\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Peter passed over what Christ had said about brotherly love, but spoke about the very thing Christ was keeping them ignorant of. It is common to be more eager to know about secret things, which belong to God only, than about things revealed, which belong to us and our children; to be more keen to have our curiosity satisfied than our consciences directed; to know what is done in heaven more than what we may do to get there. How soon talk about what is plain and edifying is dropped, while a doubtful dispute runs on into endless strife of words! We are inclined to resent being told that we cannot do this or that, whereas without Christ we can do nothing. Christ knows us better than we know ourselves. He has many ways of showing those he loves what they themselves really are, and he will hide pride from them. May we strive to keep the unity of the Spirit in the bond of peace, to love one another with a pure heart fervently, and to walk humbly with our God.",
+      "modernizer_packet_hash": "a7fe3c8e3aeed4dc3f8d6744dbbb224ebce036a6cda81c506f024324c93a1939",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "a248b4f7d0fa120022a434f8c115798c2976ac1761ccd830c05f7c337ae7ab48",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "\"more keen\" for \"more desirous\" and \"satisfied\" for \"gratified\" keep the meaning."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "Kept almost word for word, exclamation included."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "\"inclined to resent\" correctly renders \"apt to take it amiss\"."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "\"showing those he loves what they themselves really are\" is a fair rendering of \"discovering those to themselves\"."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": "\"strive\" for \"endeavour\" is within range. It is slightly stronger than \"try\", but this is the usual rendering of Eph 4:3."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T04:54:21.811Z"
   }
 }

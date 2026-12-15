@@ -19,29 +19,641 @@
     "Those whose deeds are evil, love darkness rather than light."
   ],
   "references": [],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "lift up the heel against Him",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "love darkness rather than light",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "after eating bread with Him",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "f62534a1109c4d0737c2b757e8102e70d0a3bd5de272d2136c7271d16b8674d0",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord had often spoken of his own sufferings and death without the kind of trouble of spirit he now showed when he spoke of Judas.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "Our Lord",
+            "Judas"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The sins of Christians are the grief of Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christians",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We are not to limit our attention to Judas.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "We",
+            "Judas"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The prophecy of his treachery may apply to all who share in God's mercies and meet them with ingratitude.",
+          "modality": "assertion",
+          "strength": "may; all",
+          "referents": [
+            "his",
+            "all who partake of God's mercies"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "See the infidel, who looks at the Scriptures only wanting to do away with their authority and destroy their influence.",
+          "modality": "exhortation",
+          "strength": "only",
+          "referents": [
+            "the infidel",
+            "the Scriptures"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "See the hypocrite, who professes to believe the Scriptures but will not govern himself by them.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the hypocrite",
+            "the Scriptures"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "See the apostate, who turns aside from Christ for a thing of no value.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the apostate",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "In this way mankind, upheld by God's providence, after eating bread with Him, lift up the heel against Him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "mankind",
+            "God",
+            "Him"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Judas went out like one weary of Jesus and his apostles.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Judas",
+            "Jesus",
+            "his apostles"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Those whose deeds are evil love darkness rather than light.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Those whose deeds are evil"
+          ],
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "quote_spans": [
+        "lift up the heel against Him",
+        "love darkness rather than light"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "f62534a1109c4d0737c2b757e8102e70d0a3bd5de272d2136c7271d16b8674d0",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord had often spoken of his own sufferings and death without being troubled in spirit the way he now showed when he spoke of Judas.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "Our Lord",
+            "his",
+            "he",
+            "Judas"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The sins of Christians are what grieve Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christians",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We are not to limit our attention to Judas.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "We",
+            "Judas"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The prophecy of his betrayal may apply to all who share in God's mercies and repay them with ingratitude.",
+          "modality": "assertion",
+          "strength": "may; all",
+          "referents": [
+            "his",
+            "all who partake of God's mercies",
+            "God"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "See the unbeliever, who looks at the Scriptures only wanting to do away with their authority and destroy their influence.",
+          "modality": "exhortation",
+          "strength": "only",
+          "referents": [
+            "the infidel",
+            "the Scriptures"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "See the hypocrite, who claims to believe the Scriptures but will not govern himself by them.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the hypocrite",
+            "the Scriptures"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "See the apostate, who turns away from Christ for something worthless.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the apostate",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "In this way mankind, kept up by God's providence, after eating bread with Him, lift up the heel against Him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "mankind",
+            "God",
+            "Him"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Judas went out like someone tired of Jesus and his apostles.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Judas",
+            "Jesus",
+            "his apostles"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Those whose deeds are evil love darkness rather than light.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Those whose deeds are evil"
+          ],
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "quote_spans": [
+        "after eating bread with Him",
+        "lift up the heel against Him",
+        "love darkness rather than light"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Our Lord had often spoken of his own sufferings and death without the kind of trouble of spirit he now showed when he spoke of Judas.",
+      "modality": "assertion",
+      "strength": "often",
+      "referents": [
+        "Our Lord",
+        "Judas",
+        "his",
+        "he"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "The sins of Christians are the grief of Christ.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christians",
+        "Christ"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "We are not to limit our attention to Judas.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "We",
+        "Judas"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "The prophecy of his treachery may apply to all who share in God's mercies and meet them with ingratitude.",
+      "modality": "assertion",
+      "strength": "may; all",
+      "referents": [
+        "his",
+        "all who partake of God's mercies",
+        "God"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "See the infidel, who looks at the Scriptures only wanting to do away with their authority and destroy their influence.",
+      "modality": "exhortation",
+      "strength": "only",
+      "referents": [
+        "the infidel",
+        "the Scriptures"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "See the hypocrite, who professes to believe the Scriptures but will not govern himself by them.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "the hypocrite",
+        "the Scriptures"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "See the apostate, who turns aside from Christ for a thing of no value.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "the apostate",
+        "Christ"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "In this way mankind, upheld by God's providence, after eating bread with Him, lift up the heel against Him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "mankind",
+        "God",
+        "Him"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Judas went out like one weary of Jesus and his apostles.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Judas",
+        "Jesus",
+        "his apostles"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "Those whose deeds are evil love darkness rather than light.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Those whose deeds are evil"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Our Lord had often spoken of his own sufferings and death without the kind of trouble of spirit he now revealed when he spoke of Judas. The sins of Christians are the grief of Christ. We are not to limit our attention to Judas. The prophecy of his treachery may apply to all who share in God's mercies and meet them with ingratitude. See the infidel, who looks at the Scriptures only with a desire to do away with their authority and destroy their influence; the hypocrite, who professes to believe the Scriptures but will not govern himself by them; and the apostate, who turns aside from Christ for a thing of no value. In this way mankind, upheld by God's providence, after eating bread with Him, lift up the heel against Him! Judas went out like one weary of Jesus and his apostles. Those whose deeds are evil love darkness rather than light.",
+  "text_hash": "0295410fbc8542151894f4f94999d45d2ed78b84c16edf3307521cbd9f964853",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"lift up the heel against Him\"; \"love darkness rather than light\"; \"after eating bread with Him\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Our Lord had often spoken of his own sufferings and death without the kind of trouble of spirit he now revealed when he spoke of Judas. The sins of Christians are the grief of Christ. We are not to limit our attention to Judas. The prophecy of his treachery may apply to all who share in God's mercies and meet them with ingratitude. See the infidel, who looks at the Scriptures only with a desire to do away with their authority and destroy their influence; the hypocrite, who professes to believe the Scriptures but will not govern himself by them; and the apostate, who turns aside from Christ for a thing of no value. In this way mankind, upheld by God's providence, after eating bread with Him, lift up the heel against Him! Judas went out like one weary of Jesus and his apostles. Those whose deeds are evil love darkness rather than light.",
+      "modernizer_packet_hash": "427b67b3889d676dbed5567d41b339d8448ad8bf9a795ead72bde54a5ca96dd7",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "89a67bf4a5ce9de37fdf976015d2b7793c861e020c54f5f78d4ce71eede76ec7",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "'looks at the Scriptures only with a desire to' moves 'only' but keeps Henry's sense: his sole aim in looking is to undermine them."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "dated_view",
+            "detail": "Henry's view here may read as dated or harsh today.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
-  "tags": [],
+  "ai_modernized": true,
+  "tags": [
+    "dated_view"
+  ],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T04:54:20.384Z"
   }
 }

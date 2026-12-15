@@ -38,28 +38,1751 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "106010541cc1e00ebc8d315b214f67f58ccb23ee7d6a9cf3fdfa8d1ef23bc30b",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord Jesus has a people in the world who are his own.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord Jesus",
+            "a people"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He has bought them and paid a high price for them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He has set them apart for himself.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They give themselves to him as a people belonging specially to him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Those whom Christ loves, he loves to the end.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "those whom Christ loves"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Nothing can separate a true believer from the love of Christ.",
+          "modality": "assertion",
+          "strength": "nothing",
+          "referents": [
+            "a true believer",
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "We do not know when our hour will come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Therefore what we must do to stay constantly prepared for it ought never to be left undone.",
+          "modality": "exhortation",
+          "strength": "never",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We cannot tell what way the devil has of getting into people's hearts.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the devil",
+            "men's hearts",
+            "we"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "But some sins are so exceedingly sinful, and the world and the flesh tempt so little toward them, that it is plain they come directly from Satan.",
+          "modality": "assertion",
+          "strength": "plain",
+          "referents": [
+            "some sins",
+            "Satan"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Jesus washed his disciples' feet to teach us to think nothing beneath us by which we may promote God's glory and the good of our brothers.",
+          "modality": "assertion",
+          "strength": "nothing",
+          "referents": [
+            "Jesus",
+            "his disciples",
+            "us",
+            "our brethren"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We must apply ourselves to duty.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We must lay aside everything that would hinder us in what we have to do.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Christ washed his disciples' feet to show them the value of spiritual washing, the cleansing of the soul from the pollution of sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his disciples"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Our Lord Jesus does many things whose meaning even his own disciples do not know at the time.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "Our Lord Jesus",
+            "his own disciples"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "But they shall know the meaning afterward.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "In the end we see the kindness in events that seemed most against us.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "we",
+            "events"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "To refuse the offers of the gospel, as if they were too rich to be made to us or too good to be true, is not humility but unbelief.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the offers of the gospel",
+            "us"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "All who are spiritually washed by Christ, and only they, have a part in Christ.",
+          "modality": "assertion",
+          "strength": "all, only",
+          "referents": [
+            "those who are spiritually washed by Christ",
+            "Christ"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "All whom Christ owns and saves, he both justifies and sanctifies.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ",
+            "all whom Christ owns and saves"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Peter does more than submit; he begs to be washed by Christ.",
+          "modality": "assertion",
+          "strength": "more than",
+          "referents": [
+            "Peter",
+            "Christ"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "How eager he is for the purifying grace of the Lord Jesus and its full effect, even on his hands and head!",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "he",
+            "the Lord Jesus"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "Those who truly desire to be sanctified desire to be sanctified throughout, to have the whole person, with all its parts and powers, made pure.",
+          "modality": "assertion",
+          "strength": "truly",
+          "referents": [
+            "those who truly desire to be sanctified"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "The true believer is washed in this way when he receives Christ for his salvation.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the true believer",
+            "Christ"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "The daily care of those who by grace are in a justified state ought to be to wash their feet: to cleanse themselves from daily guilt and to watch against everything defiling.",
+          "modality": "exhortation",
+          "strength": "ought",
+          "referents": [
+            "those who through grace are in a justified state"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "This should make us all the more cautious.",
+          "modality": "exhortation",
+          "strength": "the more",
+          "referents": [
+            "us"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "Yesterday's pardon should strengthen us against today's temptation.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "When hypocrites are exposed, it should not surprise us or make us stumble.",
+          "modality": "exhortation",
+          "strength": "no",
+          "referents": [
+            "hypocrites",
+            "us"
+          ],
+          "sentences": [
+            21
+          ]
+        },
+        {
+          "text": "Notice the lesson Christ taught here.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            22
+          ]
+        },
+        {
+          "text": "Duties are mutual.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "duties"
+          ],
+          "sentences": [
+            23
+          ]
+        },
+        {
+          "text": "We must both accept help from our brothers and give help to our brothers.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "our brethren"
+          ],
+          "sentences": [
+            23
+          ]
+        },
+        {
+          "text": "When we see our Master serving, we cannot help seeing how badly it suits us to domineer.",
+          "modality": "assertion",
+          "strength": "cannot but",
+          "referents": [
+            "we",
+            "our Master"
+          ],
+          "sentences": [
+            24
+          ]
+        },
+        {
+          "text": "The same love that led Christ to ransom and reconcile his disciples when they were enemies still moves him.",
+          "modality": "assertion",
+          "strength": "still",
+          "referents": [
+            "Christ",
+            "his disciples",
+            "him"
+          ],
+          "sentences": [
+            25
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "106010541cc1e00ebc8d315b214f67f58ccb23ee7d6a9cf3fdfa8d1ef23bc30b",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord Jesus has a people in the world who are his own.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord Jesus",
+            "a people in the world"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He has bought them and paid a high price for them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He has set them apart for himself.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They give themselves to him as a people specially his own.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Those whom Christ loves, he loves to the end.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "those whom Christ loves"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Nothing can separate a true believer from the love of Christ.",
+          "modality": "assertion",
+          "strength": "nothing",
+          "referents": [
+            "a true believer",
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "We do not know when our hour will come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Therefore what we have to do in constant preparation for that hour ought never to be left undone.",
+          "modality": "exhortation",
+          "strength": "never",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We cannot tell what way the devil has of getting into people's hearts.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the devil",
+            "men's hearts",
+            "we"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "But some sins are so extremely sinful, and there is so little temptation to them from the world and the flesh, that it is plain they come directly from Satan.",
+          "modality": "assertion",
+          "strength": "exceedingly; plain",
+          "referents": [
+            "some sins",
+            "Satan",
+            "the world and the flesh"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Jesus washed his disciples' feet to teach us to think nothing beneath us by which we may promote God's glory and the good of our brethren.",
+          "modality": "assertion",
+          "strength": "nothing",
+          "referents": [
+            "Jesus",
+            "his disciples",
+            "us",
+            "our brethren"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We must apply ourselves to duty.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We must lay aside everything that would hinder us in what we have to do.",
+          "modality": "exhortation",
+          "strength": "must; every thing",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Christ washed his disciples' feet to show them the value of spiritual washing, the cleansing of the soul from the pollutions of sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his disciples",
+            "them"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Our Lord Jesus does many things whose meaning even his own disciples do not know for the present.",
+          "modality": "assertion",
+          "strength": "many; even",
+          "referents": [
+            "Our Lord Jesus",
+            "his own disciples"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "But they shall know the meaning afterward.",
+          "modality": "promise",
+          "strength": "shall",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "In the end we see the kindness that lay in events which seemed most against us.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "we",
+            "events"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "It is not humility but unbelief to push away the offers of the gospel, as if they were too rich to be made to us or too good news to be true.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the offers of the gospel",
+            "us"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "All those who are spiritually washed by Christ, and only those, have a part in Christ.",
+          "modality": "assertion",
+          "strength": "All; only",
+          "referents": [
+            "All those ... who are spiritually washed by Christ",
+            "Christ"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "All whom Christ owns and saves, he both justifies and sanctifies.",
+          "modality": "assertion",
+          "strength": "All",
+          "referents": [
+            "Christ",
+            "All whom Christ owns and saves"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Peter does more than submit; he begs to be washed by Christ.",
+          "modality": "assertion",
+          "strength": "more than",
+          "referents": [
+            "Peter",
+            "Christ"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "How earnest he is for the purifying grace of the Lord Jesus and its full effect, even on his hands and head!",
+          "modality": "assertion",
+          "strength": "How earnest; even",
+          "referents": [
+            "he",
+            "the Lord Jesus"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "Those who truly desire to be sanctified desire to be sanctified throughout, to have the whole person, with all its parts and powers, made pure.",
+          "modality": "assertion",
+          "strength": "truly; throughout; all",
+          "referents": [
+            "Those who truly desire to be sanctified"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "The true believer is washed in this way when he receives Christ for his salvation.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The true believer",
+            "he",
+            "Christ"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "See, then, what the daily care of those who through grace are in a justified state ought to be: to wash their feet, that is, to cleanse themselves from daily guilt and to watch against everything defiling.",
+          "modality": "exhortation",
+          "strength": "daily; everything",
+          "referents": [
+            "those who through grace are in a justified state"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "This should make us all the more cautious.",
+          "modality": "exhortation",
+          "strength": "the more",
+          "referents": [
+            "us",
+            "this"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "Yesterday's pardon should strengthen us against today's temptation.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "When hypocrites are exposed, it should not surprise us or make us stumble.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "hypocrites",
+            "us"
+          ],
+          "sentences": [
+            21
+          ]
+        },
+        {
+          "text": "Notice the lesson Christ taught here.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            22
+          ]
+        },
+        {
+          "text": "Duties are mutual: we must both accept help from our brethren and give help to our brethren.",
+          "modality": "exhortation",
+          "strength": "must; both",
+          "referents": [
+            "we",
+            "our brethren"
+          ],
+          "sentences": [
+            23
+          ]
+        },
+        {
+          "text": "When we see our Master serving, we cannot help seeing how unfitting it is for us to domineer.",
+          "modality": "assertion",
+          "strength": "cannot but",
+          "referents": [
+            "we",
+            "our Master",
+            "us"
+          ],
+          "sentences": [
+            24
+          ]
+        },
+        {
+          "text": "The same love that led Christ to ransom and reconcile his disciples when they were enemies still moves him.",
+          "modality": "assertion",
+          "strength": "still",
+          "referents": [
+            "Christ",
+            "his disciples",
+            "him"
+          ],
+          "sentences": [
+            25
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Our Lord Jesus has a people in the world who are his own.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Our Lord Jesus",
+        "a people",
+        "a people in the world"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "He has bought them and paid a high price for them.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "them"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "He has set them apart for himself.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "them"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "They give themselves to him as a people belonging specially to him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "they",
+        "him"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Those whom Christ loves, he loves to the end.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "those whom Christ loves"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Nothing can separate a true believer from the love of Christ.",
+      "modality": "assertion",
+      "strength": "nothing",
+      "referents": [
+        "a true believer",
+        "Christ"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "We do not know when our hour will come.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "Therefore what we must do to stay constantly prepared for it ought never to be left undone.",
+      "modality": "exhortation",
+      "strength": "never",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "We cannot tell what way the devil has of getting into people's hearts.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the devil",
+        "men's hearts",
+        "we"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "But some sins are so exceedingly sinful, and the world and the flesh tempt so little toward them, that it is plain they come directly from Satan.",
+      "modality": "assertion",
+      "strength": "plain",
+      "referents": [
+        "some sins",
+        "Satan",
+        "the world and the flesh"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "But some sins are so extremely sinful, and there is so little temptation to them from the world and the flesh, that it is plain they come directly from Satan.",
+        "modality": "assertion",
+        "strength": "exceedingly; plain"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "exceedingly; plain",
+        "note": "Henry asserts that some sins are plainly from Satan, and 'exceedingly' sets how sinful they are."
+      }
+    },
+    {
+      "n": 11,
+      "text": "Jesus washed his disciples' feet to teach us to think nothing beneath us by which we may promote God's glory and the good of our brothers.",
+      "modality": "assertion",
+      "strength": "nothing",
+      "referents": [
+        "Jesus",
+        "his disciples",
+        "us",
+        "our brethren"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "We must apply ourselves to duty.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "We must lay aside everything that would hinder us in what we have to do.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "We must lay aside everything that would hinder us in what we have to do.",
+        "modality": "exhortation",
+        "strength": "must; every thing"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "must; every thing",
+        "note": "A 'must' obligation that covers every hindrance."
+      }
+    },
+    {
+      "n": 14,
+      "text": "Christ washed his disciples' feet to show them the value of spiritual washing, the cleansing of the soul from the pollution of sin.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "his disciples",
+        "them"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "Our Lord Jesus does many things whose meaning even his own disciples do not know at the time.",
+      "modality": "assertion",
+      "strength": "even",
+      "referents": [
+        "Our Lord Jesus",
+        "his own disciples"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Our Lord Jesus does many things whose meaning even his own disciples do not know for the present.",
+        "modality": "assertion",
+        "strength": "many; even"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "many; even",
+        "note": "Plain statement; 'many' and 'even' both carry meaning."
+      }
+    },
+    {
+      "n": 16,
+      "text": "But they shall know the meaning afterward.",
+      "modality": "promise",
+      "strength": "none",
+      "referents": [
+        "they"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "But they shall know the meaning afterward.",
+        "modality": "promise",
+        "strength": "shall"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "shall (future)",
+        "note": "'Shall know afterward' is a future certainty, not an obligation."
+      }
+    },
+    {
+      "n": 17,
+      "text": "In the end we see the kindness in events that seemed most against us.",
+      "modality": "assertion",
+      "strength": "most",
+      "referents": [
+        "we",
+        "events"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "To refuse the offers of the gospel, as if they were too rich to be made to us or too good to be true, is not humility but unbelief.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the offers of the gospel",
+        "us"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 19,
+      "text": "All who are spiritually washed by Christ, and only they, have a part in Christ.",
+      "modality": "assertion",
+      "strength": "all, only",
+      "referents": [
+        "those who are spiritually washed by Christ",
+        "Christ",
+        "All those ... who are spiritually washed by Christ"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "All those who are spiritually washed by Christ, and only those, have a part in Christ.",
+        "modality": "assertion",
+        "strength": "All; only"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "all; only",
+        "note": "Two-way claim: all washed have a part, and only the washed do."
+      }
+    },
+    {
+      "n": 20,
+      "text": "All whom Christ owns and saves, he both justifies and sanctifies.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "Christ",
+        "all whom Christ owns and saves",
+        "All whom Christ owns and saves"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 21,
+      "text": "Peter does more than submit; he begs to be washed by Christ.",
+      "modality": "assertion",
+      "strength": "more than",
+      "referents": [
+        "Peter",
+        "Christ"
+      ],
+      "sentences": [
+        14
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 22,
+      "text": "How eager he is for the purifying grace of the Lord Jesus and its full effect, even on his hands and head!",
+      "modality": "assertion",
+      "strength": "even",
+      "referents": [
+        "he",
+        "the Lord Jesus"
+      ],
+      "sentences": [
+        15
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "How earnest he is for the purifying grace of the Lord Jesus and its full effect, even on his hands and head!",
+        "modality": "assertion",
+        "strength": "How earnest; even"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "How earnest; even",
+        "note": "An exclamation stressing how earnest Peter is, extended 'even' to hands and head."
+      }
+    },
+    {
+      "n": 23,
+      "text": "Those who truly desire to be sanctified desire to be sanctified throughout, to have the whole person, with all its parts and powers, made pure.",
+      "modality": "assertion",
+      "strength": "truly",
+      "referents": [
+        "those who truly desire to be sanctified",
+        "Those who truly desire to be sanctified"
+      ],
+      "sentences": [
+        16
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Those who truly desire to be sanctified desire to be sanctified throughout, to have the whole person, with all its parts and powers, made pure.",
+        "modality": "assertion",
+        "strength": "truly; throughout; all"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "truly; throughout; all",
+        "note": "General statement; 'throughout' and 'all its parts' make the scope total."
+      }
+    },
+    {
+      "n": 24,
+      "text": "The true believer is washed in this way when he receives Christ for his salvation.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the true believer",
+        "Christ",
+        "The true believer",
+        "he"
+      ],
+      "sentences": [
+        17
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 25,
+      "text": "The daily care of those who by grace are in a justified state ought to be to wash their feet: to cleanse themselves from daily guilt and to watch against everything defiling.",
+      "modality": "exhortation",
+      "strength": "ought",
+      "referents": [
+        "those who through grace are in a justified state"
+      ],
+      "sentences": [
+        18
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "See, then, what the daily care of those who through grace are in a justified state ought to be: to wash their feet, that is, to cleanse themselves from daily guilt and to watch against everything defiling.",
+        "modality": "exhortation",
+        "strength": "daily; everything"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "ought; daily; everything",
+        "note": "'See then' with 'ought to be' is an exhortation to daily care against everything defiling."
+      }
+    },
+    {
+      "n": 26,
+      "text": "This should make us all the more cautious.",
+      "modality": "exhortation",
+      "strength": "the more",
+      "referents": [
+        "us",
+        "this"
+      ],
+      "sentences": [
+        19
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 27,
+      "text": "Yesterday's pardon should strengthen us against today's temptation.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        20
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 28,
+      "text": "When hypocrites are exposed, it should not surprise us or make us stumble.",
+      "modality": "exhortation",
+      "strength": "no",
+      "referents": [
+        "hypocrites",
+        "us"
+      ],
+      "sentences": [
+        21
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "When hypocrites are exposed, it should not surprise us or make us stumble.",
+        "modality": "exhortation",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "should; no",
+        "note": "'Should be no surprise' sets a firm expectation."
+      }
+    },
+    {
+      "n": 29,
+      "text": "Notice the lesson Christ taught here.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        22
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 30,
+      "text": "Duties are mutual.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "duties"
+      ],
+      "sentences": [
+        23
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 31,
+      "text": "We must both accept help from our brothers and give help to our brothers.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "we",
+        "our brethren"
+      ],
+      "sentences": [
+        23
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Duties are mutual: we must both accept help from our brethren and give help to our brethren.",
+        "modality": "exhortation",
+        "strength": "must; both"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "must; both",
+        "note": "A 'must' obligation that runs both ways."
+      }
+    },
+    {
+      "n": 32,
+      "text": "When we see our Master serving, we cannot help seeing how badly it suits us to domineer.",
+      "modality": "assertion",
+      "strength": "cannot but",
+      "referents": [
+        "we",
+        "our Master",
+        "us"
+      ],
+      "sentences": [
+        24
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 33,
+      "text": "The same love that led Christ to ransom and reconcile his disciples when they were enemies still moves him.",
+      "modality": "assertion",
+      "strength": "still",
+      "referents": [
+        "Christ",
+        "his disciples",
+        "him"
+      ],
+      "sentences": [
+        25
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Our Lord Jesus has a people in the world who are his own. He has bought them and paid dearly for them, and he has set them apart for himself. They give themselves to him as a special people. Those whom Christ loves, he loves to the end. Nothing can separate a true believer from the love of Christ. We do not know when our hour will come, so what we have to do to stay constantly prepared for it ought never to be left undone. We cannot tell what way of access the devil has to men's hearts. But some sins are so exceedingly sinful, and there is so little temptation to them from the world and the flesh, that it is plain they come directly from Satan. Jesus washed his disciples' feet to teach us to think nothing beneath us by which we may promote God's glory and the good of our brothers. We must apply ourselves to duty, and must lay aside everything that would hinder us in what we have to do. Christ washed his disciples' feet to show them the value of spiritual washing, and the cleansing of the soul from the pollutions of sin. Our Lord Jesus does many things whose meaning even his own disciples do not know for the present, but they will know afterward. In the end we see what kindness came from events that seemed most contrary. And it is not humility but unbelief to refuse the offers of the gospel, as if they were too rich to be made to us, or too good news to be true. All those, and only those, who are spiritually washed by Christ have a part in Christ. All whom Christ owns and saves, he justifies and sanctifies. Peter does more than submit; he begs to be washed by Christ. How earnest he is for the purifying grace of the Lord Jesus, and its full effect, even on his hands and head! Those who truly desire to be sanctified desire to be sanctified throughout, to have the whole man, with all its parts and powers, made pure. The true believer is washed in this way when he receives Christ for his salvation. See, then, what ought to be the daily care of those who through grace are in a justified state: to wash their feet; to cleanse themselves from daily guilt, and to watch against everything defiling. This should make us all the more cautious. From yesterday's pardon we should be strengthened against today's temptation. And when hypocrites are revealed, it should be no surprise to us, nor a cause for us to stumble. Notice the lesson Christ taught here. Duties are mutual: we must both accept help from our brothers and give help to our brothers. When we see our Master serving, we cannot help seeing how badly it suits us to domineer. And the same love that led Christ to ransom and reconcile his disciples when they were enemies still moves him.",
+  "text_hash": "493bd02e31409ba03da94efbfe8eb54ae8148399957e28255c2f5ff135769c23",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "warn",
+      "detail": "in the original, not in the modern text: cross",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.99 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: end (purpose, goal (where Henry means purpose))",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Our Lord Jesus has a people in the world who are his own. He has bought them and paid dearly for them, and he has set them apart for himself. They give themselves to him as a special people. Those whom Christ loves, he loves to the end. Nothing can separate a true believer from the love of Christ. We do not know when our hour will come, so what we have to do to stay constantly prepared for it ought never to be left undone. We cannot tell what way of access the devil has to men's hearts. But some sins are so exceedingly sinful, and there is so little temptation to them from the world and the flesh, that it is plain they come directly from Satan. Jesus washed his disciples' feet to teach us to think nothing beneath us by which we may promote God's glory and the good of our brothers. We must apply ourselves to duty, and must lay aside everything that would hinder us in what we have to do. Christ washed his disciples' feet to show them the value of spiritual washing, and the cleansing of the soul from the pollutions of sin. Our Lord Jesus does many things whose meaning even his own disciples do not know for the present, but they will know afterward. In the end we see what kindness came from events that seemed most contrary. And it is not humility but unbelief to refuse the offers of the gospel, as if they were too rich to be made to us, or too good news to be true. All those, and only those, who are spiritually washed by Christ have a part in Christ. All whom Christ owns and saves, he justifies and sanctifies. Peter does more than submit; he begs to be washed by Christ. How earnest he is for the purifying grace of the Lord Jesus, and its full effect, even on his hands and head! Those who truly desire to be sanctified desire to be sanctified throughout, to have the whole man, with all its parts and powers, made pure. The true believer is washed in this way when he receives Christ for his salvation. See, then, what ought to be the daily care of those who through grace are in a justified state: to wash their feet; to cleanse themselves from daily guilt, and to watch against everything defiling. This should make us all the more cautious. From yesterday's pardon we should be strengthened against today's temptation. And when hypocrites are revealed, it should be no surprise to us, nor a cause for us to stumble. Notice the lesson Christ taught here. Duties are mutual: we must both accept help from our brothers and give help to our brothers. When we see our Master serving, we cannot help seeing how badly it suits us to domineer. And the same love that led Christ to ransom and reconcile his disciples when they were enemies still moves him.",
+      "modernizer_packet_hash": "25a48cc47604b1a68057fc6e64052b8d718885ec9ed4561d8f6ac90a9a379512",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "60735d17b2bd40f32742fcc309df43be79bd640689d23e5db330f97b16c03692",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "\"a special people\" is the glossary's replacement for 'peculiar'."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "\"so\" renders Henry's \"therefore\"."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": "\"will know afterward\" is the future sense of 'shall'."
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": "\"most contrary\" correctly renders 'most cross' (adverse)."
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 24,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 25,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 26,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 27,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 28,
+            "verdict": "same",
+            "detail": "\"revealed\" is the glossary's replacement for 'discovered'."
+          },
+          {
+            "idea": 29,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 30,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 31,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 32,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 33,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T04:49:02.297Z"
   }
 }

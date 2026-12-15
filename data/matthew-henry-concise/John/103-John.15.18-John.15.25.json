@@ -17,28 +17,496 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "3c2d5b710345521edf2e2dbfbfc4b8fd3eacef5555f4534897af8accbdb327ed",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Many people who oppose the doctrine of Christ as our Prophet, Priest, and King think very little about what that shows about them.",
+          "modality": "assertion",
+          "strength": "How little",
+          "referents": [
+            "many persons"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "By opposing that doctrine of Christ, they show that they do not know the one living and true God, even though they claim to worship him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "the one living and true God"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ's disciples will live and die by the name they were baptized into.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's disciples",
+            "the name"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "If even the greatest sufferers suffer for the sake of Christ's name, that is a comfort to them.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "the greatest sufferers",
+            "Christ's name"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The real cause of the world's hatred of Jesus' disciples is the world's ignorance.",
+          "modality": "assertion",
+          "strength": "true",
+          "referents": [
+            "The world",
+            "the disciples of Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The clearer and fuller the revelations of Christ's grace and truth, the greater our sin is if we do not love him and believe in him.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "our",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "3c2d5b710345521edf2e2dbfbfc4b8fd3eacef5555f4534897af8accbdb327ed",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "By opposing the doctrine of Christ as our Prophet, Priest, and King, people prove that they are ignorant of the one living and true God, the God they claim to worship.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "many persons",
+            "they",
+            "Christ",
+            "the one living and true God"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Many people hardly realize that their opposition to Christ's doctrine shows they are ignorant of the God they claim to worship.",
+          "modality": "assertion",
+          "strength": "How little",
+          "referents": [
+            "many persons",
+            "they"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ's disciples will live and die by the name they were baptized into.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's disciples",
+            "they",
+            "the name"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "If even the greatest sufferers suffer for the sake of Christ's name, that is a comfort to them.",
+          "modality": "conditional",
+          "strength": "greatest",
+          "referents": [
+            "the greatest sufferers",
+            "they",
+            "Christ's name"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The world's ignorance is the true cause of its hatred of Jesus' disciples.",
+          "modality": "assertion",
+          "strength": "true",
+          "referents": [
+            "The world",
+            "its",
+            "the disciples of Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The clearer and fuller the revelation of Christ's grace and truth, the greater our sin if we do not love him and believe in him.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "our",
+            "we",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Many people who oppose the doctrine of Christ as our Prophet, Priest, and King think very little about what that shows about them.",
+      "modality": "assertion",
+      "strength": "How little",
+      "referents": [
+        "many persons"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "By opposing that doctrine of Christ, they show that they do not know the one living and true God, even though they claim to worship him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "they",
+        "the one living and true God",
+        "many persons",
+        "Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Many people hardly realize that their opposition to Christ's doctrine shows they are ignorant of the God they claim to worship.",
+      "modality": "assertion",
+      "strength": "How little",
+      "referents": [
+        "many persons",
+        "they"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Christ's disciples will live and die by the name they were baptized into.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ's disciples",
+        "the name",
+        "they"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "If even the greatest sufferers suffer for the sake of Christ's name, that is a comfort to them.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "the greatest sufferers",
+        "Christ's name",
+        "they"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "If even the greatest sufferers suffer for the sake of Christ's name, that is a comfort to them.",
+        "modality": "conditional",
+        "strength": "greatest"
+      },
+      "ruling": {
+        "modality": "conditional",
+        "strength": "none",
+        "note": "'greatest' describes the sufferers (the comfort reaches even them). It is not a hedge or an intensifier on the claim. The claim is a plain conditional: 'if they suffer for Christ's name's sake'."
+      }
+    },
+    {
+      "n": 6,
+      "text": "The real cause of the world's hatred of Jesus' disciples is the world's ignorance.",
+      "modality": "assertion",
+      "strength": "true",
+      "referents": [
+        "The world",
+        "the disciples of Jesus",
+        "its"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "The clearer and fuller the revelations of Christ's grace and truth, the greater our sin is if we do not love him and believe in him.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "our",
+        "Christ",
+        "him",
+        "we"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "How little many people realize that, in opposing the doctrine of Christ as our Prophet, Priest, and King, they show themselves to be ignorant of the one living and true God, whom they claim to worship! The name into which Christ's disciples were baptized is the name they will live and die by. It is a comfort to the greatest sufferers if they suffer for the sake of Christ's name. The world's ignorance is the real cause of its hatred of the disciples of Jesus. The clearer and fuller the revelations of the grace and truth of Christ, the greater our sin is if we do not love him and believe in him.",
+  "text_hash": "2ec8c593a705a4576394032e570d27f83ef1aba61f5fe2c6fc2c4b0eb24aa572",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "How little many people realize that, in opposing the doctrine of Christ as our Prophet, Priest, and King, they show themselves to be ignorant of the one living and true God, whom they claim to worship! The name into which Christ's disciples were baptized is the name they will live and die by. It is a comfort to the greatest sufferers if they suffer for the sake of Christ's name. The world's ignorance is the real cause of its hatred of the disciples of Jesus. The clearer and fuller the revelations of the grace and truth of Christ, the greater our sin is if we do not love him and believe in him.",
+      "modernizer_packet_hash": "a130aaf9831b73f2fc8ed406dad4f207a1e2286546b20fee9ae1ff7e949a5053",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "a6659512f6dd650978c5dba703b300d341ddc12490b39dbf79fc338ad4b37e49",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'show themselves to be ignorant' keeps the sense of Henry's 'prove themselves ignorant' (in his usage, demonstrate)."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'real cause' matches 'true cause'."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "'revelations' is the glossary replacement for 'discoveries'."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "How little many people realize that, in opposing the doctrine of Christ as our Prophet, Priest, and King, they show themselves to be ignorant of the one living and true God, whom they claim to worship! The name into which Christ's disciples were baptized is the name they will live and die by. It is a comfort to the greatest sufferers if they suffer for the sake of Christ's name. The world's ignorance is the real cause of its hatred of the disciples of Jesus. The clearer and fuller the revelations of the grace and truth of Christ, the greater our sin is if we do not love him and believe in him.",
+      "modernizer_packet_hash": "a130aaf9831b73f2fc8ed406dad4f207a1e2286546b20fee9ae1ff7e949a5053",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "6e80f0aebbed249fb59e2e3462ffb92166b46110f20370d7658f370460cfcc13",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'show themselves to be ignorant' for 'prove themselves ignorant': in Henry's usage 'prove' means demonstrate, so 'show' keeps the same strength. 'claim to worship' renders 'profess to worship' faithfully."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T05:10:06.099Z"
   }
 }

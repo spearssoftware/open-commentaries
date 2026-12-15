@@ -16,29 +16,596 @@
     "When we know Christ by faith in our hearts, we find all that the Scripture saith of him is true."
   ],
   "references": [],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "No weapon formed against our Lord Jesus shall prosper",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "knows how to deliver the godly our of their temptations",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "to make a way for them to escape",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "24322fbe36aab9334965cb4c797dd9b56839e1ae50959d92e4a42e426319fcf3",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "No weapon formed against our Lord Jesus will succeed.",
+          "modality": "promise",
+          "strength": "No",
+          "referents": [
+            "our Lord Jesus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He escaped.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He did not escape because he was afraid to suffer.",
+          "modality": "assertion",
+          "strength": "not",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He escaped because his hour had not yet come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "his hour"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He who knew how to deliver himself knows how to deliver the godly out of their temptations.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the godly"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He knows how to make a way for the godly to escape.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "He",
+            "them"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Persecutors may drive Christ and his gospel out of their own city or country.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "Persecutors",
+            "Christ",
+            "his gospel"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Persecutors cannot drive Christ or his gospel out of the world.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "they",
+            "him",
+            "it"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "When we know Christ by faith in our hearts, we find that all the Scripture says of him is true.",
+          "modality": "conditional",
+          "strength": "all",
+          "referents": [
+            "we",
+            "Christ",
+            "the Scripture"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": [
+        "No weapon formed against our Lord Jesus shall prosper",
+        "knows how to deliver the godly our of their temptations",
+        "to make a way for them to escape"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "24322fbe36aab9334965cb4c797dd9b56839e1ae50959d92e4a42e426319fcf3",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "No weapon formed against our Lord Jesus will succeed.",
+          "modality": "assertion",
+          "strength": "No",
+          "referents": [
+            "our Lord Jesus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He escaped, and it was not because he was afraid to suffer.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He escaped because his hour had not yet come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "his hour"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He who knew how to deliver himself knows how to deliver the godly out of their temptations.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "He who knew how to deliver himself",
+            "the godly"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He who knew how to deliver himself knows how to make a way for the godly to escape.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "He",
+            "them"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Persecutors may drive Christ and his gospel out of their own city or country.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "Persecutors",
+            "Christ",
+            "his gospel"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Persecutors cannot drive Christ or his gospel out of the world.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "they",
+            "him",
+            "it"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "When we know Christ by faith in our hearts, we find that all the Scripture says of him is true.",
+          "modality": "conditional",
+          "strength": "all",
+          "referents": [
+            "we",
+            "Christ",
+            "the Scripture"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "No weapon formed against our Lord Jesus will succeed.",
+      "modality": "promise",
+      "strength": "No",
+      "referents": [
+        "our Lord Jesus"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "No weapon formed against our Lord Jesus will succeed.",
+        "modality": "assertion",
+        "strength": "No"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "No",
+        "note": "Henry borrows the wording of Isaiah 54:17 but uses it as a flat, certain statement about Christ ('shall prosper' as a firm future), not as a promise made to the reader. The modern text keeps the wording, so the verdict is the same under either reading."
+      }
+    },
+    {
+      "n": 2,
+      "text": "He escaped.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "He did not escape because he was afraid to suffer.",
+      "modality": "assertion",
+      "strength": "not",
+      "referents": [
+        "he",
+        "He"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "He escaped, and it was not because he was afraid to suffer.",
+        "modality": "assertion",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "not",
+        "note": "The 'not' denies the reason (fear of suffering), not the escape itself. The escape is affirmed. The modern text keeps this exact scope."
+      }
+    },
+    {
+      "n": 4,
+      "text": "He escaped because his hour had not yet come.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "his hour",
+        "He"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "He who knew how to deliver himself knows how to deliver the godly out of their temptations.",
+      "modality": "promise",
+      "strength": "none",
+      "referents": [
+        "He",
+        "the godly",
+        "He who knew how to deliver himself"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "He knows how to make a way for the godly to escape.",
+      "modality": "promise",
+      "strength": "none",
+      "referents": [
+        "He",
+        "them"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Persecutors may drive Christ and his gospel out of their own city or country.",
+      "modality": "assertion",
+      "strength": "may",
+      "referents": [
+        "Persecutors",
+        "Christ",
+        "his gospel"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "Persecutors cannot drive Christ or his gospel out of the world.",
+      "modality": "assertion",
+      "strength": "cannot",
+      "referents": [
+        "they",
+        "him",
+        "it"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "When we know Christ by faith in our hearts, we find that all the Scripture says of him is true.",
+      "modality": "conditional",
+      "strength": "all",
+      "referents": [
+        "we",
+        "Christ",
+        "the Scripture"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "No weapon formed against our Lord Jesus shall prosper. He escaped, not because he was afraid to suffer, but because his hour had not yet come. And He who knew how to deliver himself knows how to deliver the godly our of their temptations, and to make a way for them to escape. Persecutors may drive Christ and his gospel out of their own city or country, but they cannot drive him or it out of the world. When we know Christ by faith in our hearts, we find that all the Scripture says of him is true.",
+  "text_hash": "c9e3699a88d34d5688c73418c391f270612c204155d65a9632f24d2e9fc25527",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"No weapon formed against our Lord Jesus shall prosper\"; \"knows how to deliver the godly our of their temptations\"; \"to make a way for them to escape\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "No weapon formed against our Lord Jesus shall prosper. He escaped, not because he was afraid to suffer, but because his hour had not yet come. And He who knew how to deliver himself knows how to deliver the godly our of their temptations, and to make a way for them to escape. Persecutors may drive Christ and his gospel out of their own city or country, but they cannot drive him or it out of the world. When we know Christ by faith in our hearts, we find that all the Scripture says of him is true.",
+      "modernizer_packet_hash": "2834595a1456b1cc6550b0521569d862d74f85ba060c23c127be7289a94cdd58",
+      "modernizer_version": "modernizer.v2",
+      "notes": [
+        {
+          "about": "typo",
+          "note": "The source has 'our of' for 'out of' twice. In sentence 3 ('drive Christ and his gospel our of their own city') I changed it to 'out of'. In sentence 2 I left 'our of' as it is, because it sits inside the protected quotation 'knows how to deliver the godly our of their temptations', which has to stay character for character. The intended word there is 'out'."
+        }
+      ],
+      "check": {
+        "packet_hash": "ec5037ae0ab4bc3b7219a74949f2e977c63128310e2f7ab5c63126d41c5fe178",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "'his hour had not yet come' is the same as 'his hour was not come'."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "The modern text keeps the source typo 'our of their temptations' from the verbatim quotation. Henry's meaning ('out of') can still be recovered. See voice."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'deliver the godly our of their temptations' keeps the source typo ('our' for 'out'), so the sentence reads as garbled to a modern reader. The other 'our of' was corrected to 'out of', so the text is inconsistent.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T00:06:12.558Z"
   }
 }

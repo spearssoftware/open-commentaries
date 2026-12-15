@@ -41,30 +41,1401 @@
       "kjv_text": "Comfort your hearts, and stablish you in every good word and work.",
       "bsb_text": "encourage your hearts and strengthen you in every good word and deed.",
       "bsb_note": null
+    },
+    {
+      "span": "the true Vine",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "our life is hid with Christ",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "431b921cb33ddf40610ffda4bbb5f8d494ef403f78368bd0f9e37e798f1d32fe",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Jesus Christ is the Vine, the true Vine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The union of the human and Divine natures in him, and the fulness of the Spirit in him, are like the root of the vine made fruitful by moisture from rich soil.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Believers are branches of this Vine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Believers"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The root is unseen, and our life is hidden with Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our life",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The root bears up the tree and spreads sap through it, and in Christ are all supports and supplies.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The vine's branches are many, yet because they meet in the root they are all only one vine.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "The branches of the vine"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "In the same way all true Christians, though far apart from each other in place and opinion, meet in Christ.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "all true Christians",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Believers, like vine branches, are weak and cannot stand except as they are held up.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Believers"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The Father is the Husbandman (the farmer who tends the vine).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Father"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "No farmer was ever as wise and watchful over his vineyard as God is over his church.",
+          "modality": "assertion",
+          "strength": "Never",
+          "referents": [
+            "God",
+            "his church"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Therefore God's church must prosper.",
+          "modality": "assertion",
+          "strength": "must",
+          "referents": [
+            "his church"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We must be fruitful.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "As we look for grapes from a vine, we look for a Christian temper, disposition, and life from a Christian.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a Christian"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "We must honour God and do good; this is what bearing fruit is.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "God"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "The unfruitful are taken away.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "The unfruitful"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Even fruitful branches need pruning, because even the best people have notions, passions, and moods that need to be removed.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "fruitful branches",
+            "the best"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Christ has promised these prunings to advance the sanctification of believers, and believers will be thankful for them.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "believers",
+            "them"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Christ's word is spoken to all believers.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "The word of Christ",
+            "all believers"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "That word has a cleansing power, as it produces grace and drives out corruption.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "that word"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "The more fruit we bear and the more we abound in what is good, the more our Lord is glorified.",
+          "modality": "assertion",
+          "strength": "the more",
+          "referents": [
+            "we",
+            "our Lord"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "To be fruitful, we must abide in Christ and be united with him by faith.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "The great concern of all Christ's disciples is to keep up constant dependence on Christ and communion with him.",
+          "modality": "assertion",
+          "strength": "great; all; constantly",
+          "referents": [
+            "all Christ's disciples",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "True Christians find by experience that any interruption in exercising their faith makes their holy affections decline, their corruptions revive, and their comforts droop.",
+          "modality": "assertion",
+          "strength": "any",
+          "referents": [
+            "True Christians"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Those who do not abide in Christ may flourish for a while in outward profession, but they come to nothing.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "Those who abide not in Christ"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "The fire is the fittest place for withered branches; they are good for nothing else.",
+          "modality": "warning",
+          "strength": "fittest; nothing else",
+          "referents": [
+            "withered branches"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "Let us seek to live more simply on the fulness of Christ and to grow more fruitful in every good word and work.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "Christ"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "If we do so, may our joy in Him and in his salvation be full.",
+          "modality": "prayer",
+          "strength": "full",
+          "referents": [
+            "our",
+            "Him"
+          ],
+          "sentences": [
+            20
+          ]
+        }
+      ],
+      "quote_spans": [
+        "every good word and work",
+        "the true Vine"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "431b921cb33ddf40610ffda4bbb5f8d494ef403f78368bd0f9e37e798f1d32fe",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Jesus Christ is the Vine, the true Vine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The union of the human and divine natures in him, and the fullness of the Spirit in him, are like the root of the vine made fruitful by moisture from rich soil.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Believers are branches of this Vine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Believers"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The root is unseen, and our life is hidden with Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our life",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The root bears the tree and spreads sap to it, and in Christ are all supports and supplies.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The branches of the vine are many, yet because they meet in the root they are all only one vine.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the branches of the vine"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "In the same way all true Christians, though distant from each other in place and opinion, meet in Christ.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "all true Christians",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Believers, like vine branches, are weak and cannot stand except as they are held up.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Believers"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The Father is the Husbandman (the farmer who tends the vine).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Father"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "No farmer was ever as wise and watchful over his vineyard as God is over his church.",
+          "modality": "assertion",
+          "strength": "Never",
+          "referents": [
+            "God",
+            "his church"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Therefore God's church must prosper.",
+          "modality": "assertion",
+          "strength": "must",
+          "referents": [
+            "his church"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We must be fruitful.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "As we look for grapes from a vine, we look for a Christian temper, disposition, and life from a Christian.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a Christian"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "We must honour God and do good; this is what bearing fruit means.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "God"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "The unfruitful are taken away.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "The unfruitful"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Even fruitful branches need pruning, because even the best have notions, passions, and moods that need to be taken away.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "fruitful branches",
+            "the best"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Christ has promised such pruning to advance the sanctification of believers, and they will be thankful for it.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "believers",
+            "they"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "The word of Christ is spoken to all believers.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "The word of Christ",
+            "all believers"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "That word has a cleansing power, as it produces grace and drives out corruption.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "that word"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "The more fruit we bear, and the more we abound in what is good, the more our Lord is glorified.",
+          "modality": "assertion",
+          "strength": "the more",
+          "referents": [
+            "we",
+            "our Lord"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "To be fruitful, we must abide in Christ and have union with him by faith.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "The great concern of all Christ's disciples is to keep up constant dependence on Christ and communion with him.",
+          "modality": "assertion",
+          "strength": "great; all; constantly",
+          "referents": [
+            "all Christ's disciples",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "True Christians find by experience that any interruption in exercising their faith makes their holy affections decline, their corruptions revive, and their comforts droop.",
+          "modality": "assertion",
+          "strength": "any",
+          "referents": [
+            "True Christians"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Those who do not abide in Christ may flourish for a while in outward profession, but they come to nothing.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "Those who abide not in Christ"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "The fire is the fittest place for withered branches; they are good for nothing else.",
+          "modality": "warning",
+          "strength": "fittest; nothing else",
+          "referents": [
+            "withered branches",
+            "they"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "Let us seek to live more simply on the fullness of Christ and to grow more fruitful in every good word and work.",
+          "modality": "exhortation",
+          "strength": "every",
+          "referents": [
+            "us",
+            "Christ"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "So may our joy in Him and in his salvation be full.",
+          "modality": "prayer",
+          "strength": "full",
+          "referents": [
+            "our joy",
+            "Him",
+            "his salvation"
+          ],
+          "sentences": [
+            20
+          ]
+        }
+      ],
+      "quote_spans": [
+        "the true Vine",
+        "our life is hid with Christ",
+        "every good word and work"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Jesus Christ is the Vine, the true Vine.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Jesus Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "The union of the human and Divine natures in him, and the fulness of the Spirit in him, are like the root of the vine made fruitful by moisture from rich soil.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "him"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Believers are branches of this Vine.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Believers"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "The root is unseen, and our life is hidden with Christ.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "our life",
+        "Christ"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "The root bears up the tree and spreads sap through it, and in Christ are all supports and supplies.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "The vine's branches are many, yet because they meet in the root they are all only one vine.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "The branches of the vine",
+        "the branches of the vine"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "In the same way all true Christians, though far apart from each other in place and opinion, meet in Christ.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "all true Christians",
+        "Christ"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "Believers, like vine branches, are weak and cannot stand except as they are held up.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Believers"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "The Father is the Husbandman (the farmer who tends the vine).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The Father"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "No farmer was ever as wise and watchful over his vineyard as God is over his church.",
+      "modality": "assertion",
+      "strength": "Never",
+      "referents": [
+        "God",
+        "his church"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "Therefore God's church must prosper.",
+      "modality": "assertion",
+      "strength": "must",
+      "referents": [
+        "his church"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "We must be fruitful.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "We"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "As we look for grapes from a vine, we look for a Christian temper, disposition, and life from a Christian.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "a Christian"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "We must honour God and do good; this is what bearing fruit is.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "We",
+        "God"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "The unfruitful are taken away.",
+      "modality": "warning",
+      "strength": "none",
+      "referents": [
+        "The unfruitful"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "Even fruitful branches need pruning, because even the best people have notions, passions, and moods that need to be removed.",
+      "modality": "assertion",
+      "strength": "even",
+      "referents": [
+        "fruitful branches",
+        "the best"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 17,
+      "text": "Christ has promised these prunings to advance the sanctification of believers, and believers will be thankful for them.",
+      "modality": "promise",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "believers",
+        "them",
+        "they"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "Christ's word is spoken to all believers.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "The word of Christ",
+        "all believers"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 19,
+      "text": "That word has a cleansing power, as it produces grace and drives out corruption.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "that word"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 20,
+      "text": "The more fruit we bear and the more we abound in what is good, the more our Lord is glorified.",
+      "modality": "assertion",
+      "strength": "the more",
+      "referents": [
+        "we",
+        "our Lord"
+      ],
+      "sentences": [
+        14
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 21,
+      "text": "To be fruitful, we must abide in Christ and be united with him by faith.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "we",
+        "Christ",
+        "him"
+      ],
+      "sentences": [
+        15
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 22,
+      "text": "The great concern of all Christ's disciples is to keep up constant dependence on Christ and communion with him.",
+      "modality": "assertion",
+      "strength": "great; all; constantly",
+      "referents": [
+        "all Christ's disciples",
+        "Christ",
+        "him"
+      ],
+      "sentences": [
+        16
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 23,
+      "text": "True Christians find by experience that any interruption in exercising their faith makes their holy affections decline, their corruptions revive, and their comforts droop.",
+      "modality": "assertion",
+      "strength": "any",
+      "referents": [
+        "True Christians"
+      ],
+      "sentences": [
+        17
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 24,
+      "text": "Those who do not abide in Christ may flourish for a while in outward profession, but they come to nothing.",
+      "modality": "warning",
+      "strength": "none",
+      "referents": [
+        "Those who abide not in Christ"
+      ],
+      "sentences": [
+        18
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 25,
+      "text": "The fire is the fittest place for withered branches; they are good for nothing else.",
+      "modality": "warning",
+      "strength": "fittest; nothing else",
+      "referents": [
+        "withered branches",
+        "they"
+      ],
+      "sentences": [
+        19
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 26,
+      "text": "Let us seek to live more simply on the fulness of Christ and to grow more fruitful in every good word and work.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "us",
+        "Christ"
+      ],
+      "sentences": [
+        20
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Let us seek to live more simply on the fullness of Christ and to grow more fruitful in every good word and work.",
+        "modality": "exhortation",
+        "strength": "every"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "every",
+        "note": "'Let us seek' is a plain exhortation with no hedge. The only quantifier is 'every' in 'every good word and work', and the modern text keeps it."
+      }
+    },
+    {
+      "n": 27,
+      "text": "If we do so, may our joy in Him and in his salvation be full.",
+      "modality": "prayer",
+      "strength": "full",
+      "referents": [
+        "our",
+        "Him",
+        "our joy",
+        "his salvation"
+      ],
+      "sentences": [
+        20
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Jesus Christ is the Vine, the true Vine. The union of the human and Divine natures in him, and the fullness of the Spirit that is in him, are like the root of the vine made fruitful by moisture from a rich soil. Believers are branches of this Vine. The root is unseen, and our life is hid with Christ. The root bears up the tree and spreads sap through it, and in Christ are all supports and supplies. The branches of the vine are many, yet because they meet in the root, they are all only one vine. In the same way all true Christians, though far apart from each other in place and opinion, meet in Christ. Believers, like the branches of the vine, are weak, and cannot stand except as they are held up. The Father is the vinedresser. Never was any vinedresser so wise and so watchful over his vineyard as God is over his church, and therefore his church must prosper. We must be fruitful. From a vine we look for grapes, and from a Christian we look for a Christian frame of mind, disposition, and life. We must honour God and do good; this is bearing fruit. The unfruitful are taken away. And even fruitful branches need pruning, for even the best have ideas, passions, and moods that need to be taken away. Christ has promised these prunings to advance the sanctification of believers, and they will be thankful for them. The word of Christ is spoken to all believers, and there is a cleansing power in that word, as it produces grace and drives out corruption. And the more fruit we bear, the more we abound in what is good, the more our Lord is glorified. In order to be fruitful, we must remain in Christ and must have union with him by faith. It is the great concern of all Christ's disciples to keep up constant dependence on Christ and communion with him. True Christians find by experience that any interruption in the exercise of their faith causes their holy desires to decline, their corruptions to revive, and their comforts to droop. Those who do not remain in Christ, though they may flourish for a while in an outward profession of faith, still come to nothing. The fire is the fittest place for withered branches; they are good for nothing else. Let us seek to live more simply on the fullness of Christ, and to grow more fruitful in every good word and work; so may our joy in Him and in his salvation be full.",
+  "text_hash": "ffa12f2cde5a3eb7808d60cbbc838016ed02cef9e493d948dc8e6ef2499b9c76",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "warn",
+      "detail": "missing: Husbandman",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.04 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected)); profession (profession of faith)",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"the true Vine\"; \"our life is hid with Christ\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Jesus Christ is the Vine, the true Vine. The union of the human and Divine natures in him, and the fullness of the Spirit that is in him, are like the root of the vine made fruitful by moisture from a rich soil. Believers are branches of this Vine. The root is unseen, and our life is hid with Christ. The root bears up the tree and spreads sap through it, and in Christ are all supports and supplies. The branches of the vine are many, yet because they meet in the root, they are all only one vine. In the same way all true Christians, though far apart from each other in place and opinion, meet in Christ. Believers, like the branches of the vine, are weak, and cannot stand except as they are held up. The Father is the vinedresser. Never was any vinedresser so wise and so watchful over his vineyard as God is over his church, and therefore his church must prosper. We must be fruitful. From a vine we look for grapes, and from a Christian we look for a Christian frame of mind, disposition, and life. We must honour God and do good; this is bearing fruit. The unfruitful are taken away. And even fruitful branches need pruning, for even the best have ideas, passions, and moods that need to be taken away. Christ has promised these prunings to advance the sanctification of believers, and they will be thankful for them. The word of Christ is spoken to all believers, and there is a cleansing power in that word, as it produces grace and drives out corruption. And the more fruit we bear, the more we abound in what is good, the more our Lord is glorified. In order to be fruitful, we must remain in Christ and must have union with him by faith. It is the great concern of all Christ's disciples to keep up constant dependence on Christ and communion with him. True Christians find by experience that any interruption in the exercise of their faith causes their holy desires to decline, their corruptions to revive, and their comforts to droop. Those who do not remain in Christ, though they may flourish for a while in an outward profession of faith, still come to nothing. The fire is the fittest place for withered branches; they are good for nothing else. Let us seek to live more simply on the fullness of Christ, and to grow more fruitful in every good word and work; so may our joy in Him and in his salvation be full.",
+      "modernizer_packet_hash": "144caba6afc858fc815427f98aaf02ea0405b689fe114d2233d4799eb940acc1",
+      "modernizer_version": "modernizer.v2",
+      "notes": [
+        {
+          "about": "typo",
+          "note": "Sentence 12's second half (\"which Christ has promised to forward the sanctification of believers, they will be thankful, for them\") is garbled in the source. I rendered it as idea 17 reads it: Christ has promised these prunings to advance believers' sanctification, and believers will be thankful for them."
+        }
+      ],
+      "check": {
+        "packet_hash": "1d4335183a679cd86a81236aac0aa19b68029e91a5a438454b3e6d9db9bd2603",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "'vinedresser' renders 'Husbandman' (one who tends the vine) faithfully."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": "'even the best' adds an 'even' Henry did not repeat, but it only restates the 'even fruitful branches' force; no change in content."
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": "Follows the extracted reading of the garbled source; 'they' refers back to believers as in the original."
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": "'constant dependence' matches 'constantly to keep up dependence' as the idea phrases it."
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 24,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 25,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 26,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 27,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T05:08:11.991Z"
   }
 }

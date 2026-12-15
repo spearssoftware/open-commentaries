@@ -17,28 +17,650 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "836ac84d95dcb2798d3a4cebb0f78e1766ce710fcdd63fa19e04fc6ad8332a95",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "If we want to know these things for our good, we must pray for the teaching of the Holy Ghost and depend on it.",
+          "modality": "conditional",
+          "strength": "must",
+          "referents": [
+            "we",
+            "the Holy Ghost"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "In this way the words of Jesus will be brought back to our memory.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "the words of Jesus",
+            "our"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "In this way many difficulties will be cleared up that are not plain to others.",
+          "modality": "promise",
+          "strength": "many",
+          "referents": [
+            "many difficulties",
+            "others"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Spirit of grace is given to all the saints to be one who reminds them.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "all the saints",
+            "the Spirit of grace"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "By faith and prayer we should commit to him the keeping of what we hear and know.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "we",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Peace stands for all good.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "peace"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ has left us all that is really and truly good, all the promised good.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ",
+            "us"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "This includes peace of mind that comes from our justification before God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "peace of mind",
+            "our justification before God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ calls this his peace, because he himself is our Peace.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "he",
+            "our Peace"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The peace of God is very different from the peace of Pharisees or hypocrites.",
+          "modality": "assertion",
+          "strength": "widely",
+          "referents": [
+            "the peace of God",
+            "Pharisees or hypocrites"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "This difference is shown by the humbling and holy effects of God's peace.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "its humbling and holy effects"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "836ac84d95dcb2798d3a4cebb0f78e1766ce710fcdd63fa19e04fc6ad8332a95",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "If we want to know these things for our good, we must pray for the teaching of the Holy Ghost and depend on it.",
+          "modality": "conditional",
+          "strength": "must",
+          "referents": [
+            "we",
+            "the Holy Ghost"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "In this way the words of Jesus will be brought back to our memory.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "the words of Jesus",
+            "our"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "In this way many difficulties will be cleared up that are not plain to others.",
+          "modality": "promise",
+          "strength": "many",
+          "referents": [
+            "difficulties",
+            "others"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Spirit of grace is given to all the saints to be the one who reminds them.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the saints",
+            "the Spirit of grace"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "By faith and prayer we should hand over to him the keeping of what we hear and know.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "we",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Peace stands for all good.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "peace"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ has left us all that is really and truly good, all the good he promised.",
+          "modality": "assertion",
+          "strength": "all; really and truly",
+          "referents": [
+            "Christ",
+            "us"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "This includes peace of mind that comes from our being justified before God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "us",
+            "God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ calls this peace his peace, because he himself is our Peace.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "he",
+            "our"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The peace of God is very different from the peace of Pharisees or hypocrites.",
+          "modality": "assertion",
+          "strength": "widely",
+          "referents": [
+            "the peace of God",
+            "Pharisees",
+            "hypocrites"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Its humbling and holy effects show this difference.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "its"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "If we want to know these things for our good, we must pray for the teaching of the Holy Ghost and depend on it.",
+      "modality": "conditional",
+      "strength": "must",
+      "referents": [
+        "we",
+        "the Holy Ghost"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "In this way the words of Jesus will be brought back to our memory.",
+      "modality": "promise",
+      "strength": "none",
+      "referents": [
+        "the words of Jesus",
+        "our"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "In this way many difficulties will be cleared up that are not plain to others.",
+      "modality": "promise",
+      "strength": "many",
+      "referents": [
+        "many difficulties",
+        "others",
+        "difficulties"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "The Spirit of grace is given to all the saints to be one who reminds them.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "all the saints",
+        "the Spirit of grace",
+        "the saints"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "By faith and prayer we should commit to him the keeping of what we hear and know.",
+      "modality": "exhortation",
+      "strength": "should",
+      "referents": [
+        "we",
+        "him"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Peace stands for all good.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "peace"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Christ has left us all that is really and truly good, all the promised good.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "Christ",
+        "us"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Christ has left us all that is really and truly good, all the good he promised.",
+        "modality": "assertion",
+        "strength": "all; really and truly"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "all; really and truly",
+        "note": "Henry says 'all the promised good' and does not say who promised. The primary reading keeps that wording, so the other reading's 'he promised' is one step of interpretation further."
+      }
+    },
+    {
+      "n": 8,
+      "text": "This includes peace of mind that comes from our justification before God.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "peace of mind",
+        "our justification before God",
+        "us",
+        "God"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Christ calls this his peace, because he himself is our Peace.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "he",
+        "our Peace",
+        "our"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "The peace of God is very different from the peace of Pharisees or hypocrites.",
+      "modality": "assertion",
+      "strength": "widely",
+      "referents": [
+        "the peace of God",
+        "Pharisees or hypocrites",
+        "Pharisees",
+        "hypocrites"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "This difference is shown by the humbling and holy effects of God's peace.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "its humbling and holy effects",
+        "its"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "If we want to know these things for our good, we must pray for the teaching of the Holy Ghost and depend on it. In this way the words of Jesus will be brought back to our memory, and many difficulties will be cleared up that are not plain to others. The Spirit of grace is given to all the saints to be one who reminds, and by faith and prayer we should commit to him the keeping of what we hear and know. Peace stands for all good, and Christ has left us all that is really and truly good, all the promised good: peace of mind from our justification before God. Christ calls this his peace, for he himself is our Peace. The peace of God differs widely from that of Pharisees or hypocrites, as its humbling and holy effects show.",
+  "text_hash": "2cd91774a3a061539c432d19522e923cf598e84bf262fbe569aeea09dcadf52d",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: want (lack, need)",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "If we want to know these things for our good, we must pray for the teaching of the Holy Ghost and depend on it. In this way the words of Jesus will be brought back to our memory, and many difficulties will be cleared up that are not plain to others. The Spirit of grace is given to all the saints to be one who reminds, and by faith and prayer we should commit to him the keeping of what we hear and know. Peace stands for all good, and Christ has left us all that is really and truly good, all the promised good: peace of mind from our justification before God. Christ calls this his peace, for he himself is our Peace. The peace of God differs widely from that of Pharisees or hypocrites, as its humbling and holy effects show.",
+      "modernizer_packet_hash": "d4225dbb0c5d49e6cbfbd35a1957b3638232da724665c1027c803c34a665269d",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "8dbce489ecddfcb93628c6f60a3e661b4fa45f6d24dc702b3f981a1b73db1e89",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "'to be one who reminds' renders 'remembrancer' faithfully."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "Keeps 'all the promised good' without naming who promised."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "The colon matches Henry's semicolon: in both, peace of mind is set beside the promised good as a specification."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T05:00:32.017Z"
   }
 }
