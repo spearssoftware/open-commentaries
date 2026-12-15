@@ -350,8 +350,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Christ, as one with the Father, claimed on behalf of all who had been given to him, and who should in due time believe in him, that they should be brought to heaven. He claimed also that there the whole company of the redeemed might see his glory as their beloved Friend and Brother, and find happiness in it. He had declared the name or character of God, and would declare it further, by his doctrine and his Spirit, so that, being one with him, they might also have the Father's love for him remaining with them. So, being joined to Him by one Spirit, they might be filled with all the fulness of God, and enjoy a blessedness of which we can form no right idea in our present state.",
+  "text_hash": "c6b41a73bad4a0dc37d2b06cb74c242e826b9ba484f34023c57126c3601e8ede",
   "code_checks": [
     {
       "check": "references",
@@ -409,27 +409,71 @@
       "modernizer_packet_hash": "199b53b67952be41db5339d766875c1039a1794e385d5eb6a6e25835dfba9acb",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "920dd6f261887b2bc1bbe411707d09c03e19a76122f3e0be4c6ad5fd162236d6",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T15:47:57.804Z"
   }
 }
