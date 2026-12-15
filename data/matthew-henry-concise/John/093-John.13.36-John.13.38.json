@@ -537,6 +537,11 @@
         "text": "How soon talk about what is plain and edifying is dropped, while a doubtful dispute goes on into endless quarrelling over words!",
         "modality": "assertion",
         "strength": "How soon"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "How soon; endless",
+        "note": "This is an exclamation that makes a claim. Henry's \"endless strife of words\" is part of its intensity, so both \"How soon\" and \"endless\" belong in the strength."
       }
     },
     {
@@ -633,6 +638,11 @@
         "text": "He will hide pride from those he loves.",
         "modality": "promise",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "will",
+        "note": "\"he will hide pride from them\" is a future-certain statement of what Christ does for those he loves (echoing Job 33:17). The strength is \"will\"."
       }
     },
     {
@@ -691,8 +701,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Peter passed over what Christ had said about brotherly love, but spoke about the very thing Christ was keeping them ignorant of. It is common to be more eager to know about secret things, which belong to God only, than about things revealed, which belong to us and our children; to be more keen to have our curiosity satisfied than our consciences directed; to know what is done in heaven more than what we may do to get there. How soon talk about what is plain and edifying is dropped, while a doubtful dispute runs on into endless strife of words! We are inclined to resent being told that we cannot do this or that, whereas without Christ we can do nothing. Christ knows us better than we know ourselves. He has many ways of showing those he loves what they themselves really are, and he will hide pride from them. May we strive to keep the unity of the Spirit in the bond of peace, to love one another with a pure heart fervently, and to walk humbly with our God.",
+  "text_hash": "9728cc6491a59c68342b0badc7865908ce7fb156dc1f4743f4f2d3e75af1ceca",
   "code_checks": [
     {
       "check": "references",
@@ -737,7 +747,8 @@
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"walk humbly with our God\"; \"without Christ we can do nothing\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"walk humbly with our God\"; \"without Christ we can do nothing\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -750,27 +761,106 @@
       "modernizer_packet_hash": "a7fe3c8e3aeed4dc3f8d6744dbbb224ebce036a6cda81c506f024324c93a1939",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "a248b4f7d0fa120022a434f8c115798c2976ac1761ccd830c05f7c337ae7ab48",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "\"more keen\" for \"more desirous\" and \"satisfied\" for \"gratified\" keep the meaning."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "Kept almost word for word, exclamation included."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "\"inclined to resent\" correctly renders \"apt to take it amiss\"."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "\"showing those he loves what they themselves really are\" is a fair rendering of \"discovering those to themselves\"."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": "\"strive\" for \"endeavour\" is within range. It is slightly stronger than \"try\", but this is the usual rendering of Eph 4:3."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T04:54:21.811Z"
   }
 }
