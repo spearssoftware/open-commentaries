@@ -534,6 +534,11 @@
         "text": "In the same way, if there is danger in doing the good work we are called to do, we often hope someone else will do it.",
         "modality": "conditional",
         "strength": "often"
+      },
+      "ruling": {
+        "modality": "conditional",
+        "strength": "often",
+        "note": "Henry says 'we often hope ... if there be peril in the doing of it'. This is a claim about habit that holds only under the stated condition, and he refers to 'the good work', not 'a good work'."
       }
     },
     {
@@ -650,6 +655,11 @@
         "text": "In difficult times Christians should encourage one another, as Thomas did.",
         "modality": "exhortation",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "should",
+        "note": "Henry's 'Christians should encourage one another' is an exhortation using 'should', with Thomas as the example."
       }
     },
     {
@@ -673,8 +683,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Since we are sure to rise again at the last, why should the believing hope of that resurrection to eternal life not make it as easy for us to put off the body and die as it is to take off our clothes and go to sleep? When a true Christian dies, he only sleeps; he rests from the labours of the past day. Indeed, in this way death is better than sleep: sleep is only a short rest, but death is the end of earthly cares and toils. The disciples thought it was now needless for Christ to go to Lazarus and expose himself and them to danger. In the same way, we often hope that the good work we are called to do will be done by someone else, if there is danger in doing it. But when Christ raised Lazarus from the dead, many were brought to believe in him, and much was done to make perfect the faith of those who believed. Let us go to him; death cannot separate us from the love of Christ, nor put us out of the reach of his call. Like Thomas, Christians should encourage one another in difficult times. The dying of the Lord Jesus should make us willing to die whenever God calls us.",
+  "text_hash": "556992984642957ce8e3c760ac40bd5b9ccb8a3f7f4213472fec8b124f617bca",
   "code_checks": [
     {
       "check": "references",
@@ -714,12 +724,14 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: end (purpose, goal (where Henry means purpose)); easy (at ease, comfortable (where Henry means this))"
+      "detail": "still present: end (purpose, goal (where Henry means purpose)); easy (at ease, comfortable (where Henry means this))",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"Let us go to him\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Let us go to him\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -732,27 +744,113 @@
       "modernizer_packet_hash": "5064a7567f499a6b39dbd4ef10ea09301b44a0f5b62a4c69abe65fa44790ef70",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "cb32835118d624f5ef39f459e6d966e1caffd2b5264a13fed522c7d9d4d9e6b5",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "'only sleeps' renders 'does but sleep' with the same strength."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "'Indeed, in this way' renders 'Nay, herein'."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'to danger' only spells out what 'expose' already means here."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "Keeps the condition ('if there is danger in doing it'), 'often', and 'the good work'. 'In the same way' renders 'Thus'."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "'believe in him' for 'believe on him' keeps the meaning."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'at the last' and 'make perfect the faith' read slightly archaic or stiff, but the meaning is clear.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T00:11:46.748Z"
   }
 }
