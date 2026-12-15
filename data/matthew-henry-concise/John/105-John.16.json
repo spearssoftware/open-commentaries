@@ -17,28 +17,374 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
-  "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "188858fea6eafd3ee4e340d7be1d434d79890ee076ecf7aef37279e28083572f",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Verses 1-6: persecution is foretold.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Persecution"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Verses 7-15: the Holy Spirit is promised, and his office is described.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Holy Spirit",
+            "his office"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Verses 16-22: Christ's departure and return.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Verses 23-27: encouragement to pray.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "prayer"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Verses 28-33: Christ reveals himself.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "himself"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "188858fea6eafd3ee4e340d7be1d434d79890ee076ecf7aef37279e28083572f",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Persecution is foretold (verses 1-6).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Persecution"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Holy Spirit is promised (verses 7-15).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Holy Spirit"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His office, the Holy Spirit's work, is described (verses 7-15).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ's departure and return (verses 16-22).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Encouragement to prayer (verses 23-27).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "prayer"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ makes himself known (verses 28-33).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "himself"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Verses 1-6: persecution is foretold.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Persecution"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Verses 7-15: the Holy Spirit is promised, and his office is described.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Holy Spirit",
+        "his office",
+        "his"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "The Holy Spirit is promised (verses 7-15).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Holy Spirit"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Verses 16-22: Christ's departure and return.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Verses 23-27: encouragement to pray.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "prayer"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Verses 28-33: Christ reveals himself.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "himself"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
+  "modern_heading": "Chapter Outline",
+  "modern_text": "Persecution foretold. (1-6)\n\nThe promise of the Holy Spirit, and his office. (7-15)\n\nChrist's departure and return. (16-22)\n\nEncouragement to prayer. (23-27)\n\nChrist reveals himself. (28-33)",
+  "text_hash": "f17b9ef7e9903a82cbc3dd89afc15660f60663d3d0e19bf4dd17d9809151bb1f",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.95 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": "Chapter Outline",
+      "modern_text": "Persecution foretold. (1-6)\n\nThe promise of the Holy Spirit, and his office. (7-15)\n\nChrist's departure and return. (16-22)\n\nEncouragement to prayer. (23-27)\n\nChrist reveals himself. (28-33)",
+      "modernizer_packet_hash": "ed24c28c3fef117cff77e96a1030f61e86c18bd82d58f8d102470efbb2407687",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "dee04740645487824acdb928231a46a3a61f11787e1cfef6e454c75e53706273",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "\"Christ reveals himself\" correctly renders the drifted word \"discoveries\" as revealing."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T15:26:46.978Z"
   }
 }

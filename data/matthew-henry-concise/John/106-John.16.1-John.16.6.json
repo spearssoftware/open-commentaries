@@ -22,8 +22,617 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "e37c7ebb68a4a700ec24fd999cc7199f4af742a22cf1aac545063f5a53603ad1",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord Jesus told his disciples ahead of time that trouble was coming, so that the terror would not take them by surprise.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord Jesus",
+            "his disciples"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "People who are real enemies of God's service can pretend to be zealous for it.",
+          "modality": "assertion",
+          "strength": "It is possible",
+          "referents": [
+            "those who are real enemies to God's service"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This pretended zeal does not make the persecutors' sin any less.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the persecutors"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Wicked deeds will never be changed by putting God's name on them.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "villanies"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "As Jesus looked to the fulfilling of Scripture in his sufferings, his followers should do the same in theirs.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "his followers"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He did not tell them this sooner because he was with them to teach, guide, and comfort them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "them"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "At that time they did not need this promise of the Holy Spirit's presence.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "the Holy Spirit"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Asking where troubles come from will silence us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "us",
+            "troubles"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Asking where troubles are going will satisfy us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "us",
+            "troubles"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We know that troubles work for good.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "they"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "It is the common fault and folly of melancholy Christians to look only on the dark side of the cloud.",
+          "modality": "assertion",
+          "strength": "common",
+          "referents": [
+            "melancholy Christians"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Melancholy Christians also commonly turn a deaf ear to the voice of joy and gladness.",
+          "modality": "assertion",
+          "strength": "common",
+          "referents": [
+            "melancholy Christians"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "What filled the disciples' hearts with sorrow was too great an affection for this present life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the disciples"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Nothing hinders our joy in God more than love of the world.",
+          "modality": "assertion",
+          "strength": "Nothing more",
+          "referents": [
+            "our",
+            "the love of the world"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "The sorrow of the world, which comes from love of the world, also hinders our joy in God as much as anything does.",
+          "modality": "assertion",
+          "strength": "Nothing more",
+          "referents": [
+            "our",
+            "the sorrow of the world"
+          ],
+          "sentences": [
+            9
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "e37c7ebb68a4a700ec24fd999cc7199f4af742a22cf1aac545063f5a53603ad1",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord Jesus told his disciples ahead of time that trouble was coming, so that its terror would not take them by surprise.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord Jesus",
+            "his disciples"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "People who are real enemies of God's service can pretend to be zealous for it.",
+          "modality": "assertion",
+          "strength": "possible",
+          "referents": [
+            "those who are real enemies to God's service"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This pretended zeal does not make the persecutors' sin any less.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the persecutors"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Putting God's name on wicked deeds will never change what they are.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "villanies"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Jesus looked to the fulfilling of Scripture in his sufferings, and his followers should do the same in theirs.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "his followers"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He did not tell them this earlier because he was with them to teach, guide, and comfort them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "them"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "At that time they did not need this promise that the Holy Spirit would be present with them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "the Holy Spirit"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Asking where troubles come from will silence us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "us",
+            "troubles"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Asking where troubles are going will satisfy us, because we know they work for good.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "us",
+            "troubles"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "It is the common fault and folly of melancholy Christians to look only at the dark side of the cloud and to turn a deaf ear to the voice of joy and gladness.",
+          "modality": "warning",
+          "strength": "only",
+          "referents": [
+            "melancholy Christians"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "What filled the disciples' hearts with sorrow was too great an affection for this present life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the disciples"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Nothing hinders our joy in God more than love of the world and the worldly sorrow that comes from it.",
+          "modality": "warning",
+          "strength": "Nothing more",
+          "referents": [
+            "our",
+            "the love of the world",
+            "the sorrow of the world"
+          ],
+          "sentences": [
+            9
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Our Lord Jesus told his disciples ahead of time that trouble was coming, so that the terror would not take them by surprise.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Our Lord Jesus",
+        "his disciples"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "People who are real enemies of God's service can pretend to be zealous for it.",
+      "modality": "assertion",
+      "strength": "It is possible",
+      "referents": [
+        "those who are real enemies to God's service"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "People who are real enemies of God's service can pretend to be zealous for it.",
+        "modality": "assertion",
+        "strength": "possible"
+      }
+    },
+    {
+      "n": 3,
+      "text": "This pretended zeal does not make the persecutors' sin any less.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the persecutors"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Wicked deeds will never be changed by putting God's name on them.",
+      "modality": "assertion",
+      "strength": "never",
+      "referents": [
+        "villanies"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "As Jesus looked to the fulfilling of Scripture in his sufferings, his followers should do the same in theirs.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "Jesus",
+        "his followers"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "He did not tell them this sooner because he was with them to teach, guide, and comfort them.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "them"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "At that time they did not need this promise of the Holy Spirit's presence.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "they",
+        "the Holy Spirit"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "Asking where troubles come from will silence us.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "us",
+        "troubles"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Asking where troubles are going will satisfy us.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "us",
+        "troubles"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "We know that troubles work for good.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "we",
+        "they"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "It is the common fault and folly of melancholy Christians to look only on the dark side of the cloud.",
+      "modality": "assertion",
+      "strength": "common",
+      "referents": [
+        "melancholy Christians"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "It is the common fault and folly of melancholy Christians to look only at the dark side of the cloud and to turn a deaf ear to the voice of joy and gladness.",
+        "modality": "warning",
+        "strength": "only"
+      }
+    },
+    {
+      "n": 12,
+      "text": "Melancholy Christians also commonly turn a deaf ear to the voice of joy and gladness.",
+      "modality": "assertion",
+      "strength": "common",
+      "referents": [
+        "melancholy Christians"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "What filled the disciples' hearts with sorrow was too great an affection for this present life.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the disciples"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "Nothing hinders our joy in God more than love of the world.",
+      "modality": "assertion",
+      "strength": "Nothing more",
+      "referents": [
+        "our",
+        "the love of the world",
+        "the sorrow of the world"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Nothing hinders our joy in God more than love of the world and the worldly sorrow that comes from it.",
+        "modality": "warning",
+        "strength": "Nothing more"
+      }
+    },
+    {
+      "n": 15,
+      "text": "The sorrow of the world, which comes from love of the world, also hinders our joy in God as much as anything does.",
+      "modality": "assertion",
+      "strength": "Nothing more",
+      "referents": [
+        "our",
+        "the sorrow of the world"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -37,7 +646,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,
