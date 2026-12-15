@@ -24,14 +24,848 @@
     "The success of the gospel often makes wicked men so angry, that they speak and act as if they hoped to obtain a victory over the Almighty himself."
   ],
   "references": [],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "troubled with much serving",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "oil of gladness above his fellows",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "the oil of gladness above his fellows",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "8a268681ed3886410752a9711f2372162e286eb109c5b061cb050de0283ce705",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ had earlier blamed Martha for being troubled with much serving.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Martha"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "She did not stop serving after being blamed.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "she"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Some people, when they are faulted for going too far one way, sulkily go too far the other way.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "some"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "She still served, but within hearing of Christ's gracious words.",
+          "modality": "assertion",
+          "strength": "still",
+          "referents": [
+            "she",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Mary gave a token of love to Christ, who had given real tokens of his love to her and her family.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Mary",
+            "Christ",
+            "her family"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "God's Anointed should be our Anointed.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "God's Anointed",
+            "our"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Since God has poured on him the oil of gladness above his fellows, let us pour on him the ointment of our best affections.",
+          "modality": "exhortation",
+          "strength": "best",
+          "referents": [
+            "God",
+            "him",
+            "us"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "In Judas a foul sin is gilded over with a plausible pretence.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Judas"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We must not think that those who do not serve in our way do no acceptable service.",
+          "modality": "exhortation",
+          "strength": "must not",
+          "referents": [
+            "we",
+            "those"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The ruling love of money is theft in the heart.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the reigning love of money"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The grace of Christ puts kind interpretations on pious words and actions.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the grace of Christ"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "The grace of Christ makes the best of what is wrong and the most of what is good.",
+          "modality": "assertion",
+          "strength": "the best; the most",
+          "referents": [
+            "the grace of Christ"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Opportunities are to be made use of.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "opportunities"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Those opportunities likely to be shortest are to be used first and most vigorously.",
+          "modality": "exhortation",
+          "strength": "first and most vigorously; likely",
+          "referents": [
+            "those"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Plotting to stop the further effect of the miracle by putting Lazarus to death is wickedness, malice, and folly.",
+          "modality": "assertion",
+          "strength": "such",
+          "referents": [
+            "Lazarus"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "This plot cannot be explained except by the desperate hostility of the human heart against God.",
+          "modality": "assertion",
+          "strength": "cannot be explained, except",
+          "referents": [
+            "the human heart",
+            "God"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "They resolved that the man whom the Lord had raised to life should die.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "the man",
+            "the Lord"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "The success of the gospel often makes wicked men so angry that they speak and act as if they hoped to win a victory over the Almighty himself.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "wicked men",
+            "the Almighty"
+          ],
+          "sentences": [
+            12
+          ]
+        }
+      ],
+      "quote_spans": [
+        "troubled with much serving",
+        "oil of gladness above his fellows"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "8a268681ed3886410752a9711f2372162e286eb109c5b061cb050de0283ce705",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ had earlier blamed Martha for being troubled with much serving.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Martha"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "She did not stop serving, unlike some who, when blamed for going too far one way, sulkily go too far the other way.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "she",
+            "some"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "She still served, but now within hearing of Christ's gracious words.",
+          "modality": "assertion",
+          "strength": "still",
+          "referents": [
+            "she",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Mary gave a token of love to Christ, who had given real tokens of his love to her and her family.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Mary",
+            "Christ",
+            "her family"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "God's Anointed should be our Anointed.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "God's Anointed",
+            "our"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Since God has poured on him the oil of gladness above his fellows, let us pour on him the ointment of our best affections.",
+          "modality": "exhortation",
+          "strength": "best",
+          "referents": [
+            "God",
+            "him",
+            "us"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "In Judas a foul sin is covered over with a plausible pretence.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Judas"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We must not think that those who do not serve in our way do no acceptable service.",
+          "modality": "exhortation",
+          "strength": "must not",
+          "referents": [
+            "we",
+            "those"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "A ruling love of money is theft in the heart.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the reigning love of money"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The grace of Christ puts kind interpretations on pious words and actions.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the grace of Christ"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "The grace of Christ makes the best of what is wrong and the most of what is good.",
+          "modality": "assertion",
+          "strength": "the best; the most",
+          "referents": [
+            "the grace of Christ"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Opportunities should be made use of.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "opportunities"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Those opportunities likely to be shortest should be used first and most vigorously.",
+          "modality": "exhortation",
+          "strength": "first and most vigorously; likely",
+          "referents": [
+            "those"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Plotting to stop the miracle's further effect by putting Lazarus to death is wickedness, malice, and folly that cannot be explained except by the desperate hostility of the human heart against God.",
+          "modality": "assertion",
+          "strength": "cannot be explained, except",
+          "referents": [
+            "Lazarus",
+            "the human heart",
+            "God"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "They resolved that the man whom the Lord had raised to life should die.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "the man",
+            "the Lord"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "The success of the gospel often makes wicked men so angry that they speak and act as if they hoped to win a victory over the Almighty himself.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "wicked men",
+            "the Almighty"
+          ],
+          "sentences": [
+            12
+          ]
+        }
+      ],
+      "quote_spans": [
+        "troubled with much serving",
+        "the oil of gladness above his fellows"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ had earlier blamed Martha for being troubled with much serving.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "Martha"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "She did not stop serving after being blamed.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "she"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Some people, when they are faulted for going too far one way, sulkily go too far the other way.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "some",
+        "she"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "She still served, but within hearing of Christ's gracious words.",
+      "modality": "assertion",
+      "strength": "still",
+      "referents": [
+        "she",
+        "Christ"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Mary gave a token of love to Christ, who had given real tokens of his love to her and her family.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Mary",
+        "Christ",
+        "her family"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "God's Anointed should be our Anointed.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "God's Anointed",
+        "our"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Since God has poured on him the oil of gladness above his fellows, let us pour on him the ointment of our best affections.",
+      "modality": "exhortation",
+      "strength": "best",
+      "referents": [
+        "God",
+        "him",
+        "us"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "In Judas a foul sin is gilded over with a plausible pretence.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Judas"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "We must not think that those who do not serve in our way do no acceptable service.",
+      "modality": "exhortation",
+      "strength": "must not",
+      "referents": [
+        "we",
+        "those"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "The ruling love of money is theft in the heart.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the reigning love of money"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "The grace of Christ puts kind interpretations on pious words and actions.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the grace of Christ"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "The grace of Christ makes the best of what is wrong and the most of what is good.",
+      "modality": "assertion",
+      "strength": "the best; the most",
+      "referents": [
+        "the grace of Christ"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "Opportunities are to be made use of.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "opportunities"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "Those opportunities likely to be shortest are to be used first and most vigorously.",
+      "modality": "exhortation",
+      "strength": "first and most vigorously; likely",
+      "referents": [
+        "those"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "Plotting to stop the further effect of the miracle by putting Lazarus to death is wickedness, malice, and folly.",
+      "modality": "assertion",
+      "strength": "such",
+      "referents": [
+        "Lazarus",
+        "the human heart",
+        "God"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Plotting to stop the miracle's further effect by putting Lazarus to death is wickedness, malice, and folly that cannot be explained except by the desperate hostility of the human heart against God.",
+        "modality": "assertion",
+        "strength": "cannot be explained, except"
+      }
+    },
+    {
+      "n": 16,
+      "text": "This plot cannot be explained except by the desperate hostility of the human heart against God.",
+      "modality": "assertion",
+      "strength": "cannot be explained, except",
+      "referents": [
+        "the human heart",
+        "God"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 17,
+      "text": "They resolved that the man whom the Lord had raised to life should die.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "they",
+        "the man",
+        "the Lord"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "The success of the gospel often makes wicked men so angry that they speak and act as if they hoped to win a victory over the Almighty himself.",
+      "modality": "assertion",
+      "strength": "often",
+      "referents": [
+        "wicked men",
+        "the Almighty"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.02 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"troubled with much serving\"; \"oil of gladness above his fellows\"; \"the oil of gladness above his fellows\""
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ had earlier blamed Martha for being troubled with much serving. But she did not stop serving, as some do: when they are found fault with for going too far one way, they sulkily run too far the other way. She still served, but within hearing of Christ's gracious words. Mary gave a sign of love to Christ, who had given real signs of his love to her and her family. God's Anointed should be our Anointed. Since God has poured on him the oil of gladness above his fellows, let us pour on him the ointment of our best desires. In Judas a foul sin is gilded over with a plausible pretext. We must not think that those who do not serve in our way do no acceptable service. The ruling love of money is theft in the heart. The grace of Christ puts kind interpretations on pious words and actions; it makes the best of what is wrong, and the most of what is good. Opportunities are to be made good use of, and those that are likely to be the shortest are to be used first and most vigorously. To plot to stop the further effect of the miracle by putting Lazarus to death is such wickedness, malice, and folly as cannot be explained except by the desperate hostility of the human heart against God. They resolved that the man whom the Lord had raised to life should die. The success of the gospel often makes wicked men so angry that they speak and act as if they hoped to win a victory over the Almighty himself.",
+      "modernizer_packet_hash": "5ccfdb65f4ee9456f591ef3e2deb0c27c9bda39111d303b176b169614d81d2c4",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -40,10 +874,13 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
