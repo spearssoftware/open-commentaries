@@ -560,6 +560,11 @@
         "text": "If we attend to the duty of following Christ, we will find neither heart nor time to meddle with what does not belong to us.",
         "modality": "conditional",
         "strength": "neither"
+      },
+      "ruling": {
+        "modality": "conditional",
+        "strength": "neither nor",
+        "note": "'we shall find neither heart nor time' is a future-tense conditional promise ('shall' = 'will'). Both readings carry the same content, and the modern 'we will find neither heart nor time' matches it."
       }
     },
     {
@@ -686,8 +691,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Sufferings, pains, and death will seem frightening even to the experienced Christian. But in the hope of glorifying God, of leaving a sinful world, and of being present with his Lord, he becomes ready to obey the Redeemer's call and to follow Him through death to glory. It is the will of Christ that his disciples should mind their own duty and not be curious about future events, whether concerning themselves or others. There are many things we are inclined to be anxious about that are nothing to us. Other people's affairs are nothing to us to meddle in; we must work quietly and mind our own business. Many curious questions are asked about the counsels of God and the state of the unseen world, and about these we may say, What is this to us? And if we attend to the duty of following Christ, we will find neither heart nor time to meddle with what does not belong to us. How little any unwritten traditions are to be relied on! Let Scripture be its own interpreter and explain itself, as it is, in a great measure, its own evidence and proves itself, for it is light. See how easily such mistakes are set right by the word of Christ. Scripture language is the safest channel for Scripture truth: the words which the Holy Ghost teaches, 1Co 2:13. Those who cannot agree on the same technical terms and how to apply them may still agree in the same Scripture terms, and agree to love one another.",
+  "text_hash": "8f67b4d51ae67a46f8682124c8a4283f5373e7e6f1505ea9cf80a15b787a1341",
   "code_checks": [
     {
       "check": "references",
@@ -712,7 +717,8 @@
     {
       "check": "locked_terms",
       "result": "warn",
-      "detail": "in the original, not in the modern text: glorify"
+      "detail": "in the original, not in the modern text: glorify",
+      "checker_ruling": "accepted"
     },
     {
       "check": "names_and_numbers",
@@ -727,12 +733,14 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))"
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"What is this to us?\"; \"the words which the Holy Ghost teaches\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"What is this to us?\"; \"the words which the Holy Ghost teaches\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -745,27 +753,111 @@
       "modernizer_packet_hash": "6c8366567daeff1eac61cc80b5d61f87e422b9332bead3e214ce1aee8f167b75",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "8534f8dc8e6dd213e0b7ce62e077acdad4025bbfb7c1690ac10b884d40b87507",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T16:28:07.812Z"
   }
 }
