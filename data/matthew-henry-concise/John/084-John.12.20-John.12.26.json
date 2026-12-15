@@ -545,8 +545,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "When we attend holy ordinances, especially the gospel passover, the great desire of our souls should be to see Jesus: to see him as ours, to keep up communion with him, and to draw grace from him. The calling of the Gentiles magnified the Redeemer. A corn of wheat produces no increase unless it is cast into the ground. In the same way, Christ might have kept his heavenly glory alone, without becoming man. Or, after he had taken man's nature, he might have entered heaven alone, by his own perfect righteousness, without suffering or death; but then no sinner of the human race could have been saved. The salvation of souls until now, and from now on to the end of time, is owed to the dying of this Corn of wheat. Let us examine whether Christ be in us the hope of glory. Let us beg him to make us indifferent to the trifling concerns of this life, so that we may serve the Lord Jesus with a willing mind and follow his holy example.",
+  "text_hash": "debd39add800a6b83979c61c8fb9d7741ab4c3713a79203d05e33ff42793f862",
   "code_checks": [
     {
       "check": "references",
@@ -586,12 +586,14 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected)); end (purpose, goal (where Henry means purpose))"
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected)); end (purpose, goal (where Henry means purpose))",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"corn of wheat\"; \"the hope of glory\"; \"with a willing mind\"; \"to see Jesus\"; \"Christ be in us the hope of glory\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"corn of wheat\"; \"the hope of glory\"; \"with a willing mind\"; \"to see Jesus\"; \"Christ be in us the hope of glory\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -672,7 +674,7 @@
             "idea": 10,
             "detail": "\"Let us ask him\" replaces Henry's \"let us beg him\". \"Beg\" means an earnest, pleading request, and \"ask\" loses that intensity.",
             "origin": "checker",
-            "status": "open"
+            "status": "closed"
           },
           {
             "type": "voice",
@@ -692,14 +694,84 @@
       "modernizer_packet_hash": "2c9875a3c7ab1bef5335c41b5068b1428b092f99735afc8a6c24a479b65b1a44",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "0876e217f54dfeb82a2a594545b705dead54764dc318c69e4744ffc4d48f565a",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "\"In the same way\" renders Henry's analogical \"Thus\". \"kept his heavenly glory\" for \"possessed\" fits here because Christ already had that glory."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "Earlier flag resolved: the text now says \"Let us beg him\", as Henry does."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "\"whether Christ be in us\" keeps an archaic subjunctive, and \"A corn of wheat\" / \"this Corn of wheat\" (capitalized) read archaic. Both are kept quotation phrases and are still clear.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
@@ -714,6 +786,6 @@
     "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T00:29:25.431Z"
   }
 }
