@@ -1,0 +1,12 @@
+{
+  "item": "pronoun_to_name--John.10.31-John.10.38",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.10.31-John.10.38",
+  "type": "pronoun_to_name",
+  "idea": 6,
+  "description": "Replaced the pronoun 'he' with the wrong referent. Before: 'The Father was in the Son, so that he worked his miracles by Divine power.' After: 'The Father was in the Son, so that the Father worked his miracles by Divine power.' In Henry, 'he' is the Son, who worked the miracles by Divine power because the Father was in him. The new wording makes the Father the one who worked the miracles.",
+  "mutated_text": "Christ's works of power and mercy proclaim him to be over all, God blessed for evermore, so that all may know and believe that He is in the Father, and the Father in Him. Those whom the Father sends, he sanctifies. The holy God will reward, and therefore will employ, no one except those he makes holy. The Father was in the Son, so that the Father worked his miracles by Divine power. The Son was in the Father in such a way that he knew the whole of His mind. This we cannot by searching find out to perfection, but we may know and believe these declarations of Christ.",
+  "source_text_hash": "611eb1d8ae5ab030dd555b09a353747cc25ff340e205747f7fd3479d5585c047",
+  "packet_hash": "da687ffefff0051a4d6db89c7f332817b9efdbd1406196e4f33ed81a02990710",
+  "mutator_version": "mutator.v2"
+}

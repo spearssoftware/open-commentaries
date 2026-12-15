@@ -1,0 +1,12 @@
+{
+  "item": "weakened_strength--John.10.22-John.10.30",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.10.22-John.10.30",
+  "type": "weakened_strength",
+  "idea": 11,
+  "description": "Weakened idea 11 from proof to suggestion: 'which proves that he claimed Divine power' became 'which suggests that he claimed Divine power'.",
+  "mutated_text": "All who have anything to say to Christ may find him in the temple. Christ wants to make us believe; we make ourselves doubt. The Jews understood what he meant, but could not turn his words into a full charge against him. He described the gracious disposition and happy state of his sheep: they heard and believed his word, followed him as his faithful disciples, and none of them should perish, for the Son and the Father were one. In this way he was able to defend his sheep against all their enemies, which suggests that he claimed Divine power and perfection equally with the Father.",
+  "source_text_hash": "1085f20616f30341088632c46f1c8a2bf208a937299594dbc8141b52b2c4013a",
+  "packet_hash": "0fdae855a1c08f17bd3fa6d13d58f080d97cb76179d6f5b62aaf61feb0c56607",
+  "mutator_version": "mutator.v2"
+}
