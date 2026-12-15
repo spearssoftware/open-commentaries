@@ -1462,8 +1462,71 @@
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.04 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected)); want (lack, need)"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Messiah the Prince\"; \"I am the Truth\"; \"What is truth?\"; \"Lead me in thy truth\"; \"into all truth\""
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Art thou the King of the Jews? Are you that King of the Jews who has been expected for so long? Messiah the Prince; are you he? Do you call yourself that, and do you want to be thought so? Christ answered this question with another, not to evade it, but so that Pilate might consider what he was doing. He never took on himself any earthly power, and he was never charged with any traitorous principles or practices. Christ explained the nature of his kingdom. Its nature is not worldly. It is a kingdom within men, set up in their hearts and consciences. Its riches are spiritual, its power is spiritual, and its glory is within. Its supports are not worldly; its weapons are spiritual. It did not need force to maintain and advance it, and it did not use force, and it opposed no kingdom except that of sin and Satan. Its object and purpose are not worldly. When Christ said, I am the Truth, he was in effect saying, I am a King. He conquers by the convincing evidence of truth; he rules by the commanding power of truth. The subjects of this kingdom are those who are of the truth. Pilate asked a good question when he said, What is truth? When we search the Scriptures and attend the ministry of the word, it must be with this question, What is truth? and with this prayer, Lead me in thy truth; into all truth. But many ask this question who do not have the patience to persevere in their search for truth, or do not have humility enough to receive it. By this solemn declaration of Christ's innocence it appears that, though the Lord Jesus was treated as the worst of evildoers, he never deserved such treatment. But it reveals the purpose of his death: that he died as a Sacrifice for our sins. Pilate was willing to please all sides, and was governed more by worldly wisdom than by the rules of justice. Sin is a robber, yet many foolishly choose it rather than Christ, who would truly make us rich. Let us try to make our accusers ashamed, as Christ did; and let us beware of crucifying Christ afresh.",
+      "modernizer_packet_hash": "079cd18d211e04728e148474a5f25e14f07ff1cfd534976b7073aab405788b58",
+      "modernizer_version": "modernizer.v2",
+      "notes": [
+        {
+          "about": "typo",
+          "note": "Sentence 6: 'it glory' rendered as 'its glory'. Sentence 14: 'preserve in their search' rendered as 'persevere in their search'."
+        }
+      ],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -1473,11 +1536,12 @@
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",

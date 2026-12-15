@@ -945,8 +945,66 @@
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.02 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"bruised reed\"; \"with the rich in his death\"; \"Sun of Righteousness\""
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Joseph of Arimathea was a disciple of Christ, but in secret. Disciples should openly acknowledge themselves to be disciples; yet some who have been fearful in lesser trials have been courageous in greater ones. When God has work to do, he can find people who are fit to do it. The embalming was done by Nicodemus, a secret friend to Christ, though not his constant follower. Grace that at first is like a bruised reed may later resemble a strong cedar. By this these two rich men showed how much they valued Christ's person and doctrine, and that this value was not lessened by the disgrace of the cross. We must do our duty as the present day and opportunity allow, and leave it to God to fulfil his promises in his own way and his own time. The grave of Jesus was appointed with the wicked, as was the case with those who suffered as criminals; but he was with the rich in his death, as prophesied, Is 53:9. It was very unlikely that these two circumstances should ever be united in the same person. He was buried in a new tomb; therefore it could not be said that it was not he, but someone else, who rose. We are also taught here not to be particular about the place of our burial. He was buried in the tomb nearest at hand. Here the Sun of Righteousness is set for a while, to rise again in greater glory, and then to set no more.",
+      "modernizer_packet_hash": "a9c3b430944d7bf6832ee5613bee894fa302bced55e6b153c782fbb5b9ea540c",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -956,11 +1014,12 @@
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",

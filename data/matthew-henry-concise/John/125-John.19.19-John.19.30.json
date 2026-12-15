@@ -863,8 +863,66 @@
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.99 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: end (purpose, goal (where Henry means purpose))"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"It is finished\""
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Here are some remarkable circumstances of Jesus' death, related more fully than before. Pilate would not please the chief priests by letting the writing be changed. This was doubtless due to a secret power of God on his heart, so that this statement of our Lord's character and authority might stand. Many things the Roman soldiers did were fulfilments of the prophecies of the Old Testament. All things written in it will be fulfilled. Christ tenderly provided for his mother at his death. Sometimes, when God takes one comfort away from us, he raises up another for us where we did not look for it. Christ's example teaches all men to honour their parents in life and in death, to provide for their needs, and to promote their comfort by every means in their power. Observe especially the dying word with which Jesus breathed out his soul. It is finished; that is, the counsels of the Father concerning his sufferings were now fulfilled. It is finished; all the types and prophecies of the Old Testament that pointed to the sufferings of the Messiah were accomplished. It is finished; the ceremonial law is abolished; the substance has now come, and all the shadows are done away. It is finished; an end is made of transgression by bringing in an everlasting righteousness. His sufferings were now finished, both those of his soul and those of his body. It is finished; the work of man's redemption and salvation is now completed. His life was not taken from him by force, but freely given up.",
+      "modernizer_packet_hash": "8b0e75bbd793f2278af29ce8cc5a961a69d250a022c6f435370195fb0ee475f9",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -874,11 +932,12 @@
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
