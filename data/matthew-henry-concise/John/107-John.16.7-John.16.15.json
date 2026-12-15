@@ -917,6 +917,11 @@
         "text": "Christ's departure was necessary for the Comforter to come.",
         "modality": "assertion",
         "strength": "necessary"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "necessary",
+        "note": "A plain statement of fact. 'necessary' carries the strength."
       }
     },
     {
@@ -992,6 +997,11 @@
         "text": "Here we see the office of the Spirit, and its first part is to reprove, or convince.",
         "modality": "exhortation",
         "strength": "first"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "first",
+        "note": "'See here' is a stock way to introduce a point, not a real command. 'first' orders the Spirit's office."
       }
     },
     {
@@ -1048,6 +1058,11 @@
         "text": "The Holy Spirit's method is first to convince, and then to comfort.",
         "modality": "assertion",
         "strength": "first"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "first",
+        "note": "Describes the Spirit's method, with 'first... then' giving the order."
       }
     },
     {
@@ -1072,6 +1087,11 @@
         "text": "The Spirit will convince the world of sin, not merely tell them about it.",
         "modality": "promise",
         "strength": "not merely"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "not merely",
+        "note": "'shall convince' is a future statement about what the Spirit will do, which reads as a promise or prediction."
       }
     },
     {
@@ -1209,6 +1229,11 @@
         "text": "He also convinces of Christ's righteousness, which is imparted to us for justification and salvation.",
         "modality": "assertion",
         "strength": "also"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "also",
+        "note": "Adds a second thing the Spirit convinces of. No hedging."
       }
     },
     {
@@ -1287,6 +1312,11 @@
         "text": "All will be well when the power of the one who made all the mischief is broken.",
         "modality": "conditional",
         "strength": "all"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "all",
+        "note": "'All will be well, when...' is a confident future statement tied to a time clause, not a real condition."
       }
     },
     {
@@ -1398,6 +1428,11 @@
         "text": "To be led into a truth is more than merely to know it: it is not only to have the notion of it in our heads, but its relish, savour, and power in our hearts.",
         "modality": "assertion",
         "strength": "barely, not only"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "barely, not only",
+        "note": "The 'not only... but' clause explains the first clause about being led into a truth."
       }
     },
     {
@@ -1477,6 +1512,11 @@
         "text": "Without a clear discovery of our guilt and danger, we will never understand the value of Christ's salvation.",
         "modality": "conditional",
         "strength": "never"
+      },
+      "ruling": {
+        "modality": "warning",
+        "strength": "never",
+        "note": "'we never shall understand' without a discovery of guilt is a negative warning with absolute strength."
       }
     },
     {
@@ -1519,8 +1559,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Christ's departure was necessary for the Comforter to come. Sending the Spirit was to be the fruit of Christ's death, which was his going away. His bodily presence could be in only one place at one time, but his Spirit is everywhere, in all places, at all times, wherever two or three are gathered together in his name. See here the office of the Spirit: first, to reprove, or to convince. Convincing work is the Spirit's work; he can do it effectively, and no one but he can. This is the method the Holy Spirit takes: first to convince, and then to comfort. The Spirit will convince the world, of sin; not merely tell them about it. The Spirit convinces of the fact of sin; of the fault of sin; of the folly of sin; of the filth of sin, that by it we have become hateful to God; of the fountain of sin, the corrupt nature; and lastly, of the fruit of sin, that the end thereof is death. The Holy Spirit proves that all the world is guilty before God. He convinces the world of righteousness: that Jesus of Nazareth was Christ the righteous. He also convinces of Christ's righteousness, imparted to us for justification and salvation. He will show them where it is to be had, and how they may be accepted as righteous in God's sight. Christ's ascension proves that the ransom was accepted, and that the righteousness through which believers were to be justified was finished. He convinces of judgment, because the prince of this world is judged. All will be well when the power of the one who made all the mischief is broken. Since Satan is subdued by Christ, this gives us confidence, for no other power can stand before him. And he convinces of the day of judgment. The coming of the Spirit would be of unspeakable advantage to the disciples. The Holy Spirit is our Guide, not only to show us the way, but to go with us by continued aids and influences. To be led into a truth is more than merely to know it; it is not only to have the idea of it in our heads, but the relish, savor, and power of it in our hearts. He will teach all truth, and keep back nothing profitable, for he will show things to come. All the gifts and graces of the Spirit, all the preaching and all the writing of the apostles under the influence of the Spirit, all the tongues, and miracles, were meant to glorify Christ. It is right for everyone to ask whether the Holy Spirit has begun a good work in his heart. Without a clear revelation of our guilt and danger, we will never understand the value of Christ's salvation; but when we are brought to know ourselves rightly, we begin to see the value of the Redeemer. We would have fuller views of the Redeemer, and livelier desires toward him, if we prayed more for, and depended more on, the Holy Spirit.",
+  "text_hash": "84addfb234d88ce50b6965ec8857ca67735c8e692ad95b075663c14c06a8c4b8",
   "code_checks": [
     {
       "check": "references",
@@ -1565,7 +1605,8 @@
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"Christ the righteous\"; \"all the world is guilty before God\"; \"the end thereof is death\"; \"he will show things to come\"; \"begun a good work\"; \"convince the world, of sin\"; \"show things to come\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Christ the righteous\"; \"all the world is guilty before God\"; \"the end thereof is death\"; \"he will show things to come\"; \"begun a good work\"; \"convince the world, of sin\"; \"show things to come\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -1578,27 +1619,203 @@
       "modernizer_packet_hash": "c26bc6fc7ee58cefb89bced32bef728d46ea9b032e78c8bd0db1330d053fda54",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "7219e36de18eb9d9ce619cd8c823a49f4833419864503d5e1a5b4dfb3ec93920",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 24,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 25,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 26,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 27,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 28,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 29,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 30,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 31,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 32,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "Some phrases kept verbatim from quotations read stiffly: 'convince the world, of sin' (the stray comma) and 'the end thereof is death'.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T15:31:36.441Z"
   }
 }
