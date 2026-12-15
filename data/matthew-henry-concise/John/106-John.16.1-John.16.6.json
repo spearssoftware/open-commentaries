@@ -636,8 +636,77 @@
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "warn",
+      "detail": "missing: Whence, Whither"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.03 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Our Lord Jesus told his disciples ahead of time about the trouble to come, intending that the terror would not take them by surprise. It is possible for those who are real enemies of God's service to pretend zeal for it. This does not lessen the sin of the persecutors; wicked deeds will never be changed by putting the name of God on them. As Jesus did in his sufferings, so his followers should do in theirs: look to the fulfilling of Scripture. He did not tell them sooner, because he was with them to teach, guide, and comfort them; at that time they did not need this promise of the Holy Spirit's presence. It will silence us to ask, Where do troubles come from? It will satisfy us to ask, Where are they going? For we know they work for good. It is the common fault and folly of melancholy Christians to look only on the dark side of the cloud, and to turn a deaf ear to the voice of joy and gladness. What filled the disciples' hearts with sorrow was too great a desire for this present life. Nothing hinders our joy in God more than the love of the world, and the sorrow of the world that comes from it.",
+      "modernizer_packet_hash": "68bcf907a84f4683a33621cdbc161ec228605029ff86b73c3cd2d93c29739837",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Our Lord Jesus told his disciples ahead of time about the trouble to come, intending that the terror would not take them by surprise. It is possible for those who are real enemies of God's service to pretend zeal for it. This does not lessen the sin of the persecutors; wicked deeds will never be changed by putting the name of God on them. As Jesus did in his sufferings, so his followers should do in theirs: look to the fulfilling of Scripture. He did not tell them sooner, because he was with them to teach, guide, and comfort them; at that time they did not need this promise of the Holy Spirit's presence. It will silence us to ask where troubles come from. It will satisfy us to ask where they are going, for we know they work for good. It is the common fault and folly of melancholy Christians to look only on the dark side of the cloud, and to turn a deaf ear to the voice of joy and gladness. What filled the disciples' hearts with sorrow was too great a desire for this present life. Nothing hinders our joy in God more than the love of the world, and the sorrow of the world that comes from it.",
+      "modernizer_packet_hash": "abca9e3b1dd6486ff7e3ef7e66c35edcce9637652cfc647e7ef271336cff46a7",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -647,11 +716,12 @@
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
