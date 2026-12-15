@@ -209,12 +209,17 @@
         "text": "The Comforter is promised (verses 26-27).",
         "modality": "assertion",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "The heading describes what verses 26-27 contain. It states that the Comforter is promised there, so Henry himself is not making the promise."
       }
     }
   ],
-  "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_heading": "Chapter Outline",
+  "modern_text": "Christ the true Vine. (1-8)\n\nHis love for his disciples. (9-17)\n\n[...] foretold. (18-25)\n\nThe Comforter promised. (26-27)",
+  "text_hash": "127c84f4282ab2f0c3053cd4bd75f2c16db8eecfda71b92dd405ebc25442ecb0",
   "code_checks": [
     {
       "check": "references",
@@ -272,27 +277,61 @@
       "modernizer_packet_hash": "0934cf1842ae9e29086427300b624e78d1aa6cde0931455ee21b12b1cd13aaa2",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "f0d65fe948f4b354b276124c620595860a03c9a5f0beddad402996268b62cc29",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "Changing \"love to\" to \"love for\" is only a wording change. The meaning is the same."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "\"[...] foretold. (18-25)\" keeps the cut-off heading and does not guess what was foretold."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "The \"[...]\" marker shows the missing subject without filling it in. This matches the idea."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "\"The Comforter promised. (26-27)\" is word for word."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T05:06:57.278Z"
   }
 }
