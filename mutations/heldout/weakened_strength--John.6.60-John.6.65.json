@@ -1,0 +1,12 @@
+{
+  "item": "weakened_strength--John.6.60-John.6.65",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.6.60-John.6.65",
+  "type": "weakened_strength",
+  "idea": 7,
+  "description": "Weakened the exclusive 'alone' to a comparative. Before: 'He alone, who made this provision for our souls, can teach us these things and draw us to Christ'. After: 'He who made this provision for our souls is best able to teach us these things and draw us to Christ'. Henry says only he can teach and draw us. The new wording says he does it best, which allows that others can too. This also weakens idea 8, which shares the same clause.",
+  "mutated_text": "Christ's human nature had not been in heaven before. But being God and man, that wondrous Person was truly said to have come down from heaven. The Messiah's kingdom was not of this world, and they were to understand by faith what he had said about a spiritual living on him and his fullness. Just as the flesh is of no value without the soul of man, so all forms of religion are dead and worthless without the Spirit of God, who makes alive. He who made this provision for our souls is best able to teach us these things and draw us to Christ, so that we may live by faith in him. Let us go to Christ, thankful that it is declared that everyone who is willing to come to him will be made welcome.",
+  "source_text_hash": "a848e759b716d6aeafbc9bd494f11116f5c8205f2ed1180b56573909ead8349b",
+  "packet_hash": "d4d12979652842ecd74ab274992c0295164b477c6c45cd7d4f021209511fcb02",
+  "mutator_version": "mutator.v2"
+}

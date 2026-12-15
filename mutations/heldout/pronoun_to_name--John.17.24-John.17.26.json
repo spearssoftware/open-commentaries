@@ -1,0 +1,12 @@
+{
+  "item": "pronoun_to_name--John.17.24-John.17.26",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.17.24-John.17.26",
+  "type": "pronoun_to_name",
+  "idea": 6,
+  "description": "Replaced the capitalized pronoun \"Him\" with \"the Father\". Before: \"So, being joined to Him by one Spirit\". After: \"So, being joined to the Father by one Spirit\". In Henry, \"Him\" means Christ, since believers are joined to Christ by one Spirit. The capital H makes \"the Father\" a plausible misreading.",
+  "mutated_text": "Christ, as one with the Father, claimed on behalf of all who had been given to him, and who should in due time believe in him, that they should be brought to heaven. He claimed also that there the whole company of the redeemed might see his glory as their beloved Friend and Brother, and find happiness in it. He had declared the name or character of God, and would declare it further, by his doctrine and his Spirit, so that, being one with him, they might also have the Father's love for him remaining with them. So, being joined to the Father by one Spirit, they might be filled with all the fulness of God, and enjoy a blessedness of which we can form no right idea in our present state.",
+  "source_text_hash": "c6b41a73bad4a0dc37d2b06cb74c242e826b9ba484f34023c57126c3601e8ede",
+  "packet_hash": "2d423412cdc64e339eb5e549730b1159153ddab584db159790998257583597d3",
+  "mutator_version": "mutator.v2"
+}

@@ -1,0 +1,12 @@
+{
+  "item": "added_explanation--John.14.25-John.14.27",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.14.25-John.14.27",
+  "type": "added_explanation",
+  "idea": 0,
+  "description": "Added an explanation Henry does not give to the end of the last sentence. Before: 'as its humbling and holy effects show.' After: 'as its humbling and holy effects show, since true peace with God never leaves a person proud or careless.'",
+  "mutated_text": "If we want to know these things for our good, we must pray for the teaching of the Holy Ghost and depend on it. In this way the words of Jesus will be brought back to our memory, and many difficulties will be cleared up that are not plain to others. The Spirit of grace is given to all the saints to be one who reminds, and by faith and prayer we should commit to him the keeping of what we hear and know. Peace stands for all good, and Christ has left us all that is really and truly good, all the promised good: peace of mind from our justification before God. Christ calls this his peace, for he himself is our Peace. The peace of God differs widely from that of Pharisees or hypocrites, as its humbling and holy effects show, since true peace with God never leaves a person proud or careless.",
+  "source_text_hash": "2cd91774a3a061539c432d19522e923cf598e84bf262fbe569aeea09dcadf52d",
+  "packet_hash": "f895521044933ac1846117372923694ef8495ca40e34dbea1000d00537bf6be8",
+  "mutator_version": "mutator.v2"
+}
