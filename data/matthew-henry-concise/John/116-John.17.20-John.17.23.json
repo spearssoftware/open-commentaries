@@ -317,6 +317,11 @@
         "text": "Let us pray that all believers may be more and more united in one mind and one judgment.",
         "modality": "exhortation",
         "strength": "more and more; all"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "all; more and more",
+        "note": "The two readings differ only in the order of the strength markers. Henry's 'praying' falls under 'Let us endeavour', so it is an exhortation, and both 'all' and 'more and more' apply."
       }
     },
     {
@@ -360,31 +365,147 @@
         "text": "By doing this we shall also find more sweet communion with God and his saints.",
         "modality": "promise",
         "strength": "shall"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "shall; more",
+        "note": "'Thus shall we... find more sweet communion' is a future promise, and 'more sweet' is a comparative (sweeter than now), so 'more' is a real strength marker."
       }
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Our Lord especially prayed that all believers might be as one body under one head, given life by one soul. This comes through their union with Christ, and with the Father in him, through the Holy Spirit living in them. The more they argue about lesser things, the more they cast doubt on Christianity. Let us strive to keep the unity of the Spirit in the bond of peace. Let us pray that all believers may be more and more united in one mind and one judgment. In this way we will convince the world of the truth and excellence of our religion, and we will find more sweet communion with God and his saints.",
+  "text_hash": "ff5ebcafed8fd8cbe2147f4d51cdc95e16fd3d09005866327c423c5255be97ac",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.05 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Our Lord especially prayed that all believers might be as one body under one head, given life by one soul. This comes through their union with Christ, and with the Father in him, through the Holy Spirit living in them. The more they argue about lesser things, the more they cast doubt on Christianity. Let us strive to keep the unity of the Spirit in the bond of peace. Let us pray that all believers may be more and more united in one mind and one judgment. In this way we will convince the world of the truth and excellence of our religion, and we will find more sweet communion with God and his saints.",
+      "modernizer_packet_hash": "c0f3f339bf4c1ecb33e2eb73e76f6219404dd4353d52e1693c4b3c9dcf045ee1",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "227b5d366e8123c505d72d7e90979239dcfa1e788eddadd617eaf42b9df8038d",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'This comes through their union with Christ, and with the Father in him, through the Holy Spirit living in them' keeps Henry's 'by their union... through the Holy Spirit dwelling in them' as the means of the oneness."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "'strive' renders 'endeavour' at the same strength; the quotation is kept word for word."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "Henry's participle 'praying that' becomes a separate 'Let us pray'. It is still an exhortation addressed to us, with 'all' and 'more and more' kept."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "'we will find more sweet communion with God and his saints' keeps the promise and the comparative."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'more sweet communion' is a little stiff; 'sweeter communion' would read more naturally with the same meaning.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T15:47:56.913Z"
   }
 }
