@@ -22,30 +22,370 @@
       "kjv_text": "But these are written, that ye might believe that Jesus is the Christ, the Son of God; and that believing ye might have life through his name.",
       "bsb_text": "But these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in His name.",
       "bsb_note": null
+    },
+    {
+      "span": "life through his name",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "bc315917a166b810f4fceac083f22255b88dbde0910c3dc35cd8ebf6d559aafa",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "There were other signs and proofs of our Lord's resurrection besides these.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our Lord"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "These signs were written down so that all might believe that Jesus was the promised Messiah, the Saviour of sinners, and the Son of God.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "these",
+            "all",
+            "Jesus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They were written so that by this faith people might obtain eternal life, by his mercy, truth, and power.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "his"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "May we believe that Jesus is the Christ.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Jesus"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "May we, by believing, have life through his name.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "we",
+            "his"
+          ],
+          "sentences": [
+            1
+          ]
+        }
+      ],
+      "quote_spans": [
+        "believe that Jesus is the Christ"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "bc315917a166b810f4fceac083f22255b88dbde0910c3dc35cd8ebf6d559aafa",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "There were other signs and proofs of our Lord's resurrection besides these.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our Lord"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "These signs were written down so that all might believe that Jesus was the promised Messiah, the Saviour of sinners, and the Son of God.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "these",
+            "all",
+            "Jesus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The purpose is that by this faith they might obtain eternal life, through his mercy, truth, and power.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "his"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "May we believe that Jesus is the Christ.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Jesus",
+            "the Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Believing, may we have life through his name.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "we",
+            "his"
+          ],
+          "sentences": [
+            1
+          ]
+        }
+      ],
+      "quote_spans": [
+        "believe that Jesus is the Christ",
+        "life through his name"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "There were other signs and proofs of our Lord's resurrection besides these.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "our Lord"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "These signs were written down so that all might believe that Jesus was the promised Messiah, the Saviour of sinners, and the Son of God.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "these",
+        "all",
+        "Jesus"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "They were written so that by this faith people might obtain eternal life, by his mercy, truth, and power.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "they",
+        "his"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "May we believe that Jesus is the Christ.",
+      "modality": "prayer",
+      "strength": "none",
+      "referents": [
+        "we",
+        "Jesus",
+        "the Christ"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "May we, by believing, have life through his name.",
+      "modality": "prayer",
+      "strength": "none",
+      "referents": [
+        "we",
+        "his"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "There were other signs and proofs of our Lord's resurrection, but these were written down so that all might believe that Jesus was the promised Messiah, the Saviour of sinners, and the Son of God, and so that by this faith they might obtain eternal life by his mercy, truth, and power. May we believe that Jesus is the Christ, and by believing may we have life through his name.",
+  "text_hash": "b791faf2f0246c73530b5c67b1d6c8acc6cbcd23e7d0c5467ba729121b408c90",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"life through his name\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "There were other signs and proofs of our Lord's resurrection, but these were written down so that all might believe that Jesus was the promised Messiah, the Saviour of sinners, and the Son of God, and so that by this faith they might obtain eternal life by his mercy, truth, and power. May we believe that Jesus is the Christ, and by believing may we have life through his name.",
+      "modernizer_packet_hash": "9a5474ba6c51c5f2d8b62003e290f68d6065d507041eaf4323de4212afe65f83",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "3ce6bdfd8a9e26d2d5595cedec97d4fcc88e7475cbdd3d6767ab01f6e29eab9c",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T16:21:01.539Z"
   }
 }

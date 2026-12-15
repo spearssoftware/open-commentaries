@@ -51,28 +51,784 @@
       "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "90eab9519a5c2a268ae61713b964a54eec0174fd5271d35705587fe40044a082",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "It was appointed from the beginning that one day in seven should be religiously observed.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "one day in seven"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "It was pointed out that in the kingdom of the Messiah the first day of the week should be that solemn day.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the kingdom of the Messiah",
+            "the first day of the week"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This was shown by Christ meeting his disciples in a religious assembly on that day more than once.",
+          "modality": "assertion",
+          "strength": "once and again",
+          "referents": [
+            "Christ",
+            "his disciples"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The religious observance of that day has come down to us through every age of the church.",
+          "modality": "assertion",
+          "strength": "every age",
+          "referents": [
+            "that day",
+            "us",
+            "the church"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The Lord Jesus knows every unbelieving word on our tongues and every unbelieving thought in our minds; there is none he does not know.",
+          "modality": "assertion",
+          "strength": "not an ... but",
+          "referents": [
+            "the Lord Jesus",
+            "our tongues",
+            "our minds"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He was pleased to accommodate himself even to Thomas rather than leave him in his unbelief.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "he",
+            "Thomas"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We ought in the same way to bear with the weak (Romans 15:1, 2).",
+          "modality": "exhortation",
+          "strength": "ought",
+          "referents": [
+            "we",
+            "the weak"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "This warning is given to all.",
+          "modality": "warning",
+          "strength": "all",
+          "referents": [
+            "all"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "If we are faithless, we are Christless and graceless, hopeless and joyless.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Thomas was ashamed of his unbelief.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Thomas"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Thomas cried out, \"My Lord and my God.\"",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Thomas"
+          ],
+          "sentences": [
+            7,
+            8
+          ]
+        },
+        {
+          "text": "He spoke with affection, as one who took hold of Christ with all his might.",
+          "modality": "assertion",
+          "strength": "with all his might",
+          "referents": [
+            "he",
+            "Christ"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Sound and sincere believers, even though slow and weak, shall be graciously accepted by the Lord Jesus.",
+          "modality": "promise",
+          "strength": "shall",
+          "referents": [
+            "sound and sincere believers",
+            "the Lord Jesus"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "It is the duty of those who read and hear the gospel to believe, to embrace the doctrine of Christ and the record concerning him (1 John 5:11).",
+          "modality": "exhortation",
+          "strength": "duty",
+          "referents": [
+            "those who read and hear the gospel",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            10
+          ]
+        }
+      ],
+      "quote_spans": [
+        "first day of the week",
+        "My Lord and my God."
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "90eab9519a5c2a268ae61713b964a54eec0174fd5271d35705587fe40044a082",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "That one day in seven should be religiously observed was appointed from the beginning.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "one day in seven"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "That in the kingdom of the Messiah the first day of the week should be that solemn day was pointed out by Christ meeting his disciples in a religious assembly on that day more than once.",
+          "modality": "assertion",
+          "strength": "once and again",
+          "referents": [
+            "the first day of the week",
+            "Christ",
+            "his disciples"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The religious observance of that day has come down to us through every age of the church.",
+          "modality": "assertion",
+          "strength": "every age",
+          "referents": [
+            "that day",
+            "the church"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "There is not one unbelieving word on our tongues, nor one unbelieving thought in our minds, that the Lord Jesus does not know.",
+          "modality": "assertion",
+          "strength": "not ... but",
+          "referents": [
+            "our tongues",
+            "our minds",
+            "the Lord Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He was pleased to accommodate himself even to Thomas rather than leave him in his unbelief.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "he",
+            "Thomas"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We ought in the same way to bear with the weak (Ro 15:1, 2).",
+          "modality": "exhortation",
+          "strength": "ought",
+          "referents": [
+            "we",
+            "the weak"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "This warning is given to all.",
+          "modality": "warning",
+          "strength": "all",
+          "referents": [
+            "this warning",
+            "all"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "If we are faithless, we are Christless and graceless, hopeless and joyless.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Thomas was ashamed of his unbelief.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Thomas"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Thomas cried out, \"My Lord and my God.\"",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Thomas"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He spoke with affection, as one who took hold of Christ with all his might, saying \"My Lord and my God.\"",
+          "modality": "assertion",
+          "strength": "with all his might",
+          "referents": [
+            "he",
+            "Christ"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Sound and sincere believers, even though slow and weak, shall be graciously accepted by the Lord Jesus.",
+          "modality": "promise",
+          "strength": "shall",
+          "referents": [
+            "sound and sincere believers",
+            "the Lord Jesus"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "It is the duty of those who read and hear the gospel to believe, to embrace the doctrine of Christ and the record concerning him (1Jo 5:11).",
+          "modality": "exhortation",
+          "strength": "duty",
+          "referents": [
+            "those who read and hear the gospel",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            10
+          ]
+        }
+      ],
+      "quote_spans": [
+        "first day of the week",
+        "My Lord and my God."
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "It was appointed from the beginning that one day in seven should be religiously observed.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "one day in seven"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "It was pointed out that in the kingdom of the Messiah the first day of the week should be that solemn day.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the kingdom of the Messiah",
+        "the first day of the week"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "This was shown by Christ meeting his disciples in a religious assembly on that day more than once.",
+      "modality": "assertion",
+      "strength": "once and again",
+      "referents": [
+        "Christ",
+        "his disciples",
+        "the first day of the week"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "The religious observance of that day has come down to us through every age of the church.",
+      "modality": "assertion",
+      "strength": "every age",
+      "referents": [
+        "that day",
+        "us",
+        "the church"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "The Lord Jesus knows every unbelieving word on our tongues and every unbelieving thought in our minds; there is none he does not know.",
+      "modality": "assertion",
+      "strength": "not an ... but",
+      "referents": [
+        "the Lord Jesus",
+        "our tongues",
+        "our minds"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "There is not one unbelieving word on our tongues, nor one unbelieving thought in our minds, that the Lord Jesus does not know.",
+        "modality": "assertion",
+        "strength": "not ... but"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "universal negative (not one ... but)",
+        "note": "Henry says flatly that no unbelieving word or thought escapes the Lord Jesus. Both readings agree, and the modern 'not an ... that is not known' keeps that."
+      }
+    },
+    {
+      "n": 6,
+      "text": "He was pleased to accommodate himself even to Thomas rather than leave him in his unbelief.",
+      "modality": "assertion",
+      "strength": "even",
+      "referents": [
+        "he",
+        "Thomas"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "We ought in the same way to bear with the weak (Romans 15:1, 2).",
+      "modality": "exhortation",
+      "strength": "ought",
+      "referents": [
+        "we",
+        "the weak"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "This warning is given to all.",
+      "modality": "warning",
+      "strength": "all",
+      "referents": [
+        "all",
+        "this warning"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "If we are faithless, we are Christless and graceless, hopeless and joyless.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "Thomas was ashamed of his unbelief.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Thomas"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "Thomas cried out, \"My Lord and my God.\"",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Thomas"
+      ],
+      "sentences": [
+        7,
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "He spoke with affection, as one who took hold of Christ with all his might.",
+      "modality": "assertion",
+      "strength": "with all his might",
+      "referents": [
+        "he",
+        "Christ"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "Sound and sincere believers, even though slow and weak, shall be graciously accepted by the Lord Jesus.",
+      "modality": "promise",
+      "strength": "shall",
+      "referents": [
+        "sound and sincere believers",
+        "the Lord Jesus"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "It is the duty of those who read and hear the gospel to believe, to embrace the doctrine of Christ and the record concerning him (1 John 5:11).",
+      "modality": "exhortation",
+      "strength": "duty",
+      "referents": [
+        "those who read and hear the gospel",
+        "Christ",
+        "him"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "It was appointed from the beginning that one day in seven should be religiously observed. And it was pointed out that, in the kingdom of the Messiah, the first day of the week should be that solemn day, in that Christ more than once met his disciples on that day in a religious assembly. The religious observance of that day has come down to us through every age of the church. There is not an unbelieving word on our tongues, nor thought in our minds, that is not known to the Lord Jesus; and he was pleased to adapt himself even to Thomas, rather than leave him in his unbelief. We ought in the same way to bear with the weak, Ro 15:1, 2. This warning is given to all. If we are faithless, we are Christless and graceless, hopeless and joyless. Thomas was ashamed of his unbelief, and cried out, My Lord and my God. He spoke with feeling, as one who took hold of Christ with all his might: \"My Lord and my God.\" Sound and sincere believers, though slow and weak, will be graciously accepted by the Lord Jesus. It is the duty of those who read and hear the gospel to believe, to embrace the doctrine of Christ and the record concerning him, 1Jo 5:11.",
+  "text_hash": "459a4f235be4e7053e4839d1c343d05f4dda90c21d873c6052e84a6f008bb27a",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"first day of the week\"; \"My Lord and my God.\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "It was appointed from the beginning that one day in seven should be religiously observed. And it was pointed out that, in the kingdom of the Messiah, the first day of the week should be that solemn day, in that Christ more than once met his disciples on that day in a religious assembly. The religious observance of that day has come down to us through every age of the church. There is not an unbelieving word on our tongues, nor thought in our minds, that is not known to the Lord Jesus; and he was pleased to adapt himself even to Thomas, rather than leave him in his unbelief. We ought in the same way to bear with the weak, Ro 15:1, 2. This warning is given to all. If we are faithless, we are Christless and graceless, hopeless and joyless. Thomas was ashamed of his unbelief, and cried out, My Lord and my God. He spoke with feeling, as one who took hold of Christ with all his might: \"My Lord and my God.\" Sound and sincere believers, though slow and weak, will be graciously accepted by the Lord Jesus. It is the duty of those who read and hear the gospel to believe, to embrace the doctrine of Christ and the record concerning him, 1Jo 5:11.",
+      "modernizer_packet_hash": "f45880d06234a4f811b2a83ab1570d1e7de4d55f63f997138abca076d4aaa2ce",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "ed5edaf108e9c44b009da8099a53ae27938890e1d524fa6ae1c691e531032b7c",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "'more than once' renders 'once and again' faithfully."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'adapt himself' keeps the sense of 'accommodate himself' (condescending to Thomas's weakness)."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": "'with feeling' for 'with affection' is within the glossary's allowed replacements and keeps the idea of heartfelt warmth."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": "'will' is the glossary's future-sense equivalent of the promissory 'shall'."
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'in that Christ more than once met his disciples' and the abbreviated 'Ro 15:1, 2' / '1Jo 5:11' read a little stiffly to a modern reader.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T16:21:00.705Z"
   }
 }

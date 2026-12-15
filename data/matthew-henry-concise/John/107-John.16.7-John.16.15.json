@@ -54,30 +54,1768 @@
       "kjv_text": "Of judgment, because the prince of this world is judged.",
       "bsb_text": "and in regard to judgment, because the prince of this world has been condemned.",
       "bsb_note": null
+    },
+    {
+      "span": "Christ the righteous",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "all the world is guilty before God",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "the end thereof is death",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "he will show things to come",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "begun a good work",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "convince the world, of sin",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "show things to come",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "90fd99c9649a63544cda093f2624c179035ce6518c50e6d45a4a62440da760f5",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ's departure was necessary for the Comforter to come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the Comforter"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Sending the Spirit was to be the fruit of Christ's death, and his death was his going away.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Spirit",
+            "Christ",
+            "his"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His bodily presence could be in only one place at one time.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "his"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "His Spirit is everywhere, in all places, at all times, wherever two or three are gathered together in his name.",
+          "modality": "assertion",
+          "strength": "every where, all places, all times",
+          "referents": [
+            "his Spirit"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Here we see the office of the Spirit: first, to reprove or convince.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Spirit"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Convincing work is the Spirit's work.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Spirit"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He can do this convincing work effectively, and no one but he can do it.",
+          "modality": "assertion",
+          "strength": "none but he",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Holy Spirit's method is first to convince, and then to comfort.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Holy Spirit"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The Spirit will convince the world of sin, not merely tell them about it.",
+          "modality": "assertion",
+          "strength": "not merely",
+          "referents": [
+            "the Spirit",
+            "the world",
+            "them"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The Spirit convinces of the fact of sin, the fault of sin, and the folly of sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Spirit",
+            "sin"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The Spirit convinces of the filth of sin: that by it we have become hateful to God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Spirit",
+            "sin",
+            "we",
+            "God"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The Spirit convinces of the fountain of sin, which is the corrupt nature.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Spirit",
+            "sin",
+            "the corrupt nature"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Lastly, the Spirit convinces of the fruit of sin: that its end is death.",
+          "modality": "assertion",
+          "strength": "lastly",
+          "referents": [
+            "the Spirit",
+            "sin"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The Holy Spirit proves that all the world is guilty before God.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the Holy Spirit",
+            "all the world",
+            "God"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He convinces the world of righteousness: that Jesus of Nazareth was Christ the righteous.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the world",
+            "Jesus of Nazareth",
+            "Christ"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He also convinces of Christ's righteousness, which is imparted to us for justification and salvation.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "us"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "He will show them where this righteousness is to be had, and how they may be accepted as righteous in God's sight.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "he",
+            "them",
+            "they",
+            "God"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Christ's ascension proves that the ransom was accepted and that the righteousness through which believers were to be justified was finished.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "believers"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He convinces of judgment, because the prince of this world is judged.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the prince of this world"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "All will be well when the power of the one who made all the mischief is broken.",
+          "modality": "promise",
+          "strength": "all",
+          "referents": [
+            "his",
+            "who made all the mischief"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Since Satan is subdued by Christ, this gives us confidence, because no other power can stand before him.",
+          "modality": "assertion",
+          "strength": "no other",
+          "referents": [
+            "Satan",
+            "Christ",
+            "us",
+            "him"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "He also convinces of the day of judgment.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the day of judgment"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "The coming of the Spirit would be of unspeakable advantage to the disciples.",
+          "modality": "assertion",
+          "strength": "unspeakable",
+          "referents": [
+            "the Spirit",
+            "the disciples"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "The Holy Spirit is our Guide, not only to show us the way but to go with us by continued aids and influences.",
+          "modality": "assertion",
+          "strength": "not only",
+          "referents": [
+            "the Holy Spirit",
+            "us"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "To be led into a truth is more than merely to know it.",
+          "modality": "assertion",
+          "strength": "barely",
+          "referents": [
+            "a truth"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "Being led into a truth is not only having the notion of it in our heads but having its relish, savour, and power in our hearts.",
+          "modality": "assertion",
+          "strength": "not only",
+          "referents": [
+            "our"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "He will teach all truth and keep back nothing profitable, for he will show things to come.",
+          "modality": "promise",
+          "strength": "all, nothing",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "All the gifts and graces of the Spirit, all the preaching and writing of the apostles under the Spirit's influence, and all the tongues and miracles were meant to glorify Christ.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the Spirit",
+            "the apostles",
+            "Christ"
+          ],
+          "sentences": [
+            21
+          ]
+        },
+        {
+          "text": "Everyone ought to ask whether the Holy Spirit has begun a good work in his heart.",
+          "modality": "exhortation",
+          "strength": "every one",
+          "referents": [
+            "every one",
+            "the Holy Spirit",
+            "his"
+          ],
+          "sentences": [
+            22
+          ]
+        },
+        {
+          "text": "Without a clear discovery of our guilt and danger, we shall never understand the value of Christ's salvation.",
+          "modality": "warning",
+          "strength": "never",
+          "referents": [
+            "we",
+            "our",
+            "Christ"
+          ],
+          "sentences": [
+            23
+          ]
+        },
+        {
+          "text": "When we are brought to know ourselves rightly, we begin to see the value of the Redeemer.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "the Redeemer"
+          ],
+          "sentences": [
+            23
+          ]
+        },
+        {
+          "text": "If we prayed more for the Holy Spirit and depended on him more, we would have fuller views of the Redeemer and livelier affections toward him.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "the Holy Spirit",
+            "the Redeemer",
+            "him"
+          ],
+          "sentences": [
+            24
+          ]
+        }
+      ],
+      "quote_spans": [
+        "two or three are gathered together",
+        "judgment, because the prince of this world is judged",
+        "Christ the righteous",
+        "all the world is guilty before God",
+        "the end thereof is death",
+        "he will show things to come",
+        "begun a good work"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "90fd99c9649a63544cda093f2624c179035ce6518c50e6d45a4a62440da760f5",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ's departure was necessary for the Comforter to come.",
+          "modality": "assertion",
+          "strength": "necessary",
+          "referents": [
+            "Christ",
+            "the Comforter"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Sending the Spirit was to be the fruit of Christ's death, and his death was his going away.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Spirit",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His bodily presence could be in only one place at one time.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "his"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "His Spirit is everywhere, in all places, at all times, wherever two or three are gathered together in his name.",
+          "modality": "assertion",
+          "strength": "every where, all places, all times",
+          "referents": [
+            "his Spirit"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Here we see the office of the Spirit, and its first part is to reprove, or convince.",
+          "modality": "exhortation",
+          "strength": "first",
+          "referents": [
+            "the Spirit"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Convincing work is the Spirit's work; he can do it effectively, and no one but he can.",
+          "modality": "assertion",
+          "strength": "none but he",
+          "referents": [
+            "the Spirit",
+            "he"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Holy Spirit's method is first to convince, and then to comfort.",
+          "modality": "assertion",
+          "strength": "first",
+          "referents": [
+            "the Holy Spirit"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The Spirit will convince the world of sin, not merely tell them about it.",
+          "modality": "promise",
+          "strength": "not merely",
+          "referents": [
+            "the Spirit",
+            "the world"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The Spirit convinces of the fact of sin, the fault of sin, and the folly of sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Spirit"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The Spirit convinces of the filth of sin: that by it we have become hateful to God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Spirit",
+            "we"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The Spirit convinces of the fountain of sin, which is the corrupt nature.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Spirit"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Lastly, the Spirit convinces of the fruit of sin: that its end is death.",
+          "modality": "assertion",
+          "strength": "lastly",
+          "referents": [
+            "the Spirit"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The Holy Spirit proves that all the world is guilty before God.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the Holy Spirit",
+            "all the world"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He convinces the world of righteousness: that Jesus of Nazareth was Christ the righteous.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the world",
+            "Jesus of Nazareth"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He also convinces of Christ's righteousness, which is imparted to us for justification and salvation.",
+          "modality": "assertion",
+          "strength": "also",
+          "referents": [
+            "Christ",
+            "us"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "He will show them where that righteousness is to be had, and how they may be accepted as righteous in God's sight.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Christ's ascension proves that the ransom was accepted and the righteousness finished, through which believers were to be justified.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "believers"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He convinces of judgment, because the prince of this world is judged.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the prince of this world"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "All will be well when the power of the one who made all the mischief is broken.",
+          "modality": "conditional",
+          "strength": "all",
+          "referents": [
+            "his",
+            "who made all the mischief"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Since Satan is subdued by Christ, this gives us confidence, for no other power can stand before him.",
+          "modality": "assertion",
+          "strength": "no other",
+          "referents": [
+            "Satan",
+            "Christ",
+            "us",
+            "him"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "He also convinces of the day of judgment.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "The coming of the Spirit would be of unspeakable advantage to the disciples.",
+          "modality": "assertion",
+          "strength": "unspeakable",
+          "referents": [
+            "the Spirit",
+            "the disciples"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "The Holy Spirit is our Guide, not only showing us the way but going with us by continued aids and influences.",
+          "modality": "assertion",
+          "strength": "not only",
+          "referents": [
+            "the Holy Spirit",
+            "us"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "To be led into a truth is more than merely to know it: it is not only to have the notion of it in our heads, but its relish, savour, and power in our hearts.",
+          "modality": "assertion",
+          "strength": "barely, not only",
+          "referents": [
+            "our"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "He will teach all truth and hold back nothing profitable, for he will show things to come.",
+          "modality": "promise",
+          "strength": "all, nothing",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "All the gifts and graces of the Spirit, all the preaching and writing of the apostles under the Spirit's influence, and all the tongues and miracles were meant to glorify Christ.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the Spirit",
+            "the apostles",
+            "Christ"
+          ],
+          "sentences": [
+            21
+          ]
+        },
+        {
+          "text": "Everyone ought to ask whether the Holy Spirit has begun a good work in his heart.",
+          "modality": "exhortation",
+          "strength": "every one",
+          "referents": [
+            "every one",
+            "the Holy Spirit"
+          ],
+          "sentences": [
+            22
+          ]
+        },
+        {
+          "text": "Without a clear discovery of our guilt and danger, we will never understand the value of Christ's salvation.",
+          "modality": "conditional",
+          "strength": "never",
+          "referents": [
+            "we",
+            "Christ"
+          ],
+          "sentences": [
+            23
+          ]
+        },
+        {
+          "text": "When we are brought to know ourselves rightly, we begin to see the value of the Redeemer.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "the Redeemer"
+          ],
+          "sentences": [
+            23
+          ]
+        },
+        {
+          "text": "We would have fuller views of the Redeemer and livelier affections toward him if we prayed more for, and depended more on, the Holy Spirit.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "the Redeemer",
+            "the Holy Spirit"
+          ],
+          "sentences": [
+            24
+          ]
+        }
+      ],
+      "quote_spans": [
+        "two or three are gathered together",
+        "judgment, because the prince of this world is judged",
+        "convince the world, of sin",
+        "all the world is guilty before God",
+        "Christ the righteous",
+        "show things to come",
+        "begun a good work"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ's departure was necessary for the Comforter to come.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "the Comforter"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Christ's departure was necessary for the Comforter to come.",
+        "modality": "assertion",
+        "strength": "necessary"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "necessary",
+        "note": "A plain statement of fact. 'necessary' carries the strength."
+      }
+    },
+    {
+      "n": 2,
+      "text": "Sending the Spirit was to be the fruit of Christ's death, and his death was his going away.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Spirit",
+        "Christ",
+        "his"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "His bodily presence could be in only one place at one time.",
+      "modality": "assertion",
+      "strength": "only",
+      "referents": [
+        "his"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "His Spirit is everywhere, in all places, at all times, wherever two or three are gathered together in his name.",
+      "modality": "assertion",
+      "strength": "every where, all places, all times",
+      "referents": [
+        "his Spirit"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Here we see the office of the Spirit: first, to reprove or convince.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Spirit"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Here we see the office of the Spirit, and its first part is to reprove, or convince.",
+        "modality": "exhortation",
+        "strength": "first"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "first",
+        "note": "'See here' is a stock way to introduce a point, not a real command. 'first' orders the Spirit's office."
+      }
+    },
+    {
+      "n": 6,
+      "text": "Convincing work is the Spirit's work.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Spirit"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "He can do this convincing work effectively, and no one but he can do it.",
+      "modality": "assertion",
+      "strength": "none but he",
+      "referents": [
+        "he",
+        "the Spirit"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "The Holy Spirit's method is first to convince, and then to comfort.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Holy Spirit"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "The Holy Spirit's method is first to convince, and then to comfort.",
+        "modality": "assertion",
+        "strength": "first"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "first",
+        "note": "Describes the Spirit's method, with 'first... then' giving the order."
+      }
+    },
+    {
+      "n": 9,
+      "text": "The Spirit will convince the world of sin, not merely tell them about it.",
+      "modality": "assertion",
+      "strength": "not merely",
+      "referents": [
+        "the Spirit",
+        "the world",
+        "them"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "The Spirit will convince the world of sin, not merely tell them about it.",
+        "modality": "promise",
+        "strength": "not merely"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "not merely",
+        "note": "'shall convince' is a future statement about what the Spirit will do, which reads as a promise or prediction."
+      }
+    },
+    {
+      "n": 10,
+      "text": "The Spirit convinces of the fact of sin, the fault of sin, and the folly of sin.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Spirit",
+        "sin"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "The Spirit convinces of the filth of sin: that by it we have become hateful to God.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Spirit",
+        "sin",
+        "we",
+        "God"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "The Spirit convinces of the fountain of sin, which is the corrupt nature.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Spirit",
+        "sin",
+        "the corrupt nature"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "Lastly, the Spirit convinces of the fruit of sin: that its end is death.",
+      "modality": "assertion",
+      "strength": "lastly",
+      "referents": [
+        "the Spirit",
+        "sin"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "The Holy Spirit proves that all the world is guilty before God.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "the Holy Spirit",
+        "all the world",
+        "God"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "He convinces the world of righteousness: that Jesus of Nazareth was Christ the righteous.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "the world",
+        "Jesus of Nazareth",
+        "Christ"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "He also convinces of Christ's righteousness, which is imparted to us for justification and salvation.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "us"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "He also convinces of Christ's righteousness, which is imparted to us for justification and salvation.",
+        "modality": "assertion",
+        "strength": "also"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "also",
+        "note": "Adds a second thing the Spirit convinces of. No hedging."
+      }
+    },
+    {
+      "n": 17,
+      "text": "He will show them where this righteousness is to be had, and how they may be accepted as righteous in God's sight.",
+      "modality": "promise",
+      "strength": "none",
+      "referents": [
+        "he",
+        "them",
+        "they",
+        "God"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "Christ's ascension proves that the ransom was accepted and that the righteousness through which believers were to be justified was finished.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "believers"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 19,
+      "text": "He convinces of judgment, because the prince of this world is judged.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the prince of this world"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 20,
+      "text": "All will be well when the power of the one who made all the mischief is broken.",
+      "modality": "promise",
+      "strength": "all",
+      "referents": [
+        "his",
+        "who made all the mischief"
+      ],
+      "sentences": [
+        14
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "All will be well when the power of the one who made all the mischief is broken.",
+        "modality": "conditional",
+        "strength": "all"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "all",
+        "note": "'All will be well, when...' is a confident future statement tied to a time clause, not a real condition."
+      }
+    },
+    {
+      "n": 21,
+      "text": "Since Satan is subdued by Christ, this gives us confidence, because no other power can stand before him.",
+      "modality": "assertion",
+      "strength": "no other",
+      "referents": [
+        "Satan",
+        "Christ",
+        "us",
+        "him"
+      ],
+      "sentences": [
+        15
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 22,
+      "text": "He also convinces of the day of judgment.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the day of judgment"
+      ],
+      "sentences": [
+        16
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 23,
+      "text": "The coming of the Spirit would be of unspeakable advantage to the disciples.",
+      "modality": "assertion",
+      "strength": "unspeakable",
+      "referents": [
+        "the Spirit",
+        "the disciples"
+      ],
+      "sentences": [
+        17
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 24,
+      "text": "The Holy Spirit is our Guide, not only to show us the way but to go with us by continued aids and influences.",
+      "modality": "assertion",
+      "strength": "not only",
+      "referents": [
+        "the Holy Spirit",
+        "us"
+      ],
+      "sentences": [
+        18
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 25,
+      "text": "To be led into a truth is more than merely to know it.",
+      "modality": "assertion",
+      "strength": "barely",
+      "referents": [
+        "a truth"
+      ],
+      "sentences": [
+        19
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 26,
+      "text": "Being led into a truth is not only having the notion of it in our heads but having its relish, savour, and power in our hearts.",
+      "modality": "assertion",
+      "strength": "not only",
+      "referents": [
+        "our"
+      ],
+      "sentences": [
+        19
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "To be led into a truth is more than merely to know it: it is not only to have the notion of it in our heads, but its relish, savour, and power in our hearts.",
+        "modality": "assertion",
+        "strength": "barely, not only"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "barely, not only",
+        "note": "The 'not only... but' clause explains the first clause about being led into a truth."
+      }
+    },
+    {
+      "n": 27,
+      "text": "He will teach all truth and keep back nothing profitable, for he will show things to come.",
+      "modality": "promise",
+      "strength": "all, nothing",
+      "referents": [
+        "he"
+      ],
+      "sentences": [
+        20
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 28,
+      "text": "All the gifts and graces of the Spirit, all the preaching and writing of the apostles under the Spirit's influence, and all the tongues and miracles were meant to glorify Christ.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "the Spirit",
+        "the apostles",
+        "Christ"
+      ],
+      "sentences": [
+        21
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 29,
+      "text": "Everyone ought to ask whether the Holy Spirit has begun a good work in his heart.",
+      "modality": "exhortation",
+      "strength": "every one",
+      "referents": [
+        "every one",
+        "the Holy Spirit",
+        "his"
+      ],
+      "sentences": [
+        22
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 30,
+      "text": "Without a clear discovery of our guilt and danger, we shall never understand the value of Christ's salvation.",
+      "modality": "warning",
+      "strength": "never",
+      "referents": [
+        "we",
+        "our",
+        "Christ"
+      ],
+      "sentences": [
+        23
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Without a clear discovery of our guilt and danger, we will never understand the value of Christ's salvation.",
+        "modality": "conditional",
+        "strength": "never"
+      },
+      "ruling": {
+        "modality": "warning",
+        "strength": "never",
+        "note": "'we never shall understand' without a discovery of guilt is a negative warning with absolute strength."
+      }
+    },
+    {
+      "n": 31,
+      "text": "When we are brought to know ourselves rightly, we begin to see the value of the Redeemer.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "we",
+        "the Redeemer"
+      ],
+      "sentences": [
+        23
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 32,
+      "text": "If we prayed more for the Holy Spirit and depended on him more, we would have fuller views of the Redeemer and livelier affections toward him.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "we",
+        "the Holy Spirit",
+        "the Redeemer",
+        "him"
+      ],
+      "sentences": [
+        24
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Christ's departure was necessary for the Comforter to come. Sending the Spirit was to be the fruit of Christ's death, which was his going away. His bodily presence could be in only one place at one time, but his Spirit is everywhere, in all places, at all times, wherever two or three are gathered together in his name. See here the office of the Spirit: first, to reprove, or to convince. Convincing work is the Spirit's work; he can do it effectively, and no one but he can. This is the method the Holy Spirit takes: first to convince, and then to comfort. The Spirit will convince the world, of sin; not merely tell them about it. The Spirit convinces of the fact of sin; of the fault of sin; of the folly of sin; of the filth of sin, that by it we have become hateful to God; of the fountain of sin, the corrupt nature; and lastly, of the fruit of sin, that the end thereof is death. The Holy Spirit proves that all the world is guilty before God. He convinces the world of righteousness: that Jesus of Nazareth was Christ the righteous. He also convinces of Christ's righteousness, imparted to us for justification and salvation. He will show them where it is to be had, and how they may be accepted as righteous in God's sight. Christ's ascension proves that the ransom was accepted, and that the righteousness through which believers were to be justified was finished. He convinces of judgment, because the prince of this world is judged. All will be well when the power of the one who made all the mischief is broken. Since Satan is subdued by Christ, this gives us confidence, for no other power can stand before him. And he convinces of the day of judgment. The coming of the Spirit would be of unspeakable advantage to the disciples. The Holy Spirit is our Guide, not only to show us the way, but to go with us by continued aids and influences. To be led into a truth is more than merely to know it; it is not only to have the idea of it in our heads, but the relish, savor, and power of it in our hearts. He will teach all truth, and keep back nothing profitable, for he will show things to come. All the gifts and graces of the Spirit, all the preaching and all the writing of the apostles under the influence of the Spirit, all the tongues, and miracles, were meant to glorify Christ. It is right for everyone to ask whether the Holy Spirit has begun a good work in his heart. Without a clear revelation of our guilt and danger, we will never understand the value of Christ's salvation; but when we are brought to know ourselves rightly, we begin to see the value of the Redeemer. We would have fuller views of the Redeemer, and livelier desires toward him, if we prayed more for, and depended more on, the Holy Spirit.",
+  "text_hash": "84addfb234d88ce50b6965ec8857ca67735c8e692ad95b075663c14c06a8c4b8",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.03 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Christ the righteous\"; \"all the world is guilty before God\"; \"the end thereof is death\"; \"he will show things to come\"; \"begun a good work\"; \"convince the world, of sin\"; \"show things to come\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ's departure was necessary for the Comforter to come. Sending the Spirit was to be the fruit of Christ's death, which was his going away. His bodily presence could be in only one place at one time, but his Spirit is everywhere, in all places, at all times, wherever two or three are gathered together in his name. See here the office of the Spirit: first, to reprove, or to convince. Convincing work is the Spirit's work; he can do it effectively, and no one but he can. This is the method the Holy Spirit takes: first to convince, and then to comfort. The Spirit will convince the world, of sin; not merely tell them about it. The Spirit convinces of the fact of sin; of the fault of sin; of the folly of sin; of the filth of sin, that by it we have become hateful to God; of the fountain of sin, the corrupt nature; and lastly, of the fruit of sin, that the end thereof is death. The Holy Spirit proves that all the world is guilty before God. He convinces the world of righteousness: that Jesus of Nazareth was Christ the righteous. He also convinces of Christ's righteousness, imparted to us for justification and salvation. He will show them where it is to be had, and how they may be accepted as righteous in God's sight. Christ's ascension proves that the ransom was accepted, and that the righteousness through which believers were to be justified was finished. He convinces of judgment, because the prince of this world is judged. All will be well when the power of the one who made all the mischief is broken. Since Satan is subdued by Christ, this gives us confidence, for no other power can stand before him. And he convinces of the day of judgment. The coming of the Spirit would be of unspeakable advantage to the disciples. The Holy Spirit is our Guide, not only to show us the way, but to go with us by continued aids and influences. To be led into a truth is more than merely to know it; it is not only to have the idea of it in our heads, but the relish, savor, and power of it in our hearts. He will teach all truth, and keep back nothing profitable, for he will show things to come. All the gifts and graces of the Spirit, all the preaching and all the writing of the apostles under the influence of the Spirit, all the tongues, and miracles, were meant to glorify Christ. It is right for everyone to ask whether the Holy Spirit has begun a good work in his heart. Without a clear revelation of our guilt and danger, we will never understand the value of Christ's salvation; but when we are brought to know ourselves rightly, we begin to see the value of the Redeemer. We would have fuller views of the Redeemer, and livelier desires toward him, if we prayed more for, and depended more on, the Holy Spirit.",
+      "modernizer_packet_hash": "c26bc6fc7ee58cefb89bced32bef728d46ea9b032e78c8bd0db1330d053fda54",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "7219e36de18eb9d9ce619cd8c823a49f4833419864503d5e1a5b4dfb3ec93920",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 24,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 25,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 26,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 27,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 28,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 29,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 30,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 31,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 32,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "Some phrases kept verbatim from quotations read stiffly: 'convince the world, of sin' (the stray comma) and 'the end thereof is death'.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T15:31:36.441Z"
   }
 }

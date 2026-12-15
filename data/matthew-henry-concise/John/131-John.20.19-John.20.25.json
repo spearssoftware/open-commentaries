@@ -45,30 +45,1410 @@
       "kjv_text": "Yea, they turned back and tempted God, and limited the Holy One of Israel.",
       "bsb_text": "Again and again they tested God and provoked the Holy One of Israel.",
       "bsb_note": null
+    },
+    {
+      "span": "Receive ye the Holy Ghost",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "because he lives, they shall live also",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "most holy faith",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "for fear of the Jews",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "stood in the midst of them",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "56650f0ef9e674daffe2edd45209a8f0116b1b15b904e11164b788fd047a1608",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "This was the first day of the week.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "This day is afterwards often mentioned by the sacred writers.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "this day",
+            "the sacred writers"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "It was clearly set apart as the Christian sabbath, in remembrance of Christ's resurrection.",
+          "modality": "assertion",
+          "strength": "evidently",
+          "referents": [
+            "it",
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The disciples had shut the doors for fear of the Jews.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The disciples",
+            "the Jews"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When they were not expecting it, Jesus himself came and stood in the midst of them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "they"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He had opened the doors by a miracle, though silently.",
+          "modality": "assertion",
+          "strength": "miraculously, though silently",
+          "referents": [
+            "Jesus"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "It is a comfort to Christ's disciples, when their assemblies can only be held in private, that no doors can shut out Christ's presence.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "Christ's disciples",
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "When he shows his love to believers by the comforts of his Spirit, he assures them that because he lives, they will live also.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "He",
+            "believers"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "A sight of Christ will gladden the heart of a disciple at any time.",
+          "modality": "assertion",
+          "strength": "at any time",
+          "referents": [
+            "Christ",
+            "a disciple"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The more we see of Jesus, the more we shall rejoice.",
+          "modality": "promise",
+          "strength": "the more",
+          "referents": [
+            "we",
+            "Jesus"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He said, Receive ye the Holy Ghost.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "By this he showed that their spiritual life, as well as all their ability for their work, would come from him and depend on him.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "he",
+            "their"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Every word of Christ that is received in the heart by faith comes with this Divine breathing.",
+          "modality": "assertion",
+          "strength": "Every",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Without this Divine breathing there is neither light nor life.",
+          "modality": "assertion",
+          "strength": "neither ... nor",
+          "referents": [
+            "this"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Nothing of God is seen, known, discerned, or felt except through this.",
+          "modality": "assertion",
+          "strength": "Nothing",
+          "referents": [
+            "God",
+            "this"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "After this, Christ directed the apostles to declare the only way by which sin would be forgiven.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "Christ",
+            "the apostles"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "This power did not exist in the apostles at all as a power to give judgment.",
+          "modality": "assertion",
+          "strength": "not ... at all",
+          "referents": [
+            "This power",
+            "the apostles"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "It existed only as a power to declare the character of those whom God would accept or reject in the day of judgment.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "God",
+            "those"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "They have clearly laid down the marks by which a child of God may be discerned and distinguished from a false professor.",
+          "modality": "assertion",
+          "strength": "clearly",
+          "referents": [
+            "They",
+            "a child of God",
+            "a false professor"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Every case shall be decided in the day of judgment according to what they have declared.",
+          "modality": "assertion",
+          "strength": "every",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "When we assemble in Christ's name, especially on his holy day, he will meet with us and speak peace to us.",
+          "modality": "promise",
+          "strength": "especially",
+          "referents": [
+            "we",
+            "Christ",
+            "he"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "The disciples of Christ should try to build up one another in their most holy faith, both by repeating what they have heard to those who were absent and by making known what they have experienced.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "The disciples of Christ"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Thomas limited the Holy One of Israel when he would be convinced by his own method or not at all.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Thomas",
+            "the Holy One of Israel"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "He might justly have been left in his unbelief, after rejecting such abundant proofs.",
+          "modality": "assertion",
+          "strength": "might justly",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "The fears and sorrows of the disciples are often lengthened to punish their negligence.",
+          "modality": "warning",
+          "strength": "often",
+          "referents": [
+            "the disciples"
+          ],
+          "sentences": [
+            15
+          ]
+        }
+      ],
+      "quote_spans": [
+        "first day of the week",
+        "limited the Holy One of Israel",
+        "Receive ye the Holy Ghost",
+        "because he lives, they shall live also",
+        "most holy faith"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "56650f0ef9e674daffe2edd45209a8f0116b1b15b904e11164b788fd047a1608",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "This was the first day of the week.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The sacred writers often mention this day afterwards.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "this day",
+            "the sacred writers"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "This day was set apart as the Christian sabbath, in remembrance of Christ's resurrection.",
+          "modality": "assertion",
+          "strength": "evidently",
+          "referents": [
+            "it",
+            "Christ's resurrection"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The disciples had shut the doors for fear of the Jews.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the disciples",
+            "the Jews"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When they were not expecting it, Jesus himself came and stood in the midst of them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus himself",
+            "they",
+            "them"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He had opened the doors by a miracle, though silently.",
+          "modality": "assertion",
+          "strength": "miraculously, though silently",
+          "referents": [
+            "Jesus himself",
+            "the doors"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When Christ's disciples can hold their assemblies only in private, it is a comfort to them that no doors can shut out Christ's presence.",
+          "modality": "conditional",
+          "strength": "no doors",
+          "referents": [
+            "Christ's disciples",
+            "Christ's presence"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "When he shows his love to believers by the comforts of his Spirit, he assures them that because he lives, they shall live also.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "He",
+            "believers",
+            "his Spirit"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "A sight of Christ will gladden a disciple's heart at any time.",
+          "modality": "assertion",
+          "strength": "at any time",
+          "referents": [
+            "Christ",
+            "a disciple"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The more we see of Jesus, the more we shall rejoice.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Jesus"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He said, Receive ye the Holy Ghost.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "By saying this he showed that their spiritual life, and all their ability for their work, would come from him and depend on him.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "their",
+            "him"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Every word of Christ that is received in the heart by faith comes with this Divine breathing.",
+          "modality": "assertion",
+          "strength": "every",
+          "referents": [
+            "every word of Christ",
+            "this Divine breathing"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Without this Divine breathing there is neither light nor life.",
+          "modality": "assertion",
+          "strength": "neither ... nor",
+          "referents": [
+            "this"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Nothing of God is seen, known, discerned, or felt except through this.",
+          "modality": "assertion",
+          "strength": "nothing",
+          "referents": [
+            "God",
+            "this"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "After this, Christ directed the apostles to declare the only way by which sin would be forgiven.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "Christ",
+            "the apostles",
+            "sin"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "The apostles did not have this power at all as a power to give judgment.",
+          "modality": "assertion",
+          "strength": "not at all",
+          "referents": [
+            "this power",
+            "the apostles"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "They had it only as a power to declare the character of those whom God would accept or reject in the day of judgment.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "the apostles",
+            "God",
+            "those"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "They have clearly laid down the marks by which a child of God may be discerned and distinguished from a false professor.",
+          "modality": "assertion",
+          "strength": "clearly",
+          "referents": [
+            "they",
+            "a child of God",
+            "a false professor"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Every case shall be decided in the day of judgment according to what they have declared.",
+          "modality": "promise",
+          "strength": "every",
+          "referents": [
+            "every case",
+            "they"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "When we assemble in Christ's name, especially on his holy day, he will meet with us and speak peace to us.",
+          "modality": "promise",
+          "strength": "especially",
+          "referents": [
+            "we",
+            "Christ",
+            "he"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Christ's disciples should try to build up one another in their most holy faith, both by repeating what they have heard to those who were absent and by making known what they have experienced.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "the disciples of Christ",
+            "those that were absent"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Thomas limited the Holy One of Israel when he would be convinced in his own way or not at all.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Thomas",
+            "the Holy One of Israel"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "He might justly have been left in his unbelief after rejecting such abundant proofs.",
+          "modality": "assertion",
+          "strength": "justly",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "The disciples' fears and sorrows are often prolonged to punish their negligence.",
+          "modality": "warning",
+          "strength": "often",
+          "referents": [
+            "the disciples"
+          ],
+          "sentences": [
+            15
+          ]
+        }
+      ],
+      "quote_spans": [
+        "first day of the week",
+        "for fear of the Jews",
+        "stood in the midst of them",
+        "because he lives, they shall live also",
+        "Receive ye the Holy Ghost",
+        "most holy faith",
+        "limited the Holy One of Israel"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "This was the first day of the week.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "This",
+        "this"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "This day is afterwards often mentioned by the sacred writers.",
+      "modality": "assertion",
+      "strength": "often",
+      "referents": [
+        "this day",
+        "the sacred writers"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "It was clearly set apart as the Christian sabbath, in remembrance of Christ's resurrection.",
+      "modality": "assertion",
+      "strength": "evidently",
+      "referents": [
+        "it",
+        "Christ",
+        "Christ's resurrection"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "The disciples had shut the doors for fear of the Jews.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The disciples",
+        "the Jews",
+        "the disciples"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "When they were not expecting it, Jesus himself came and stood in the midst of them.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Jesus",
+        "they",
+        "Jesus himself",
+        "them"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "He had opened the doors by a miracle, though silently.",
+      "modality": "assertion",
+      "strength": "miraculously, though silently",
+      "referents": [
+        "Jesus",
+        "Jesus himself",
+        "the doors"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "It is a comfort to Christ's disciples, when their assemblies can only be held in private, that no doors can shut out Christ's presence.",
+      "modality": "assertion",
+      "strength": "no",
+      "referents": [
+        "Christ's disciples",
+        "Christ",
+        "Christ's presence"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "When Christ's disciples can hold their assemblies only in private, it is a comfort to them that no doors can shut out Christ's presence.",
+        "modality": "conditional",
+        "strength": "no doors"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "no doors",
+        "note": "A general statement of comfort. The 'when' clause sets the circumstance and does not make it a true conditional. The modern text keeps the wording verbatim."
+      }
+    },
+    {
+      "n": 8,
+      "text": "When he shows his love to believers by the comforts of his Spirit, he assures them that because he lives, they will live also.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "He",
+        "believers",
+        "his Spirit"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "A sight of Christ will gladden the heart of a disciple at any time.",
+      "modality": "assertion",
+      "strength": "at any time",
+      "referents": [
+        "Christ",
+        "a disciple"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "The more we see of Jesus, the more we shall rejoice.",
+      "modality": "promise",
+      "strength": "the more",
+      "referents": [
+        "we",
+        "Jesus"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "The more we see of Jesus, the more we shall rejoice.",
+        "modality": "promise",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "the more",
+        "note": "The proportional 'the more... the more' is the strength. The modern text keeps it, and 'will' is the future sense of 'shall'."
+      }
+    },
+    {
+      "n": 11,
+      "text": "He said, Receive ye the Holy Ghost.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "By this he showed that their spiritual life, as well as all their ability for their work, would come from him and depend on him.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "he",
+        "their",
+        "him"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "Every word of Christ that is received in the heart by faith comes with this Divine breathing.",
+      "modality": "assertion",
+      "strength": "Every",
+      "referents": [
+        "Christ",
+        "every word of Christ",
+        "this Divine breathing"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "Without this Divine breathing there is neither light nor life.",
+      "modality": "assertion",
+      "strength": "neither ... nor",
+      "referents": [
+        "this"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "Nothing of God is seen, known, discerned, or felt except through this.",
+      "modality": "assertion",
+      "strength": "Nothing",
+      "referents": [
+        "God",
+        "this"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "After this, Christ directed the apostles to declare the only way by which sin would be forgiven.",
+      "modality": "assertion",
+      "strength": "only",
+      "referents": [
+        "Christ",
+        "the apostles",
+        "sin"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 17,
+      "text": "This power did not exist in the apostles at all as a power to give judgment.",
+      "modality": "assertion",
+      "strength": "not ... at all",
+      "referents": [
+        "This power",
+        "the apostles",
+        "this power"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "The apostles did not have this power at all as a power to give judgment.",
+        "modality": "assertion",
+        "strength": "not at all"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "not at all",
+        "note": "A flat denial. The modern text keeps 'not... at all' with the same scope."
+      }
+    },
+    {
+      "n": 18,
+      "text": "It existed only as a power to declare the character of those whom God would accept or reject in the day of judgment.",
+      "modality": "assertion",
+      "strength": "only",
+      "referents": [
+        "God",
+        "those",
+        "the apostles"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 19,
+      "text": "They have clearly laid down the marks by which a child of God may be discerned and distinguished from a false professor.",
+      "modality": "assertion",
+      "strength": "clearly",
+      "referents": [
+        "They",
+        "a child of God",
+        "a false professor",
+        "they"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 20,
+      "text": "Every case shall be decided in the day of judgment according to what they have declared.",
+      "modality": "assertion",
+      "strength": "every",
+      "referents": [
+        "they",
+        "every case"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Every case shall be decided in the day of judgment according to what they have declared.",
+        "modality": "promise",
+        "strength": "every"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "every",
+        "note": "A future 'shall' stating what will happen at judgment, not a promise to the reader. 'Will' is the right sense."
+      }
+    },
+    {
+      "n": 21,
+      "text": "When we assemble in Christ's name, especially on his holy day, he will meet with us and speak peace to us.",
+      "modality": "promise",
+      "strength": "especially",
+      "referents": [
+        "we",
+        "Christ",
+        "he"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 22,
+      "text": "The disciples of Christ should try to build up one another in their most holy faith, both by repeating what they have heard to those who were absent and by making known what they have experienced.",
+      "modality": "exhortation",
+      "strength": "should",
+      "referents": [
+        "The disciples of Christ",
+        "the disciples of Christ",
+        "those that were absent"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 23,
+      "text": "Thomas limited the Holy One of Israel when he would be convinced by his own method or not at all.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Thomas",
+        "the Holy One of Israel"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 24,
+      "text": "He might justly have been left in his unbelief, after rejecting such abundant proofs.",
+      "modality": "assertion",
+      "strength": "might justly",
+      "referents": [
+        "He",
+        "he"
+      ],
+      "sentences": [
+        14
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "He might justly have been left in his unbelief after rejecting such abundant proofs.",
+        "modality": "assertion",
+        "strength": "justly"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "might justly",
+        "note": "A hypothetical about what would have been just. The modern text keeps 'might justly' verbatim."
+      }
+    },
+    {
+      "n": 25,
+      "text": "The fears and sorrows of the disciples are often lengthened to punish their negligence.",
+      "modality": "warning",
+      "strength": "often",
+      "referents": [
+        "the disciples"
+      ],
+      "sentences": [
+        15
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "This was the first day of the week, and the sacred writers often mention this day afterwards; for it was evidently set apart as the Christian sabbath, in remembrance of Christ's resurrection. The disciples had shut the doors for fear of the Jews; and when they were not expecting it, Jesus himself came and stood in the midst of them, having opened the doors by a miracle, though silently. It is a comfort to Christ's disciples, when their assemblies can only be held in private, that no doors can shut out Christ's presence. When He shows his love to believers by the comforts of his Spirit, he assures them that because he lives, they shall live also. A sight of Christ will gladden the heart of a disciple at any time; and the more we see of Jesus, the more we will rejoice. He said, Receive ye the Holy Ghost, showing in this way that their spiritual life, as well as all their ability for their work, would come from him and depend on him. Every word of Christ that is received in the heart by faith comes with this Divine breathing; and without this there is neither light nor life. Nothing of God is seen, known, discerned, or felt except through this. After this, Christ directed the apostles to declare the only way by which sin would be forgiven. This power did not exist in the apostles at all as a power to give judgment, but only as a power to declare the character of those whom God would accept or reject in the day of judgment. They have clearly laid down the marks by which a child of God may be discerned and distinguished from one who falsely professes faith; and every case will be decided in the day of judgment according to what they have declared. When we assemble in Christ's name, especially on his holy day, he will meet with us and speak peace to us. The disciples of Christ should try to build up one another in their most holy faith, both by repeating what they have heard to those who were absent and by making known what they have experienced. Thomas limited the Holy One of Israel when he would be convinced by his own method or not at all. He might justly have been left in his unbelief after rejecting such abundant proofs. The fears and sorrows of the disciples are often lengthened to punish their negligence.",
+  "text_hash": "8ddc50ae43b5b97568942460774ec3c33a7836d11af6b850312e1ea47d84ecd1",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.99 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"first day of the week\"; \"Receive ye the Holy Ghost\"; \"because he lives, they shall live also\"; \"most holy faith\"; \"for fear of the Jews\"; \"stood in the midst of them\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "This was the first day of the week, and the sacred writers often mention this day afterwards; for it was evidently set apart as the Christian sabbath, in remembrance of Christ's resurrection. The disciples had shut the doors for fear of the Jews; and when they were not expecting it, Jesus himself came and stood in the midst of them, having opened the doors by a miracle, though silently. It is a comfort to Christ's disciples, when their assemblies can only be held in private, that no doors can shut out Christ's presence. When He shows his love to believers by the comforts of his Spirit, he assures them that because he lives, they shall live also. A sight of Christ will gladden the heart of a disciple at any time; and the more we see of Jesus, the more we will rejoice. He said, Receive ye the Holy Ghost, showing in this way that their spiritual life, as well as all their ability for their work, would come from him and depend on him. Every word of Christ that is received in the heart by faith comes with this Divine breathing; and without this there is neither light nor life. Nothing of God is seen, known, discerned, or felt except through this. After this, Christ directed the apostles to declare the only way by which sin would be forgiven. This power did not exist in the apostles at all as a power to give judgment, but only as a power to declare the character of those whom God would accept or reject in the day of judgment. They have clearly laid down the marks by which a child of God may be discerned and distinguished from one who falsely professes faith; and every case will be decided in the day of judgment according to what they have declared. When we assemble in Christ's name, especially on his holy day, he will meet with us and speak peace to us. The disciples of Christ should try to build up one another in their most holy faith, both by repeating what they have heard to those who were absent and by making known what they have experienced. Thomas limited the Holy One of Israel when he would be convinced by his own method or not at all. He might justly have been left in his unbelief after rejecting such abundant proofs. The fears and sorrows of the disciples are often lengthened to punish their negligence.",
+      "modernizer_packet_hash": "829ab6175dda8962f7c9f43dd72285fef580477582460a594ca4e6bf6f1e0153",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "4419139ab1061ad1bf9d25aa6c76b12b17d1efddb6c84b5d1c2bfd77294e361a",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 24,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 25,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T16:18:05.975Z"
   }
 }

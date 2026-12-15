@@ -31,28 +31,842 @@
       "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "8db4e0a9bef2b114e5106a754291c1cb10ae569698b9bb2b1f7aa97aa7303a7d",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord addressed Peter by his original name.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "Peter"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "It was as if he had lost the right to the name Peter by denying him.",
+          "modality": "assertion",
+          "strength": "as if",
+          "referents": [
+            "he",
+            "Peter",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He now answered, \"Thou knowest that I love thee.\"",
+          "modality": "assertion",
+          "strength": "now",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He did not claim to love Jesus more than others did.",
+          "modality": "assertion",
+          "strength": "without",
+          "referents": [
+            "He",
+            "Jesus",
+            "others"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We must not be surprised when our sincerity is questioned, if we ourselves have done something that makes it doubtful.",
+          "modality": "exhortation",
+          "strength": "must not",
+          "referents": [
+            "We",
+            "we ourselves",
+            "our sincerity"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Every time a true penitent remembers past sins, even sins already forgiven, his sorrow is renewed.",
+          "modality": "assertion",
+          "strength": "Every",
+          "referents": [
+            "a true penitent",
+            "past sins",
+            "pardoned sins"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Knowing he was sincere, Peter solemnly appealed to Christ as the one who knows all things, even the secrets of his heart.",
+          "modality": "assertion",
+          "strength": "solemnly",
+          "referents": [
+            "Peter",
+            "Christ",
+            "his heart"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "It is good when our falls and mistakes make us more humble and watchful.",
+          "modality": "assertion",
+          "strength": "well",
+          "referents": [
+            "our falls and mistakes",
+            "us"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The sincerity of our love to God must be put to the test.",
+          "modality": "assertion",
+          "strength": "must",
+          "referents": [
+            "our love to God"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We ought to ask, in earnest and persevering prayer, that the heart-searching God examine and prove us, to see whether we can stand this test.",
+          "modality": "exhortation",
+          "strength": "it behoves us",
+          "referents": [
+            "us",
+            "the heart-searching God"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "No one is qualified to feed Christ's sheep and lambs unless he loves the good Shepherd more than any earthly advantage or object.",
+          "modality": "assertion",
+          "strength": "No one",
+          "referents": [
+            "No one",
+            "the sheep and lambs of Christ",
+            "the good Shepherd"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Whatever death a good man dies, his great concern is to glorify God in it.",
+          "modality": "assertion",
+          "strength": "every",
+          "referents": [
+            "every good man",
+            "God"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "What is our chief end but this: to die to the Lord, at the word of the Lord?",
+          "modality": "question",
+          "strength": "but this",
+          "referents": [
+            "our",
+            "the Lord"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Thou knowest that I love thee"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "8db4e0a9bef2b114e5106a754291c1cb10ae569698b9bb2b1f7aa97aa7303a7d",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord addressed Peter by his original name.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "Peter"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He did this as if Peter had forfeited the name Peter by denying him.",
+          "modality": "assertion",
+          "strength": "as if",
+          "referents": [
+            "he",
+            "Peter",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He now answered, \"Thou knowest that I love thee.\"",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He did not claim to love Jesus more than others did.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "Jesus",
+            "others"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "If we ourselves have done something that makes our sincerity doubtful, we must not be surprised when it is called into question.",
+          "modality": "conditional",
+          "strength": "must not",
+          "referents": [
+            "We",
+            "we ourselves"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Every memory of past sins, even sins already forgiven, renews a true penitent's sorrow.",
+          "modality": "assertion",
+          "strength": "Every; even",
+          "referents": [
+            "a true penitent"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Peter, aware of his own integrity, solemnly appealed to Christ as one who knows all things, even the secrets of his heart.",
+          "modality": "assertion",
+          "strength": "solemnly; all; even",
+          "referents": [
+            "Peter",
+            "Christ",
+            "his heart"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "It is good when our falls and mistakes make us more humble and watchful.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "our falls and mistakes",
+            "us"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The sincerity of our love to God must be put to the test.",
+          "modality": "assertion",
+          "strength": "must",
+          "referents": [
+            "our love to God"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We ought to ask, with earnest, persevering prayer, that the heart-searching God examine and prove us to see whether we can stand this test.",
+          "modality": "exhortation",
+          "strength": "it behoves us",
+          "referents": [
+            "us",
+            "the heart-searching God"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "No one is qualified to feed Christ's sheep and lambs who does not love the good Shepherd more than any earthly advantage or object.",
+          "modality": "assertion",
+          "strength": "No one; any",
+          "referents": [
+            "the sheep and lambs of Christ",
+            "the good Shepherd"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Whatever death he dies, it is the great concern of every good man to glorify God in it.",
+          "modality": "assertion",
+          "strength": "every; whatever",
+          "referents": [
+            "every good man",
+            "God"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "What is our chief end but this: to die to the Lord, at the word of the Lord?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "our",
+            "the Lord"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Thou knowest that I love thee"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Our Lord addressed Peter by his original name.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Our Lord",
+        "Peter"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "It was as if he had lost the right to the name Peter by denying him.",
+      "modality": "assertion",
+      "strength": "as if",
+      "referents": [
+        "he",
+        "Peter",
+        "him"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "He now answered, \"Thou knowest that I love thee.\"",
+      "modality": "assertion",
+      "strength": "now",
+      "referents": [
+        "He"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "He now answered, \"Thou knowest that I love thee.\"",
+        "modality": "assertion",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "'now' only marks the time of the answer and does not intensify it."
+      }
+    },
+    {
+      "n": 4,
+      "text": "He did not claim to love Jesus more than others did.",
+      "modality": "assertion",
+      "strength": "without",
+      "referents": [
+        "He",
+        "Jesus",
+        "others"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "He did not claim to love Jesus more than others did.",
+        "modality": "assertion",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "'without professing' is a plain negative statement of fact with no hedge."
+      }
+    },
+    {
+      "n": 5,
+      "text": "We must not be surprised when our sincerity is questioned, if we ourselves have done something that makes it doubtful.",
+      "modality": "exhortation",
+      "strength": "must not",
+      "referents": [
+        "We",
+        "we ourselves",
+        "our sincerity"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "If we ourselves have done something that makes our sincerity doubtful, we must not be surprised when it is called into question.",
+        "modality": "conditional",
+        "strength": "must not"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "must not",
+        "note": "An exhortation with 'must not'. The 'when' clause is the condition it applies under and is part of the same idea."
+      }
+    },
+    {
+      "n": 6,
+      "text": "Every time a true penitent remembers past sins, even sins already forgiven, his sorrow is renewed.",
+      "modality": "assertion",
+      "strength": "Every",
+      "referents": [
+        "a true penitent",
+        "past sins",
+        "pardoned sins"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Every memory of past sins, even sins already forgiven, renews a true penitent's sorrow.",
+        "modality": "assertion",
+        "strength": "Every; even"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "every; even",
+        "note": "A universal claim ('every'), extended by 'even' to pardoned sins."
+      }
+    },
+    {
+      "n": 7,
+      "text": "Knowing he was sincere, Peter solemnly appealed to Christ as the one who knows all things, even the secrets of his heart.",
+      "modality": "assertion",
+      "strength": "solemnly",
+      "referents": [
+        "Peter",
+        "Christ",
+        "his heart"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Peter, aware of his own integrity, solemnly appealed to Christ as one who knows all things, even the secrets of his heart.",
+        "modality": "assertion",
+        "strength": "solemnly; all; even"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "solemnly; all; even",
+        "note": "A narrative statement. 'All things' and 'even the secrets' are part of the claim."
+      }
+    },
+    {
+      "n": 8,
+      "text": "It is good when our falls and mistakes make us more humble and watchful.",
+      "modality": "assertion",
+      "strength": "well",
+      "referents": [
+        "our falls and mistakes",
+        "us"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "It is good when our falls and mistakes make us more humble and watchful.",
+        "modality": "conditional",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "well",
+        "note": "An evaluative statement ('it is well when'). The 'when' clause does not make it a true conditional."
+      }
+    },
+    {
+      "n": 9,
+      "text": "The sincerity of our love to God must be put to the test.",
+      "modality": "assertion",
+      "strength": "must",
+      "referents": [
+        "our love to God"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "We ought to ask, in earnest and persevering prayer, that the heart-searching God examine and prove us, to see whether we can stand this test.",
+      "modality": "exhortation",
+      "strength": "it behoves us",
+      "referents": [
+        "us",
+        "the heart-searching God"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "No one is qualified to feed Christ's sheep and lambs unless he loves the good Shepherd more than any earthly advantage or object.",
+      "modality": "assertion",
+      "strength": "No one",
+      "referents": [
+        "No one",
+        "the sheep and lambs of Christ",
+        "the good Shepherd"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "No one is qualified to feed Christ's sheep and lambs who does not love the good Shepherd more than any earthly advantage or object.",
+        "modality": "assertion",
+        "strength": "No one; any"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "no one; any",
+        "note": "An absolute universal negative, compared against any earthly object."
+      }
+    },
+    {
+      "n": 12,
+      "text": "Whatever death a good man dies, his great concern is to glorify God in it.",
+      "modality": "assertion",
+      "strength": "every",
+      "referents": [
+        "every good man",
+        "God"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Whatever death he dies, it is the great concern of every good man to glorify God in it.",
+        "modality": "assertion",
+        "strength": "every; whatever"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "every; whatever",
+        "note": "A universal claim about every good man and whatever death he dies."
+      }
+    },
+    {
+      "n": 13,
+      "text": "What is our chief end but this: to die to the Lord, at the word of the Lord?",
+      "modality": "question",
+      "strength": "but this",
+      "referents": [
+        "our",
+        "the Lord"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "What is our chief end but this: to die to the Lord, at the word of the Lord?",
+        "modality": "question",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "question",
+        "strength": "but this",
+        "note": "A rhetorical question. 'But this' implies this is the only chief end."
+      }
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Our Lord addressed Peter by his original name, as if he had lost the right to the name Peter by denying him. He now answered, \"Thou knowest that I love thee\"; but he did not claim to love Jesus more than others did. We must not be surprised to have our sincerity called into question when we ourselves have done something that makes it doubtful. Every memory of past sins, even pardoned sins, renews the sorrow of a true penitent. Aware of his own integrity, Peter solemnly appealed to Christ as the one who knows all things, even the secrets of his heart. It is good when our falls and mistakes make us more humble and watchful. The sincerity of our love to God must be put to the test; and it is right for us to ask the heart-searching God, in earnest, persevering prayer, to examine and test us, to see whether we are able to stand this test. No one can be qualified to feed the sheep and lambs of Christ who does not love the good Shepherd more than any earthly advantage or object. It is the great concern of every good man, whatever death he dies, to glorify God in it; for what is our chief purpose but this, to die to the Lord, at the word of the Lord?",
+  "text_hash": "8723acd903a1a5b1eb9a90eff2ba564a72f74311437661847b399abc343e8422",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.02 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Thou knowest that I love thee\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Our Lord addressed Peter by his original name, as if he had lost the right to the name Peter by denying him. He now answered, \"Thou knowest that I love thee\"; but he did not claim to love Jesus more than others did. We must not be surprised to have our sincerity called into question when we ourselves have done something that makes it doubtful. Every memory of past sins, even pardoned sins, renews the sorrow of a true penitent. Aware of his own integrity, Peter solemnly appealed to Christ as the one who knows all things, even the secrets of his heart. It is good when our falls and mistakes make us more humble and watchful. The sincerity of our love to God must be put to the test; and it is right for us to ask the heart-searching God, in earnest, persevering prayer, to examine and test us, to see whether we are able to stand this test. No one can be qualified to feed the sheep and lambs of Christ who does not love the good Shepherd more than any earthly advantage or object. It is the great concern of every good man, whatever death he dies, to glorify God in it; for what is our chief purpose but this, to die to the Lord, at the word of the Lord?",
+      "modernizer_packet_hash": "46df6ecbfeac5480a540805788327dba509fdfb7057eb436c20f486a2a6f8bed",
+      "modernizer_version": "modernizer.v2",
+      "notes": [
+        {
+          "about": "typo",
+          "note": "Sentence 6: 'preserving prayer' rendered as 'persevering prayer', the evident intended word (idea 10 also reads 'persevering')."
+        }
+      ],
+      "check": {
+        "packet_hash": "15e41ec909a332177ed3cd80fd7fff4d54dd967810b942b88b05fc237ea7f6a6",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'lost the right to the name Peter' renders 'forfeited'; the 'as if' hedge is kept."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "'it is right for us' is a glossary replacement for 'behoves'. 'persevering' corrects the evident typo 'preserving', which matches the idea text. 'test' renders 'prove'."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": "'chief purpose' renders 'chief end'; it is still a rhetorical question."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'to examine and test us, to see whether we are able to stand this test' repeats 'test' in a slightly clumsy way.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T16:27:22.304Z"
   }
 }
