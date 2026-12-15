@@ -327,9 +327,9 @@
       "disputed": false
     }
   ],
-  "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_heading": "Chapter Outline",
+  "modern_text": "Christ anointed by Mary. (1-11)\n\nHe enters Jerusalem. (12-19)\n\nGreeks ask to see Jesus. (20-26)\n\nA voice from heaven bears testimony to Christ. (27-33)\n\nHis discourse with the people. (34-36)\n\nUnbelief of the Jews. (37-43)\n\nChrist's address to them. (44-50)",
+  "text_hash": "64b651af8148fa6a13bf74b53ce52f73655a788ed6dca82faf83b4a7275a7a49",
   "code_checks": [
     {
       "check": "references",
@@ -387,27 +387,71 @@
       "modernizer_packet_hash": "6cc128823bb8cb9eb062ad4c1d549bf9c693f91ac7d329387d07e009f062026a",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "3e558a3a69b2f79980fa75893ad301d57b8e081c41c0cbafefd0f08d19e6e0f4",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "'ask to see' renders Henry's 'apply to see' with the same meaning."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T00:21:59.608Z"
   }
 }
