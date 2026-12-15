@@ -40,10 +40,1425 @@
       "kjv_text": "Then Pilate entered into the judgment hall again, and called Jesus, and said unto him, Art thou the King of the Jews?",
       "bsb_text": "Pilate went back into the Praetorium, summoned Jesus, and asked Him, “Are You the King of the Jews?”",
       "bsb_note": null
+    },
+    {
+      "span": "Messiah the Prince",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "I am the Truth",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "What is truth?",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "Lead me in thy truth",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "into all truth",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "b481acc1f4291e232aab463f05bc6d83dd9fb8be7341f778ba0a9e98a6936474",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Pilate's question is whether he is the King of the Jews, the King of the Jews who has been expected for so long, Messiah the Prince.",
+          "modality": "question",
+          "strength": "so long",
+          "referents": [
+            "thou",
+            "the King of the Jews",
+            "Messiah the Prince"
+          ],
+          "sentences": [
+            0,
+            1
+          ]
+        },
+        {
+          "text": "The question also asks whether he calls himself that and wants to be thought of as that.",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "thou"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ answered this question with another question.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ did not ask it to evade the question. He asked it so that Pilate might consider what he was doing.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Pilate"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He never took any earthly power on himself.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "No one ever charged him with traitorous principles or practices.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ explained the nature of his kingdom.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his kingdom"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The nature of his kingdom is not worldly.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "his kingdom"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "It is a kingdom within people, set up in their hearts and consciences.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "men"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Its riches are spiritual, its power is spiritual, and its glory is within.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The things that support it are not worldly, and its weapons are spiritual.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "It did not need force to maintain and advance it, and it did not use force.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "It opposed no kingdom except the kingdom of sin and Satan.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "sin and Satan"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Its object and purpose are not worldly.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "When Christ said, I am the Truth, he was in effect saying, I am a King.",
+          "modality": "assertion",
+          "strength": "in effect",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He conquers by the convincing evidence of truth.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "He rules by the commanding power of truth.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "The subjects of this kingdom are the people who are of the truth.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the subjects of this kingdom",
+            "those that are of the truth"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Pilate asked a good question: What is truth?",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Pilate"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "When we search the Scriptures and attend the ministry of the word, we must do it asking, What is truth?, and praying, Lead me in thy truth; into all truth.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Many ask this question but do not have the patience to persevere in their search for truth.",
+          "modality": "warning",
+          "strength": "many",
+          "referents": [
+            "many"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Others who ask it do not have enough humility to receive the truth.",
+          "modality": "warning",
+          "strength": "many",
+          "referents": [
+            "many"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "This solemn declaration of Christ's innocence shows that the Lord Jesus was treated as the worst of evildoers, yet he never deserved that treatment.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "the Lord Jesus",
+            "Christ"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "It also reveals the purpose of his death: he died as a Sacrifice for our sins.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "he",
+            "our"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Pilate wanted to please all sides.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Pilate"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Pilate was governed more by worldly wisdom than by the rules of justice.",
+          "modality": "assertion",
+          "strength": "more",
+          "referents": [
+            "Pilate"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Sin is a robber, yet many foolishly choose it rather than Christ, who would truly make us rich.",
+          "modality": "warning",
+          "strength": "many; foolishly; truly",
+          "referents": [
+            "sin",
+            "many",
+            "Christ",
+            "us"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "Let us try to make our accusers ashamed, as Christ did.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "our accusers",
+            "Christ"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "Let us beware of crucifying Christ afresh.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "us",
+            "Christ"
+          ],
+          "sentences": [
+            19
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Art thou the King of the Jews",
+        "Messiah the Prince",
+        "I am the Truth",
+        "What is truth?",
+        "Lead me in thy truth",
+        "into all truth"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "b481acc1f4291e232aab463f05bc6d83dd9fb8be7341f778ba0a9e98a6936474",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Are you the King of the Jews, the King of the Jews who has been expected for so long?",
+          "modality": "question",
+          "strength": "so long",
+          "referents": [
+            "thou",
+            "that King of the Jews"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Are you he, Messiah the Prince?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "thou",
+            "Messiah the Prince"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Do you call yourself that, and do you want to be thought that?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "thou"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ answered this question with another question.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He did this not to evade the question, but so that Pilate might consider what he was doing.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Pilate"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He never took on himself any earthly power.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "No traitorous principles or practices were ever charged against him.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ gave an account of the nature of his kingdom.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his kingdom"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The nature of his kingdom is not worldly.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "its",
+            "his kingdom"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "It is a kingdom within people, set up in their hearts and consciences.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "men"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Its riches are spiritual, its power is spiritual, and its glory is within.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "its"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Its supports are not worldly; its weapons are spiritual.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "its"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "It neither needed nor used force to maintain and advance it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "It opposed no kingdom except the kingdom of sin and Satan.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "sin and Satan"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Its object and purpose are not worldly.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "its"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "When Christ said, I am the Truth, he was in effect saying, I am a King.",
+          "modality": "assertion",
+          "strength": "in effect",
+          "referents": [
+            "Christ",
+            "he"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He conquers by the convincing evidence of truth.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "He rules by the commanding power of truth.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "The subjects of this kingdom are those who are of the truth.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the subjects of this kingdom",
+            "those that are of the truth"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Pilate asked a good question when he said, What is truth?",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Pilate",
+            "he"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "When we search the Scriptures and attend the ministry of the word, we must do it asking, What is truth?",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "We must also do it with this prayer: Lead me in thy truth; into all truth.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Many people ask this question but do not have the patience to keep going in their search for truth.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "many"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Or many who ask it do not have enough humility to receive the truth.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "many"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "This solemn declaration of Christ's innocence shows that although the Lord Jesus was treated as the worst of evil-doers, he never deserved such treatment.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "Christ",
+            "the Lord Jesus",
+            "he"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "But it reveals the purpose of his death: he died as a Sacrifice for our sins.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "his",
+            "he",
+            "our"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Pilate was willing to please all sides.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Pilate"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Pilate was governed more by worldly wisdom than by the rules of justice.",
+          "modality": "assertion",
+          "strength": "more",
+          "referents": [
+            "Pilate"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Sin is a robber.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "sin"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "Yet many foolishly choose sin rather than Christ.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "sin",
+            "many",
+            "Christ"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "Christ would truly make us rich.",
+          "modality": "assertion",
+          "strength": "truly",
+          "referents": [
+            "Christ",
+            "us"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "Let us try to make our accusers ashamed, as Christ did.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "our accusers",
+            "Christ"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "Let us beware of crucifying Christ afresh.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "us",
+            "Christ"
+          ],
+          "sentences": [
+            19
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Art thou the King of the Jews",
+        "Messiah the Prince",
+        "I am the Truth",
+        "What is truth?",
+        "Lead me in thy truth",
+        "into all truth"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Pilate's question is whether he is the King of the Jews, the King of the Jews who has been expected for so long, Messiah the Prince.",
+      "modality": "question",
+      "strength": "so long",
+      "referents": [
+        "thou",
+        "the King of the Jews",
+        "Messiah the Prince",
+        "that King of the Jews"
+      ],
+      "sentences": [
+        0,
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Are you he, Messiah the Prince?",
+      "modality": "question",
+      "strength": "none",
+      "referents": [
+        "thou",
+        "Messiah the Prince"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "The question also asks whether he calls himself that and wants to be thought of as that.",
+      "modality": "question",
+      "strength": "none",
+      "referents": [
+        "thou"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Do you call yourself that, and do you want to be thought that?",
+      "modality": "question",
+      "strength": "none",
+      "referents": [
+        "thou"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Christ answered this question with another question.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Christ did not ask it to evade the question. He asked it so that Pilate might consider what he was doing.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "Pilate"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "He never took any earthly power on himself.",
+      "modality": "assertion",
+      "strength": "never",
+      "referents": [
+        "he"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "No one ever charged him with traitorous principles or practices.",
+      "modality": "assertion",
+      "strength": "never",
+      "referents": [
+        "he",
+        "him"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Christ explained the nature of his kingdom.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "his kingdom"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "The nature of his kingdom is not worldly.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "it",
+        "his kingdom",
+        "its"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "It is a kingdom within people, set up in their hearts and consciences.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "it",
+        "men"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "Its riches are spiritual, its power is spiritual, and its glory is within.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "it",
+        "its"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "The things that support it are not worldly, and its weapons are spiritual.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "it",
+        "its"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "It did not need force to maintain and advance it, and it did not use force.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "it"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "It opposed no kingdom except the kingdom of sin and Satan.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "it",
+        "sin and Satan"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "Its object and purpose are not worldly.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "it",
+        "its"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 17,
+      "text": "When Christ said, I am the Truth, he was in effect saying, I am a King.",
+      "modality": "assertion",
+      "strength": "in effect",
+      "referents": [
+        "Christ",
+        "he"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "He conquers by the convincing evidence of truth.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 19,
+      "text": "He rules by the commanding power of truth.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 20,
+      "text": "The subjects of this kingdom are the people who are of the truth.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the subjects of this kingdom",
+        "those that are of the truth"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 21,
+      "text": "Pilate asked a good question: What is truth?",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Pilate",
+        "he"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 22,
+      "text": "When we search the Scriptures and attend the ministry of the word, we must do it asking, What is truth?, and praying, Lead me in thy truth; into all truth.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 23,
+      "text": "We must also do it with this prayer: Lead me in thy truth; into all truth.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 24,
+      "text": "Many ask this question but do not have the patience to persevere in their search for truth.",
+      "modality": "warning",
+      "strength": "many",
+      "referents": [
+        "many"
+      ],
+      "sentences": [
+        14
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Many people ask this question but do not have the patience to keep going in their search for truth.",
+        "modality": "assertion",
+        "strength": "many"
+      }
+    },
+    {
+      "n": 25,
+      "text": "Others who ask it do not have enough humility to receive the truth.",
+      "modality": "warning",
+      "strength": "many",
+      "referents": [
+        "many"
+      ],
+      "sentences": [
+        14
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Or many who ask it do not have enough humility to receive the truth.",
+        "modality": "assertion",
+        "strength": "many"
+      }
+    },
+    {
+      "n": 26,
+      "text": "This solemn declaration of Christ's innocence shows that the Lord Jesus was treated as the worst of evildoers, yet he never deserved that treatment.",
+      "modality": "assertion",
+      "strength": "never",
+      "referents": [
+        "the Lord Jesus",
+        "Christ",
+        "he"
+      ],
+      "sentences": [
+        15
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 27,
+      "text": "It also reveals the purpose of his death: he died as a Sacrifice for our sins.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "it",
+        "he",
+        "our",
+        "his"
+      ],
+      "sentences": [
+        16
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 28,
+      "text": "Pilate wanted to please all sides.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "Pilate"
+      ],
+      "sentences": [
+        17
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 29,
+      "text": "Pilate was governed more by worldly wisdom than by the rules of justice.",
+      "modality": "assertion",
+      "strength": "more",
+      "referents": [
+        "Pilate"
+      ],
+      "sentences": [
+        17
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 30,
+      "text": "Sin is a robber, yet many foolishly choose it rather than Christ, who would truly make us rich.",
+      "modality": "warning",
+      "strength": "many; foolishly; truly",
+      "referents": [
+        "sin",
+        "many",
+        "Christ",
+        "us"
+      ],
+      "sentences": [
+        18
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Yet many foolishly choose sin rather than Christ.",
+        "modality": "assertion",
+        "strength": "many"
+      }
+    },
+    {
+      "n": 31,
+      "text": "Sin is a robber.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "sin"
+      ],
+      "sentences": [
+        18
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 32,
+      "text": "Christ would truly make us rich.",
+      "modality": "assertion",
+      "strength": "truly",
+      "referents": [
+        "Christ",
+        "us"
+      ],
+      "sentences": [
+        18
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 33,
+      "text": "Let us try to make our accusers ashamed, as Christ did.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "us",
+        "our accusers",
+        "Christ"
+      ],
+      "sentences": [
+        19
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 34,
+      "text": "Let us beware of crucifying Christ afresh.",
+      "modality": "warning",
+      "strength": "none",
+      "referents": [
+        "us",
+        "Christ"
+      ],
+      "sentences": [
+        19
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -57,7 +1472,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

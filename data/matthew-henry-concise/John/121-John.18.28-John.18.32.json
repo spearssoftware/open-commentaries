@@ -358,6 +358,11 @@
         "text": "Many people fear the scandal of a bad thing more than the sin of it.",
         "modality": "warning",
         "strength": "Many"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "Many",
+        "note": "Henry states a general observation about people ('Many fear...'). The warning is only implied, not phrased as one."
       }
     },
     {
@@ -488,6 +493,11 @@
         "text": "This should free us from anxiety about that matter.",
         "modality": "exhortation",
         "strength": "should"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "should",
+        "note": "'this should free us' is a 'should' of what ought to follow. It is an exhortation and keeps the strength of 'should'."
       }
     },
     {
@@ -510,27 +520,166 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "It was unjust to put to death one who had done so much good, so the Jews were willing to save themselves from blame. Many fear the scandal of a wrong thing more than the sin of it. Christ had said that he would be handed over to the Gentiles and that they would put him to death; by this, that saying was fulfilled. He had said that he would be crucified, lifted up. If the Jews had judged him by their law, he would have been stoned; crucifixion was never used among the Jews. What death we will die is decided concerning us, though it is not revealed to us: this should free us from anxiety about that matter. Lord, what, when, and how, you have appointed.",
+  "text_hash": "659f08f355806f3c17305c5afcfdeb7025b6b24d3f76d78991417cd70c404fcf",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"lifted up\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "It was unjust to put to death one who had done so much good, so the Jews were willing to save themselves from blame. Many fear the scandal of a wrong thing more than the sin of it. Christ had said that he would be handed over to the Gentiles and that they would put him to death; by this, that saying was fulfilled. He had said that he would be crucified, lifted up. If the Jews had judged him by their law, he would have been stoned; crucifixion was never used among the Jews. What death we will die is decided concerning us, though it is not revealed to us: this should free us from anxiety about that matter. Lord, what, when, and how, you have appointed.",
+      "modernizer_packet_hash": "b774662e046724161a92e2d0751d96e1c17a685c37cdf7082b7aed3727bbe377",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "52f75b417b9fae81c57f399bf44d40895e5f26830f5c8c0a11415bb53eb30799",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "\"so the Jews were willing to save themselves from blame\" keeps Henry's 'therefore ... willing'."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'is decided concerning us' is stiff, and the closing 'Lord, what, when, and how, you have appointed.' is elliptical and may be unclear to a modern reader.",
+            "origin": "checker",
+            "status": "open"
+          },
+          {
+            "type": "dated_view",
+            "detail": "Henry's view here may read as dated or harsh today.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
-  "tags": [],
+  "ai_modernized": true,
+  "tags": [
+    "dated_view"
+  ],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T15:54:20.445Z"
   }
 }
