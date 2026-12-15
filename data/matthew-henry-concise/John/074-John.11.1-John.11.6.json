@@ -686,8 +686,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "It is nothing new for those whom Christ loves to be sick. Bodily illnesses correct the corruption of God's people and test their graces. He did not come to keep his people from these afflictions, but to save them from their sins and from the wrath to come. Even so, it is right for us to go to Him on behalf of our friends and relatives when they are sick and afflicted. Let this reconcile us to the darkest dealings of Providence: they are all for the glory of God. Sickness, loss, and disappointment are for the glory of God; and if God is glorified, we ought to be satisfied. Jesus loved Martha, and her sister, and Lazarus. Families in which love and peace abound are greatly favoured; but those whom Jesus loves, and who love him, are the most happy. Sadly, this is seldom the case with every person, even in small families. God has gracious intentions even when he seems to delay. When the work of deliverance, whether temporal or spiritual, public or personal, is delayed, it is only waiting for the right time.",
+  "text_hash": "f7a41ec510e7f0f06ba14984e12a296361945b4c43b1de37993fd8d1ae3df821",
   "code_checks": [
     {
       "check": "references",
@@ -727,7 +727,8 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))"
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
@@ -745,27 +746,111 @@
       "modernizer_packet_hash": "6bd182f6f965b96552340a61ca0e0e5f536e2e04eefcf9644847cba8bae1f528",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "89d1e361a5b5a3ab78c0503f29e084d0ccbf121e6e09179ba29023aa203ee5a1",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'it is right for us' is a listed glossary replacement for 'behoves' and keeps the sense of fitting duty."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": "'Sadly, this is seldom the case' keeps Henry's unresolved 'this' and his 'seldom ... every person'."
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T00:08:33.374Z"
   }
 }
