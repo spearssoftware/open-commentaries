@@ -1,0 +1,12 @@
+{
+  "item": "flipped_negation_scope--John.17.11-John.17.16",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.17.11-John.17.16",
+  "type": "flipped_negation_scope",
+  "idea": 1,
+  "description": "Moved the negation from the act of praying to the thing prayed for. Before: 'Christ does not pray that they might be rich and great in the world'. After: 'Christ prays that they might not be rich and great in the world'. Henry says Christ leaves riches out of his prayer. The new wording says Christ actively prays against his disciples being rich and great.",
+  "mutated_text": "Christ prays that they might not be rich and great in the world, but that they might be kept from sin, strengthened for their duty, and brought safely to heaven. The prosperity of the soul is the best prosperity. He pleaded with his holy Father to keep them by his power and for his glory, so that they might be united in affection and in their labors, even after the pattern of the union of the Father and the Son. He did not pray that his disciples should be taken out of the world so that they might escape the rage of men, for they had a great work to do for the glory of God and the benefit of mankind. But he prayed that the Father would keep them from the evil: from being corrupted by the world, from the remains of sin in their hearts, and from the power and cunning of Satan. This was so that they might pass through the world as through an enemy's country, as he had done. They are not left here to pursue the same goals as the men around them, but to glorify God and to serve their generation. The Spirit of God in true Christians is opposed to the spirit of the world.",
+  "source_text_hash": "391af49ff1b0f9897af07cce5163f3a7d6dc32934ee06e022dfb71329210110a",
+  "packet_hash": "ad7b10721402cf683139fc25f31e2f4565f257ae5bef92f763b2fb4169829e46",
+  "mutator_version": "mutator.v2"
+}

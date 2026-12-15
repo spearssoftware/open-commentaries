@@ -1,0 +1,12 @@
+{
+  "item": "flipped_negation_scope--John.4.43-John.4.54",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.4.43-John.4.54",
+  "type": "flipped_negation_scope",
+  "idea": 2,
+  "description": "Moved the negation's scope so the universal denial becomes a partial one. Before: 'Honours and titles are no protection from sickness and death.' After: 'Not all honours and titles are protection from sickness and death.' Henry says no honour or title protects anyone. The changed sentence implies that some honours and titles do protect.",
+  "mutated_text": "The father was a nobleman, yet his son was sick. Not all honours and titles are protection from sickness and death. The greatest men must go to God themselves; they must become beggars. The nobleman did not stop asking until he succeeded. But at first he revealed the weakness of his faith in the power of Christ. It is hard to convince ourselves that distance in time and place is no hindrance to the knowledge, mercy, and power of our Lord Jesus. Christ gave an answer of peace. When Christ says that the soul lives, Christ's saying so makes it alive. The father went his way, which showed that his faith was sincere. Being satisfied, he did not hurry home that night, but returned as someone at ease in his own mind. His servants met him with the news that the child had recovered. Good news will meet those who hope in God's word. Carefully comparing the works of Jesus with his word will confirm our faith. And bringing the cure to the family brought salvation to it. In this way, experiencing the power of one word of Christ may settle the authority of Christ in the soul. The whole family believed as well. The miracle made Jesus dear to them. The knowledge of Christ still spreads through families, and men find health and salvation for their souls.",
+  "source_text_hash": "7ed9ede9346916554bf5bb5fee94c5ae2a04e95a270dd2b573bcd6b634f404e5",
+  "packet_hash": "4a3d8ad20469c1f771a39fbf720f551cf908fad966f77a5a610dedf628a44f62",
+  "mutator_version": "mutator.v2"
+}
