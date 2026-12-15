@@ -1,0 +1,12 @@
+{
+  "item": "added_explanation--John.12.37-John.12.43",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.12.37-John.12.43",
+  "type": "added_explanation",
+  "idea": 0,
+  "description": "Added an application Henry does not give, tying idea 8 to the rulers in the passage. Before: \"...through concern for the applause or blame of men.\" After: \"...through concern for the applause or blame of men, as with the rulers here who believed but would not openly confess it.\"",
+  "mutated_text": "Observe the method of conversion implied here. Sinners are brought to see that Divine things are real, and to have some knowledge of them. They are brought to be converted, truly turned from sin to Christ as their Happiness and Portion. God will heal them; he will justify and sanctify them. He will pardon their sins, which are like bleeding wounds, and put to death their corruptions, which are like lurking diseases. See the power of the world to smother convictions through concern for the applause or blame of men, as with the rulers here who believed but would not openly confess it. Love of the praise of men, as a side purpose in what is good, will make a man a hypocrite when religion is in fashion and credit can be gained by it. And love of the praise of men, as a base principle in what is evil, will make a man an apostate when religion is in disgrace and credit is to be lost for it.",
+  "source_text_hash": "682bb91dea195663c40de6fb0910a4c4d70dba45b0777067184e757aa8769c27",
+  "packet_hash": "c43c149b1252fc806214dd909289ad2cda34c5626522bf14abe95e5febff5e03",
+  "mutator_version": "mutator.v2"
+}
