@@ -1,0 +1,12 @@
+{
+  "item": "dropped_idea--John.12.44-John.12.50",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.12.44-John.12.50",
+  "type": "dropped_idea",
+  "idea": 4,
+  "description": "Removed idea 4. Before: 'we are freed more and more from the darkness of ignorance, error, sin, and misery; we learn that the command of God our Saviour is everlasting life.' After: 'we are freed more and more from the darkness of ignorance, error, sin, and misery.' The idea that the command of God our Saviour is everlasting life is gone. Nothing else was changed.",
+  "mutated_text": "Our Lord publicly declared that everyone who believed in him as his true disciple did not believe in him only, but in the Father who sent him. Seeing the glory of the Father in Jesus, we learn to obey, love, and trust in him. By looking daily to Him who came as a Light into the world, we are freed more and more from the darkness of ignorance, error, sin, and misery. But the same word will seal the condemnation of all who despise it or neglect it.",
+  "source_text_hash": "ba896802ca33b90063ed7225b83c80b4516b6fb60b33996d595ca0f765706fb6",
+  "packet_hash": "f3fcea0f6217bfdbc69eba86a9f56a0e646d9626c49066e4d5ce20aa0c460283",
+  "mutator_version": "mutator.v2"
+}

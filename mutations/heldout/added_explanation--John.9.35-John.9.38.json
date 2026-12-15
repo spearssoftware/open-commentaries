@@ -1,0 +1,12 @@
+{
+  "item": "added_explanation--John.9.35-John.9.38",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.9.35-John.9.38",
+  "type": "added_explanation",
+  "idea": 0,
+  "description": "Added an explanation Henry does not give to idea 5. Before: \"No one but God is to be worshipped; so in worshipping Jesus...\" After: \"No one but God is to be worshipped, since worship given to any creature is idolatry; so in worshipping Jesus...\"",
+  "mutated_text": "Christ acknowledges those who acknowledge him and his truth and ways. Particular notice is taken of such a sufferer in the cause of Christ, and for the testimony of a good conscience. Our Lord Jesus graciously reveals himself to the man. Now he was made aware of what an unspeakable mercy it was to be cured of his blindness, so that he might see the Son of God. No one but God is to be worshipped, since worship given to any creature is idolatry; so in worshipping Jesus, he acknowledged him to be God. All who believe in him will worship him.",
+  "source_text_hash": "c6c0dcde71a215336420d2c2f1700e36535391882400b51b6a50b5b517e345d2",
+  "packet_hash": "774cb5a6f04b8f971523277d0f35fd1fb79608e8660151537e08e780b79224ad",
+  "mutator_version": "mutator.v2"
+}

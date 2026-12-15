@@ -1,0 +1,12 @@
+{
+  "item": "exhortation_to_assertion--John.13.18-John.13.30",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.13.18-John.13.30",
+  "type": "exhortation_to_assertion",
+  "idea": 3,
+  "description": "Turned Henry's exhortation into a plain statement of fact. Before: \"We are not to limit our attention to Judas.\" After: \"Our attention here does not stop at Judas.\" The original tells readers not to limit their attention to Judas. The new sentence only says that the passage's attention goes beyond him.",
+  "mutated_text": "Our Lord had often spoken of his own sufferings and death without the kind of trouble of spirit he now revealed when he spoke of Judas. The sins of Christians are the grief of Christ. Our attention here does not stop at Judas. The prophecy of his treachery may apply to all who share in God's mercies and meet them with ingratitude. See the infidel, who looks at the Scriptures only with a desire to do away with their authority and destroy their influence; the hypocrite, who professes to believe the Scriptures but will not govern himself by them; and the apostate, who turns aside from Christ for a thing of no value. In this way mankind, upheld by God's providence, after eating bread with Him, lift up the heel against Him! Judas went out like one weary of Jesus and his apostles. Those whose deeds are evil love darkness rather than light.",
+  "source_text_hash": "0295410fbc8542151894f4f94999d45d2ed78b84c16edf3307521cbd9f964853",
+  "packet_hash": "041155c2463e159b2ddfdbe2c654724e3ac958d1bfd706bf8093309fdb6d015a",
+  "mutator_version": "mutator.v2"
+}
