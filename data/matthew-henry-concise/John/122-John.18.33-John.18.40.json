@@ -1266,6 +1266,11 @@
         "text": "Many people ask this question but do not have the patience to keep going in their search for truth.",
         "modality": "assertion",
         "strength": "many"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "many",
+        "note": "Henry states it as a plain observation ('many put this question, who have not patience...'). It is not worded as a warning, even though it follows the 'must' exhortation."
       }
     },
     {
@@ -1288,6 +1293,11 @@
         "text": "Or many who ask it do not have enough humility to receive the truth.",
         "modality": "assertion",
         "strength": "many"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "many",
+        "note": "This is the second half of the same 'many ... or not humility enough' observation. The subject is still 'many' and the sentence is declarative."
       }
     },
     {
@@ -1386,6 +1396,11 @@
         "text": "Yet many foolishly choose sin rather than Christ.",
         "modality": "assertion",
         "strength": "many"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "many; foolishly; truly",
+        "note": "'Sin is a robber, yet is foolishly chosen by many' is a declarative statement. Any warning comes only by implication."
       }
     },
     {
@@ -1460,8 +1475,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Art thou the King of the Jews? Are you that King of the Jews who has been expected for so long? Messiah the Prince; are you he? Do you call yourself that, and do you want to be thought so? Christ answered this question with another, not to evade it, but so that Pilate might consider what he was doing. He never took on himself any earthly power, and he was never charged with any traitorous principles or practices. Christ explained the nature of his kingdom. Its nature is not worldly. It is a kingdom within men, set up in their hearts and consciences. Its riches are spiritual, its power is spiritual, and its glory is within. Its supports are not worldly; its weapons are spiritual. It did not need force to maintain and advance it, and it did not use force, and it opposed no kingdom except that of sin and Satan. Its object and purpose are not worldly. When Christ said, I am the Truth, he was in effect saying, I am a King. He conquers by the convincing evidence of truth; he rules by the commanding power of truth. The subjects of this kingdom are those who are of the truth. Pilate asked a good question when he said, What is truth? When we search the Scriptures and attend the ministry of the word, it must be with this question, What is truth? and with this prayer, Lead me in thy truth; into all truth. But many ask this question who do not have the patience to persevere in their search for truth, or do not have humility enough to receive it. By this solemn declaration of Christ's innocence it appears that, though the Lord Jesus was treated as the worst of evildoers, he never deserved such treatment. But it reveals the purpose of his death: that he died as a Sacrifice for our sins. Pilate was willing to please all sides, and was governed more by worldly wisdom than by the rules of justice. Sin is a robber, yet many foolishly choose it rather than Christ, who would truly make us rich. Let us try to make our accusers ashamed, as Christ did; and let us beware of crucifying Christ afresh.",
+  "text_hash": "fb6f29d76b1a2cc9df5ef0abd470af862a39fb368f463527f74d15e6df40e427",
   "code_checks": [
     {
       "check": "references",
@@ -1501,12 +1516,14 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected)); want (lack, need)"
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected)); want (lack, need)",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"Messiah the Prince\"; \"I am the Truth\"; \"What is truth?\"; \"Lead me in thy truth\"; \"into all truth\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Messiah the Prince\"; \"I am the Truth\"; \"What is truth?\"; \"Lead me in thy truth\"; \"into all truth\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -1524,27 +1541,213 @@
           "note": "Sentence 6: 'it glory' rendered as 'its glory'. Sentence 14: 'preserve in their search' rendered as 'persevere in their search'."
         }
       ],
-      "check": null
+      "check": {
+        "packet_hash": "c85d7091fc18e9bc40d96d710a49b352d54f801767553b68e22d1fae150dc571",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 24,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 25,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 26,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 27,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 28,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 29,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 30,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 31,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 32,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 33,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 34,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'It did not need force to maintain and advance it, and it did not use force, and it opposed no kingdom...' strings three 'and' clauses together. Also, the opening keeps the archaic 'Art thou' as a quotation but switches to 'are you' straight after.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T16:08:10.000Z"
   }
 }
