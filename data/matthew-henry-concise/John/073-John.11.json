@@ -19,8 +19,310 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "6317775aca71f3947d51ab103a446fdc8f6666e478ddac3af9c145d88e74100c",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Verses 1-6: the sickness of Lazarus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Lazarus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Verses 7-10: Christ returns to Judea.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Verses 11-16: the death of Lazarus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Lazarus"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Verses 17-32: Christ arrives at Bethany.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Verses 33-46: he raises Lazarus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "Lazarus"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Verses 47-53: the Pharisees plot together against Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Pharisees",
+            "Jesus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Verses 54-57: the Jews look for him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Jews",
+            "him"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "6317775aca71f3947d51ab103a446fdc8f6666e478ddac3af9c145d88e74100c",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Verses 1-6: the sickness of Lazarus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Lazarus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Verses 7-10: Christ returns to Judea.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Verses 11-16: the death of Lazarus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Lazarus"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Verses 17-32: Christ arrives at Bethany.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Verses 33-46: he raises Lazarus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "Lazarus"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Verses 47-53: the Pharisees consult together against Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Pharisees",
+            "Jesus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Verses 54-57: the Jews look for him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Jews",
+            "him"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Verses 1-6: the sickness of Lazarus.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Lazarus"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Verses 7-10: Christ returns to Judea.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Verses 11-16: the death of Lazarus.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Lazarus"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Verses 17-32: Christ arrives at Bethany.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Verses 33-46: he raises Lazarus.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "Lazarus"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Verses 47-53: the Pharisees plot together against Jesus.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The Pharisees",
+        "Jesus",
+        "the Pharisees"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Verses 54-57: the Jews look for him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The Jews",
+        "him",
+        "the Jews"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -34,7 +336,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,
