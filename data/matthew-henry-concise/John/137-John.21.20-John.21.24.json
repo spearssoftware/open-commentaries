@@ -27,14 +27,727 @@
       "inferred": false
     }
   ],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "What is this to us?",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "the words which the Holy Ghost teaches",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "adf88459957e2d4d7f162c4eebb4b8bf9c2619c31952f81676c3b21920de4991",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Sufferings, pains, and death will seem frightening even to the experienced Christian.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "the experienced Christian"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "But in the hope of glorifying God, leaving a sinful world, and being present with his Lord, he becomes ready to obey the Redeemer's call and to follow Him through death to glory.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the Redeemer",
+            "his Lord"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ wills that his disciples should mind their own duty and not be curious about future events, whether about themselves or about others.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his disciples"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We are apt to be anxious about many things that are nothing to us.",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Other people's affairs are nothing to us to meddle in.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Other people",
+            "us"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We must work quietly and mind our own business.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Many curious questions are asked about the counsels of God and the state of the unseen world, and about them we may say, What is this to us?",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "the counsels of God",
+            "the state of the unseen world",
+            "we"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If we attend to the duty of following Christ, we will have neither the heart nor the time to meddle with what does not belong to us.",
+          "modality": "conditional",
+          "strength": "neither nor",
+          "referents": [
+            "we",
+            "Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "How little any unwritten traditions are to be relied on!",
+          "modality": "assertion",
+          "strength": "How little",
+          "referents": [
+            "unwritten traditions"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Let Scripture be its own interpreter and explain itself.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the Scripture"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Scripture is, in a great measure, its own evidence and proves itself, for it is light.",
+          "modality": "assertion",
+          "strength": "in a great measure",
+          "referents": [
+            "the Scripture",
+            "it"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "See how easily such mistakes are set right by the word of Christ.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "such mistakes",
+            "the word of Christ"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Scripture language is the safest channel for Scripture truth: the words which the Holy Ghost teaches (1 Cor 2:13).",
+          "modality": "assertion",
+          "strength": "safest",
+          "referents": [
+            "Scripture language",
+            "the Holy Ghost"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Those who cannot agree on the same technical terms and how to apply them may still agree in the same Scripture terms.",
+          "modality": "assertion",
+          "strength": "yet",
+          "referents": [
+            "Those who cannot agree"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Such people may still agree to love one another.",
+          "modality": "assertion",
+          "strength": "yet",
+          "referents": [
+            "Those who cannot agree"
+          ],
+          "sentences": [
+            10
+          ]
+        }
+      ],
+      "quote_spans": [
+        "What is this to us?",
+        "the words which the Holy Ghost teaches"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "adf88459957e2d4d7f162c4eebb4b8bf9c2619c31952f81676c3b21920de4991",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Suffering, pain, and death will seem frightening even to the experienced Christian.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "the experienced Christian"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "But in the hope of glorifying God, leaving a sinful world, and being present with his Lord, he becomes ready to obey the Redeemer's call and follow Him through death to glory.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the Redeemer",
+            "his Lord",
+            "God"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "It is Christ's will that his disciples mind their own duty and not be curious about future events, whether about themselves or others.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his disciples"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We tend to be anxious about many things that are nothing to us.",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Other people's affairs are nothing to us to meddle in.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "other people",
+            "us"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We must work quietly and mind our own business.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Many curious questions are raised about God's counsels and the state of the unseen world, and about these we may say, What is this to us?",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "the counsels of God",
+            "the unseen world",
+            "we"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If we attend to the duty of following Christ, we will find neither heart nor time to meddle with what does not belong to us.",
+          "modality": "conditional",
+          "strength": "neither",
+          "referents": [
+            "we",
+            "Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "How little any unwritten traditions can be relied on!",
+          "modality": "assertion",
+          "strength": "How little",
+          "referents": [
+            "unwritten traditions"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Let Scripture be its own interpreter and explain itself.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the Scripture"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Scripture is, in great measure, its own evidence and proves itself, because it is light.",
+          "modality": "assertion",
+          "strength": "in a great measure",
+          "referents": [
+            "the Scripture",
+            "it"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "See how easily such mistakes are set right by the word of Christ.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "such mistakes",
+            "Christ"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Scripture language is the safest channel for Scripture truth: the words which the Holy Ghost teaches (1 Cor 2:13).",
+          "modality": "assertion",
+          "strength": "safest",
+          "referents": [
+            "Scripture language",
+            "the Holy Ghost"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "People who cannot agree on the same technical terms and how to apply them may still agree on the same Scripture terms, and agree to love one another.",
+          "modality": "assertion",
+          "strength": "yet",
+          "referents": [
+            "Those who cannot agree"
+          ],
+          "sentences": [
+            10
+          ]
+        }
+      ],
+      "quote_spans": [
+        "the words which the Holy Ghost teaches"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Sufferings, pains, and death will seem frightening even to the experienced Christian.",
+      "modality": "assertion",
+      "strength": "even",
+      "referents": [
+        "the experienced Christian"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "But in the hope of glorifying God, leaving a sinful world, and being present with his Lord, he becomes ready to obey the Redeemer's call and to follow Him through death to glory.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "the Redeemer",
+        "his Lord",
+        "God"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Christ wills that his disciples should mind their own duty and not be curious about future events, whether about themselves or about others.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "his disciples"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "We are apt to be anxious about many things that are nothing to us.",
+      "modality": "assertion",
+      "strength": "Many",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Other people's affairs are nothing to us to meddle in.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Other people",
+        "us",
+        "other people"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "We must work quietly and mind our own business.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Many curious questions are asked about the counsels of God and the state of the unseen world, and about them we may say, What is this to us?",
+      "modality": "assertion",
+      "strength": "Many",
+      "referents": [
+        "the counsels of God",
+        "the state of the unseen world",
+        "we",
+        "the unseen world"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "If we attend to the duty of following Christ, we will have neither the heart nor the time to meddle with what does not belong to us.",
+      "modality": "conditional",
+      "strength": "neither nor",
+      "referents": [
+        "we",
+        "Christ"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "If we attend to the duty of following Christ, we will find neither heart nor time to meddle with what does not belong to us.",
+        "modality": "conditional",
+        "strength": "neither"
+      }
+    },
+    {
+      "n": 9,
+      "text": "How little any unwritten traditions are to be relied on!",
+      "modality": "assertion",
+      "strength": "How little",
+      "referents": [
+        "unwritten traditions"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "Let Scripture be its own interpreter and explain itself.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "the Scripture"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "Scripture is, in a great measure, its own evidence and proves itself, for it is light.",
+      "modality": "assertion",
+      "strength": "in a great measure",
+      "referents": [
+        "the Scripture",
+        "it"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "See how easily such mistakes are set right by the word of Christ.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "such mistakes",
+        "the word of Christ",
+        "Christ"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "Scripture language is the safest channel for Scripture truth: the words which the Holy Ghost teaches (1 Cor 2:13).",
+      "modality": "assertion",
+      "strength": "safest",
+      "referents": [
+        "Scripture language",
+        "the Holy Ghost"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "Those who cannot agree on the same technical terms and how to apply them may still agree in the same Scripture terms.",
+      "modality": "assertion",
+      "strength": "yet",
+      "referents": [
+        "Those who cannot agree"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "Such people may still agree to love one another.",
+      "modality": "assertion",
+      "strength": "yet",
+      "referents": [
+        "Those who cannot agree"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "warn",
+      "detail": "in the original, not in the modern text: glorify"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"What is this to us?\"; \"the words which the Holy Ghost teaches\""
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Sufferings, pains, and death will seem frightening even to the experienced Christian. But in the hope of glorifying God, of leaving a sinful world, and of being present with his Lord, he becomes ready to obey the Redeemer's call and to follow Him through death to glory. It is the will of Christ that his disciples should mind their own duty and not be curious about future events, whether concerning themselves or others. There are many things we are inclined to be anxious about that are nothing to us. Other people's affairs are nothing to us to meddle in; we must work quietly and mind our own business. Many curious questions are asked about the counsels of God and the state of the unseen world, and about these we may say, What is this to us? And if we attend to the duty of following Christ, we will find neither heart nor time to meddle with what does not belong to us. How little any unwritten traditions are to be relied on! Let Scripture be its own interpreter and explain itself, as it is, in a great measure, its own evidence and proves itself, for it is light. See how easily such mistakes are set right by the word of Christ. Scripture language is the safest channel for Scripture truth: the words which the Holy Ghost teaches, 1Co 2:13. Those who cannot agree on the same technical terms and how to apply them may still agree in the same Scripture terms, and agree to love one another.",
+      "modernizer_packet_hash": "6c8366567daeff1eac61cc80b5d61f87e422b9332bead3e214ce1aee8f167b75",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -43,10 +756,13 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",

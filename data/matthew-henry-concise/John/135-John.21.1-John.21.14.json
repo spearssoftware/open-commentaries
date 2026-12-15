@@ -41,15 +41,1348 @@
       "kjv_text": "And he said unto them, Cast the net on the right side of the ship, and ye shall find. They cast therefore, and now they were not able to draw it for the multitude of fishes.",
       "bsb_text": "He told them, “Cast the net on the right side of the boat, and you will find some.” So they cast it there, and they were unable to haul it in because of the great number of fish.",
       "bsb_note": null
+    },
+    {
+      "span": "It is the Lord",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "food convenient",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "not want any good thing",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "grace sufficient",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "acknowledge God in all their ways",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "396337813eef77d576bd2877baa8c1238d844604cbb3879ad08df17e7fde4f0f",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ makes himself known to his people, usually in his ordinances.",
+          "modality": "assertion",
+          "strength": "usually",
+          "referents": [
+            "Christ",
+            "his people"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "But sometimes he visits them by his Spirit while they are busy with their work.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "It is good for Christ's disciples to be together in ordinary company and ordinary work.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the disciples of Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The time for them to begin their work had not yet come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "their"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They would help support themselves and not be a burden to anyone.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ chooses to make himself known to his people when they are most at a loss.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "Christ",
+            "his people"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He knows what his people need in this life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "his people"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He has promised them not only enough grace but also the food they need.",
+          "modality": "assertion",
+          "strength": "not only",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "God's providence reaches even the smallest things.",
+          "modality": "assertion",
+          "strength": "most minute",
+          "referents": [
+            "Divine Providence"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Those who acknowledge God in all their ways are happy.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "those"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Those who are humble, diligent, and patient will be crowned, even if their efforts are thwarted.",
+          "modality": "promise",
+          "strength": "shall",
+          "referents": [
+            "those who are humble, diligent, and patient"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "They sometimes live to see their affairs turn out well after many struggles.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Nothing is lost by following Christ's orders; doing so is casting the net on the right side of the ship.",
+          "modality": "assertion",
+          "strength": "nothing",
+          "referents": [
+            "Christ's orders"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Jesus shows himself to his people by doing for them what no one else can do, and things they did not expect.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "his people"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He would make sure that those who left everything for him would not lack any good thing.",
+          "modality": "assertion",
+          "strength": "any",
+          "referents": [
+            "he",
+            "those who left all for him"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Later favours are meant to remind us of earlier favours, so that bread already eaten is not forgotten.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "latter favours",
+            "former favours"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "The disciple whom Jesus loved was the first to say, It is the Lord.",
+          "modality": "assertion",
+          "strength": "first",
+          "referents": [
+            "he whom Jesus loved"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "John had kept closest to his Master in his sufferings, and he recognized him soonest.",
+          "modality": "assertion",
+          "strength": "most closely; soonest",
+          "referents": [
+            "John",
+            "his Master"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Peter was the most zealous, and he reached Christ first.",
+          "modality": "assertion",
+          "strength": "most; first",
+          "referents": [
+            "Peter",
+            "Christ"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "How differently God hands out his gifts!",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "Believers may differ in how they honour Christ, yet all of them may be accepted by him.",
+          "modality": "assertion",
+          "strength": "all; may",
+          "referents": [
+            "believers",
+            "him"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "Others stay in the ship, drag the net, and bring the fish to shore.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "others"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Such people should not be blamed as worldly, because in their own places they serve Christ just as truly as the others do.",
+          "modality": "exhortation",
+          "strength": "as truly",
+          "referents": [
+            "such persons",
+            "they"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "The Lord Jesus had food ready for them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Lord Jesus",
+            "them"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "We need not be curious about where this food came from.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we",
+            "this"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "We may take comfort in Christ's care for his disciples.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ",
+            "his disciples"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "Though there were so many fish, and such large ones, they lost none and did not damage their net.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "The net of the gospel has gathered multitudes, yet it is as strong as ever to bring souls to God.",
+          "modality": "assertion",
+          "strength": "as strong as ever",
+          "referents": [
+            "the net of the gospel"
+          ],
+          "sentences": [
+            20
+          ]
+        }
+      ],
+      "quote_spans": [
+        "net on the right side of the ship",
+        "It is the Lord",
+        "food convenient",
+        "not want any good thing"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "396337813eef77d576bd2877baa8c1238d844604cbb3879ad08df17e7fde4f0f",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ makes himself known to his people, usually in his ordinances.",
+          "modality": "assertion",
+          "strength": "usually",
+          "referents": [
+            "Christ",
+            "his people"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "But sometimes he visits them by his Spirit while they are busy at their work.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "It is good for Christ's disciples to be together in ordinary company and ordinary work.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the disciples of Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The time for them to begin their work had not yet come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "their"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They would help support themselves and not be a burden to anyone.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ's time to make himself known to his people is when they are most at a loss.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "Christ",
+            "his people"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He knows his people's bodily needs.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "his people"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He has promised them not only grace sufficient but also food convenient.",
+          "modality": "promise",
+          "strength": "not only",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "God's Providence reaches even to the smallest things.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "Divine Providence"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Those who acknowledge God in all their ways are happy.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "those"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Those who are humble, diligent, and patient will be crowned, even though their labours may be thwarted.",
+          "modality": "promise",
+          "strength": "shall",
+          "referents": [
+            "those who are humble, diligent, and patient"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "They sometimes live to see their affairs turn out happily after many struggles.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Nothing is lost by following Christ's orders; doing so is casting the net on the right side of the ship.",
+          "modality": "assertion",
+          "strength": "nothing",
+          "referents": [
+            "Christ's orders"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Jesus shows himself to his people by doing for them what no one else can do, and things they did not expect.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "his people"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He would make sure that those who left everything for him would not lack any good thing.",
+          "modality": "assertion",
+          "strength": "any",
+          "referents": [
+            "he",
+            "those who left all for him"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Later favours are meant to remind us of earlier favours, so that bread already eaten is not forgotten.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "latter favours",
+            "former favours"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "The disciple whom Jesus loved was the first to say, It is the Lord.",
+          "modality": "assertion",
+          "strength": "first",
+          "referents": [
+            "he whom Jesus loved"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "John had clung most closely to his Master in his sufferings, and recognized him soonest.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "John",
+            "his Master"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Peter was the most zealous, and reached Christ first.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "Peter",
+            "Christ"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "How differently God gives out his gifts, and how different some believers may be from others in the way they honour Christ!",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "some believers and others"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "Yet they may all be accepted by him.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "they",
+            "him"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "Others stay in the ship, drag the net, and bring the fish to shore.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "others"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Such people ought not to be blamed as worldly, for in their places they are serving Christ just as truly as the others.",
+          "modality": "exhortation",
+          "strength": "as truly",
+          "referents": [
+            "such persons",
+            "they",
+            "the others"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "The Lord Jesus had food ready for them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Lord Jesus",
+            "them"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "We need not be curious to ask where this food came from.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we",
+            "this"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "But we may take comfort in Christ's care for his disciples.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ",
+            "his disciples"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "Although there were so many fish, and such large ones, they lost none and did not damage their net.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "The net of the gospel has gathered multitudes, yet it is as strong as ever to bring souls to God.",
+          "modality": "assertion",
+          "strength": "as strong as ever",
+          "referents": [
+            "the net of the gospel"
+          ],
+          "sentences": [
+            20
+          ]
+        }
+      ],
+      "quote_spans": [
+        "net on the right side of the ship",
+        "It is the Lord",
+        "grace sufficient",
+        "food convenient",
+        "acknowledge God in all their ways"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ makes himself known to his people, usually in his ordinances.",
+      "modality": "assertion",
+      "strength": "usually",
+      "referents": [
+        "Christ",
+        "his people"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "But sometimes he visits them by his Spirit while they are busy with their work.",
+      "modality": "assertion",
+      "strength": "sometimes",
+      "referents": [
+        "he",
+        "them"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "It is good for Christ's disciples to be together in ordinary company and ordinary work.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the disciples of Christ"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "The time for them to begin their work had not yet come.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "their"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "They would help support themselves and not be a burden to anyone.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "they"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Christ chooses to make himself known to his people when they are most at a loss.",
+      "modality": "assertion",
+      "strength": "most",
+      "referents": [
+        "Christ",
+        "his people"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "He knows what his people need in this life.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "his people"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "He has promised them not only enough grace but also the food they need.",
+      "modality": "assertion",
+      "strength": "not only",
+      "referents": [
+        "he",
+        "them"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "He has promised them not only grace sufficient but also food convenient.",
+        "modality": "promise",
+        "strength": "not only"
+      }
+    },
+    {
+      "n": 9,
+      "text": "He knows his people's bodily needs.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "his people"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "God's providence reaches even the smallest things.",
+      "modality": "assertion",
+      "strength": "most minute",
+      "referents": [
+        "Divine Providence"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "God's Providence reaches even to the smallest things.",
+        "modality": "assertion",
+        "strength": "most"
+      }
+    },
+    {
+      "n": 11,
+      "text": "Those who acknowledge God in all their ways are happy.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "those"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "Those who are humble, diligent, and patient will be crowned, even if their efforts are thwarted.",
+      "modality": "promise",
+      "strength": "shall",
+      "referents": [
+        "those who are humble, diligent, and patient"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "They sometimes live to see their affairs turn out well after many struggles.",
+      "modality": "assertion",
+      "strength": "sometimes",
+      "referents": [
+        "they"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "Nothing is lost by following Christ's orders; doing so is casting the net on the right side of the ship.",
+      "modality": "assertion",
+      "strength": "nothing",
+      "referents": [
+        "Christ's orders"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "Jesus shows himself to his people by doing for them what no one else can do, and things they did not expect.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Jesus",
+        "his people"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "He would make sure that those who left everything for him would not lack any good thing.",
+      "modality": "assertion",
+      "strength": "any",
+      "referents": [
+        "he",
+        "those who left all for him"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 17,
+      "text": "Later favours are meant to remind us of earlier favours, so that bread already eaten is not forgotten.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "latter favours",
+        "former favours"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "The disciple whom Jesus loved was the first to say, It is the Lord.",
+      "modality": "assertion",
+      "strength": "first",
+      "referents": [
+        "he whom Jesus loved"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 19,
+      "text": "John had kept closest to his Master in his sufferings, and he recognized him soonest.",
+      "modality": "assertion",
+      "strength": "most closely; soonest",
+      "referents": [
+        "John",
+        "his Master"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "John had clung most closely to his Master in his sufferings, and recognized him soonest.",
+        "modality": "assertion",
+        "strength": "most"
+      }
+    },
+    {
+      "n": 20,
+      "text": "Peter was the most zealous, and he reached Christ first.",
+      "modality": "assertion",
+      "strength": "most; first",
+      "referents": [
+        "Peter",
+        "Christ"
+      ],
+      "sentences": [
+        14
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Peter was the most zealous, and reached Christ first.",
+        "modality": "assertion",
+        "strength": "most"
+      }
+    },
+    {
+      "n": 21,
+      "text": "How differently God hands out his gifts!",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "God"
+      ],
+      "sentences": [
+        15
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 22,
+      "text": "Believers may differ in how they honour Christ, yet all of them may be accepted by him.",
+      "modality": "assertion",
+      "strength": "all; may",
+      "referents": [
+        "believers",
+        "him",
+        "they"
+      ],
+      "sentences": [
+        15
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Yet they may all be accepted by him.",
+        "modality": "assertion",
+        "strength": "all"
+      }
+    },
+    {
+      "n": 23,
+      "text": "How differently God gives out his gifts, and how different some believers may be from others in the way they honour Christ!",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "God",
+        "some believers and others"
+      ],
+      "sentences": [
+        15
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 24,
+      "text": "Others stay in the ship, drag the net, and bring the fish to shore.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "others"
+      ],
+      "sentences": [
+        16
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 25,
+      "text": "Such people should not be blamed as worldly, because in their own places they serve Christ just as truly as the others do.",
+      "modality": "exhortation",
+      "strength": "as truly",
+      "referents": [
+        "such persons",
+        "they",
+        "the others"
+      ],
+      "sentences": [
+        16
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 26,
+      "text": "The Lord Jesus had food ready for them.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Lord Jesus",
+        "them"
+      ],
+      "sentences": [
+        17
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 27,
+      "text": "We need not be curious about where this food came from.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "we",
+        "this"
+      ],
+      "sentences": [
+        18
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 28,
+      "text": "We may take comfort in Christ's care for his disciples.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "we",
+        "Christ",
+        "his disciples"
+      ],
+      "sentences": [
+        18
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 29,
+      "text": "Though there were so many fish, and such large ones, they lost none and did not damage their net.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "they"
+      ],
+      "sentences": [
+        19
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 30,
+      "text": "The net of the gospel has gathered multitudes, yet it is as strong as ever to bring souls to God.",
+      "modality": "assertion",
+      "strength": "as strong as ever",
+      "referents": [
+        "the net of the gospel"
+      ],
+      "sentences": [
+        20
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"It is the Lord\"; \"food convenient\"; \"not want any good thing\"; \"grace sufficient\"; \"acknowledge God in all their ways\""
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ makes himself known to his people, usually in his ordinances; but sometimes by his Spirit he visits them while they are busy with their work. It is good for the disciples of Christ to be together in their ordinary way of life and their ordinary work. The hour for them to begin to act had not yet come. They would help to support themselves, and not be a burden to anyone. Christ's time for making himself known to his people is when they are most at a loss. He knows the needs of his people in this life, and has promised them not only grace sufficient, but also food convenient. Divine Providence reaches to the very smallest things, and those are happy who acknowledge God in all their ways. Those who are humble, diligent, and patient will be crowned, even though their efforts may be thwarted; they sometimes live to see their affairs take a happy turn after many struggles. And nothing is lost by following Christ's orders; it is casting the net on the right side of the ship. Jesus shows himself to his people by doing for them what no one else can do, and things they did not expect. He would make sure that those who left all for him should not want any good thing. And later favours are meant to bring earlier favours to mind, so that bread already eaten is not forgotten. He whom Jesus loved was the first to say, It is the Lord. John had clung most closely to his Master in his sufferings, and he recognized him soonest. Peter was the most zealous, and reached Christ first. How variously God hands out his gifts, and how much difference there may be between some believers and others in the way they honour Christ, yet they all may be accepted by him! Others stay in the ship, drag the net, and bring the fish to shore, and such people ought not to be blamed as worldly; for in their places they are as truly serving Christ as the others are. The Lord Jesus had provision ready for them. We need not be curious to ask where this came from; but we may take comfort in Christ's care for his disciples. Although there were so many fish, and such large ones, they lost none and did not damage their net. The net of the gospel has gathered in multitudes, yet it is as strong as ever to bring souls to God.",
+      "modernizer_packet_hash": "f54ef2a20f53efdb9913415b10c1e953d7bb80d4c59fc40f1eff7fefc5c91294",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -58,10 +1391,13 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
