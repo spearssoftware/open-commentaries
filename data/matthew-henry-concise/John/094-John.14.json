@@ -161,9 +161,9 @@
       "disputed": false
     }
   ],
-  "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_heading": "Chapter Outline",
+  "modern_text": "Christ comforts his disciples. (1-11)\n\nHe comforts his disciples further. (12-17)\n\nHe comforts his disciples still further. (18-31)",
+  "text_hash": "fdbb1ddf94019e8e5d56ae645deaa7db9c31d13eb10a3d4e145a90b1de3ce2a1",
   "code_checks": [
     {
       "check": "references",
@@ -221,27 +221,51 @@
       "modernizer_packet_hash": "980ae83b156518ed95e8bf8b8fb235da9b834663af5a18e2d0d4ddd026a510de",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "a97a3ca6f684fb2f72b23940c1af27f316b6a183167d88c663e7e149e8955bb0",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T04:54:22.536Z"
   }
 }
