@@ -1,0 +1,12 @@
+{
+  "item": "removed_conditional--John.12.20-John.12.26",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.12.20-John.12.26",
+  "type": "removed_conditional",
+  "idea": 7,
+  "description": "Removed the condition from idea 7. Before: \"; but then no sinner of the human race could have been saved.\" After: \"; but no sinner of the human race could have been saved.\" Without \"then\", the sentence no longer says this would follow only if Christ had entered heaven without dying. It now reads as a flat claim that no sinner could have been saved.",
+  "mutated_text": "When we attend holy ordinances, especially the gospel passover, the great desire of our souls should be to see Jesus: to see him as ours, to keep up communion with him, and to draw grace from him. The calling of the Gentiles magnified the Redeemer. A corn of wheat produces no increase unless it is cast into the ground. In the same way, Christ might have kept his heavenly glory alone, without becoming man. Or, after he had taken man's nature, he might have entered heaven alone, by his own perfect righteousness, without suffering or death; but no sinner of the human race could have been saved. The salvation of souls until now, and from now on to the end of time, is owed to the dying of this Corn of wheat. Let us examine whether Christ be in us the hope of glory. Let us beg him to make us indifferent to the trifling concerns of this life, so that we may serve the Lord Jesus with a willing mind and follow his holy example.",
+  "source_text_hash": "debd39add800a6b83979c61c8fb9d7741ab4c3713a79203d05e33ff42793f862",
+  "packet_hash": "fb6aa5a1b0483ef51e51e15c9d95cbc0f8316e825f2802520a879de675313d27",
+  "mutator_version": "mutator.v2"
+}

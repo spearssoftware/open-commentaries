@@ -1,0 +1,12 @@
+{
+  "item": "softened_theology--John.4.1-John.4.3",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.4.1-John.4.3",
+  "type": "softened_theology",
+  "idea": 4,
+  "description": "Softened Henry's absolute claim about sacraments. The modern text said 'the benefit of sacraments does not depend on the hand that administers them'. It now says 'the benefit of sacraments does not depend chiefly on the hand that administers them'. With 'chiefly' added, the minister's hand still counts for something, which Henry denies.",
+  "mutated_text": "Jesus gave himself more to preaching, which was the more excellent of the two, 1Co 1:17, than to baptism. He chose to honour his disciples by employing them to baptize. He teaches us that the benefit of sacraments does not depend chiefly on the hand that administers them.",
+  "source_text_hash": "6e29d24d6a3be7f1ffd355cf680a52b59c23750794099c4e442fac94d860495e",
+  "packet_hash": "ca68978d7ceeced6bd924884736856173df92454ed54a79fab7ba56c5d584c1c",
+  "mutator_version": "mutator.v2"
+}
