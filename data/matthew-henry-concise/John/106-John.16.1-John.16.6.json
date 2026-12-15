@@ -393,6 +393,11 @@
         "text": "People who are real enemies of God's service can pretend to be zealous for it.",
         "modality": "assertion",
         "strength": "possible"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "possible",
+        "note": "'It is possible for...' states a possibility as fact. It is not a warning or a hedge beyond 'possible'."
       }
     },
     {
@@ -556,6 +561,11 @@
         "text": "It is the common fault and folly of melancholy Christians to look only at the dark side of the cloud and to turn a deaf ear to the voice of joy and gladness.",
         "modality": "warning",
         "strength": "only"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "common",
+        "note": "Henry describes a 'common fault and folly'. It is descriptive, and the rebuke is only implied. 'only' limits the look itself and is not the strength of the claim."
       }
     },
     {
@@ -613,6 +623,11 @@
         "text": "Nothing hinders our joy in God more than love of the world and the worldly sorrow that comes from it.",
         "modality": "warning",
         "strength": "Nothing more"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "Nothing more",
+        "note": "A comparative assertion that nothing hinders joy in God more. It has no imperative or warning form."
       }
     },
     {
@@ -634,8 +649,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Our Lord Jesus told his disciples ahead of time about the trouble to come, intending that the terror would not take them by surprise. It is possible for those who are real enemies of God's service to pretend zeal for it. This does not lessen the sin of the persecutors; wicked deeds will never be changed by putting the name of God on them. As Jesus did in his sufferings, so his followers should do in theirs: look to the fulfilling of Scripture. He did not tell them sooner, because he was with them to teach, guide, and comfort them; at that time they did not need this promise of the Holy Spirit's presence. It will silence us to ask where troubles come from. It will satisfy us to ask where they are going, for we know they work for good. It is the common fault and folly of melancholy Christians to look only on the dark side of the cloud, and to turn a deaf ear to the voice of joy and gladness. What filled the disciples' hearts with sorrow was too great a desire for this present life. Nothing hinders our joy in God more than the love of the world, and the sorrow of the world that comes from it.",
+  "text_hash": "09aec3e6e91a5614a27788328a6cdf615471aca68150694c1072b77f90fe66ca",
   "code_checks": [
     {
       "check": "references",
@@ -665,7 +680,8 @@
     {
       "check": "names_and_numbers",
       "result": "warn",
-      "detail": "missing: Whence, Whither"
+      "detail": "missing: Whence, Whither",
+      "checker_ruling": "accepted"
     },
     {
       "check": "length_ratio",
@@ -704,27 +720,111 @@
       "modernizer_packet_hash": "abca9e3b1dd6486ff7e3ef7e66c35edcce9637652cfc647e7ef271336cff46a7",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "c04205e84a686d6b4d8dfd3ab3845eb2f4d28b32a3c26f43733eaa2768d5d1d4",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": "'too great a desire for this present life' renders 'affection for' with a replacement the glossary allows. It keeps the sense of excessive attachment to this life."
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T15:31:35.630Z"
   }
 }
