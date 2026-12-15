@@ -16,13 +16,308 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "0f189d57933412158d0d57cdf5c7c1e395e8500213db174381a5b651bb865f57",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord publicly proclaimed that everyone who believed on him as his true disciple did not believe on him only, but also on the Father who sent him.",
+          "modality": "assertion",
+          "strength": "every one",
+          "referents": [
+            "Our Lord",
+            "every one who believed on him",
+            "the Father who sent him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Seeing the glory of the Father in Jesus, we learn to obey, love, and trust in him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Jesus",
+            "the Father",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "By looking daily to Him who came as a Light into the world, we are more and more freed from the darkness of ignorance, error, sin, and misery.",
+          "modality": "assertion",
+          "strength": "more and more",
+          "referents": [
+            "we",
+            "Him, who came a Light into the world"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "By looking daily to him, we learn that the command of God our Saviour is everlasting life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "God our Saviour"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "But the same word will seal the condemnation of all who despise it or neglect it.",
+          "modality": "warning",
+          "strength": "all",
+          "referents": [
+            "the same word",
+            "all who despise it, or neglect it"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "0f189d57933412158d0d57cdf5c7c1e395e8500213db174381a5b651bb865f57",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord publicly proclaimed that everyone who believed on him as his true disciple did not believe on him only, but on the Father who sent him.",
+          "modality": "assertion",
+          "strength": "every one",
+          "referents": [
+            "Our Lord",
+            "every one who believed on him",
+            "the Father who sent him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Seeing the glory of the Father in Jesus, we learn to obey, love, and trust in him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Jesus",
+            "the Father",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "By looking daily to Him who came into the world as a Light, we are more and more freed from the darkness of ignorance, error, sin, and misery.",
+          "modality": "assertion",
+          "strength": "more and more",
+          "referents": [
+            "we",
+            "Him, who came a Light into the world"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "We learn that the command of God our Saviour is everlasting life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "God our Saviour"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "But the same word will seal the condemnation of all who despise it or neglect it.",
+          "modality": "warning",
+          "strength": "all",
+          "referents": [
+            "the same word",
+            "all who despise it, or neglect it"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Our Lord publicly proclaimed that everyone who believed on him as his true disciple did not believe on him only, but also on the Father who sent him.",
+      "modality": "assertion",
+      "strength": "every one",
+      "referents": [
+        "Our Lord",
+        "every one who believed on him",
+        "the Father who sent him"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Seeing the glory of the Father in Jesus, we learn to obey, love, and trust in him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "we",
+        "Jesus",
+        "the Father",
+        "him"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "By looking daily to Him who came as a Light into the world, we are more and more freed from the darkness of ignorance, error, sin, and misery.",
+      "modality": "assertion",
+      "strength": "more and more",
+      "referents": [
+        "we",
+        "Him, who came a Light into the world"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "By looking daily to him, we learn that the command of God our Saviour is everlasting life.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "we",
+        "God our Saviour"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "But the same word will seal the condemnation of all who despise it or neglect it.",
+      "modality": "warning",
+      "strength": "all",
+      "referents": [
+        "the same word",
+        "all who despise it, or neglect it"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "warn",
+      "detail": "missing: one"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.98 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Our Lord publicly declared that everyone who believed in him as his true disciple did not believe in him only, but in the Father who sent him. Seeing the glory of the Father in Jesus, we learn to obey, love, and trust in him. By looking daily to Him who came as a Light into the world, we are freed more and more from the darkness of ignorance, error, sin, and misery; we learn that the command of God our Saviour is everlasting life. But the same word will seal the condemnation of all who despise it or neglect it.",
+      "modernizer_packet_hash": "f406554641d31d2f054509b228ea9fbe2132e84e5bd1a6d5dd8d1f0a22882ed5",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -31,10 +326,13 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",

@@ -15,13 +15,212 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "38ed75cc0f48a0ab7b18a1b8c7fef6fbd3b34b7272c9b734e23de5e070c8f87d",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ washes the disciples' feet (verses 1-17).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the disciples"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The treachery of Judas is foretold (verses 18-30).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Judas"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ commands the disciples to love one another (verses 31-38).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the disciples"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "38ed75cc0f48a0ab7b18a1b8c7fef6fbd3b34b7272c9b734e23de5e070c8f87d",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ washes the disciples' feet (verses 1-17).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the disciples"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The treachery of Judas is foretold (verses 18-30).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Judas"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ commands the disciples to love one another (verses 31-38).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the disciples"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ washes the disciples' feet (verses 1-17).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "the disciples"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "The treachery of Judas is foretold (verses 18-30).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Judas"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Christ commands the disciples to love one another (verses 31-38).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "the disciples"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.02 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": "Chapter Outline",
+      "modern_text": "Christ washes the disciples' feet. (1-17)\n\nThe treachery of Judas is foretold. (18-30)\n\nChrist commands the disciples to love one another. (31-38)",
+      "modernizer_packet_hash": "0c5f1117980901d69b033ff60e4e77017d2b8c79a60372ec3e447d1c9bb79ae6",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -30,10 +229,13 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
