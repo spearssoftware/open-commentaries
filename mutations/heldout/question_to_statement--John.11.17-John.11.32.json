@@ -1,0 +1,12 @@
+{
+  "item": "question_to_statement--John.11.17-John.11.32",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.11.17-John.11.32",
+  "type": "question_to_statement",
+  "idea": 15,
+  "description": "Turned Henry's self-examining question into a statement. Before: 'we should ask ourselves: Do we believe this truth?' After: 'we should remind ourselves that we believe this truth.' Henry tells the reader to test whether they believe. The new wording assumes they already do.",
+  "mutated_text": "This was a house where the fear of God was, and on which his blessing rested; yet it was made a house of mourning. Grace will keep sorrow from the heart, but not from the house. When God, by his grace and providence, is coming toward us with mercy and comfort, we should go out to meet him, as Martha did, by faith, hope, and prayer. When Martha went to meet Jesus, Mary sat still in the house. This disposition had earlier been an advantage to her, when it put her at Christ's feet to hear his word; but in the day of affliction, the same disposition inclined her to melancholy. It is wise for us to watch against the temptations of our natural dispositions, and to make use of their advantages. When we do not know what in particular to ask for or expect, let us leave ourselves to God; let him do as seemeth him good. To enlarge Martha's expectations, our Lord declared himself to be the Resurrection and the Life. In every sense he is the Resurrection: its source, its substance, its first-fruits, its cause. The redeemed soul lives after death in happiness; and after the resurrection, both body and soul are kept from all evil forever. When we have read or heard the word of Christ about the great things of the other world, we should remind ourselves that we believe this truth. The crosses and comforts of this present time would not make as deep an impression on us as they do, if we believed the things of eternity as we ought. When Christ our Master comes, he calls for us. He comes in his word and ordinances, and calls us to them, calls us by them, calls us to himself. Those who, in a day of peace, set themselves at Christ's feet to be taught by him may, in a day of trouble, cast themselves at his feet with comfort, to find favour with him.",
+  "source_text_hash": "ac0593b33a33aa921a0ab59c9c307b4205df8d89dd5f0692833ed507ea8912ab",
+  "packet_hash": "31a905f2c997eead1d556757d1d6a598b04d471675a39dc73b7cf06b14fba5c1",
+  "mutator_version": "mutator.v2"
+}

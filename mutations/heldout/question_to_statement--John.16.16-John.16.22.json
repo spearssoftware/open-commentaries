@@ -1,0 +1,12 @@
+{
+  "item": "question_to_statement--John.16.16-John.16.22",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.16.16-John.16.22",
+  "type": "question_to_statement",
+  "idea": 10,
+  "description": "Turned Henry's closing rhetorical question into a flat statement. Before: \"Where now is the joy of the murderers of our Lord, and the sorrow of his friends?\" After: \"The joy of the murderers of our Lord, and the sorrow of his friends, have now both passed away.\"",
+  "mutated_text": "It is good to consider how near our seasons of grace are to their end, so that we may be stirred to make good use of them. But the sorrows of the disciples would soon be turned into joy, as a mother's sorrows are when she sees her infant. The Holy Spirit would be their Comforter, and neither men nor devils, neither sufferings in life nor in death, would ever take their joy from them. Believers have joy or sorrow according to their sight of Christ and the signs of his presence. Sorrow is coming on the ungodly, and nothing can lessen it; the believer is an heir to joy that no one can take away. The joy of the murderers of our Lord, and the sorrow of his friends, have now both passed away.",
+  "source_text_hash": "d42858e9c83ca50b0dae290cd3f9afdc63deb56d223be5b67b3343605ed3770f",
+  "packet_hash": "3ef0faeeb8f98d6fcd88eca59e2246d40b082e374aedb8a20c65735f0506abe7",
+  "mutator_version": "mutator.v2"
+}
