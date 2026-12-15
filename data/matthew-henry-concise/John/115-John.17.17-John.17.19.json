@@ -795,6 +795,95 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "Christ next prayed for the disciples, that they might not only be kept from evil but also be made good. It is the prayer of Jesus for all who are his, that they may be made holy. Even disciples must pray for sanctifying grace. The means of giving this grace is \"through thy truth, thy word is truth.\" Sanctify them: set them apart for yourself and your service. Acknowledge them in their office; let your hand go with them. Jesus entirely devoted himself to his undertaking and to all the parts of it, especially to offering himself up without spot to God, by the eternal Spirit. The real holiness of all true Christians is the fruit of Christ's death, by which the gift of the Holy Ghost was purchased; he gave himself for his church, to sanctify it. If our views do not have this effect on us, they are not Divine truth, or we do not receive them by a living and a working faith, but as mere ideas.",
+      "modernizer_packet_hash": "7310beeab2424d7e19b8c9f1e7b6c00477cbba883b445829f016c620a6cd65a1",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "15c0fcc91845724b4d51196556ceb8ffc9f7d3e0ac758caff4bd24f9390e1b6f",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'Acknowledge them in their office' renders 'Own them in the office' in the older sense of 'own' (acknowledge). 'their' for 'the' keeps the same referent."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": "'mere ideas' renders 'mere notions' with the glossary sense. The conditional and the either/or structure are kept."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

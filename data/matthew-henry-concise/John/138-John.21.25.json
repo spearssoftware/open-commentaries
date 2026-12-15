@@ -701,6 +701,97 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "Only a small part of the actions of Jesus had been written down. But let us bless God for all that is in the Scriptures, and be thankful that there is so much in so small a space. Enough is recorded to direct our faith and regulate our practice; more would have been unnecessary. Much of what is written is overlooked, much is forgotten, and much is made the subject of doubtful disputes. We may, however, look forward to the joy we will receive in heaven from a more complete knowledge of all Jesus did and said, and also of how his providence and grace were carried out in his dealings with each of us. May this be our happiness. These are written that ye might believe that Jesus is the Christ, the Son of God; and that believing ye might have life through his name, ch. 20:31.",
+      "modernizer_packet_hash": "ca1b549bf861d86f941ea16a166c06572ff7593f7fac0dc804e244b03b72a090",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "f9585a6e8a3839c3e69746250eaee2ece4f430a81a4eea5d27a0952419dd2d4d",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "'how his providence and grace were carried out in his dealings with each of us' keeps the sense of Henry's 'the conduct of his providence and grace'. 'his' is left unresolved, as in the original."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "The text barely departs from the original, so 'regulate our practice' still reads a little stiffly. The archaic 'ye' is acceptable because it sits inside a verbatim Scripture quotation.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],

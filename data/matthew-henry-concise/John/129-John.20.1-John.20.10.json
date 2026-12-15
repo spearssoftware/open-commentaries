@@ -850,6 +850,100 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "If Christ had given his life as a ransom and had not taken it back again, it would not have been clear that his giving it was accepted as satisfaction. It was a great trial to Mary that the body was gone. Weak believers often complain about what is really a just ground of hope and a reason for joy. It is good when those who are honoured more than others with the privileges of disciples are more active than others in the duty of disciples, more willing to take pains and run risks in a good work. We must do our best, and neither envy those who can do better nor despise those who do as well as they can, even though they come behind. The disciple whom Jesus loved in a special way, and who therefore loved Jesus in a special way, was foremost. The love of Christ will make us abound in every duty more than anything else. The one who was behind was Peter, who had denied Christ. A sense of guilt holds us back in the service of God. As yet the disciples did not know the Scripture, that Christ must rise again from the dead.",
+      "modernizer_packet_hash": "46c13ef3a06c67803dff644840f1b6db07421d98a5978f51673c12ddb08ded82",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "1d937c89a424dcba04a1b8801fdbdd77d2ecb993554ffba9a393d85f116667aa",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": "'it would not have been clear' renders 'it would not have appeared' faithfully; the condition is kept."
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "'often' and 'really' are both kept."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "Kept inside the 'It is good when' clause, as Henry has it."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "'come behind' is kept."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "'who therefore loved Jesus in a special way' keeps the causal 'therefore'."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "'was foremost' is kept."
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": "'holds us back' is equivalent to 'hinders'."
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": "'As yet ... did not know the Scripture, that Christ must rise again from the dead' keeps 'as yet' and the quotation word for word."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

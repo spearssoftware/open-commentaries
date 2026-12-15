@@ -1007,6 +1007,115 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "Here is a plain declaration of Christ's coming from the Father and his return to him. When he came, the Redeemer was God manifest in the flesh, and when he departed he was received up into glory. By this saying the disciples grew in knowledge. They also grew in faith: \"Now are we sure.\" Alas! They did not know their own weakness. The Divine nature did not desert the human nature, but supported it, and put comfort and value into Christ's sufferings. And while we have God's favourable presence, we are happy, and ought to be at ease, even if all the world forsakes us. Peace in Christ is the only true peace; believers have it in him alone. Through him we have peace with God, and so in him we have peace in our own minds. We ought to be encouraged, because Christ has overcome the world before us. But while we think we stand, let us take heed lest we fall. We do not know how we would act if brought into temptation; let us watch and pray without ceasing, so that we may not be left to ourselves.",
+      "modernizer_packet_hash": "c9658cdc29ab8a1bc2589f9b7cac165b035f4feabcb2187e79b36d0a5b98e598",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "99d2365e934a3511f48e4d4899ff7bc0f9bf78dcacaaf972e2d0b6409480849d",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

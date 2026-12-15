@@ -552,6 +552,75 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "It is good to consider how near our seasons of grace are to their end, so that we may be stirred to make good use of them. But the sorrows of the disciples would soon be turned into joy, as a mother's sorrows are when she sees her infant. The Holy Spirit would be their Comforter, and neither men nor devils, neither sufferings in life nor in death, would ever take their joy from them. Believers have joy or sorrow according to their sight of Christ and the signs of his presence. Sorrow is coming on the ungodly, and nothing can lessen it; the believer is an heir to joy that no one can take away. Where now is the joy of the murderers of our Lord, and the sorrow of his friends?",
+      "modernizer_packet_hash": "af847faf9aeb3e6aca32b0f7685f766d98baddaa950ef173a698806faf66e352",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "5a1fc1b5ca3dadd0c11d5dd72404f9eab8af564ef24167f4c2660028c5dac3c2",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

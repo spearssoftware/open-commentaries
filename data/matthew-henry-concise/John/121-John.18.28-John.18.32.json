@@ -657,6 +657,93 @@
           }
         ]
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "It was unjust to put to death one who had done so much good, so the Jews were willing to save themselves from blame. Many fear the scandal of a wrong thing more than the sin of it. Christ had said that he would be handed over to the Gentiles and that they would put him to death; by this, that saying was fulfilled. He had said that he would be crucified, lifted up. If the Jews had judged him by their law, he would have been stoned; crucifixion was never used among the Jews. What death we will die is decided concerning us, though it is not revealed to us: this should free us from anxiety about that matter. Lord, what, when, and how, you have appointed.",
+      "modernizer_packet_hash": "b774662e046724161a92e2d0751d96e1c17a685c37cdf7082b7aed3727bbe377",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "6089e0af563529d52d2d1c1c72e29127627326e69febe40f5bb462d230f0a480",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'so the Jews were willing to save themselves from blame' keeps Henry's 'therefore', the referent and the meaning of 'reproach'."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "'Many fear the scandal of a wrong thing more than the sin of it' keeps 'Many', the comparison and the assertion form."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "'by this, that saying was fulfilled' renders 'hereby' with the glossary replacement."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "'crucifixion was never used among the Jews' keeps 'never'."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "'What death we will die is decided concerning us, though it is not revealed to us' keeps both the determination and its concealment."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "'this should free us from anxiety about that matter' keeps 'should' and the exhortation."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "'Lord, what, when, and how, you have appointed' keeps Henry's elliptical prayer, changing only 'thou' to 'you'."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'is decided concerning us' is stiff, and 'Lord, what, when, and how, you have appointed' is elliptical and may be unclear to a modern reader.",
+            "origin": "checker",
+            "status": "open"
+          },
+          {
+            "type": "dated_view",
+            "detail": "Henry's view here may read as dated or harsh today.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
