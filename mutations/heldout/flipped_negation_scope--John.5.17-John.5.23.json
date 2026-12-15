@@ -1,0 +1,12 @@
+{
+  "item": "flipped_negation_scope--John.5.17-John.5.23",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.5.17-John.5.23",
+  "type": "flipped_negation_scope",
+  "idea": 8,
+  "description": "Moved the negation from the predicate to the quantifier. Before: 'And every one who does not honour the Son in this way, whatever he may think or pretend, does not honour the Father who sent him.' After: 'And not every one who fails to honour the Son in this way, whatever he may think or pretend, honours the Father who sent him.' Henry says that no one who fails to honour the Son honours the Father. The new wording says only that some such people do not, so it leaves room for others who do.",
+  "mutated_text": "The Divine power of the miracle proved Jesus to be the Son of God. He declared that he worked with his Father, and like his Father, as he saw fit. These long-standing enemies of Christ understood him, and they became more violent. They charged him not only with breaking the sabbath but with blasphemy, for calling God his own Father and making himself equal with God. But all things, both now and at the final judgment, are committed to the Son, on purpose so that all men might honour the Son, as they honour the Father. And not every one who fails to honour the Son in this way, whatever he may think or pretend, honours the Father who sent him.",
+  "source_text_hash": "ed3c3431bf5ea49a7c1c69d625bf5be93c19d75165f0d0fd482eb6795bf11f58",
+  "packet_hash": "92f00d45da13d97ea2723069b4c5c275693aa6c8d7d1bb55941ad9b42f6dbc4c",
+  "mutator_version": "mutator.v2"
+}
