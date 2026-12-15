@@ -1,0 +1,12 @@
+{
+  "item": "dropped_idea--John.17.20-John.17.23",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.17.20-John.17.23",
+  "type": "dropped_idea",
+  "idea": 7,
+  "description": "Dropped the second promise. Before: \"In this way we will convince the world of the truth and excellence of our religion, and we will find more sweet communion with God and his saints.\" After: \"In this way we will convince the world of the truth and excellence of our religion.\"",
+  "mutated_text": "Our Lord especially prayed that all believers might be as one body under one head, given life by one soul. This comes through their union with Christ, and with the Father in him, through the Holy Spirit living in them. The more they argue about lesser things, the more they cast doubt on Christianity. Let us strive to keep the unity of the Spirit in the bond of peace. Let us pray that all believers may be more and more united in one mind and one judgment. In this way we will convince the world of the truth and excellence of our religion.",
+  "source_text_hash": "ff5ebcafed8fd8cbe2147f4d51cdc95e16fd3d09005866327c423c5255be97ac",
+  "packet_hash": "dc115535f0a3501bc2207ff645964fbf80bb6a84a9b37c12ed09c27f94ba22eb",
+  "mutator_version": "mutator.v2"
+}
