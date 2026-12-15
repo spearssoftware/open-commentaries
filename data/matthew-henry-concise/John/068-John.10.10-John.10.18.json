@@ -20,29 +20,862 @@
     "Our Lord laid not his life down for his doctrine, but for his sheep."
   ],
   "references": [],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "Lo, I come",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "Lo, I come.",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "02892aa2be4ae7bb01975b6652da923159d1d2d6dd343dd96183505ecb0565c8",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ is a good Shepherd.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Many who were not thieves were still careless in their duty.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "many who were not thieves"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Through their neglect the flock was badly hurt.",
+          "modality": "assertion",
+          "strength": "much",
+          "referents": [
+            "their",
+            "the flock"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Bad principles are the root of bad practices.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "bad principles",
+            "bad practices"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The Lord Jesus knows whom he has chosen and is sure of them.",
+          "modality": "assertion",
+          "strength": "sure",
+          "referents": [
+            "The Lord Jesus",
+            "whom he has chosen"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They also know whom they have trusted and are sure of him.",
+          "modality": "assertion",
+          "strength": "sure",
+          "referents": [
+            "they",
+            "Him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "See the grace of Christ here.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Since no one could demand his life from him, he laid it down of his own accord for our redemption.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "his life",
+            "our"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He offered himself to be the Saviour, saying, Lo, I come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Because the need of our case called for it, he offered himself as the Sacrifice.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "our case"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He was both the one offering and the offering, so his laying down his life was his offering up of himself.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "From this it is plain that he died in the place and stead of men.",
+          "modality": "assertion",
+          "strength": "plain",
+          "referents": [
+            "he",
+            "men"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He died to obtain their being set free from the punishment of sin and to obtain the pardon of their sin.",
+          "modality": "assertion",
+          "strength": "plain",
+          "referents": [
+            "he",
+            "their"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "His death was meant to obtain that pardon.",
+          "modality": "assertion",
+          "strength": "plain",
+          "referents": [
+            "his death"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Our Lord laid down his life not for his doctrine but for his sheep.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "his sheep"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Lo, I come"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "02892aa2be4ae7bb01975b6652da923159d1d2d6dd343dd96183505ecb0565c8",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ is a good Shepherd.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Many who were not thieves were still careless in their duty.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "many who were not thieves"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Through their neglect the flock was much hurt.",
+          "modality": "assertion",
+          "strength": "much",
+          "referents": [
+            "the flock",
+            "their"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Bad principles are the root of bad practices.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "bad principles",
+            "bad practices"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The Lord Jesus knows whom he has chosen and is sure of them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Lord Jesus",
+            "whom he has chosen"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They also know whom they have trusted and are sure of him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "Him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "See here the grace of Christ.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Since no one could demand his life from him, he laid it down of himself for our redemption.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "none",
+            "our"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He offered himself to be the Saviour, saying, Lo, I come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Because our case required it, he offered himself as the Sacrifice.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "our case"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He was both the one who offered and the offering, so his laying down his life was his offering up of himself.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "From this it is plain that he died in the place and stead of men.",
+          "modality": "assertion",
+          "strength": "plain",
+          "referents": [
+            "he",
+            "men"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He died to obtain their being set free from the punishment of sin and to obtain the pardon of their sin.",
+          "modality": "assertion",
+          "strength": "plain",
+          "referents": [
+            "he",
+            "their"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "His death was meant to obtain that pardon.",
+          "modality": "assertion",
+          "strength": "plain",
+          "referents": [
+            "his death"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Our Lord did not lay down his life for his doctrine, but for his sheep.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "his sheep"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Lo, I come."
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ is a good Shepherd.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Many who were not thieves were still careless in their duty.",
+      "modality": "assertion",
+      "strength": "many",
+      "referents": [
+        "many who were not thieves"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Through their neglect the flock was badly hurt.",
+      "modality": "assertion",
+      "strength": "much",
+      "referents": [
+        "their",
+        "the flock"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Bad principles are the root of bad practices.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "bad principles",
+        "bad practices"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "The Lord Jesus knows whom he has chosen and is sure of them.",
+      "modality": "assertion",
+      "strength": "sure",
+      "referents": [
+        "The Lord Jesus",
+        "whom he has chosen"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "The Lord Jesus knows whom he has chosen and is sure of them.",
+        "modality": "assertion",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "'is sure of them' is part of what Henry claims (Christ's certainty about his own). It is not a hedge or an intensifier on the claim, so it is a flat assertion."
+      }
+    },
+    {
+      "n": 6,
+      "text": "They also know whom they have trusted and are sure of him.",
+      "modality": "assertion",
+      "strength": "sure",
+      "referents": [
+        "they",
+        "Him"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "They also know whom they have trusted and are sure of him.",
+        "modality": "assertion",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "Same as idea 5: 'are sure of Him' is the content of the claim, stated flatly, not a strength qualifier."
+      }
+    },
+    {
+      "n": 7,
+      "text": "See the grace of Christ here.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "Since no one could demand his life from him, he laid it down of his own accord for our redemption.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "his life",
+        "our",
+        "none"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "He offered himself to be the Saviour, saying, Lo, I come.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "Because the need of our case called for it, he offered himself as the Sacrifice.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "our case"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "He was both the one offering and the offering, so his laying down his life was his offering up of himself.",
+      "modality": "assertion",
+      "strength": "both",
+      "referents": [
+        "He"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "He was both the one who offered and the offering, so his laying down his life was his offering up of himself.",
+        "modality": "assertion",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "'both' joins two roles (offerer and offering). It does not hedge or intensify, so this is a flat assertion."
+      }
+    },
+    {
+      "n": 12,
+      "text": "From this it is plain that he died in the place and stead of men.",
+      "modality": "assertion",
+      "strength": "plain",
+      "referents": [
+        "he",
+        "men"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "He died to obtain their being set free from the punishment of sin and to obtain the pardon of their sin.",
+      "modality": "assertion",
+      "strength": "plain",
+      "referents": [
+        "he",
+        "their"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "His death was meant to obtain that pardon.",
+      "modality": "assertion",
+      "strength": "plain",
+      "referents": [
+        "his death"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "Our Lord laid down his life not for his doctrine but for his sheep.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Our Lord",
+        "his sheep"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Christ is a good Shepherd. Many who were not thieves were still careless in their duty, and through their neglect the flock was much hurt. Bad principles are the root of bad practices. The Lord Jesus knows whom he has chosen, and is sure of them; they also know whom they have trusted, and are sure of Him. See here the grace of Christ: since no one could demand his life from him, he laid it down of his own accord for our redemption. He offered himself to be the Saviour: Lo, I come. And since the need of our case called for it, he offered himself as the Sacrifice. He was both the one who offered and the offering, so his laying down his life was his offering up of himself. From this it is plain that he died in the place and stead of men, to obtain their being set free from the punishment of sin and to obtain the pardon of their sin, and that his death should obtain that pardon. Our Lord did not lay down his life for his doctrine, but for his sheep.",
+  "text_hash": "911b856fd185330b626f43fd8360b021fb3629b6acc52d346f654bad39ca3660",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.03 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Lo, I come\"; \"Lo, I come.\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ is a good Shepherd. Many who were not thieves were still careless in their duty, and through their neglect the flock was much hurt. Bad principles are the root of bad practices. The Lord Jesus knows whom he has chosen, and is sure of them; they also know whom they have trusted, and are sure of Him. See here the grace of Christ: since no one could demand his life from him, he laid it down of his own accord for our redemption. He offered himself to be the Saviour: Lo, I come. And since the need of our case called for it, he offered himself as the Sacrifice. He was both the one who offered and the offering, so his laying down his life was his offering up of himself. From this it is plain that he died in the place and stead of men, to obtain their being set free from the punishment of sin and to obtain the pardon of their sin, and that his death should obtain that pardon. Our Lord did not lay down his life for his doctrine, but for his sheep.",
+      "modernizer_packet_hash": "ea5ef747386dd8b8801098ab5484a8b6f34e344ab4ddbdcec03e48ce86542661",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "2ade0f5b770198ca2af9c364792be9c7fc3b15f2ed25ec50294c827b28034dae",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'were still careless' renders 'yet were careless'."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "'through their neglect the flock was much hurt' keeps 'much'."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "Same words as the original."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "Same words as the original."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "'See here the grace of Christ' keeps the exhortation."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "'no one could demand' / 'of his own accord' are faithful renderings of 'none could demand' / 'of himself'."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "Quotation kept word for word."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "'since the need of our case called for it' renders the causal absolute construction 'the necessity of our case calling for it'."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": "'From this it is plain' keeps 'plain'."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": "'and that his death should obtain that pardon' keeps Henry's wording and its 'should'."
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": "'did not lay down his life for his doctrine, but for his sheep' keeps the same scope of negation."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T00:01:40.480Z"
   }
 }

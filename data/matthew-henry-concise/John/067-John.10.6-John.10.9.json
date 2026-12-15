@@ -428,6 +428,11 @@
         "text": "The blessed Spirit makes the blessed Jesus known.",
         "modality": "assertion",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "none",
+        "note": "Henry's \"we shall find\" governs both clauses, so the Spirit making Jesus known is part of what we shall find, not a separate assertion."
       }
     },
     {
@@ -469,6 +474,11 @@
         "text": "What greater security does the church of God have than that the Lord Jesus stands between it and all its enemies?",
         "modality": "question",
         "strength": "all"
+      },
+      "ruling": {
+        "modality": "question",
+        "strength": "none",
+        "note": "A rhetorical question in the present tense (\"has\"). \"all\" belongs to the referent (all its enemies) and does not hedge the claim."
       }
     },
     {
@@ -509,6 +519,11 @@
         "text": "Here are plain directions for how to come into the fold.",
         "modality": "assertion",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "\"Here are plain directions\" states a fact; \"plain\" describes the directions and does not set the claim's strength."
       }
     },
     {
@@ -569,6 +584,11 @@
         "text": "There are precious promises to those who follow this direction.",
         "modality": "promise",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "\"we have precious promises\" says that promises exist; Henry makes no promise himself. \"precious\" is descriptive."
       }
     },
     {
@@ -613,14 +633,169 @@
         "text": "He expects the church, and every believer, to wait on him and to keep within his pasture.",
         "modality": "exhortation",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "Henry states what Christ expects. The duty is implied, not urged as a direct exhortation."
       }
     }
   ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.03 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Many who hear the word of Christ do not understand it, because they do not want to. But we will find one scripture explaining another, and the blessed Spirit making the blessed Jesus known. Christ is the Door. And what greater security does the church of God have than that the Lord Jesus stands between it and all its enemies? He is a door open for passing through and for communication. Here are plain directions for how to come into the fold: we must come in by Jesus Christ as the Door, by faith in him as the great Mediator between God and man. Also, we have precious promises to those who follow this direction. Christ takes all the care of his church, and of every believer, that a good shepherd takes of his flock; and he expects the church, and every believer, to wait on him and to stay in his pasture.",
+      "modernizer_packet_hash": "f259a5355a01657ead8d6d34bf2c4451dd5dc512dbffdcc0cdc9fcbcff4357c0",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "a2d8dfa40cad3a4c7b77f7a036649cbcef8ab96881db78aa0f6cac54299515fc",
+        "role_version": "checker.v2",
+        "verdict": "flags",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "weakened",
+            "detail": "Henry's \"because they will not\" means a deliberate refusal. \"because they do not want to\" turns that into a mere lack of desire, so the charge of wilful refusal is softened. \"because they refuse to\" would keep it."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "\"stands between\" for \"is between\" does not change the meaning."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "Merged into the sentence before it as \"by faith in him as the great Mediator between God and man\". The content is unchanged."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "weakened",
+            "idea": 2,
+            "detail": "Henry's \"because they will not\" means a deliberate refusal. \"because they do not want to\" turns that into a mere lack of desire, so the charge of wilful refusal is softened. \"because they refuse to\" would keep it.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Many who hear the word of Christ do not understand it, because they refuse to. But we will find one scripture explaining another, and the blessed Spirit making the blessed Jesus known. Christ is the Door. And what greater security does the church of God have than that the Lord Jesus stands between it and all its enemies? He is a door open for passing through and for communication. Here are plain directions for how to come into the fold: we must come in by Jesus Christ as the Door, by faith in him as the great Mediator between God and man. Also, we have precious promises to those who follow this direction. Christ takes all the care of his church, and of every believer, that a good shepherd takes of his flock; and he expects the church, and every believer, to wait on him and to stay in his pasture.",
+      "modernizer_packet_hash": "a6248d40ad4531a67aab7a6e030f94f15c101b4897aacf099d15096acc5fcfab",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -630,12 +805,14 @@
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": null

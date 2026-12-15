@@ -15,8 +15,241 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "67ef1b07cdc2da6a7023eca3072575494ff8d850d50c0a723cdb874468830672",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Satan ruins many people by turning them against the word and the ordinances.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "Satan",
+            "many"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "People would not let themselves be laughed out of the food they need to live.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Men"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Yet people let themselves be laughed out of something far more necessary in this way (the word and ordinances).",
+          "modality": "assertion",
+          "strength": "far more",
+          "referents": [
+            "Men"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "If our zeal and earnestness in the cause of Christ, especially in the blessed work of bringing his sheep into his fold, earn us bad names, we should not pay attention to it.",
+          "modality": "conditional",
+          "strength": "especially",
+          "referents": [
+            "our",
+            "us",
+            "Christ",
+            "his sheep"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "In that case we should remember that our Master was reproached in the same way before us.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "our Master"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "67ef1b07cdc2da6a7023eca3072575494ff8d850d50c0a723cdb874468830672",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Satan ruins many people by turning them against the word and the ordinances.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "Satan",
+            "many"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Men would not let themselves be laughed out of their necessary food.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Men"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Yet men let themselves be laughed in this way out of something far more necessary than food.",
+          "modality": "assertion",
+          "strength": "far more",
+          "referents": [
+            "Men"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "If our zeal and earnestness in Christ's cause, especially in the blessed work of bringing his sheep into his fold, bring evil names on us, we should not mind it.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "our",
+            "us",
+            "Christ",
+            "his sheep"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "In that case we should remember that our Master was reproached in the same way before us.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "our Master"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Satan ruins many people by turning them against the word and the ordinances.",
+      "modality": "assertion",
+      "strength": "many",
+      "referents": [
+        "Satan",
+        "many"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "People would not let themselves be laughed out of the food they need to live.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Men"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Yet people let themselves be laughed out of something far more necessary in this way (the word and ordinances).",
+      "modality": "assertion",
+      "strength": "far more",
+      "referents": [
+        "Men"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "If our zeal and earnestness in the cause of Christ, especially in the blessed work of bringing his sheep into his fold, earn us bad names, we should not pay attention to it.",
+      "modality": "conditional",
+      "strength": "especially",
+      "referents": [
+        "our",
+        "us",
+        "Christ",
+        "his sheep"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "If our zeal and earnestness in Christ's cause, especially in the blessed work of bringing his sheep into his fold, bring evil names on us, we should not mind it.",
+        "modality": "conditional",
+        "strength": "none"
+      }
+    },
+    {
+      "n": 5,
+      "text": "In that case we should remember that our Master was reproached in the same way before us.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "us",
+        "our Master"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -30,7 +263,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,
