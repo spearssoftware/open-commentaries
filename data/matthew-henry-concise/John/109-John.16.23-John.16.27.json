@@ -16,9 +16,602 @@
     "And let us ever remember, that to address the Father in the name of Christ, or to address the Son as God dwelling in human nature, and reconciling the world to himself, are the same, as the Father and Son are one."
   ],
   "references": [],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "the Lord our Righteousness",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "reconciling the world to himself",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "27b29c26ba387469df5814b2eb0a094417a16a3561cdcf23d3c10b2f2879e68f",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Asking of the Father shows a sense of spiritual wants.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Asking of the Father"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Asking of the Father shows a desire for spiritual blessings.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Asking of the Father"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Asking of the Father shows a conviction that spiritual blessings are to be had from God only.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "Asking of the Father",
+            "God"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Asking in Christ's name is acknowledging that we are unworthy to receive any favours from God.",
+          "modality": "assertion",
+          "strength": "any",
+          "referents": [
+            "Asking in Christ's name",
+            "our",
+            "God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Asking in Christ's name shows full dependence on Christ as the Lord our Righteousness.",
+          "modality": "assertion",
+          "strength": "full",
+          "referents": [
+            "Asking in Christ's name",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Until then our Lord had spoken in short, weighty sentences or in parables.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The disciples did not fully understand the meaning of those sayings.",
+          "modality": "assertion",
+          "strength": "not fully",
+          "referents": [
+            "the disciples"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "After his resurrection he intended to teach them plainly about the Father and the way to him through his intercession.",
+          "modality": "assertion",
+          "strength": "plainly",
+          "referents": [
+            "he",
+            "them",
+            "the Father",
+            "his"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Our Lord often presses the offering of petitions in his name.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our Lord"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "That frequency shows that the great end of Christ's mediation is to impress on us a deep sense of our sinfulness.",
+          "modality": "assertion",
+          "strength": "great; deep",
+          "referents": [
+            "the mediation of Christ",
+            "us"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The great end of Christ's mediation is also to impress on us a deep sense of the merit and power of his death, by which we have access to God.",
+          "modality": "assertion",
+          "strength": "great; deep",
+          "referents": [
+            "the mediation of Christ",
+            "his death",
+            "we",
+            "God"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Let us always remember that addressing the Father in the name of Christ and addressing the Son as God dwelling in human nature and reconciling the world to himself are the same thing.",
+          "modality": "exhortation",
+          "strength": "ever",
+          "referents": [
+            "us",
+            "the Father",
+            "Christ",
+            "the Son"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "These are the same because the Father and the Son are one.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Father and Son"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": [
+        "the Lord our Righteousness",
+        "reconciling the world to himself"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "27b29c26ba387469df5814b2eb0a094417a16a3561cdcf23d3c10b2f2879e68f",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Asking of the Father shows a sense of spiritual wants.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Asking of the Father"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Asking of the Father shows a desire for spiritual blessings.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Asking of the Father"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Asking of the Father shows a conviction that spiritual blessings are to be had from God only.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "Asking of the Father",
+            "God"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Asking in Christ's name acknowledges our unworthiness to receive any favours from God.",
+          "modality": "assertion",
+          "strength": "any",
+          "referents": [
+            "Asking in Christ's name",
+            "our",
+            "God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Asking in Christ's name shows full dependence on Christ as the Lord our Righteousness.",
+          "modality": "assertion",
+          "strength": "full",
+          "referents": [
+            "Asking in Christ's name",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Until then our Lord had spoken in short, weighty sentences or in parables, whose meaning the disciples did not fully understand.",
+          "modality": "assertion",
+          "strength": "not fully",
+          "referents": [
+            "Our Lord",
+            "the disciples"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "After his resurrection he intended to teach them plainly the things relating to the Father and the way to him, through his intercession.",
+          "modality": "assertion",
+          "strength": "plainly",
+          "referents": [
+            "he",
+            "them",
+            "the Father"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Our Lord frequently urges offering up petitions in his name.",
+          "modality": "assertion",
+          "strength": "frequency",
+          "referents": [
+            "our Lord"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "That frequency shows that the great end of Christ's mediation is to impress us with a deep sense of our sinfulness.",
+          "modality": "assertion",
+          "strength": "great; deep",
+          "referents": [
+            "the mediation of Christ",
+            "us"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The great end of Christ's mediation is also to impress us with a deep sense of the merit and power of his death, by which we have access to God.",
+          "modality": "assertion",
+          "strength": "great; deep",
+          "referents": [
+            "his death",
+            "we",
+            "God"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Let us always remember that addressing the Father in the name of Christ and addressing the Son as God dwelling in human nature and reconciling the world to himself are the same thing.",
+          "modality": "exhortation",
+          "strength": "ever",
+          "referents": [
+            "us",
+            "the Father",
+            "Christ",
+            "the Son"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "They are the same because the Father and the Son are one.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Father",
+            "Son"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": [
+        "the Lord our Righteousness",
+        "reconciling the world to himself"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Asking of the Father shows a sense of spiritual wants.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Asking of the Father"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Asking of the Father shows a desire for spiritual blessings.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Asking of the Father"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Asking of the Father shows a conviction that spiritual blessings are to be had from God only.",
+      "modality": "assertion",
+      "strength": "only",
+      "referents": [
+        "Asking of the Father",
+        "God"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Asking in Christ's name is acknowledging that we are unworthy to receive any favours from God.",
+      "modality": "assertion",
+      "strength": "any",
+      "referents": [
+        "Asking in Christ's name",
+        "our",
+        "God"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Asking in Christ's name shows full dependence on Christ as the Lord our Righteousness.",
+      "modality": "assertion",
+      "strength": "full",
+      "referents": [
+        "Asking in Christ's name",
+        "Christ"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Until then our Lord had spoken in short, weighty sentences or in parables.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Our Lord",
+        "the disciples"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Until then our Lord had spoken in short, weighty sentences or in parables, whose meaning the disciples did not fully understand.",
+        "modality": "assertion",
+        "strength": "not fully"
+      }
+    },
+    {
+      "n": 7,
+      "text": "The disciples did not fully understand the meaning of those sayings.",
+      "modality": "assertion",
+      "strength": "not fully",
+      "referents": [
+        "the disciples"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "After his resurrection he intended to teach them plainly about the Father and the way to him through his intercession.",
+      "modality": "assertion",
+      "strength": "plainly",
+      "referents": [
+        "he",
+        "them",
+        "the Father",
+        "his"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Our Lord often presses the offering of petitions in his name.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "our Lord"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Our Lord frequently urges offering up petitions in his name.",
+        "modality": "assertion",
+        "strength": "frequency"
+      }
+    },
+    {
+      "n": 10,
+      "text": "That frequency shows that the great end of Christ's mediation is to impress on us a deep sense of our sinfulness.",
+      "modality": "assertion",
+      "strength": "great; deep",
+      "referents": [
+        "the mediation of Christ",
+        "us"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "The great end of Christ's mediation is also to impress on us a deep sense of the merit and power of his death, by which we have access to God.",
+      "modality": "assertion",
+      "strength": "great; deep",
+      "referents": [
+        "the mediation of Christ",
+        "his death",
+        "we",
+        "God"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "Let us always remember that addressing the Father in the name of Christ and addressing the Son as God dwelling in human nature and reconciling the world to himself are the same thing.",
+      "modality": "exhortation",
+      "strength": "ever",
+      "referents": [
+        "us",
+        "the Father",
+        "Christ",
+        "the Son"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "These are the same because the Father and the Son are one.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Father and Son",
+        "the Father",
+        "Son"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -32,7 +625,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,
