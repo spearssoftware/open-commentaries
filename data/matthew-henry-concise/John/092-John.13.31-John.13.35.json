@@ -532,6 +532,11 @@
         "text": "People in general pay attention to any of Christ's words rather than these.",
         "modality": "assertion",
         "strength": "any"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "in general",
+        "note": "Henry makes a plain assertion. 'In general' limits who he is talking about (men generally, not all men), and 'any' sets the scope of the comparison. The modern text keeps both words unchanged."
       }
     },
     {
@@ -554,8 +559,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Christ had been glorified in many miracles he worked, yet he speaks of being glorified now in his sufferings, as if that were more than all his other glories in his humbled state. By this, satisfaction was made for the wrong done to God by the sin of man. We cannot follow our Lord to his heavenly happiness now, but if we truly believe in him, we will follow him later. Meanwhile we must wait for his time and do his work. Before Christ left the disciples, he would give them a new commandment. They were to love each other for Christ's sake and according to his example, seeking what might benefit others and promoting the cause of the gospel, as one body animated by one soul. But this commandment still seems new to many who profess faith. Men in general notice any of Christ's words rather than these. From this it appears that if the followers of Christ do not show love to one another, they give cause to suspect their sincerity.",
+  "text_hash": "2056659a8377fcf772778e934dbe336b0b47f7f0af16a4229bbe5994a181368c",
   "code_checks": [
     {
       "check": "references",
@@ -613,27 +618,96 @@
       "modernizer_packet_hash": "57049f8675ade0c856b0432f7c4b40f923718fb8cedc8339f0b2bec9c8f2ca91",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "74f1a023df0ba9b4d6d9956a7f2f848cffac35499be92c4d55d4ef1419ef753f",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "'By this' keeps the antecedent of Henry's 'thereby' (his sufferings) without naming it outright."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "'will follow him later' matches 'shall follow him hereafter' in the future sense, and 'truly' is kept."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T04:54:21.106Z"
   }
 }
