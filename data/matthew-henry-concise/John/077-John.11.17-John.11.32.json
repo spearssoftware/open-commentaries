@@ -812,6 +812,11 @@
         "text": "After the resurrection, both body and soul are kept from all evil for ever.",
         "modality": "assertion",
         "strength": "all; for ever"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "all; for ever",
+        "note": "Henry states this as plain doctrinal fact in the indicative ('are kept'). It is not phrased as a promise addressed to anyone."
       }
     },
     {
@@ -929,31 +934,213 @@
         "text": "Those who in a day of peace set themselves at Christ's feet to be taught by him may, in a day of trouble, cast themselves at his feet with comfort to find favour with him.",
         "modality": "promise",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "may",
+        "note": "'Those who ... may with comfort ... cast themselves at his feet' assures believers of comfort and favour. The 'those who' clause names the people the assurance is for. It does not set up a separate hypothetical condition."
       }
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "This was a house where the fear of God was, and on which his blessing rested; yet it was made a house of mourning. Grace will keep sorrow from the heart, but not from the house. When God, by his grace and providence, is coming toward us with mercy and comfort, we should go out to meet him, as Martha did, by faith, hope, and prayer. When Martha went to meet Jesus, Mary sat still in the house. This disposition had earlier been an advantage to her, when it put her at Christ's feet to hear his word; but in the day of affliction, the same disposition inclined her to melancholy. It is wise for us to watch against the temptations of our natural dispositions, and to make use of their advantages. When we do not know what in particular to ask for or expect, let us leave ourselves to God; let him do as seemeth him good. To enlarge Martha's expectations, our Lord declared himself to be the Resurrection and the Life. In every sense he is the Resurrection: its source, its substance, its first-fruits, its cause. The redeemed soul lives after death in happiness; and after the resurrection, both body and soul are kept from all evil forever. When we have read or heard the word of Christ about the great things of the other world, we should ask ourselves: Do we believe this truth? The crosses and comforts of this present time would not make as deep an impression on us as they do, if we believed the things of eternity as we ought. When Christ our Master comes, he calls for us. He comes in his word and ordinances, and calls us to them, calls us by them, calls us to himself. Those who, in a day of peace, set themselves at Christ's feet to be taught by him may, in a day of trouble, cast themselves at his feet with comfort, to find favour with him.",
+  "text_hash": "ac0593b33a33aa921a0ab59c9c307b4205df8d89dd5f0692833ed507ea8912ab",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"let him do as seemeth him good\"; \"the Resurrection and the Life\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "This was a house where the fear of God was, and on which his blessing rested; yet it was made a house of mourning. Grace will keep sorrow from the heart, but not from the house. When God, by his grace and providence, is coming toward us with mercy and comfort, we should go out to meet him, as Martha did, by faith, hope, and prayer. When Martha went to meet Jesus, Mary sat still in the house. This disposition had earlier been an advantage to her, when it put her at Christ's feet to hear his word; but in the day of affliction, the same disposition inclined her to melancholy. It is wise for us to watch against the temptations of our natural dispositions, and to make use of their advantages. When we do not know what in particular to ask for or expect, let us leave ourselves to God; let him do as seemeth him good. To enlarge Martha's expectations, our Lord declared himself to be the Resurrection and the Life. In every sense he is the Resurrection: its source, its substance, its first-fruits, its cause. The redeemed soul lives after death in happiness; and after the resurrection, both body and soul are kept from all evil forever. When we have read or heard the word of Christ about the great things of the other world, we should ask ourselves: Do we believe this truth? The crosses and comforts of this present time would not make as deep an impression on us as they do, if we believed the things of eternity as we ought. When Christ our Master comes, he calls for us. He comes in his word and ordinances, and calls us to them, calls us by them, calls us to himself. Those who, in a day of peace, set themselves at Christ's feet to be taught by him may, in a day of trouble, cast themselves at his feet with comfort, to find favour with him.",
+      "modernizer_packet_hash": "11685f301da19b70db688d1bc4d7f9f3f0931659fc1b4a15cbbd3a603a0153dc",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "be0d3f4d09e24e9e0efa468cd105b071affbafc6af83fc834d0a39bdf848b9b5",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'where the fear of God was' reads a little stiff, and 'seemeth' is archaic (it is kept because it is a quotation).",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T00:14:51.425Z"
   }
 }
