@@ -26,9 +26,840 @@
     "His life was not taken from him by force, but freely given up."
   ],
   "references": [],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "It is finished",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "3628b486b89e8e7ab2c3dbaff1990cfe59cf52d139874c24eecacb0c9d62a500",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "This passage gives some remarkable circumstances of Jesus' death, told more fully than in the earlier accounts.",
+          "modality": "assertion",
+          "strength": "more fully",
+          "referents": [
+            "Jesus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Pilate would not please the chief priests by letting the writing be changed.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Pilate",
+            "the chief priests",
+            "the writing"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His refusal was due to a secret power of God on his heart, so that this statement of our Lord's character and authority would stand.",
+          "modality": "assertion",
+          "strength": "doubtless",
+          "referents": [
+            "his heart",
+            "God",
+            "our Lord"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Many things the Roman soldiers did fulfilled Old Testament prophecies.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "the Roman soldiers",
+            "the prophecies of the Old Testament"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Everything written in the Old Testament will be fulfilled.",
+          "modality": "promise",
+          "strength": "all",
+          "referents": [
+            "all things therein written"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "At his death Christ tenderly provided for his mother.",
+          "modality": "assertion",
+          "strength": "tenderly",
+          "referents": [
+            "Christ",
+            "his mother"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "When God takes one comfort away from us, he sometimes raises up another for us where we did not look for it.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "God",
+            "us"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Christ's example teaches all people to honour their parents in life and in death.",
+          "modality": "exhortation",
+          "strength": "all",
+          "referents": [
+            "Christ's example",
+            "all men",
+            "their parents"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Christ's example teaches all people to provide for their parents' needs and to promote their comfort by every means in their power.",
+          "modality": "exhortation",
+          "strength": "every means in their power",
+          "referents": [
+            "Christ's example",
+            "all men",
+            "their parents"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Observe especially the dying word with which Jesus breathed out his soul.",
+          "modality": "exhortation",
+          "strength": "especially",
+          "referents": [
+            "Jesus"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "'It is finished' means the Father's counsels about his sufferings were now fulfilled.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Father",
+            "his sufferings"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "'It is finished' means all the Old Testament types and prophecies that pointed to the Messiah's sufferings were accomplished.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the types and prophecies of the Old Testament",
+            "the Messiah"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "'It is finished' means the ceremonial law is abolished.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the ceremonial law"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "The substance has now come, and all the shadows are done away.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the substance",
+            "the shadows"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "'It is finished' means an end is made of transgression by bringing in an everlasting righteousness.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "transgression",
+            "an everlasting righteousness"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "His sufferings were now finished, both those of his soul and those of his body.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "his sufferings",
+            "his soul",
+            "his body"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "'It is finished' means the work of man's redemption and salvation is now completed.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the work of man's redemption and salvation"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "His life was not taken from him by force; he freely gave it up.",
+          "modality": "assertion",
+          "strength": "freely",
+          "referents": [
+            "his life",
+            "him"
+          ],
+          "sentences": [
+            14
+          ]
+        }
+      ],
+      "quote_spans": [
+        "It is finished"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "3628b486b89e8e7ab2c3dbaff1990cfe59cf52d139874c24eecacb0c9d62a500",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "This passage gives some remarkable circumstances of Jesus' death, told more fully than before.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Pilate would not please the chief priests by letting the writing be changed.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Pilate",
+            "the chief priests",
+            "the writing"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His refusal came from a secret power of God working on his heart.",
+          "modality": "assertion",
+          "strength": "doubtless",
+          "referents": [
+            "his heart",
+            "God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "God did this so that this statement of our Lord's character and authority would remain.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our Lord",
+            "this statement"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Many things the Roman soldiers did fulfilled Old Testament prophecies.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "the Roman soldiers",
+            "the prophecies of the Old Testament"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Everything written in them will be fulfilled.",
+          "modality": "promise",
+          "strength": "all",
+          "referents": [
+            "all things therein written"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "When he was dying, Christ provided tenderly for his mother.",
+          "modality": "assertion",
+          "strength": "tenderly",
+          "referents": [
+            "Christ",
+            "his mother"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Sometimes, when God takes one comfort away from us, he raises up another for us where we did not look for it.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "God",
+            "us"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Christ's example teaches all people to honour their parents in life and in death.",
+          "modality": "exhortation",
+          "strength": "all",
+          "referents": [
+            "Christ's example",
+            "all men",
+            "their parents"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "It teaches them to provide for their parents' needs and to promote their comfort by every means in their power.",
+          "modality": "exhortation",
+          "strength": "every means in their power",
+          "referents": [
+            "all men",
+            "their parents"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Note especially the dying word with which Jesus breathed out his soul.",
+          "modality": "exhortation",
+          "strength": "especially",
+          "referents": [
+            "Jesus"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "\"It is finished\" means that the Father's counsels about his sufferings were now fulfilled.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Father",
+            "his sufferings"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "\"It is finished\": all the Old Testament types and prophecies that pointed to the Messiah's sufferings were accomplished.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the types and prophecies of the Old Testament",
+            "the Messiah"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "\"It is finished\": the ceremonial law is abolished.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the ceremonial law"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "The substance has now come, and all the shadows are done away with.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the substance",
+            "the shadows"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "\"It is finished\": an end is made of transgression by bringing in an everlasting righteousness.",
+          "modality": "assertion",
+          "strength": "everlasting",
+          "referents": [
+            "transgression",
+            "an everlasting righteousness"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "His sufferings were now finished, both those of his soul and those of his body.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "his sufferings",
+            "his soul",
+            "his body"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "\"It is finished\": the work of man's redemption and salvation is now completed.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the work of man's redemption and salvation"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "His life was not taken from him by force; he gave it up freely.",
+          "modality": "assertion",
+          "strength": "freely",
+          "referents": [
+            "his life",
+            "him"
+          ],
+          "sentences": [
+            14
+          ]
+        }
+      ],
+      "quote_spans": [
+        "It is finished"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "This passage gives some remarkable circumstances of Jesus' death, told more fully than in the earlier accounts.",
+      "modality": "assertion",
+      "strength": "more fully",
+      "referents": [
+        "Jesus"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "This passage gives some remarkable circumstances of Jesus' death, told more fully than before.",
+        "modality": "assertion",
+        "strength": "none"
+      }
+    },
+    {
+      "n": 2,
+      "text": "Pilate would not please the chief priests by letting the writing be changed.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Pilate",
+        "the chief priests",
+        "the writing"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "His refusal was due to a secret power of God on his heart, so that this statement of our Lord's character and authority would stand.",
+      "modality": "assertion",
+      "strength": "doubtless",
+      "referents": [
+        "his heart",
+        "God",
+        "our Lord",
+        "this statement"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "God did this so that this statement of our Lord's character and authority would remain.",
+        "modality": "assertion",
+        "strength": "none"
+      }
+    },
+    {
+      "n": 4,
+      "text": "His refusal came from a secret power of God working on his heart.",
+      "modality": "assertion",
+      "strength": "doubtless",
+      "referents": [
+        "his heart",
+        "God"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Many things the Roman soldiers did fulfilled Old Testament prophecies.",
+      "modality": "assertion",
+      "strength": "many",
+      "referents": [
+        "the Roman soldiers",
+        "the prophecies of the Old Testament"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Everything written in the Old Testament will be fulfilled.",
+      "modality": "promise",
+      "strength": "all",
+      "referents": [
+        "all things therein written"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "At his death Christ tenderly provided for his mother.",
+      "modality": "assertion",
+      "strength": "tenderly",
+      "referents": [
+        "Christ",
+        "his mother"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "When God takes one comfort away from us, he sometimes raises up another for us where we did not look for it.",
+      "modality": "assertion",
+      "strength": "sometimes",
+      "referents": [
+        "God",
+        "us"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Christ's example teaches all people to honour their parents in life and in death.",
+      "modality": "exhortation",
+      "strength": "all",
+      "referents": [
+        "Christ's example",
+        "all men",
+        "their parents"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "Christ's example teaches all people to provide for their parents' needs and to promote their comfort by every means in their power.",
+      "modality": "exhortation",
+      "strength": "every means in their power",
+      "referents": [
+        "Christ's example",
+        "all men",
+        "their parents"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "Observe especially the dying word with which Jesus breathed out his soul.",
+      "modality": "exhortation",
+      "strength": "especially",
+      "referents": [
+        "Jesus"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "'It is finished' means the Father's counsels about his sufferings were now fulfilled.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Father",
+        "his sufferings"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "'It is finished' means all the Old Testament types and prophecies that pointed to the Messiah's sufferings were accomplished.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "the types and prophecies of the Old Testament",
+        "the Messiah"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "'It is finished' means the ceremonial law is abolished.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the ceremonial law"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "The substance has now come, and all the shadows are done away.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "the substance",
+        "the shadows"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "'It is finished' means an end is made of transgression by bringing in an everlasting righteousness.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "transgression",
+        "an everlasting righteousness"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "\"It is finished\": an end is made of transgression by bringing in an everlasting righteousness.",
+        "modality": "assertion",
+        "strength": "everlasting"
+      }
+    },
+    {
+      "n": 17,
+      "text": "His sufferings were now finished, both those of his soul and those of his body.",
+      "modality": "assertion",
+      "strength": "both",
+      "referents": [
+        "his sufferings",
+        "his soul",
+        "his body"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "'It is finished' means the work of man's redemption and salvation is now completed.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the work of man's redemption and salvation"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 19,
+      "text": "His life was not taken from him by force; he freely gave it up.",
+      "modality": "assertion",
+      "strength": "freely",
+      "referents": [
+        "his life",
+        "him"
+      ],
+      "sentences": [
+        14
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -42,7 +873,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

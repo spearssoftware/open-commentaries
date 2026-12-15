@@ -28,9 +28,920 @@
       "inferred": false
     }
   ],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "bruised reed",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "with the rich in his death",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "Sun of Righteousness",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "961637e104645d7f6dd8f573c42e40bed8dd0b57b9bb762bb72b90c88241c344",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Joseph of Arimathea was a disciple of Christ, but in secret.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Joseph of Arimathea",
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Disciples should openly acknowledge that they are disciples.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "Disciples"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Yet some who have been fearful in smaller trials have been courageous in greater ones.",
+          "modality": "assertion",
+          "strength": "some",
+          "referents": [
+            "some"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When God has work to do, he can find people who are fit to do it.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "God",
+            "he",
+            "such as are proper to do it"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The embalming was done by Nicodemus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Nicodemus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Nicodemus was a secret friend to Christ, though not his constant follower.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Nicodemus",
+            "Christ",
+            "his"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Grace that at first is like a bruised reed may later resemble a strong cedar.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "That grace"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "By this these two rich men showed how much they valued Christ's person and teaching.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "these two rich men",
+            "Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Their regard for Christ was not lessened by the disgrace of the cross.",
+          "modality": "assertion",
+          "strength": "not",
+          "referents": [
+            "these two rich men",
+            "Christ's person and doctrine"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We must do our duty as the present day and opportunity allow.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We must leave it to God to fulfil his promises in his own way and in his own time.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "God",
+            "his"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The grave of Jesus was appointed with the wicked, as was the case with those who suffered as criminals.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "the wicked",
+            "those who suffered as criminals"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "But he was with the rich in his death, as was prophesied in Isaiah 53:9.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the rich"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "It was very unlikely that these two circumstances should ever be united in the same person.",
+          "modality": "assertion",
+          "strength": "very unlikely; ever",
+          "referents": [
+            "these two circumstances",
+            "the same person"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He was buried in a new tomb.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Therefore no one could say that it was not he but someone else who rose.",
+          "modality": "assertion",
+          "strength": "could not",
+          "referents": [
+            "he",
+            "some other"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We are taught here not to be particular about the place where we are buried.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "We"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He was buried in the tomb that was nearest at hand.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Here the Sun of Righteousness is set for a while.",
+          "modality": "assertion",
+          "strength": "for a while",
+          "referents": [
+            "the Sun of Righteousness"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He is to rise again in greater glory and then to set no more.",
+          "modality": "promise",
+          "strength": "no more",
+          "referents": [
+            "the Sun of Righteousness"
+          ],
+          "sentences": [
+            11
+          ]
+        }
+      ],
+      "quote_spans": [
+        "bruised reed",
+        "with the rich in his death",
+        "Sun of Righteousness"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "961637e104645d7f6dd8f573c42e40bed8dd0b57b9bb762bb72b90c88241c344",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Joseph of Arimathea was a disciple of Christ, but in secret.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Joseph of Arimathea",
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Disciples should openly acknowledge themselves as disciples.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Disciples"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Yet some who have been fearful in smaller trials have been courageous in greater ones.",
+          "modality": "assertion",
+          "strength": "some",
+          "referents": [
+            "some"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When God has work to do, he can find people who are fit to do it.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "God",
+            "he"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The embalming was done by Nicodemus, a secret friend of Christ, though not his constant follower.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Nicodemus",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Grace that at first is like a bruised reed may later be like a strong cedar.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "That grace"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "By this these two rich men showed how much they valued Christ's person and teaching.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "these two rich men",
+            "Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Their regard for Christ was not lessened by the shame of the cross.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "these two rich men",
+            "Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We must do our duty as the present day and opportunity allow.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We must leave it to God to fulfil his promises in his own way and his own time.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "God"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The grave of Jesus was appointed with the wicked, as with those who suffered as criminals.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "the wicked",
+            "those who suffered as criminals"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "But he was with the rich in his death, as was prophesied in Isaiah 53:9.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the rich"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "It was very unlikely that these two circumstances would ever be united in the same person.",
+          "modality": "assertion",
+          "strength": "very unlikely",
+          "referents": [
+            "these two circumstances"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He was buried in a new tomb.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Therefore no one could say that it was not he but someone else who rose.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We are taught here not to be particular about the place where we are buried.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "We"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He was buried in the tomb that was nearest at hand.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Here the Sun of Righteousness has set for a while.",
+          "modality": "assertion",
+          "strength": "for a while",
+          "referents": [
+            "the Sun of Righteousness"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He set in order to rise again in greater glory.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "the Sun of Righteousness"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "After rising he will never set again.",
+          "modality": "promise",
+          "strength": "no more",
+          "referents": [
+            "the Sun of Righteousness"
+          ],
+          "sentences": [
+            11
+          ]
+        }
+      ],
+      "quote_spans": [
+        "bruised reed",
+        "Sun of Righteousness"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Joseph of Arimathea was a disciple of Christ, but in secret.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Joseph of Arimathea",
+        "Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Disciples should openly acknowledge that they are disciples.",
+      "modality": "exhortation",
+      "strength": "should",
+      "referents": [
+        "Disciples"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Disciples should openly acknowledge themselves as disciples.",
+        "modality": "exhortation",
+        "strength": "none"
+      }
+    },
+    {
+      "n": 3,
+      "text": "Yet some who have been fearful in smaller trials have been courageous in greater ones.",
+      "modality": "assertion",
+      "strength": "some",
+      "referents": [
+        "some"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "When God has work to do, he can find people who are fit to do it.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "God",
+        "he",
+        "such as are proper to do it"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "The embalming was done by Nicodemus.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Nicodemus"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Nicodemus was a secret friend to Christ, though not his constant follower.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Nicodemus",
+        "Christ",
+        "his"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Grace that at first is like a bruised reed may later resemble a strong cedar.",
+      "modality": "assertion",
+      "strength": "may",
+      "referents": [
+        "That grace"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "By this these two rich men showed how much they valued Christ's person and teaching.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "these two rich men",
+        "Christ"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Their regard for Christ was not lessened by the disgrace of the cross.",
+      "modality": "assertion",
+      "strength": "not",
+      "referents": [
+        "these two rich men",
+        "Christ's person and doctrine",
+        "Christ"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Their regard for Christ was not lessened by the shame of the cross.",
+        "modality": "assertion",
+        "strength": "none"
+      }
+    },
+    {
+      "n": 10,
+      "text": "We must do our duty as the present day and opportunity allow.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "We"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "We must leave it to God to fulfil his promises in his own way and in his own time.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "We",
+        "God",
+        "his"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "The grave of Jesus was appointed with the wicked, as was the case with those who suffered as criminals.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Jesus",
+        "the wicked",
+        "those who suffered as criminals"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "But he was with the rich in his death, as was prophesied in Isaiah 53:9.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "the rich"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "It was very unlikely that these two circumstances should ever be united in the same person.",
+      "modality": "assertion",
+      "strength": "very unlikely; ever",
+      "referents": [
+        "these two circumstances",
+        "the same person"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "It was very unlikely that these two circumstances would ever be united in the same person.",
+        "modality": "assertion",
+        "strength": "very unlikely"
+      }
+    },
+    {
+      "n": 15,
+      "text": "He was buried in a new tomb.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "Therefore no one could say that it was not he but someone else who rose.",
+      "modality": "assertion",
+      "strength": "could not",
+      "referents": [
+        "he",
+        "some other"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Therefore no one could say that it was not he but someone else who rose.",
+        "modality": "assertion",
+        "strength": "none"
+      }
+    },
+    {
+      "n": 17,
+      "text": "We are taught here not to be particular about the place where we are buried.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "We"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "He was buried in the tomb that was nearest at hand.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 19,
+      "text": "Here the Sun of Righteousness is set for a while.",
+      "modality": "assertion",
+      "strength": "for a while",
+      "referents": [
+        "the Sun of Righteousness"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 20,
+      "text": "He is to rise again in greater glory and then to set no more.",
+      "modality": "promise",
+      "strength": "no more",
+      "referents": [
+        "the Sun of Righteousness"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "He set in order to rise again in greater glory.",
+        "modality": "promise",
+        "strength": "none"
+      }
+    },
+    {
+      "n": 21,
+      "text": "After rising he will never set again.",
+      "modality": "promise",
+      "strength": "no more",
+      "referents": [
+        "the Sun of Righteousness"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -44,7 +955,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

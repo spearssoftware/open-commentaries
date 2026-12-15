@@ -33,8 +33,755 @@
     }
   ],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "a87f1066b1aade48d98fa904b76568dd5c7017e2d5a934c7410a3ef6927a8c33",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "A test was made to see whether Jesus was dead.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He died in less time than crucified people usually took to die.",
+          "modality": "assertion",
+          "strength": "commonly",
+          "referents": [
+            "he",
+            "persons crucified"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This showed that he had laid down his life of his own accord.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The spear broke open the very sources of life.",
+          "modality": "assertion",
+          "strength": "very",
+          "referents": [
+            "the spear"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "No human body could survive such a wound.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "human body"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "That it was so solemnly attested shows there was something special about it.",
+          "modality": "assertion",
+          "strength": "solemnly",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The blood and water that flowed out signified the two great benefits that all believers share in through Christ: justification and sanctification.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the blood and water",
+            "all believers",
+            "Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The blood stood for atonement and the water for purification.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "blood",
+            "water"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Both benefits flow from the pierced side of our Redeemer.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "our Redeemer"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We owe to Christ crucified the merit for our justification, and the Spirit and grace for our sanctification.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ crucified",
+            "we"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Let this silence the fears of weak Christians and encourage their hopes.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "weak Christians"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Both water and blood came out of Jesus' pierced side, both to justify and to sanctify them.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "Jesus",
+            "them"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Scripture was fulfilled when Pilate did not allow his legs to be broken (Psa 34:20).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Scripture",
+            "Pilate",
+            "his"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "There was a type of this in the Passover lamb (Ex 12:46).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this",
+            "the paschal lamb"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "May we always look to him whom we have pierced by our sins, ignorantly and carelessly, and indeed sometimes against our convictions and against mercies.",
+          "modality": "prayer",
+          "strength": "ever; nay, sometimes",
+          "referents": [
+            "we",
+            "Him"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He shed both water and blood from his wounded side so that we might be justified and sanctified in his name.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "who",
+            "we"
+          ],
+          "sentences": [
+            11
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "a87f1066b1aade48d98fa904b76568dd5c7017e2d5a934c7410a3ef6927a8c33",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "A test was made to find out whether Jesus was dead.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He died in less time than people who were crucified usually took to die.",
+          "modality": "assertion",
+          "strength": "commonly",
+          "referents": [
+            "he",
+            "persons crucified"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This showed that he had laid down his life of his own accord.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The spear broke open the very sources of life.",
+          "modality": "assertion",
+          "strength": "very",
+          "referents": [
+            "the spear"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "No human body could survive such a wound.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "human body"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Because it was so solemnly attested, it shows there was something special about it.",
+          "modality": "assertion",
+          "strength": "so solemnly",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The blood and water that flowed out signified the two great benefits that all believers share in through Christ: justification and sanctification.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the blood and water",
+            "all believers",
+            "Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The blood stood for atonement, and the water for purification.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "blood",
+            "water"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Both of these flow from the pierced side of our Redeemer.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "our Redeemer"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We owe to Christ crucified the merit for our justification.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ crucified",
+            "we"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We owe to Christ crucified the Spirit and grace for our sanctification.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ crucified",
+            "we"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Let this silence the fears of weak Christians and encourage their hopes.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "weak Christians"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Both water and blood came out of Jesus' pierced side, both to justify them and to sanctify them.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "Jesus",
+            "them"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "The Scripture was fulfilled when Pilate did not allow his legs to be broken (Psa 34:20).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Pilate",
+            "his"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "There was a type of this in the Passover lamb (Ex 12:46).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this",
+            "the paschal lamb"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "May we always look to Him.",
+          "modality": "prayer",
+          "strength": "ever",
+          "referents": [
+            "we",
+            "Him"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "By our sins we have pierced him ignorantly and carelessly, and sometimes even against convictions and mercies.",
+          "modality": "assertion",
+          "strength": "nay, sometimes",
+          "referents": [
+            "we",
+            "Him"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He shed both water and blood from his wounded side so that we might be justified and sanctified in his name.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "who",
+            "his",
+            "we"
+          ],
+          "sentences": [
+            11
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "A test was made to see whether Jesus was dead.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Jesus"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "He died in less time than crucified people usually took to die.",
+      "modality": "assertion",
+      "strength": "commonly",
+      "referents": [
+        "he",
+        "persons crucified"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "This showed that he had laid down his life of his own accord.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "The spear broke open the very sources of life.",
+      "modality": "assertion",
+      "strength": "very",
+      "referents": [
+        "the spear"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "No human body could survive such a wound.",
+      "modality": "assertion",
+      "strength": "no",
+      "referents": [
+        "human body"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "That it was so solemnly attested shows there was something special about it.",
+      "modality": "assertion",
+      "strength": "solemnly",
+      "referents": [
+        "it"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Because it was so solemnly attested, it shows there was something special about it.",
+        "modality": "assertion",
+        "strength": "so solemnly"
+      }
+    },
+    {
+      "n": 7,
+      "text": "The blood and water that flowed out signified the two great benefits that all believers share in through Christ: justification and sanctification.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "the blood and water",
+        "all believers",
+        "Christ"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "The blood stood for atonement and the water for purification.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "blood",
+        "water"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Both benefits flow from the pierced side of our Redeemer.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "they",
+        "our Redeemer"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "We owe to Christ crucified the merit for our justification, and the Spirit and grace for our sanctification.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ crucified",
+        "we"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "We owe to Christ crucified the merit for our justification.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ crucified",
+        "we"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "Let this silence the fears of weak Christians and encourage their hopes.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "weak Christians"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "Both water and blood came out of Jesus' pierced side, both to justify and to sanctify them.",
+      "modality": "assertion",
+      "strength": "both",
+      "referents": [
+        "Jesus",
+        "them"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "Scripture was fulfilled when Pilate did not allow his legs to be broken (Psa 34:20).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Scripture",
+        "Pilate",
+        "his"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "There was a type of this in the Passover lamb (Ex 12:46).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "this",
+        "the paschal lamb"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "May we always look to him whom we have pierced by our sins, ignorantly and carelessly, and indeed sometimes against our convictions and against mercies.",
+      "modality": "prayer",
+      "strength": "ever; nay, sometimes",
+      "referents": [
+        "we",
+        "Him"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "By our sins we have pierced him ignorantly and carelessly, and sometimes even against convictions and mercies.",
+        "modality": "assertion",
+        "strength": "nay, sometimes"
+      }
+    },
+    {
+      "n": 17,
+      "text": "He shed both water and blood from his wounded side so that we might be justified and sanctified in his name.",
+      "modality": "assertion",
+      "strength": "both",
+      "referents": [
+        "who",
+        "we",
+        "his"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "May we always look to Him.",
+      "modality": "prayer",
+      "strength": "ever",
+      "referents": [
+        "we",
+        "Him"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -48,7 +795,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

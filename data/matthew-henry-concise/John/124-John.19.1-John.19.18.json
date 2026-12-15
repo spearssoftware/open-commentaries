@@ -611,6 +611,11 @@
         "text": "Pilate had little idea that in later ages the best and greatest of men would think and speak of these sufferings of Christ with holy reverence.",
         "modality": "assertion",
         "strength": "Little"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "Little did",
+        "note": "An emphatic negative assertion: Pilate had little or no thought of it. The two readings differ only in labeling, and the modern \"had little idea\" keeps the meaning."
       }
     },
     {
@@ -741,6 +746,11 @@
         "text": "Pilate seems to have thought that Jesus might be someone above the ordinary rank of people.",
         "modality": "assertion",
         "strength": "seems"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "seems; might",
+        "note": "There are two hedges: \"seems\" on what Pilate thought, and \"might\" on what Jesus could be. Both must be kept, and the modern text keeps both."
       }
     },
     {
@@ -981,27 +991,362 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Pilate had little idea with what holy reverence these sufferings of Christ would, in later ages, be thought of and spoken of by the best and greatest of men. Our Lord Jesus came out, willing to be exposed to their scorn. It is good for everyone with faith to look at Christ Jesus in his sufferings. Look at him, and love him; keep on looking unto Jesus. Did their hatred sharpen their efforts against him? And will not our love for him give life to our efforts for him and his kingdom? Pilate seems to have thought that Jesus might be someone above the common order. Even natural conscience makes men afraid of being found fighting against God. As our Lord suffered for the sins of both Jews and Gentiles, it was a special part of the plan of Divine Wisdom that the Jews should first resolve on his death, and the Gentiles carry that resolve into effect. If Christ had not been rejected of men in this way, we would have been rejected by God forever. Now was the Son of man delivered into the hands of wicked and unreasonable men. He was led out for us, so that we might escape. He was nailed to the cross, like a Sacrifice bound to the altar. The Scripture was fulfilled; he did not die at the altar among the sacrifices, but among criminals sacrificed to public justice. And now let us pause, and look upon Jesus with faith. Was ever sorrow like unto his sorrow? See him bleeding, see him dying, see him and love him! Love him, and live for him!",
+  "text_hash": "acf6ae081a86f0f52779116d065ffa0cbe203eb23311b447ac9850517bd6cbab",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "warn",
+      "detail": "missing: one",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"looking unto Jesus\"; \"the Son of man delivered into the hands of wicked and unreasonable men\"; \"Was ever sorrow like unto his sorrow?\"; \"rejected of men\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Pilate had little idea with what holy reverence these sufferings of Christ would, in later ages, be thought of and spoken of by the best and greatest of men. Our Lord Jesus came out, willing to be exposed to their scorn. It is good for everyone with faith to look at Christ Jesus in his sufferings. Look at him, and love him; keep on looking unto Jesus. Did their hatred sharpen their efforts against him? And must not our love for him give life to our efforts for him and his kingdom? Pilate seems to have thought that Jesus might be someone above the common order. Even natural conscience makes men afraid of being found fighting against God. As our Lord suffered for the sins of both Jews and Gentiles, it was a special part of the plan of Divine Wisdom that the Jews should first resolve on his death, and the Gentiles carry that resolve into effect. If Christ had not been rejected of men in this way, we would have been rejected by God forever. Now was the Son of man delivered into the hands of wicked and unreasonable men. He was led out for us, so that we might escape. He was nailed to the cross, like a Sacrifice bound to the altar. The Scripture was fulfilled; he did not die at the altar among the sacrifices, but among criminals sacrificed to public justice. And now let us pause, and look upon Jesus with faith. Was ever sorrow like unto his sorrow? See him bleeding, see him dying, see him and love him! Love him, and live for him!",
+      "modernizer_packet_hash": "733116a2c9f48dc5d605e5ab71e268ef16651a4b7941af5744eaa2314f15fac4",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "894b9f99c414410018ada704b4aa58a37a66e3c78e9b8db19a8f7ae5d27a7170",
+        "role_version": "checker.v2",
+        "verdict": "flags",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "strengthened",
+            "detail": "\"And must not our love for him give life to...\": Henry's \"shall not\" is a rhetorical future or expectation that mirrors \"Did their hatred sharpen\" (will not / should not our love quicken). \"must\" turns it into a stronger claim of obligation."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "strengthened",
+            "idea": 7,
+            "detail": "\"And must not our love for him give life to...\": Henry's \"shall not\" is a rhetorical future or expectation that mirrors \"Did their hatred sharpen\" (will not / should not our love quicken). \"must\" turns it into a stronger claim of obligation.",
+            "origin": "checker",
+            "status": "closed"
+          },
+          {
+            "type": "voice",
+            "detail": "Some archaic word order stays outside the protected quotations, for example \"with what holy reverence these sufferings ... would ... be thought of and spoken of\". Within the kept quotations, \"Now was the Son of man delivered\" and \"rejected of men\" read stiffly.",
+            "origin": "checker",
+            "status": "open"
+          },
+          {
+            "type": "dated_view",
+            "detail": "Henry's view here may read as dated or harsh today.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Pilate had little idea with what holy reverence these sufferings of Christ would, in later ages, be thought of and spoken of by the best and greatest of men. Our Lord Jesus came out, willing to be exposed to their scorn. It is good for everyone with faith to look at Christ Jesus in his sufferings. Look at him, and love him; keep on looking unto Jesus. Did their hatred sharpen their efforts against him? And will not our love for him give life to our efforts for him and his kingdom? Pilate seems to have thought that Jesus might be someone above the common order. Even natural conscience makes men afraid of being found fighting against God. As our Lord suffered for the sins of both Jews and Gentiles, it was a special part of the plan of Divine Wisdom that the Jews should first resolve on his death, and the Gentiles carry that resolve into effect. If Christ had not been rejected of men in this way, we would have been rejected by God forever. Now was the Son of man delivered into the hands of wicked and unreasonable men. He was led out for us, so that we might escape. He was nailed to the cross, like a Sacrifice bound to the altar. The Scripture was fulfilled; he did not die at the altar among the sacrifices, but among criminals sacrificed to public justice. And now let us pause, and look upon Jesus with faith. Was ever sorrow like unto his sorrow? See him bleeding, see him dying, see him and love him! Love him, and live for him!",
+      "modernizer_packet_hash": "8656ba1e777815cc93183bc236fb8c483f933195145d396ac6a723f65b418109",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "b26115ae9a082bd65ed092e85dfe6a1913d4c6ea82cf5b1ad7efedba8d6ed3dd",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "\"And will not our love for him give life to our efforts\": 'will not' follows the glossary's future sense of 'shall'. It no longer has the 'must' that raised the earlier flag, so the rhetorical expectation is restored. 'give life to' is an approved glossary replacement for 'quicken'."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "Archaic word order outside the protected quotations still reads stiffly: 'had little idea with what holy reverence these sufferings of Christ would ... be thought of and spoken of', and 'look upon Jesus'.",
+            "origin": "checker",
+            "status": "open"
+          },
+          {
+            "type": "dated_view",
+            "detail": "Henry's view here may read as dated or harsh today.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
-  "tags": [],
+  "ai_modernized": true,
+  "tags": [
+    "dated_view"
+  ],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T16:01:01.057Z"
   }
 }
