@@ -518,8 +518,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Those whom God loves as a Father may scorn the hatred of all the world. As the Father loved Christ, who was most worthy, so he loved his disciples, who were unworthy. All who love the Saviour should continue in their love for him, and take every opportunity to show it. The joy of the hypocrite lasts only a moment, but the joy of those who remain in Christ's love is a continual feast. They are to show their love for him by keeping his commandments. If the same power that first poured out the love of Christ in our hearts did not keep us in that love, we would not remain in it for long. Christ's love for us should lead us to love one another. He speaks as if he were about to give many commands, yet he names only this one; it includes many duties.",
+  "text_hash": "3d4d0426fe1f12d659a456a1b7b6f2dfb97521f9bfedcc85b49d3de02c34baa2",
   "code_checks": [
     {
       "check": "references",
@@ -582,27 +582,91 @@
           "note": "Sentence 5: \"the love of Christ's\" has a stray possessive in the source. I rendered it as \"the love of Christ\"."
         }
       ],
-      "check": null
+      "check": {
+        "packet_hash": "530268936c9dc898775e0c2d9f23bc76bac434d6fdc392c96ee0d853d3d5c9da",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": "'may scorn the hatred of all the world' keeps the sense of 'despise'. It is still a permission ('may'), and the scope is still all the world."
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "'take every opportunity to show it' matches 'take all occasions to show it'."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'remain' is the glossary replacement for 'abide'."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "'poured out the love of Christ in our hearts' renders 'shed abroad'. The condition, the 'same power' and the 'not long' are all kept. Dropping the stray possessive is a fair fix of a typo."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "'as if he were about to give many commands, yet he names only this one' matches the original."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "'it includes many duties' keeps the original's referent, 'it'."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T05:06:58.061Z"
   }
 }
