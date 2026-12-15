@@ -15,28 +15,264 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
-  "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "6142dae809324dc90b911fbf53223dd09fe445471a55532e835424c8df9df3c9",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ is taken in the garden (verses 1-12).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ stands before Annas and Caiaphas (verses 13-27).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Annas",
+            "Caiaphas"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ stands before Pilate (verses 28-40).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Pilate"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "6142dae809324dc90b911fbf53223dd09fe445471a55532e835424c8df9df3c9",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ is taken in the garden (verses 1-12).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ is before Annas and Caiaphas (verses 13-27).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Annas",
+            "Caiaphas"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ is before Pilate (verses 28-40).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Pilate"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ is taken in the garden (verses 1-12).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Christ stands before Annas and Caiaphas (verses 13-27).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "Annas",
+        "Caiaphas"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Christ stands before Pilate (verses 28-40).",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "Pilate"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
+  "modern_heading": "Chapter Outline",
+  "modern_text": "Christ is taken in the garden. (1-12)\n\nChrist before Annas and Caiaphas. (13-27)\n\nChrist before Pilate. (28-40)",
+  "text_hash": "7770045fe64833f10962e22859644196eb62f71f33f16447b932652d822c4098",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.03 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": "Chapter Outline",
+      "modern_text": "Christ is taken in the garden. (1-12)\n\nChrist before Annas and Caiaphas. (13-27)\n\nChrist before Pilate. (28-40)",
+      "modernizer_packet_hash": "5ee3e2cda3afb2f1c2c2f05c50cd2175e67db249e6b68fc7f910bd140dace9b1",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "a6169d8ffaa0f80913f4bb70901d2fca890ca3af1e4a4990eefac749722b1aff",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "Adding 'is' only to the first heading makes it read differently from the other two, which are still fragments.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T15:50:07.613Z"
   }
 }
