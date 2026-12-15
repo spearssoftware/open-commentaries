@@ -829,8 +829,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "The sin of our souls was the trouble of Christ's soul when he undertook to redeem and save us, and to make his soul an offering for our sin. Christ was willing to suffer, yet he prayed to be saved from suffering. Prayer against trouble may well agree with patience under it and with submission to the will of God in it. Our Lord Jesus undertook to satisfy God's injured honour, and he did it by humbling himself. The voice of the Father from heaven, which had declared him to be his beloved Son at his baptism and when he was transfigured, was heard proclaiming that He had both glorified his name and would glorify it. Christ, reconciling the world to God by the merit of his death, broke the power of death and cast out Satan as a destroyer. Christ, bringing the world to God by the doctrine of his cross, broke the power of sin and cast out Satan as a deceiver. The soul that was at a distance from Christ is brought to love him and trust him. Jesus was now going to heaven, and he would draw men's hearts to him there. There is power in the death of Christ to draw souls to him. We have heard from the gospel what exalts free grace, and we have also heard what commands duty; we must embrace both from the heart, and not separate them.",
+  "text_hash": "7ea8e00eaa9cb85c23cca112d6a1725ac1465e5209754ea1b94bb98303582d67",
   "code_checks": [
     {
       "check": "references",
@@ -893,27 +893,131 @@
           "note": "Sentence 0: 'the troubled of Christ's soul' is read as a typo for 'the trouble of Christ's soul'."
         }
       ],
-      "check": null
+      "check": {
+        "packet_hash": "864ce6aba211c60ca349cf6e0bf42aae96f924ea7bd000bafb0db1e1bafa0b4e",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": "'the trouble of Christ's soul' fixes the obvious typo 'troubled' and keeps the sense that our sin was what troubled Christ's soul."
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": "'thither' becomes 'there', which is the replacement the glossary allows."
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": "'commands duty' renders 'enjoins duty' faithfully."
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T00:28:37.818Z"
   }
 }

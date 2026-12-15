@@ -358,6 +358,11 @@
         "text": "When we attend holy ordinances, especially the gospel passover, the great desire of our souls should be to see Jesus.",
         "modality": "exhortation",
         "strength": "great"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "should",
+        "note": "The force of the sentence comes from \"should\". \"Great\" describes the desire itself, not how strongly the duty is urged, so the strength is plain \"should\", not \"great\"."
       }
     },
     {
@@ -599,6 +604,94 @@
       "modernizer_packet_hash": "be97eb7917e192cdfd609672c4d34c7c153881e842954082c7257dfb12250624",
       "modernizer_version": "modernizer.v2",
       "notes": [],
+      "check": {
+        "packet_hash": "73c1876cbd053528a0032296001e2369b30bba183716a5284fff29f6258f5262",
+        "role_version": "checker.v2",
+        "verdict": "flags",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "weakened",
+            "detail": "\"Let us ask him\" replaces Henry's \"let us beg him\". \"Beg\" means an earnest, pleading request, and \"ask\" loses that intensity."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "weakened",
+            "idea": 10,
+            "detail": "\"Let us ask him\" replaces Henry's \"let us beg him\". \"Beg\" means an earnest, pleading request, and \"ask\" loses that intensity.",
+            "origin": "checker",
+            "status": "open"
+          },
+          {
+            "type": "voice",
+            "detail": "\"whether Christ be in us\" keeps an archaic subjunctive. It is part of a quoted phrase and still reads clearly.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "When we attend holy ordinances, especially the gospel passover, the great desire of our souls should be to see Jesus: to see him as ours, to keep up communion with him, and to draw grace from him. The calling of the Gentiles magnified the Redeemer. A corn of wheat produces no increase unless it is cast into the ground. In the same way, Christ might have kept his heavenly glory alone, without becoming man. Or, after he had taken man's nature, he might have entered heaven alone, by his own perfect righteousness, without suffering or death; but then no sinner of the human race could have been saved. The salvation of souls until now, and from now on to the end of time, is owed to the dying of this Corn of wheat. Let us examine whether Christ be in us the hope of glory. Let us beg him to make us indifferent to the trifling concerns of this life, so that we may serve the Lord Jesus with a willing mind and follow his holy example.",
+      "modernizer_packet_hash": "2c9875a3c7ab1bef5335c41b5068b1428b092f99735afc8a6c24a479b65b1a44",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
       "check": null
     }
   ],
@@ -612,12 +705,13 @@
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": null
