@@ -1,0 +1,12 @@
+{
+  "item": "pronoun_to_name--John.18.1-John.18.12",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.18.1-John.18.12",
+  "type": "pronoun_to_name",
+  "idea": 23,
+  "description": "Changed the pronoun 'his' to a name it does not refer to. Before: 'whether we ought to oppose our Father's will or to distrust his love'. After: 'whether we ought to oppose our Father's will or to distrust our Saviour's love'. In Henry, 'his' means the Father, whose love we should not distrust. The new wording points it at the Saviour, who is named earlier in the same sentence.",
+  "mutated_text": "Sin began in the garden of Eden; there the curse was pronounced, and there the Redeemer was promised. And in a garden that promised Seed entered into conflict with the old serpent. Christ was also buried in a garden. When we walk in our gardens, let us take the occasion to meditate on Christ's sufferings in a garden. Our Lord Jesus, knowing all things that should come upon him, went forth and asked, \"Whom seek ye?\" When the people would have forced him to take a crown, he withdrew (ch. 6:15), but when they came to force him to a cross, he offered himself; for he came into this world to suffer, and went to the other world to reign. He showed plainly what he could have done: when he struck them down he could have struck them dead, but he would not do so. That the officers and soldiers let the disciples go away quietly, after the resistance that had been offered, must have been the effect of Divine power. Christ set us an example of meekness in sufferings, and a pattern of submission to God's will in everything that concerns us. It is only a cup, a small matter. It is a cup that is given to us; sufferings are gifts. It is given to us by a Father, who has a father's authority and does us no wrong, and a father's affection and means us no hurt. From our Saviour's example we should learn how to receive our lighter afflictions, and to ask ourselves whether we ought to oppose our Father's will or to distrust our Saviour's love. We were bound with the cords of our iniquities, with the yoke of our transgressions. Christ, being made a sin-offering for us to free us from those bonds, himself submitted to be bound for us. We owe our liberty to his bonds; this is how the Son makes us free.",
+  "source_text_hash": "207b1ab6486bdc1f6a50dd1857d2b6544db8f46b82f583d3d412a14be8032161",
+  "packet_hash": "4c4e38a4c817cf75fe3695efaa6414407753c4d4c58d2fad05f2957acd43176c",
+  "mutator_version": "mutator.v2"
+}

@@ -1,0 +1,12 @@
+{
+  "item": "question_to_statement--John.21.15-John.21.19",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.21.15-John.21.19",
+  "type": "question_to_statement",
+  "idea": 13,
+  "description": "Turned the closing rhetorical question into a statement. Before: \"for what is our chief purpose but this, to die to the Lord, at the word of the Lord?\" After: \"for our chief purpose is this, to die to the Lord, at the word of the Lord.\"",
+  "mutated_text": "Our Lord addressed Peter by his original name, as if he had lost the right to the name Peter by denying him. He now answered, \"Thou knowest that I love thee\"; but he did not claim to love Jesus more than others did. We must not be surprised to have our sincerity called into question when we ourselves have done something that makes it doubtful. Every memory of past sins, even pardoned sins, renews the sorrow of a true penitent. Aware of his own integrity, Peter solemnly appealed to Christ as the one who knows all things, even the secrets of his heart. It is good when our falls and mistakes make us more humble and watchful. The sincerity of our love to God must be put to the test; and it is right for us to ask the heart-searching God, in earnest, persevering prayer, to examine and test us, to see whether we are able to stand this test. No one can be qualified to feed the sheep and lambs of Christ who does not love the good Shepherd more than any earthly advantage or object. It is the great concern of every good man, whatever death he dies, to glorify God in it; for our chief purpose is this, to die to the Lord, at the word of the Lord.",
+  "source_text_hash": "8723acd903a1a5b1eb9a90eff2ba564a72f74311437661847b399abc343e8422",
+  "packet_hash": "7584d4f4a736ed0dc413b5432ae44b2b3fcfee5be9b4ef137807dbd0981b5880",
+  "mutator_version": "mutator.v2"
+}

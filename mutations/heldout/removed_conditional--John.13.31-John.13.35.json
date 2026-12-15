@@ -1,0 +1,12 @@
+{
+  "item": "removed_conditional--John.13.31-John.13.35",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.13.31-John.13.35",
+  "type": "removed_conditional",
+  "idea": 5,
+  "description": "Removed the condition from idea 5. Before: 'but if we truly believe in him, we will follow him later.' After: 'but we will follow him later.' The promise that we will follow Christ hereafter now applies to everyone, not only to those who truly believe.",
+  "mutated_text": "Christ had been glorified in many miracles he worked, yet he speaks of being glorified now in his sufferings, as if that were more than all his other glories in his humbled state. By this, satisfaction was made for the wrong done to God by the sin of man. We cannot follow our Lord to his heavenly happiness now, but we will follow him later. Meanwhile we must wait for his time and do his work. Before Christ left the disciples, he would give them a new commandment. They were to love each other for Christ's sake and according to his example, seeking what might benefit others and promoting the cause of the gospel, as one body animated by one soul. But this commandment still seems new to many who profess faith. Men in general notice any of Christ's words rather than these. From this it appears that if the followers of Christ do not show love to one another, they give cause to suspect their sincerity.",
+  "source_text_hash": "2056659a8377fcf772778e934dbe336b0b47f7f0af16a4229bbe5994a181368c",
+  "packet_hash": "21df2fd75241cbb1cf743274248e9417213c03aa50ef3abdd630fbb55e2c09ab",
+  "mutator_version": "mutator.v2"
+}
