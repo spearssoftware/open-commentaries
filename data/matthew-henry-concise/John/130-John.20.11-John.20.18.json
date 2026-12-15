@@ -35,10 +35,906 @@
       "kjv_text": "The spirit of a man will sustain his infirmity; but a wounded spirit who can bear?",
       "bsb_text": "The spirit of a man can endure his sickness, but who can survive a broken spirit?",
       "bsb_note": null
+    },
+    {
+      "span": "Is it my Master?",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "I ascend",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "seek the things which are above",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "3404f325550e550229cd97bca51e51b5f213213ed9ab89c4a1dfd6f581056f05",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "We are likely to seek and find when we seek with affection and seek in tears.",
+          "modality": "conditional",
+          "strength": "likely",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Many believers complain of the clouds and darkness they are under.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "many believers"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "These clouds and darkness are methods of grace for humbling their souls, putting their sins to death, and making Christ dearer to them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the clouds and darkness",
+            "their",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "A sight of angels and their smiles will not be enough without a sight of Jesus and God's smiles in him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "angels",
+            "Jesus",
+            "God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "No one but those who have tasted it knows the sorrows of a deserted soul that once had comforting evidence of God's love in Christ and hopes of heaven, but has now lost them and walks in darkness.",
+          "modality": "assertion",
+          "strength": "None know, but",
+          "referents": [
+            "a deserted soul",
+            "God",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Who can bear such a wounded spirit?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "such a wounded spirit"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ, in showing himself to those who seek him, often goes beyond what they expect.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "Christ",
+            "those that seek him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "See how earnest Mary's heart was to find Jesus.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Mary",
+            "Jesus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Christ's way of making himself known to his people is by his word, his word applied to their souls and speaking to them in particular.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his people"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The word might be read as \"Is it my Master?\"",
+          "modality": "assertion",
+          "strength": "might",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "See with what pleasure those who love Jesus speak of his authority over them.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "those who love Jesus",
+            "Jesus"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He forbids her to expect his bodily presence to look further than the present state of things.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "her"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Observe the relation to God that comes from union with Christ.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "God",
+            "Christ"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Because we share in a divine nature, Christ's Father is our Father.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Because he shares in human nature, our God is his God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "our God"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Christ's ascension into heaven, to plead for us there, is also an unspeakable comfort.",
+          "modality": "assertion",
+          "strength": "unspeakable",
+          "referents": [
+            "Christ",
+            "us"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Let them not think this earth is to be their home and rest.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "them"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Their eye, aim, and earnest desires must be on another world.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "their"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "This must always be on their hearts: I ascend, therefore I must seek the things which are above.",
+          "modality": "exhortation",
+          "strength": "ever",
+          "referents": [
+            "their hearts",
+            "I"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Those who know the word of Christ should try to make others benefit from their knowledge.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "those who know the word of Christ",
+            "others"
+          ],
+          "sentences": [
+            14
+          ]
+        }
+      ],
+      "quote_spans": [
+        "wounded spirit who can bear",
+        "Is it my Master?",
+        "I ascend",
+        "seek the things which are above"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "3404f325550e550229cd97bca51e51b5f213213ed9ab89c4a1dfd6f581056f05",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "We are likely to seek and find when we seek with affection and seek in tears.",
+          "modality": "conditional",
+          "strength": "likely",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "But many believers complain of the clouds and darkness they are under.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "many believers"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "These clouds and darkness are ways grace works to humble their souls, put their sins to death, and make Christ dear to them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "clouds and darkness",
+            "their souls",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "A sight of angels and their smiles will not be enough without a sight of Jesus and God's smiles in him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "angels",
+            "Jesus",
+            "God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "No one knows, except those who have tasted it, the sorrows of a deserted soul that once had comforting evidence of God's love in Christ and hopes of heaven, but has now lost them and walks in darkness.",
+          "modality": "assertion",
+          "strength": "None",
+          "referents": [
+            "a deserted soul",
+            "those who have tasted it"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Who can bear such a wounded spirit?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "a wounded spirit"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "When Christ shows himself to those who seek him, he often goes beyond what they expect.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "Christ",
+            "those that seek him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "See how earnestly Mary's heart was set on finding Jesus.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Mary",
+            "Jesus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Christ makes himself known to his people by his word: his word applied to their souls, speaking to them in particular.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his people"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Her word might be read as: Is it my Master?",
+          "modality": "assertion",
+          "strength": "might",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "See with what pleasure those who love Jesus speak of his authority over them.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "those who love Jesus",
+            "his"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He forbids her to expect his bodily presence to look further than the present state of things.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "her"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Observe the relation to God that comes from union with Christ.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "God",
+            "Christ"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Because we share in a divine nature, Christ's Father is our Father.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ's Father"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Because he shares in human nature, our God is his God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "our God"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Christ's ascension into heaven, to plead for us there, is also an unspeakable comfort.",
+          "modality": "assertion",
+          "strength": "unspeakable",
+          "referents": [
+            "Christ",
+            "us"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Let them not think this earth is to be their home and rest.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "them"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Their eye, aim, and earnest desires must be on another world.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "their"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "This must always be on their hearts: I ascend, therefore I must seek the things which are above.",
+          "modality": "exhortation",
+          "strength": "ever",
+          "referents": [
+            "their hearts",
+            "I"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Let those who know the word of Christ try to make others benefit from their knowledge.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "those who know the word of Christ",
+            "others"
+          ],
+          "sentences": [
+            14
+          ]
+        }
+      ],
+      "quote_spans": [
+        "wounded spirit who can bear",
+        "Is it my Master?",
+        "I ascend",
+        "seek the things which are above"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "We are likely to seek and find when we seek with affection and seek in tears.",
+      "modality": "conditional",
+      "strength": "likely",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Many believers complain of the clouds and darkness they are under.",
+      "modality": "assertion",
+      "strength": "many",
+      "referents": [
+        "many believers"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "These clouds and darkness are methods of grace for humbling their souls, putting their sins to death, and making Christ dearer to them.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the clouds and darkness",
+        "their",
+        "Christ",
+        "clouds and darkness",
+        "their souls"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "A sight of angels and their smiles will not be enough without a sight of Jesus and God's smiles in him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "angels",
+        "Jesus",
+        "God"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "No one but those who have tasted it knows the sorrows of a deserted soul that once had comforting evidence of God's love in Christ and hopes of heaven, but has now lost them and walks in darkness.",
+      "modality": "assertion",
+      "strength": "None know, but",
+      "referents": [
+        "a deserted soul",
+        "God",
+        "Christ",
+        "those who have tasted it"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "No one knows, except those who have tasted it, the sorrows of a deserted soul that once had comforting evidence of God's love in Christ and hopes of heaven, but has now lost them and walks in darkness.",
+        "modality": "assertion",
+        "strength": "None"
+      }
+    },
+    {
+      "n": 6,
+      "text": "Who can bear such a wounded spirit?",
+      "modality": "question",
+      "strength": "none",
+      "referents": [
+        "such a wounded spirit",
+        "a wounded spirit"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Christ, in showing himself to those who seek him, often goes beyond what they expect.",
+      "modality": "assertion",
+      "strength": "often",
+      "referents": [
+        "Christ",
+        "those that seek him"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "See how earnest Mary's heart was to find Jesus.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "Mary",
+        "Jesus"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Christ's way of making himself known to his people is by his word, his word applied to their souls and speaking to them in particular.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "his people"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "The word might be read as \"Is it my Master?\"",
+      "modality": "assertion",
+      "strength": "might",
+      "referents": [
+        "it"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "See with what pleasure those who love Jesus speak of his authority over them.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "those who love Jesus",
+        "Jesus",
+        "his"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "He forbids her to expect his bodily presence to look further than the present state of things.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "her"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "Observe the relation to God that comes from union with Christ.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "God",
+        "Christ"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "Because we share in a divine nature, Christ's Father is our Father.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "we",
+        "Christ",
+        "Christ's Father"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "Because he shares in human nature, our God is his God.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "our God"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "Christ's ascension into heaven, to plead for us there, is also an unspeakable comfort.",
+      "modality": "assertion",
+      "strength": "unspeakable",
+      "referents": [
+        "Christ",
+        "us"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 17,
+      "text": "Let them not think this earth is to be their home and rest.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "them"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "Their eye, aim, and earnest desires must be on another world.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "their"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 19,
+      "text": "This must always be on their hearts: I ascend, therefore I must seek the things which are above.",
+      "modality": "exhortation",
+      "strength": "ever",
+      "referents": [
+        "their hearts",
+        "I"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 20,
+      "text": "Those who know the word of Christ should try to make others benefit from their knowledge.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "those who know the word of Christ",
+        "others"
+      ],
+      "sentences": [
+        14
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -52,7 +948,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

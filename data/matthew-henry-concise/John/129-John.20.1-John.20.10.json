@@ -32,8 +32,655 @@
       "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "c7b952ed9a62c345bb645a24e6ce8ea336abd7c0ff79024b7c628248d96c4db0",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "If Christ had given his life as a ransom and had not taken it back again, it would not have been shown that his giving it was accepted as satisfaction.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his life"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "It was a great trial to Mary that the body was gone.",
+          "modality": "assertion",
+          "strength": "great",
+          "referents": [
+            "Mary",
+            "the body"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Weak believers often complain about something that is really a just ground of hope and a reason for joy.",
+          "modality": "assertion",
+          "strength": "often; really",
+          "referents": [
+            "weak believers"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "It is good when those who are more honoured than others with the privileges of disciples are more active than others in the duty of disciples.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "those more honoured than others with the privileges of disciples"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Such people should be more willing to take pains and run risks in a good work.",
+          "modality": "assertion",
+          "strength": "more",
+          "referents": [
+            "those more honoured than others"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We must do our best.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "We must not envy those who can do better than we can.",
+          "modality": "exhortation",
+          "strength": "must; neither",
+          "referents": [
+            "we",
+            "those who can do better"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "We must not despise those who do as well as they can, even though they fall behind.",
+          "modality": "exhortation",
+          "strength": "must; nor",
+          "referents": [
+            "we",
+            "those who do as well as they can"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The disciple whom Jesus loved in a special way was foremost (got there first).",
+          "modality": "assertion",
+          "strength": "foremost",
+          "referents": [
+            "the disciple whom Jesus loved"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Because Jesus loved that disciple in a special way, he in turn loved Jesus in a special way.",
+          "modality": "assertion",
+          "strength": "therefore; in a special manner",
+          "referents": [
+            "the disciple whom Jesus loved",
+            "Jesus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The love of Christ, more than anything else, will make us abound in every duty.",
+          "modality": "assertion",
+          "strength": "every; more than any thing else",
+          "referents": [
+            "the love of Christ",
+            "us"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The one who was behind was Peter, who had denied Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he that was behind",
+            "Peter",
+            "Christ"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "A sense of guilt holds us back in the service of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a sense of guilt",
+            "us",
+            "God"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "At that time the disciples did not yet understand the Scripture that Christ must rise again from the dead.",
+          "modality": "assertion",
+          "strength": "as yet",
+          "referents": [
+            "the disciples",
+            "the Scripture",
+            "Christ"
+          ],
+          "sentences": [
+            9
+          ]
+        }
+      ],
+      "quote_spans": [
+        "must rise again from the dead"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "c7b952ed9a62c345bb645a24e6ce8ea336abd7c0ff79024b7c628248d96c4db0",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "If Christ had given his life as a ransom and had not taken it again, it would not have been clear that his giving it was accepted as satisfaction.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his life"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "It was a great trial to Mary that the body was gone.",
+          "modality": "assertion",
+          "strength": "great",
+          "referents": [
+            "Mary",
+            "the body"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Weak believers often complain about the very thing that is really a just ground of hope and a cause for joy.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "Weak believers"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "It is good when those honoured more than others with the privileges of disciples are more active than others in the duty of disciples.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "those more honoured than others"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Such people should be more willing than others to take pains and run risks in a good work.",
+          "modality": "assertion",
+          "strength": "more",
+          "referents": [
+            "those more honoured than others"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We must do our best.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "We must not envy those who can do better than we can.",
+          "modality": "exhortation",
+          "strength": "neither",
+          "referents": [
+            "We",
+            "those who can do better"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "We must not despise those who do as well as they can, even though they come behind.",
+          "modality": "exhortation",
+          "strength": "nor",
+          "referents": [
+            "We",
+            "those who do as well as they can"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Jesus loved this disciple in a special way, and for that reason the disciple loved Jesus in a special way.",
+          "modality": "assertion",
+          "strength": "in a special manner",
+          "referents": [
+            "The disciple whom Jesus loved",
+            "Jesus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "This disciple was the first to arrive.",
+          "modality": "assertion",
+          "strength": "foremost",
+          "referents": [
+            "The disciple whom Jesus loved"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The love of Christ will make us abound in every duty, more than anything else will.",
+          "modality": "assertion",
+          "strength": "every; more than any thing else",
+          "referents": [
+            "The love of Christ",
+            "us"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The one who was behind was Peter, who had denied Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He that was behind",
+            "Peter",
+            "Christ"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "A sense of guilt hinders us in the service of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "A sense of guilt",
+            "us",
+            "God"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "At that point the disciples did not yet know the Scripture that Christ must rise again from the dead.",
+          "modality": "assertion",
+          "strength": "As yet",
+          "referents": [
+            "the disciples",
+            "Christ"
+          ],
+          "sentences": [
+            9
+          ]
+        }
+      ],
+      "quote_spans": [
+        "must rise again from the dead"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "If Christ had given his life as a ransom and had not taken it back again, it would not have been shown that his giving it was accepted as satisfaction.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "his life"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "It was a great trial to Mary that the body was gone.",
+      "modality": "assertion",
+      "strength": "great",
+      "referents": [
+        "Mary",
+        "the body"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Weak believers often complain about something that is really a just ground of hope and a reason for joy.",
+      "modality": "assertion",
+      "strength": "often; really",
+      "referents": [
+        "weak believers",
+        "Weak believers"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Weak believers often complain about the very thing that is really a just ground of hope and a cause for joy.",
+        "modality": "assertion",
+        "strength": "often"
+      }
+    },
+    {
+      "n": 4,
+      "text": "It is good when those who are more honoured than others with the privileges of disciples are more active than others in the duty of disciples.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "those more honoured than others with the privileges of disciples",
+        "those more honoured than others"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Such people should be more willing to take pains and run risks in a good work.",
+      "modality": "assertion",
+      "strength": "more",
+      "referents": [
+        "those more honoured than others"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "We must do our best.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "we",
+        "We"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "We must not envy those who can do better than we can.",
+      "modality": "exhortation",
+      "strength": "must; neither",
+      "referents": [
+        "we",
+        "those who can do better",
+        "We"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "We must not envy those who can do better than we can.",
+        "modality": "exhortation",
+        "strength": "neither"
+      }
+    },
+    {
+      "n": 8,
+      "text": "We must not despise those who do as well as they can, even though they fall behind.",
+      "modality": "exhortation",
+      "strength": "must; nor",
+      "referents": [
+        "we",
+        "those who do as well as they can",
+        "We"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "We must not despise those who do as well as they can, even though they come behind.",
+        "modality": "exhortation",
+        "strength": "nor"
+      }
+    },
+    {
+      "n": 9,
+      "text": "The disciple whom Jesus loved in a special way was foremost (got there first).",
+      "modality": "assertion",
+      "strength": "foremost",
+      "referents": [
+        "the disciple whom Jesus loved"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "Because Jesus loved that disciple in a special way, he in turn loved Jesus in a special way.",
+      "modality": "assertion",
+      "strength": "therefore; in a special manner",
+      "referents": [
+        "the disciple whom Jesus loved",
+        "Jesus",
+        "The disciple whom Jesus loved"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Jesus loved this disciple in a special way, and for that reason the disciple loved Jesus in a special way.",
+        "modality": "assertion",
+        "strength": "in a special manner"
+      }
+    },
+    {
+      "n": 11,
+      "text": "This disciple was the first to arrive.",
+      "modality": "assertion",
+      "strength": "foremost",
+      "referents": [
+        "The disciple whom Jesus loved"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "The love of Christ, more than anything else, will make us abound in every duty.",
+      "modality": "assertion",
+      "strength": "every; more than any thing else",
+      "referents": [
+        "the love of Christ",
+        "us",
+        "The love of Christ"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "The one who was behind was Peter, who had denied Christ.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he that was behind",
+        "Peter",
+        "Christ",
+        "He that was behind"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "A sense of guilt holds us back in the service of God.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "a sense of guilt",
+        "us",
+        "God",
+        "A sense of guilt"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "At that time the disciples did not yet understand the Scripture that Christ must rise again from the dead.",
+      "modality": "assertion",
+      "strength": "as yet",
+      "referents": [
+        "the disciples",
+        "the Scripture",
+        "Christ"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -47,7 +694,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,
