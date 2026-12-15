@@ -1,0 +1,12 @@
+{
+  "item": "strengthened_strength--John.6.47-John.6.51",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.6.47-John.6.51",
+  "type": "strengthened_strength",
+  "idea": 1,
+  "description": "Strengthened Henry's claim about the manna's advantage. Before: \"The advantage of the manna was small\". After: \"The advantage of the manna was negligible\". Henry calls the advantage small, meaning limited but real. The new wording makes it close to nothing.",
+  "mutated_text": "The advantage of the manna was negligible; it had to do only with this life. But the living Bread is so excellent that the man who feeds on it will never die. This bread is Christ's human nature, which he took in order to present it to the Father as a sacrifice for the sins of the world, and to purchase all things pertaining to life and godliness for sinners of every nation, who repent and believe in him.",
+  "source_text_hash": "c398ff1625c3785809b8b08a337152414e26e8b0d5b186c2f57388eb18874fe4",
+  "packet_hash": "818ace5d0735cd6305af027f50c3c60078c7729f9534b507af7f86e9b47bee08",
+  "mutator_version": "mutator.v2"
+}

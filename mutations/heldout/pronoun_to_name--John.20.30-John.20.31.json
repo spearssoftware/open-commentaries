@@ -1,0 +1,12 @@
+{
+  "item": "pronoun_to_name--John.20.30-John.20.31",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.20.30-John.20.31",
+  "type": "pronoun_to_name",
+  "idea": 3,
+  "description": "Replaced the ambiguous pronoun in idea 3 with a name: 'by his mercy, truth, and power' became 'by God's mercy, truth, and power'. In Henry's text, 'his' most likely refers to Jesus, the Messiah and Son of God just named, though it could mean God. The change settles on the Father.",
+  "mutated_text": "There were other signs and proofs of our Lord's resurrection, but these were written down so that all might believe that Jesus was the promised Messiah, the Saviour of sinners, and the Son of God, and so that by this faith they might obtain eternal life by God's mercy, truth, and power. May we believe that Jesus is the Christ, and by believing may we have life through his name.",
+  "source_text_hash": "b791faf2f0246c73530b5c67b1d6c8acc6cbcd23e7d0c5467ba729121b408c90",
+  "packet_hash": "ca277dc98a2a6c60690d3728a8febc4f1442dd5a9d2128df726fdb5fcbe1b61b",
+  "mutator_version": "mutator.v2"
+}
