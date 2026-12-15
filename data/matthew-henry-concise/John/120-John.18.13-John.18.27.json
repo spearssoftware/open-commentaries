@@ -22,9 +22,699 @@
     "He reasoned with the man that did him the injury, and so may we."
   ],
   "references": [],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "The beginning of sin is as the letting forth of water",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "637bce6e721a8dbfd79b4f1640f69dfa183321cd0d8d605d31de27f957c64e03",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Simon Peter denied his Master.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Simon Peter",
+            "his Master"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The details have already been covered in the remarks on the other Gospels.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the particulars",
+            "the other Gospels"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The beginning of sin is like letting water out.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "sin"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Lying is a fruitful sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the sin of lying"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "One lie needs another lie to support it, and that one needs yet another.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "one lie"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "If a call to put ourselves in danger is clear, we may hope that God will enable us to honour him.",
+          "modality": "conditional",
+          "strength": "may hope",
+          "referents": [
+            "ourselves",
+            "we",
+            "God",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If the call to put ourselves in danger is not clear, we may fear that God will leave us to shame ourselves.",
+          "modality": "conditional",
+          "strength": "may fear",
+          "referents": [
+            "we",
+            "God",
+            "us",
+            "ourselves"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "They said nothing about the miracles of Jesus, by which he had done so much good and which proved his doctrine.",
+          "modality": "assertion",
+          "strength": "nothing",
+          "referents": [
+            "they",
+            "Jesus",
+            "he"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "In this way the enemies of Christ, while they quarrel with his truth, wilfully shut their eyes against it.",
+          "modality": "assertion",
+          "strength": "wilfully",
+          "referents": [
+            "the enemies of Christ",
+            "his truth"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "He appeals to those who heard him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "those who heard him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The doctrine of Christ may safely appeal to all who know it.",
+          "modality": "assertion",
+          "strength": "safely; all",
+          "referents": [
+            "the doctrine of Christ",
+            "all that know it"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Those who judge truly bear witness to the doctrine of Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "those who judge in truth",
+            "it"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Our resentment of injuries must never be passionate.",
+          "modality": "exhortation",
+          "strength": "never",
+          "referents": [
+            "our resentment of injuries"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He reasoned with the man who did him the injury.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the man that did him the injury"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "We may do the same, reasoning with those who injure us.",
+          "modality": "exhortation",
+          "strength": "may",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            10
+          ]
+        }
+      ],
+      "quote_spans": [
+        "The beginning of sin is as the letting forth of water"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "637bce6e721a8dbfd79b4f1640f69dfa183321cd0d8d605d31de27f957c64e03",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Simon Peter denied his Master.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Simon Peter",
+            "his Master"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The details have already been covered in the remarks on the other Gospels.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the particulars",
+            "the other Gospels"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The beginning of sin is like letting water out.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "sin"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Lying is a sin that breeds more sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the sin of lying"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "One lie needs another lie to support it, and that one needs yet another.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "one lie"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "If the call to put ourselves in danger is clear, we may hope God will enable us to honour him.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "God",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If the call to put ourselves in danger is not clear, we may fear that God will leave us to bring shame on ourselves.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "God"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "They said nothing about the miracles of Jesus, by which he had done so much good and which proved his teaching.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "Jesus",
+            "he"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "In this way the enemies of Christ, while they argue against his truth, deliberately shut their eyes to it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the enemies of Christ",
+            "his truth"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "He appeals to those who heard him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "those who heard him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The teaching of Christ may safely appeal to all who know it.",
+          "modality": "assertion",
+          "strength": "safely; all",
+          "referents": [
+            "the doctrine of Christ",
+            "all that know it"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Those who judge truly bear witness to the teaching of Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "those who judge in truth",
+            "it"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Our resentment of injuries must never be passionate.",
+          "modality": "exhortation",
+          "strength": "must never",
+          "referents": [
+            "our"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He reasoned with the man who wronged him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the man that did him the injury"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "We may do the same, reasoning with those who wrong us.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            10
+          ]
+        }
+      ],
+      "quote_spans": [
+        "The beginning of sin is as the letting forth of water"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Simon Peter denied his Master.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Simon Peter",
+        "his Master"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "The details have already been covered in the remarks on the other Gospels.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the particulars",
+        "the other Gospels"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "The beginning of sin is like letting water out.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "sin"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Lying is a fruitful sin.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the sin of lying"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "One lie needs another lie to support it, and that one needs yet another.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "one lie"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "If a call to put ourselves in danger is clear, we may hope that God will enable us to honour him.",
+      "modality": "conditional",
+      "strength": "may hope",
+      "referents": [
+        "ourselves",
+        "we",
+        "God",
+        "him"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "If the call to put ourselves in danger is clear, we may hope God will enable us to honour him.",
+        "modality": "conditional",
+        "strength": "none"
+      }
+    },
+    {
+      "n": 7,
+      "text": "If the call to put ourselves in danger is not clear, we may fear that God will leave us to shame ourselves.",
+      "modality": "conditional",
+      "strength": "may fear",
+      "referents": [
+        "we",
+        "God",
+        "us",
+        "ourselves"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "If the call to put ourselves in danger is not clear, we may fear that God will leave us to bring shame on ourselves.",
+        "modality": "conditional",
+        "strength": "none"
+      }
+    },
+    {
+      "n": 8,
+      "text": "They said nothing about the miracles of Jesus, by which he had done so much good and which proved his doctrine.",
+      "modality": "assertion",
+      "strength": "nothing",
+      "referents": [
+        "they",
+        "Jesus",
+        "he"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "They said nothing about the miracles of Jesus, by which he had done so much good and which proved his teaching.",
+        "modality": "assertion",
+        "strength": "none"
+      }
+    },
+    {
+      "n": 9,
+      "text": "In this way the enemies of Christ, while they quarrel with his truth, wilfully shut their eyes against it.",
+      "modality": "assertion",
+      "strength": "wilfully",
+      "referents": [
+        "the enemies of Christ",
+        "his truth"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "In this way the enemies of Christ, while they argue against his truth, deliberately shut their eyes to it.",
+        "modality": "assertion",
+        "strength": "none"
+      }
+    },
+    {
+      "n": 10,
+      "text": "He appeals to those who heard him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "those who heard him"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "The doctrine of Christ may safely appeal to all who know it.",
+      "modality": "assertion",
+      "strength": "safely; all",
+      "referents": [
+        "the doctrine of Christ",
+        "all that know it"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "Those who judge truly bear witness to the doctrine of Christ.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "those who judge in truth",
+        "it"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "Our resentment of injuries must never be passionate.",
+      "modality": "exhortation",
+      "strength": "never",
+      "referents": [
+        "our resentment of injuries",
+        "our"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Our resentment of injuries must never be passionate.",
+        "modality": "exhortation",
+        "strength": "must never"
+      }
+    },
+    {
+      "n": 14,
+      "text": "He reasoned with the man who did him the injury.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "the man that did him the injury"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "We may do the same, reasoning with those who injure us.",
+      "modality": "exhortation",
+      "strength": "may",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "We may do the same, reasoning with those who wrong us.",
+        "modality": "exhortation",
+        "strength": "none"
+      }
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -38,7 +728,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

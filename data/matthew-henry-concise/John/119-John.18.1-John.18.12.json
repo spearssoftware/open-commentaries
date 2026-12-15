@@ -1070,6 +1070,11 @@
         "text": "This Father has a father's authority and does us no wrong.",
         "modality": "assertion",
         "strength": "no"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "A plain statement that the Father has authority and does us no wrong. No hedging."
       }
     },
     {
@@ -1093,6 +1098,11 @@
         "text": "This Father has a father's affection and means us no harm.",
         "modality": "assertion",
         "strength": "no"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "A plain statement that the Father has affection and means us no hurt. No hedging."
       }
     },
     {
@@ -1134,6 +1144,11 @@
         "text": "From our Saviour's example we should learn how to receive our lighter afflictions.",
         "modality": "exhortation",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "should",
+        "note": "Henry's 'we should learn' is a should-strength exhortation."
       }
     },
     {
@@ -1158,6 +1173,11 @@
         "text": "We should ask ourselves whether we ought to oppose our Father's will, or to distrust his love.",
         "modality": "exhortation",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "should",
+        "note": "This continues the 'we should learn ... to ask ourselves' exhortation at should strength; the 'ought' sits inside the question."
       }
     },
     {
@@ -1252,27 +1272,242 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Sin began in the garden of Eden; there the curse was pronounced, and there the Redeemer was promised. And in a garden that promised Seed entered into conflict with the old serpent. Christ was also buried in a garden. When we walk in our gardens, let us take the occasion to meditate on Christ's sufferings in a garden. Our Lord Jesus, knowing all things that should come upon him, went forth and asked, \"Whom seek ye?\" When the people would have forced him to take a crown, he withdrew (ch. 6:15), but when they came to force him to a cross, he offered himself; for he came into this world to suffer, and went to the other world to reign. He showed plainly what he could have done: when he struck them down he could have struck them dead, but he would not do so. That the officers and soldiers let the disciples go away quietly, after the resistance that had been offered, must have been the effect of Divine power. Christ set us an example of meekness in sufferings, and a pattern of submission to God's will in everything that concerns us. It is only a cup, a small matter. It is a cup that is given to us; sufferings are gifts. It is given to us by a Father, who has a father's authority and does us no wrong, and a father's affection and means us no hurt. From our Saviour's example we should learn how to receive our lighter afflictions, and to ask ourselves whether we ought to oppose our Father's will or to distrust his love. We were bound with the cords of our iniquities, with the yoke of our transgressions. Christ, being made a sin-offering for us to free us from those bonds, himself submitted to be bound for us. We owe our liberty to his bonds; this is how the Son makes us free.",
+  "text_hash": "207b1ab6486bdc1f6a50dd1857d2b6544db8f46b82f583d3d412a14be8032161",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected)); affections (desires, inclinations of the heart)",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Whom seek ye?\"; \"the cords of our iniquities\"; \"the yoke of our transgressions\"; \"the Son makes us free\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Sin began in the garden of Eden; there the curse was pronounced, and there the Redeemer was promised. And in a garden that promised Seed entered into conflict with the old serpent. Christ was also buried in a garden. When we walk in our gardens, let us take the occasion to meditate on Christ's sufferings in a garden. Our Lord Jesus, knowing all things that should come upon him, went forth and asked, \"Whom seek ye?\" When the people would have forced him to take a crown, he withdrew (ch. 6:15), but when they came to force him to a cross, he offered himself; for he came into this world to suffer, and went to the other world to reign. He showed plainly what he could have done: when he struck them down he could have struck them dead, but he would not do so. That the officers and soldiers let the disciples go away quietly, after the resistance that had been offered, must have been the effect of Divine power. Christ set us an example of meekness in sufferings, and a pattern of submission to God's will in everything that concerns us. It is only a cup, a small matter. It is a cup that is given to us; sufferings are gifts. It is given to us by a Father, who has a father's authority and does us no wrong, and a father's affection and means us no hurt. From our Saviour's example we should learn how to receive our lighter afflictions, and to ask ourselves whether we ought to oppose our Father's will or to distrust his love. We were bound with the cords of our iniquities, with the yoke of our transgressions. Christ, being made a sin-offering for us to free us from those bonds, himself submitted to be bound for us. We owe our liberty to his bonds; this is how the Son makes us free.",
+      "modernizer_packet_hash": "b29c4b61b4239efdeb641f58d29e30ee7bf506c9d55e56d2ee4362afbed4e440",
+      "modernizer_version": "modernizer.v2",
+      "notes": [
+        {
+          "about": "typo",
+          "note": "Sentence 2: the source has 'mediate on Christ's sufferings'. This is an obvious typo for 'meditate', and the text uses 'meditate'."
+        }
+      ],
+      "check": {
+        "packet_hash": "a01c9212c3eb334e22cf6b9e3963f6ed6a9c4255266ef5dcc27dafc4e81a6a6f",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'meditate' fixes the source's obvious typo 'mediate'; the exhortation form is kept."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "'to take a crown' adds 'take' but means the same as 'forced him to a crown'."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 24,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 25,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 26,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 27,
+            "verdict": "same",
+            "detail": "'this is how' matches Henry's 'thus'."
+          },
+          {
+            "idea": 28,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T15:51:50.633Z"
   }
 }
