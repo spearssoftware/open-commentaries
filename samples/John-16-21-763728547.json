@@ -1,0 +1,16 @@
+{
+  "book": "John",
+  "chapters": "16-21",
+  "percent": 20,
+  "seed": 763728547,
+  "from": 34,
+  "sections": [
+    "matthew-henry-concise:John.16.16-John.16.22",
+    "matthew-henry-concise:John.16.28-John.16.33",
+    "matthew-henry-concise:John.17.17-John.17.19",
+    "matthew-henry-concise:John.18.28-John.18.32",
+    "matthew-henry-concise:John.18.33-John.18.40",
+    "matthew-henry-concise:John.20.1-John.20.10",
+    "matthew-henry-concise:John.21.25-John.21.25"
+  ]
+}
