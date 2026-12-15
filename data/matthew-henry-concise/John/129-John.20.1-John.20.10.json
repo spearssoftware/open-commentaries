@@ -443,6 +443,11 @@
         "text": "Weak believers often complain about the very thing that is really a just ground of hope and a cause for joy.",
         "modality": "assertion",
         "strength": "often"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "often; really",
+        "note": "Henry says weak believers 'often' complain about what is 'really' ground of hope. Both qualifiers are in his words."
       }
     },
     {
@@ -520,6 +525,11 @@
         "text": "We must not envy those who can do better than we can.",
         "modality": "exhortation",
         "strength": "neither"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "must",
+        "note": "'We must ... neither envy' carries the 'must' over to both prohibitions."
       }
     },
     {
@@ -544,6 +554,11 @@
         "text": "We must not despise those who do as well as they can, even though they come behind.",
         "modality": "exhortation",
         "strength": "nor"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "must",
+        "note": "The 'nor despise' clause comes under the same 'We must'."
       }
     },
     {
@@ -584,6 +599,11 @@
         "text": "Jesus loved this disciple in a special way, and for that reason the disciple loved Jesus in a special way.",
         "modality": "assertion",
         "strength": "in a special manner"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "therefore; in a special manner",
+        "note": "'who therefore ... loved Jesus' states that Jesus' special love caused the disciple's love."
       }
     },
     {
@@ -682,27 +702,175 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "If Christ had given his life as a ransom and had not taken it back again, it would not have been clear that his giving it was accepted as satisfaction. It was a great trial to Mary that the body was gone. Weak believers often complain about what is really a just ground of hope and a reason for joy. It is good when those who are honoured more than others with the privileges of disciples are more active than others in the duty of disciples, more willing to take pains and run risks in a good work. We must do our best, and neither envy those who can do better nor despise those who do as well as they can, even though they come behind. The disciple whom Jesus loved in a special way, and who therefore loved Jesus in a special way, was foremost. The love of Christ will make us abound in every duty more than anything else. The one who was behind was Peter, who had denied Christ. A sense of guilt holds us back in the service of God. As yet the disciples did not know the Scripture, that Christ must rise again from the dead.",
+  "text_hash": "0fe5b8a971df52f2dc3a0f3e702f03003217570a5e872b1aff17f75e8ddbf7b4",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "If Christ had given his life as a ransom and had not taken it back again, it would not have been clear that his giving it was accepted as satisfaction. It was a great trial to Mary that the body was gone. Weak believers often complain about what is really a just ground of hope and a reason for joy. It is good when those who are honoured more than others with the privileges of disciples are more active than others in the duty of disciples, more willing to take pains and run risks in a good work. We must do our best, and neither envy those who can do better nor despise those who do as well as they can, even though they come behind. The disciple whom Jesus loved in a special way, and who therefore loved Jesus in a special way, was foremost. The love of Christ will make us abound in every duty more than anything else. The one who was behind was Peter, who had denied Christ. A sense of guilt holds us back in the service of God. As yet the disciples did not know the Scripture, that Christ must rise again from the dead.",
+      "modernizer_packet_hash": "46c13ef3a06c67803dff644840f1b6db07421d98a5978f51673c12ddb08ded82",
+      "modernizer_version": "modernizer.v2",
+      "notes": [
+        {
+          "about": "typo",
+          "note": "Sentence 9: \"they Christ must rise again from the dead\" read as \"that Christ must rise again from the dead\"; the missing word is restored as \"that\"."
+        }
+      ],
+      "check": {
+        "packet_hash": "580998605741d8bde02642e0df790cde98a9e0033199fbb0e83f6f564173e0a5",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T16:11:39.097Z"
   }
 }
