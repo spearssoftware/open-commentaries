@@ -14,13 +14,259 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "33bd4b620bdadf0c3b5a2b928da09c9195bf964cb98518b16dd951af2f6b164c",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "The blessed Spirit will maintain the cause of Christ in the world.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "The blessed Spirit",
+            "the cause of Christ",
+            "the world"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He will do this in spite of the opposition the cause of Christ meets with.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the cause of Christ",
+            "the opposition"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Believers would be taught and encouraged by his influences.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Believers",
+            "his influences"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Believers would bear testimony to Christ and his salvation.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "Believers",
+            "Christ",
+            "his salvation"
+          ],
+          "sentences": [
+            1
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "33bd4b620bdadf0c3b5a2b928da09c9195bf964cb98518b16dd951af2f6b164c",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "The blessed Spirit will maintain the cause of Christ in the world.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "The blessed Spirit",
+            "the cause of Christ",
+            "the world"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Spirit will do this in spite of the opposition the cause of Christ meets with.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The blessed Spirit",
+            "the opposition it meets with"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Believers, taught and encouraged by his influences, would bear testimony to Christ and his salvation.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Believers",
+            "his influences",
+            "Christ",
+            "his salvation"
+          ],
+          "sentences": [
+            1
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "The blessed Spirit will maintain the cause of Christ in the world.",
+      "modality": "promise",
+      "strength": "none",
+      "referents": [
+        "The blessed Spirit",
+        "the cause of Christ",
+        "the world"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "He will do this in spite of the opposition the cause of Christ meets with.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the cause of Christ",
+        "the opposition",
+        "The blessed Spirit",
+        "the opposition it meets with"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Believers would be taught and encouraged by his influences.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Believers",
+        "his influences"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Believers would bear testimony to Christ and his salvation.",
+      "modality": "promise",
+      "strength": "none",
+      "referents": [
+        "Believers",
+        "Christ",
+        "his salvation",
+        "his influences"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Believers, taught and encouraged by his influences, would bear testimony to Christ and his salvation.",
+        "modality": "assertion",
+        "strength": "none"
+      }
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.99 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "pass",
+      "detail": "none"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "The blessed Spirit will maintain the cause of Christ in the world, in spite of the opposition it meets with. Believers, taught and encouraged by his influences, would bear testimony to Christ and his salvation.",
+      "modernizer_packet_hash": "e73632426b74357597ee5d45c8929dbb9c49c6ffb23396f079c64fa983ad09c8",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -29,10 +275,13 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
