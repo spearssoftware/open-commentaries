@@ -688,8 +688,66 @@
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "It is nothing new for those whom Christ loves to be sick. Bodily illnesses correct the corruption of God's people and test their graces. He did not come to keep his people from these afflictions, but to save them from their sins and from the wrath to come. Even so, it is right for us to go to Him on behalf of our friends and relatives when they are sick and afflicted. Let this reconcile us to the darkest dealings of Providence: they are all for the glory of God. Sickness, loss, and disappointment are for the glory of God; and if God is glorified, we ought to be satisfied. Jesus loved Martha, and her sister, and Lazarus. Families in which love and peace abound are greatly favoured; but those whom Jesus loves, and who love him, are the most happy. Sadly, this is seldom the case with every person, even in small families. God has gracious intentions even when he seems to delay. When the work of deliverance, whether temporal or spiritual, public or personal, is delayed, it is only waiting for the right time.",
+      "modernizer_packet_hash": "6bd182f6f965b96552340a61ca0e0e5f536e2e04eefcf9644847cba8bae1f528",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -699,11 +757,12 @@
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",

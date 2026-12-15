@@ -29,10 +29,649 @@
       "kjv_text": "Always bearing about in the body the dying of the Lord Jesus, that the life also of Jesus might be made manifest in our body.",
       "bsb_text": "We always carry around in our body the death of Jesus, so that the life of Jesus may also be revealed in our body.",
       "bsb_note": null
+    },
+    {
+      "span": "Let us go to him",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "12dbf40c22c45754eb370a7d2d4d7c78db41189df6da09025ac71ef6d36fb7b6",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "We are sure to rise again at the last.",
+          "modality": "assertion",
+          "strength": "sure",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Why should the believing hope of that resurrection to eternal life not make it as easy for us to put off the body and die as it is to take off our clothes and go to sleep?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "us",
+            "the believing hope of that resurrection to eternal life"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "When a true Christian dies, he only sleeps.",
+          "modality": "assertion",
+          "strength": "does but",
+          "referents": [
+            "a true Christian",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He rests from the labours of the past day.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "In this way death is even better than sleep: sleep is only a short rest, but death is the end of earthly cares and toils.",
+          "modality": "assertion",
+          "strength": "Nay",
+          "referents": [
+            "death",
+            "sleep"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The disciples thought it was now needless for Christ to go to Lazarus and expose himself and them to danger.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the disciples",
+            "Christ",
+            "Lazarus",
+            "himself",
+            "them"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "In the same way, if there is danger in doing a good work we are called to do, we often hope someone else will do it.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "But when Christ raised Lazarus from the dead, many were brought to believe on him.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "Christ",
+            "Lazarus",
+            "him"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Much was also done to make perfect the faith of those who already believed.",
+          "modality": "assertion",
+          "strength": "much",
+          "referents": [
+            "those that believed"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Let us go to him.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "him"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Death cannot separate us from the love of Christ.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "death",
+            "Christ"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Death cannot put us out of the reach of his call.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "death",
+            "us",
+            "his"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Like Thomas, Christians should encourage one another in difficult times.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "Thomas",
+            "Christians"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The dying of the Lord Jesus should make us willing to die whenever God calls us.",
+          "modality": "exhortation",
+          "strength": "whenever",
+          "referents": [
+            "the Lord Jesus",
+            "us",
+            "God"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": [
+        "dying of the Lord Jesus",
+        "Let us go to him"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "12dbf40c22c45754eb370a7d2d4d7c78db41189df6da09025ac71ef6d36fb7b6",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "We are sure to rise again at the last.",
+          "modality": "assertion",
+          "strength": "sure",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Why should the believing hope of that resurrection to eternal life not make it as easy for us to put off the body and die as it is to take off our clothes and go to sleep?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "us",
+            "the believing hope of that resurrection"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "When a true Christian dies, he only sleeps.",
+          "modality": "assertion",
+          "strength": "does but",
+          "referents": [
+            "a true Christian",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "In death he rests from the labours of the past day.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "In this respect death is better than sleep: sleep is only a short rest, but death is the end of earthly cares and toils.",
+          "modality": "assertion",
+          "strength": "Nay",
+          "referents": [
+            "death",
+            "sleep"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The disciples thought it was now needless for Christ to go to Lazarus and expose himself and them to danger.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the disciples",
+            "Christ",
+            "Lazarus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "In the same way, if there is danger in doing the good work we are called to do, we often hope someone else will do it.",
+          "modality": "conditional",
+          "strength": "often",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "When Christ raised Lazarus from the dead, many were brought to believe on him.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "Christ",
+            "Lazarus",
+            "many"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Much was also done to make perfect the faith of those who already believed.",
+          "modality": "assertion",
+          "strength": "much",
+          "referents": [
+            "those that believed"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Let us go to him.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "him"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Death cannot separate us from the love of Christ.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "death",
+            "Christ",
+            "us"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Death cannot put us out of the reach of his call.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "death",
+            "us",
+            "his"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "In difficult times Christians should encourage one another, as Thomas did.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Christians",
+            "Thomas"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The dying of the Lord Jesus should make us willing to die whenever God calls us.",
+          "modality": "exhortation",
+          "strength": "whenever",
+          "referents": [
+            "the Lord Jesus",
+            "us",
+            "God"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": [
+        "dying of the Lord Jesus",
+        "Let us go to him"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "We are sure to rise again at the last.",
+      "modality": "assertion",
+      "strength": "sure",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Why should the believing hope of that resurrection to eternal life not make it as easy for us to put off the body and die as it is to take off our clothes and go to sleep?",
+      "modality": "question",
+      "strength": "none",
+      "referents": [
+        "us",
+        "the believing hope of that resurrection to eternal life",
+        "the believing hope of that resurrection"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "When a true Christian dies, he only sleeps.",
+      "modality": "assertion",
+      "strength": "does but",
+      "referents": [
+        "a true Christian",
+        "he"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "He rests from the labours of the past day.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "In this way death is even better than sleep: sleep is only a short rest, but death is the end of earthly cares and toils.",
+      "modality": "assertion",
+      "strength": "Nay",
+      "referents": [
+        "death",
+        "sleep"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "The disciples thought it was now needless for Christ to go to Lazarus and expose himself and them to danger.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the disciples",
+        "Christ",
+        "Lazarus",
+        "himself",
+        "them"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "In the same way, if there is danger in doing a good work we are called to do, we often hope someone else will do it.",
+      "modality": "assertion",
+      "strength": "often",
+      "referents": [
+        "we"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "In the same way, if there is danger in doing the good work we are called to do, we often hope someone else will do it.",
+        "modality": "conditional",
+        "strength": "often"
+      }
+    },
+    {
+      "n": 8,
+      "text": "But when Christ raised Lazarus from the dead, many were brought to believe on him.",
+      "modality": "assertion",
+      "strength": "many",
+      "referents": [
+        "Christ",
+        "Lazarus",
+        "him",
+        "many"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Much was also done to make perfect the faith of those who already believed.",
+      "modality": "assertion",
+      "strength": "much",
+      "referents": [
+        "those that believed"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "Let us go to him.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "us",
+        "him"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "Death cannot separate us from the love of Christ.",
+      "modality": "assertion",
+      "strength": "cannot",
+      "referents": [
+        "death",
+        "Christ",
+        "us"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "Death cannot put us out of the reach of his call.",
+      "modality": "assertion",
+      "strength": "cannot",
+      "referents": [
+        "death",
+        "us",
+        "his"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "Like Thomas, Christians should encourage one another in difficult times.",
+      "modality": "exhortation",
+      "strength": "should",
+      "referents": [
+        "Thomas",
+        "Christians"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "In difficult times Christians should encourage one another, as Thomas did.",
+        "modality": "exhortation",
+        "strength": "none"
+      }
+    },
+    {
+      "n": 14,
+      "text": "The dying of the Lord Jesus should make us willing to die whenever God calls us.",
+      "modality": "exhortation",
+      "strength": "whenever",
+      "referents": [
+        "the Lord Jesus",
+        "us",
+        "God"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -46,7 +685,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

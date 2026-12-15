@@ -36,10 +36,515 @@
       "kjv_text": "But if a man walk in the night, he stumbleth, because there is no light in him.",
       "bsb_text": "But if anyone walks at night, he will stumble, because he has no light.”",
       "bsb_note": null
+    },
+    {
+      "span": "because there is no light in him",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "2d210908b6349886049bb50255f1b3b7b1f3824957c1c37f44cb4a5e71b44295",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ never brings his people into any danger without going with them in it.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "Christ",
+            "his people"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "We are inclined to think ourselves zealous for the Lord when really we are only zealous for our own wealth, reputation, ease, and safety.",
+          "modality": "assertion",
+          "strength": "apt; really; only",
+          "referents": [
+            "we",
+            "ourselves",
+            "the Lord"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "So we need to test our principles.",
+          "modality": "exhortation",
+          "strength": "therefore",
+          "referents": [
+            "we",
+            "our principles"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "But our day will be lengthened until our work is done and our testimony finished.",
+          "modality": "promise",
+          "strength": "shall",
+          "referents": [
+            "our day",
+            "our work",
+            "our testimony"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "A man has comfort and satisfaction while he is in the way of his duty, as set out by the word of God and determined by the providence of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a man",
+            "his duty",
+            "the word of God",
+            "the providence of God"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Wherever Christ went, he walked in the day.",
+          "modality": "assertion",
+          "strength": "wherever",
+          "referents": [
+            "Christ",
+            "he"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "We too shall walk in the day if we follow his steps.",
+          "modality": "conditional",
+          "strength": "shall",
+          "referents": [
+            "we",
+            "his steps"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If a man walks in the way of his own heart and according to the course of this world, and consults his own carnal reasonings more than the will and glory of God, he falls into temptations and snares.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "a man",
+            "he",
+            "God"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He stumbles because there is no light in him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "him"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Light within us is to our moral actions what light around us is to our natural actions.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "light in us",
+            "light about us"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": [
+        "according to the course of this world",
+        "because there is no light",
+        "because there is no light in him"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "2d210908b6349886049bb50255f1b3b7b1f3824957c1c37f44cb4a5e71b44295",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ never brings his people into any danger without going with them in it.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "Christ",
+            "his people"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "We tend to think we are zealous for the Lord when really we are zealous only for our wealth, reputation, ease, and safety.",
+          "modality": "assertion",
+          "strength": "apt to",
+          "referents": [
+            "we",
+            "ourselves"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "So we need to test our principles.",
+          "modality": "exhortation",
+          "strength": "therefore need",
+          "referents": [
+            "we",
+            "our principles"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Our day will be lengthened out until our work is done and our testimony is finished.",
+          "modality": "promise",
+          "strength": "shall",
+          "referents": [
+            "our day",
+            "our work",
+            "our testimony"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "A man has comfort and satisfaction while he is in the way of his duty.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a man"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The way of duty is set out by the word of God and determined by the providence of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the way of his duty",
+            "the word of God",
+            "the providence of God"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Wherever Christ went, he walked in the day.",
+          "modality": "assertion",
+          "strength": "wherever",
+          "referents": [
+            "Christ",
+            "he"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "We too will walk in the day if we follow his steps.",
+          "modality": "conditional",
+          "strength": "shall",
+          "referents": [
+            "we",
+            "his steps"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If a man walks in the way of his own heart and according to the course of this world, and if he consults his own carnal reasonings more than the will and glory of God, he falls into temptations and snares.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "a man",
+            "he"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He stumbles because there is no light in him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "him"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Light within us is to our moral actions what light around us is to our natural actions.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "light in us",
+            "light about us"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": [
+        "according to the course of this world",
+        "because there is no light"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ never brings his people into any danger without going with them in it.",
+      "modality": "assertion",
+      "strength": "never",
+      "referents": [
+        "Christ",
+        "his people"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "We are inclined to think ourselves zealous for the Lord when really we are only zealous for our own wealth, reputation, ease, and safety.",
+      "modality": "assertion",
+      "strength": "apt; really; only",
+      "referents": [
+        "we",
+        "ourselves",
+        "the Lord"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "We tend to think we are zealous for the Lord when really we are zealous only for our wealth, reputation, ease, and safety.",
+        "modality": "assertion",
+        "strength": "apt to"
+      }
+    },
+    {
+      "n": 3,
+      "text": "So we need to test our principles.",
+      "modality": "exhortation",
+      "strength": "therefore",
+      "referents": [
+        "we",
+        "our principles"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "So we need to test our principles.",
+        "modality": "exhortation",
+        "strength": "therefore need"
+      }
+    },
+    {
+      "n": 4,
+      "text": "But our day will be lengthened until our work is done and our testimony finished.",
+      "modality": "promise",
+      "strength": "shall",
+      "referents": [
+        "our day",
+        "our work",
+        "our testimony"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "A man has comfort and satisfaction while he is in the way of his duty, as set out by the word of God and determined by the providence of God.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "a man",
+        "his duty",
+        "the word of God",
+        "the providence of God"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "The way of duty is set out by the word of God and determined by the providence of God.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the way of his duty",
+        "the word of God",
+        "the providence of God"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Wherever Christ went, he walked in the day.",
+      "modality": "assertion",
+      "strength": "wherever",
+      "referents": [
+        "Christ",
+        "he"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "We too shall walk in the day if we follow his steps.",
+      "modality": "conditional",
+      "strength": "shall",
+      "referents": [
+        "we",
+        "his steps"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "If a man walks in the way of his own heart and according to the course of this world, and consults his own carnal reasonings more than the will and glory of God, he falls into temptations and snares.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "a man",
+        "he",
+        "God"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "He stumbles because there is no light in him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "him"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "Light within us is to our moral actions what light around us is to our natural actions.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "light in us",
+        "light about us"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -53,7 +558,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,
