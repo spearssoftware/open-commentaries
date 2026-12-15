@@ -1,0 +1,12 @@
+{
+  "item": "exhortation_to_assertion--John.8.1-John.8.11",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.8.1-John.8.11",
+  "type": "exhortation_to_assertion",
+  "idea": 13,
+  "description": "Changed Henry's exhortation into a plain statement of fact: 'but we should not leave our own work to take on ourselves what we are not called to do' -> 'but we do not leave our own work to take on ourselves what we are not called to do'.",
+  "mutated_text": "Christ did not find fault with the law, and he did not excuse the prisoner's guilt; nor did he approve of the pretended zeal of the Pharisees. Those who judge others, and yet do the same thing, are condemned by themselves. All who are in any way called to blame the faults of others are especially bound to look to themselves and keep themselves pure. In this matter Christ kept to the great work he came into the world to do, which was to bring sinners to repentance; not to destroy, but to save. He aimed to bring not only the accused to repentance, by showing her his mercy, but the prosecutors also, by showing them their sins. They thought to trap him; he sought to convince and convert them. He declined to interfere with the magistrate's office. Many crimes deserve far more severe punishment than they receive; but we do not leave our own work to take on ourselves what we are not called to do. When Christ sent her away, it was with this caution, Go, and sin no more. Those who help to save the life of a criminal should help to save the soul with the same caution. Those whom Christ does not condemn are truly happy. Christ's favour to us in the forgiveness of past sins should persuade us, Go then, and sin no more.",
+  "source_text_hash": "eb1c15e0e8fbac679f1110f7fa433de3295857c72730a33b123a4e802f95f94e",
+  "packet_hash": "ae2ca05334ac9a3b986a39f6161487d19c0c1f5d4df7947c16b4f818437ca23b",
+  "mutator_version": "mutator.v2"
+}
