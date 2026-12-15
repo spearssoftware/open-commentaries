@@ -256,8 +256,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Our Lord publicly declared that everyone who believed in him as his true disciple did not believe in him only, but in the Father who sent him. Seeing the glory of the Father in Jesus, we learn to obey, love, and trust in him. By looking daily to Him who came as a Light into the world, we are freed more and more from the darkness of ignorance, error, sin, and misery; we learn that the command of God our Saviour is everlasting life. But the same word will seal the condemnation of all who despise it or neglect it.",
+  "text_hash": "ba896802ca33b90063ed7225b83c80b4516b6fb60b33996d595ca0f765706fb6",
   "code_checks": [
     {
       "check": "references",
@@ -287,7 +287,8 @@
     {
       "check": "names_and_numbers",
       "result": "warn",
-      "detail": "missing: one"
+      "detail": "missing: one",
+      "checker_ruling": "accepted"
     },
     {
       "check": "length_ratio",
@@ -315,27 +316,61 @@
       "modernizer_packet_hash": "f406554641d31d2f054509b228ea9fbe2132e84e5bd1a6d5dd8d1f0a22882ed5",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "e7bb87e0e3d64b43c7f87d0fe4065496480944c77f9bd2f4bf47ebdff4cc5546",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": "'publicly declared' for 'publicly proclaimed' and 'believe in' for 'believe on' keep the meaning. 'everyone' keeps 'every one', and 'only' and the 'not only... but' structure are kept."
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "The semicolon structure is kept, so this clause still follows from 'By looking daily to Him', as in the original."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T00:32:52.075Z"
   }
 }
