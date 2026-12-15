@@ -1,0 +1,12 @@
+{
+  "item": "exhortation_to_assertion--John.14.28-John.14.31",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.14.28-John.14.31",
+  "type": "exhortation_to_assertion",
+  "idea": 10,
+  "description": "Turned idea 10's exhortation into a plain statement: 'Let us rejoice in the Saviour's victories over Satan, the prince of this world.' became 'We rejoice in the Saviour's victories over Satan, the prince of this world.'",
+  "mutated_text": "Christ raises his disciples' expectations to something beyond what they thought was their greatest happiness. His time was now short, so he spoke to them at length. When we become sick and come to die, we may not be able to talk much to those around us; whatever good advice we have to give, let us give it while we are healthy. Notice the prospect Christ had of a coming conflict, not only with men, but with the powers of darkness. Satan has something in us to trouble us with, for we have all sinned; but when he tried to disturb Christ, he found nothing sinful to help him. The best evidence of our love for the Father is that we do as he has commanded us. We rejoice in the Saviour's victories over Satan, the prince of this world. Let us copy the example of his love and obedience.",
+  "source_text_hash": "452071ead49c9b2715b63b275c8ab3aeb1ca4ae80e97a138f664fceacfac8d73",
+  "packet_hash": "97dbe581557597a7ec361591159a824d95b6250f1f81eb69a7e861367c449087",
+  "mutator_version": "mutator.v2"
+}
