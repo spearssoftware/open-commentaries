@@ -34,10 +34,904 @@
       "kjv_text": "Then Martha, as soon as she heard that Jesus was coming, went and met him: but Mary sat still in the house.",
       "bsb_text": "So when Martha heard that Jesus was coming, she went out to meet Him, but Mary stayed at home.",
       "bsb_note": null
+    },
+    {
+      "span": "let him do as seemeth him good",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "the Resurrection and the Life",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "b389e7acf1e013bfcb56afd5392f11281e69f4bd4fa4b459e5249e72ba763366",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "This was a house where the fear of God was present and on which his blessing rested.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a house",
+            "God",
+            "his blessing"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Yet even this house was made a house of mourning.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Grace will keep sorrow from the heart, but it will not keep sorrow from the house.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Grace"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When God, by his grace and providence, is coming toward us with mercy and comfort, we should go out to meet him, as Martha did, by faith, hope, and prayer.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "God",
+            "we",
+            "Martha"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "When Martha went to meet Jesus, Mary sat still in the house.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Martha",
+            "Jesus",
+            "Mary"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "This temper of Mary's had earlier been an advantage to her, when it put her at Christ's feet to hear his word.",
+          "modality": "assertion",
+          "strength": "formerly",
+          "referents": [
+            "this temper",
+            "her",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "But in the day of affliction, the same temper inclined her to melancholy.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the same temper",
+            "her"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "It is wise for us to watch against the temptations of our natural tempers.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "our",
+            "our natural tempers"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "It is wise for us to make use of the advantages of our natural tempers.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "our",
+            "our natural tempers"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "When we do not know what in particular to ask for or expect, we should leave ourselves to God and let him do what seems good to him.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we",
+            "God",
+            "him"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "To enlarge Martha's expectations, our Lord declared himself to be the Resurrection and the Life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Martha",
+            "our Lord",
+            "himself"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "In every sense he is the Resurrection: its source, its substance, its first-fruits, and its cause.",
+          "modality": "assertion",
+          "strength": "In every sense",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The redeemed soul lives on after death in happiness.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The redeemed soul"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "After the resurrection, both body and soul are kept from all evil forever.",
+          "modality": "promise",
+          "strength": "all; for ever",
+          "referents": [
+            "both body and soul"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "When we have read or heard Christ's word about the great things of the other world, we should ask ourselves: Do we believe this truth?",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "If we believed the things of eternity as we ought, the crosses and comforts of this present time would not make as deep an impression on us as they do.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "the crosses and comforts of this present time",
+            "the things of eternity"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "When Christ our Master comes, he calls for us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ our Master",
+            "he",
+            "us"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He comes in his word and ordinances; he calls us to them, calls us by them, and calls us to himself.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "us",
+            "his word and ordinances"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Those who in a day of peace set themselves at Christ's feet to be taught by him may, in a day of trouble, cast themselves at his feet with comfort to find favour with him.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "Those",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            13
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Mary sat still in the house",
+        "let him do as seemeth him good",
+        "the Resurrection and the Life"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "b389e7acf1e013bfcb56afd5392f11281e69f4bd4fa4b459e5249e72ba763366",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "This was a house where the fear of God was, and on which his blessing rested.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a house",
+            "God"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Yet it was made a house of mourning.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Grace will keep sorrow from the heart, but it will not keep sorrow from the house.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Grace"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When God, by his grace and providence, is coming toward us in ways of mercy and comfort, we should go out to meet him by faith, hope, and prayer, as Martha did.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "God",
+            "we",
+            "Martha"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "When Martha went to meet Jesus, Mary sat still in the house.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Martha",
+            "Jesus",
+            "Mary"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "This temper had formerly been an advantage to her, when it put her at Christ's feet to hear his word.",
+          "modality": "assertion",
+          "strength": "formerly",
+          "referents": [
+            "this temper",
+            "her",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "But in the day of affliction the same temper inclined her to melancholy.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the same temper",
+            "her"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "It is our wisdom to watch against the temptations of our natural tempers.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "our",
+            "our natural tempers"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "It is our wisdom to make use of the advantages of our natural tempers.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "our",
+            "our natural tempers"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "When we do not know what in particular to ask or expect, let us refer ourselves to God and let him do as seems good to him.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we",
+            "God",
+            "him"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "To enlarge Martha's expectations, our Lord declared himself to be the Resurrection and the Life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our Lord",
+            "Martha"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "He is the Resurrection in every sense: its source, its substance, its first-fruits, and its cause.",
+          "modality": "assertion",
+          "strength": "In every sense",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The redeemed soul lives in happiness after death.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The redeemed soul"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "After the resurrection, both body and soul are kept from all evil for ever.",
+          "modality": "assertion",
+          "strength": "all; for ever",
+          "referents": [
+            "body and soul"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "When we have read or heard Christ's word about the great things of the other world, we should ask ourselves, Do we believe this truth?",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "The crosses and comforts of this present time would not make as deep an impression on us as they do, if we believed the things of eternity as we ought.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "The crosses and comforts of this present time",
+            "us",
+            "we"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "When Christ our Master comes, he calls for us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ our Master",
+            "he",
+            "us"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He comes in his word and ordinances.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He calls us to his word and ordinances, calls us by them, and calls us to himself.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "us"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Those who in a day of peace set themselves at Christ's feet to be taught by him may, in a day of trouble, cast themselves at his feet with comfort to find favour with him.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "Those",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            13
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Mary sat still in the house",
+        "let him do as seemeth him good",
+        "the Resurrection and the Life"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "This was a house where the fear of God was present and on which his blessing rested.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "a house",
+        "God",
+        "his blessing"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Yet even this house was made a house of mourning.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "it"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Grace will keep sorrow from the heart, but it will not keep sorrow from the house.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Grace"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "When God, by his grace and providence, is coming toward us with mercy and comfort, we should go out to meet him, as Martha did, by faith, hope, and prayer.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "God",
+        "we",
+        "Martha"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "When Martha went to meet Jesus, Mary sat still in the house.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Martha",
+        "Jesus",
+        "Mary"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "This temper of Mary's had earlier been an advantage to her, when it put her at Christ's feet to hear his word.",
+      "modality": "assertion",
+      "strength": "formerly",
+      "referents": [
+        "this temper",
+        "her",
+        "Christ"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "But in the day of affliction, the same temper inclined her to melancholy.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the same temper",
+        "her"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "It is wise for us to watch against the temptations of our natural tempers.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "our",
+        "our natural tempers"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "It is wise for us to make use of the advantages of our natural tempers.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "our",
+        "our natural tempers"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "When we do not know what in particular to ask for or expect, we should leave ourselves to God and let him do what seems good to him.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "we",
+        "God",
+        "him"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "To enlarge Martha's expectations, our Lord declared himself to be the Resurrection and the Life.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Martha",
+        "our Lord",
+        "himself"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "In every sense he is the Resurrection: its source, its substance, its first-fruits, and its cause.",
+      "modality": "assertion",
+      "strength": "In every sense",
+      "referents": [
+        "he"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "The redeemed soul lives on after death in happiness.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The redeemed soul"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "After the resurrection, both body and soul are kept from all evil forever.",
+      "modality": "promise",
+      "strength": "all; for ever",
+      "referents": [
+        "both body and soul",
+        "body and soul"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "After the resurrection, both body and soul are kept from all evil for ever.",
+        "modality": "assertion",
+        "strength": "all; for ever"
+      }
+    },
+    {
+      "n": 15,
+      "text": "When we have read or heard Christ's word about the great things of the other world, we should ask ourselves: Do we believe this truth?",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "we",
+        "Christ"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "If we believed the things of eternity as we ought, the crosses and comforts of this present time would not make as deep an impression on us as they do.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "we",
+        "the crosses and comforts of this present time",
+        "the things of eternity",
+        "The crosses and comforts of this present time",
+        "us"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 17,
+      "text": "When Christ our Master comes, he calls for us.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ our Master",
+        "he",
+        "us"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "He comes in his word and ordinances; he calls us to them, calls us by them, and calls us to himself.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He",
+        "us",
+        "his word and ordinances"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 19,
+      "text": "He comes in his word and ordinances.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "He"
+      ],
+      "sentences": [
+        12
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 20,
+      "text": "Those who in a day of peace set themselves at Christ's feet to be taught by him may, in a day of trouble, cast themselves at his feet with comfort to find favour with him.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "Those",
+        "Christ",
+        "him"
+      ],
+      "sentences": [
+        13
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Those who in a day of peace set themselves at Christ's feet to be taught by him may, in a day of trouble, cast themselves at his feet with comfort to find favour with him.",
+        "modality": "promise",
+        "strength": "none"
+      }
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -51,7 +945,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

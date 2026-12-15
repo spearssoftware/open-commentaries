@@ -675,8 +675,66 @@
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: end (purpose, goal (where Henry means purpose)); easy (at ease, comfortable (where Henry means this))"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Let us go to him\""
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Since we are sure to rise again at the last, why should the believing hope of that resurrection to eternal life not make it as easy for us to put off the body and die as it is to take off our clothes and go to sleep? When a true Christian dies, he only sleeps; he rests from the labours of the past day. Indeed, in this way death is better than sleep: sleep is only a short rest, but death is the end of earthly cares and toils. The disciples thought it was now needless for Christ to go to Lazarus and expose himself and them to danger. In the same way, we often hope that the good work we are called to do will be done by someone else, if there is danger in doing it. But when Christ raised Lazarus from the dead, many were brought to believe in him, and much was done to make perfect the faith of those who believed. Let us go to him; death cannot separate us from the love of Christ, nor put us out of the reach of his call. Like Thomas, Christians should encourage one another in difficult times. The dying of the Lord Jesus should make us willing to die whenever God calls us.",
+      "modernizer_packet_hash": "5064a7567f499a6b39dbd4ef10ea09301b44a0f5b62a4c69abe65fa44790ef70",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": null
+    }
+  ],
   "external_flags": [],
   "gpt": [],
   "status": "unprocessed",
@@ -686,11 +744,12 @@
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
     "checker_model": null,
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
