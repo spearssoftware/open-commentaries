@@ -20,28 +20,653 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "94b6b455ea62f9fec9ba7a6256ba5909c7ff37a63cbec51399c2b4f9096c608b",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ raises his disciples' expectations to something beyond what they thought was their greatest happiness.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his disciples"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "His time was now short.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Because his time was short, he spoke to them at length.",
+          "modality": "assertion",
+          "strength": "therefore",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When we become sick and are dying, we may not be able to talk much to the people around us.",
+          "modality": "warning",
+          "strength": "may",
+          "referents": [
+            "we",
+            "those about us"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Let us give whatever good advice we have to give while we are healthy.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Notice that Christ foresaw a coming conflict, not only with men but also with the powers of darkness.",
+          "modality": "exhortation",
+          "strength": "not only",
+          "referents": [
+            "Christ",
+            "men",
+            "the powers of darkness"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Satan has something in us to trouble us with, because we have all sinned.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Satan",
+            "us",
+            "we"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "When Satan tried to disturb Christ, he found nothing sinful in him to help his attack.",
+          "modality": "assertion",
+          "strength": "nothing",
+          "referents": [
+            "he",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The best evidence that we love the Father is that we do as he has commanded us.",
+          "modality": "assertion",
+          "strength": "best",
+          "referents": [
+            "our",
+            "the Father",
+            "he"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Let us rejoice in the Saviour's victories over Satan, the prince of this world.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "the Saviour",
+            "Satan the prince of this world"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Let us copy his example of love and obedience.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "his"
+          ],
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "94b6b455ea62f9fec9ba7a6256ba5909c7ff37a63cbec51399c2b4f9096c608b",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ raises his disciples' expectations to something beyond what they thought was their greatest happiness.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his disciples"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "His time was now short.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Because his time was short, he spoke to them at length.",
+          "modality": "assertion",
+          "strength": "therefore",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When we become sick and are dying, we may not be able to talk much to those around us.",
+          "modality": "conditional",
+          "strength": "may not",
+          "referents": [
+            "we",
+            "those about us"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Whatever good counsel we have to give, let us give it while we are in health.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Note that Christ foresaw an approaching conflict, not only with men but also with the powers of darkness.",
+          "modality": "exhortation",
+          "strength": "not only",
+          "referents": [
+            "Christ",
+            "men",
+            "the powers of darkness"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Satan has something in us to trouble us with, because we have all sinned.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Satan",
+            "us",
+            "we"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "When Satan tried to disturb Christ, he found nothing sinful in him to help his attack.",
+          "modality": "assertion",
+          "strength": "nothing",
+          "referents": [
+            "he",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The best evidence of our love for the Father is that we do what he has commanded us.",
+          "modality": "assertion",
+          "strength": "best",
+          "referents": [
+            "our",
+            "the Father",
+            "he",
+            "us"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Let us rejoice in the Saviour's victories over Satan, the prince of this world.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "the Saviour",
+            "Satan the prince of this world"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Let us copy the example of his love and obedience.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "his"
+          ],
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ raises his disciples' expectations to something beyond what they thought was their greatest happiness.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "his disciples"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "His time was now short.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "his",
+        "His"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Because his time was short, he spoke to them at length.",
+      "modality": "assertion",
+      "strength": "therefore",
+      "referents": [
+        "he",
+        "them"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "When we become sick and are dying, we may not be able to talk much to the people around us.",
+      "modality": "warning",
+      "strength": "may",
+      "referents": [
+        "we",
+        "those about us"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "When we become sick and are dying, we may not be able to talk much to those around us.",
+        "modality": "conditional",
+        "strength": "may not"
+      },
+      "ruling": {
+        "modality": "conditional",
+        "strength": "may",
+        "note": "'When we come to be sick, and to die' is a temporal condition. 'may' gives a possibility and governs the negation ('may not be capable'). It works as the ground for the exhortation that follows, not as a separate warning."
+      }
+    },
+    {
+      "n": 5,
+      "text": "Let us give whatever good advice we have to give while we are healthy.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "us"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Notice that Christ foresaw a coming conflict, not only with men but also with the powers of darkness.",
+      "modality": "exhortation",
+      "strength": "not only",
+      "referents": [
+        "Christ",
+        "men",
+        "the powers of darkness"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Satan has something in us to trouble us with, because we have all sinned.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "Satan",
+        "us",
+        "we"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "When Satan tried to disturb Christ, he found nothing sinful in him to help his attack.",
+      "modality": "assertion",
+      "strength": "nothing",
+      "referents": [
+        "he",
+        "Christ"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "The best evidence that we love the Father is that we do as he has commanded us.",
+      "modality": "assertion",
+      "strength": "best",
+      "referents": [
+        "our",
+        "the Father",
+        "he",
+        "us"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "Let us rejoice in the Saviour's victories over Satan, the prince of this world.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "us",
+        "the Saviour",
+        "Satan the prince of this world"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "Let us copy his example of love and obedience.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "us",
+        "his"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Christ raises his disciples' expectations to something beyond what they thought was their greatest happiness. His time was now short, so he spoke to them at length. When we become sick and come to die, we may not be able to talk much to those around us; whatever good advice we have to give, let us give it while we are healthy. Notice the prospect Christ had of a coming conflict, not only with men, but with the powers of darkness. Satan has something in us to trouble us with, for we have all sinned; but when he tried to disturb Christ, he found nothing sinful to help him. The best evidence of our love for the Father is that we do as he has commanded us. Let us rejoice in the Saviour's victories over Satan, the prince of this world. Let us copy the example of his love and obedience.",
+  "text_hash": "452071ead49c9b2715b63b275c8ab3aeb1ca4ae80e97a138f664fceacfac8d73",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.99 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "pass",
+      "detail": "none"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ raises his disciples' expectations to something beyond what they thought was their greatest happiness. His time was now short, so he spoke to them at length. When we become sick and come to die, we may not be able to talk much to those around us; whatever good advice we have to give, let us give it while we are healthy. Notice the prospect Christ had of a coming conflict, not only with men, but with the powers of darkness. Satan has something in us to trouble us with, for we have all sinned; but when he tried to disturb Christ, he found nothing sinful to help him. The best evidence of our love for the Father is that we do as he has commanded us. Let us rejoice in the Saviour's victories over Satan, the prince of this world. Let us copy the example of his love and obedience.",
+      "modernizer_packet_hash": "9e81b01a62b83b596d7520bf1178fa959fab5a0a96ad28f47ff0bf1d6d6e69ad",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "7b0683ae944d687825d8dfca7da785d24d2888bbe8184da2ef70e2364ae4dd93",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "'so he spoke to them at length' keeps Henry's 'therefore spake largely'."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "'When we become sick and come to die, we may not be able to talk much to those around us' keeps the temporal condition and the 'may'."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'Notice the prospect Christ had of a coming conflict' keeps the imperative 'Observe' and the 'not only... but' scope."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "'trouble' for 'perplex' matches Henry's older sense of 'perplex' (to harass or torment). 'for we have all sinned' is kept."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "'when he tried to disturb Christ' is a fair rendering of 'when he would disturb Christ'. 'found nothing sinful to help him' is kept word for word."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T05:06:56.489Z"
   }
 }
