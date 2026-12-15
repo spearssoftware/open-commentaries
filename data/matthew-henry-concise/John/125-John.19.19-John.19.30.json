@@ -522,6 +522,11 @@
         "text": "This passage gives some remarkable circumstances of Jesus' death, told more fully than before.",
         "modality": "assertion",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "more fully",
+        "note": "Henry says only 'than before'. He does not name 'the earlier accounts', so the modern 'than before' is the correct reading."
       }
     },
     {
@@ -566,6 +571,11 @@
         "text": "God did this so that this statement of our Lord's character and authority would remain.",
         "modality": "assertion",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "doubtless",
+        "note": "'doubtless owing to a secret power of God' covers the whole clause, including the purpose 'that this statement... might continue'. The modern text keeps 'doubtless' and 'might'."
       }
     },
     {
@@ -803,6 +813,11 @@
         "text": "\"It is finished\": an end is made of transgression by bringing in an everlasting righteousness.",
         "modality": "assertion",
         "strength": "everlasting"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "This is a plain assertion. 'everlasting' describes the righteousness and is not a hedge or intensifier of the claim."
       }
     },
     {
@@ -861,8 +876,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Here are some remarkable circumstances of Jesus' death, related more fully than before. Pilate would not please the chief priests by letting the writing be changed. This was doubtless due to a secret power of God on his heart, so that this statement of our Lord's character and authority might stand. Many things the Roman soldiers did were fulfilments of the prophecies of the Old Testament. All things written in it will be fulfilled. Christ tenderly provided for his mother at his death. Sometimes, when God takes one comfort away from us, he raises up another for us where we did not look for it. Christ's example teaches all men to honour their parents in life and in death, to provide for their needs, and to promote their comfort by every means in their power. Observe especially the dying word with which Jesus breathed out his soul. It is finished; that is, the counsels of the Father concerning his sufferings were now fulfilled. It is finished; all the types and prophecies of the Old Testament that pointed to the sufferings of the Messiah were accomplished. It is finished; the ceremonial law is abolished; the substance has now come, and all the shadows are done away. It is finished; an end is made of transgression by bringing in an everlasting righteousness. His sufferings were now finished, both those of his soul and those of his body. It is finished; the work of man's redemption and salvation is now completed. His life was not taken from him by force, but freely given up.",
+  "text_hash": "29d8433471c67cdd734d13a6c9354e83857110543f62677ff70c90fafecda2fb",
   "code_checks": [
     {
       "check": "references",
@@ -902,12 +917,14 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: end (purpose, goal (where Henry means purpose))"
+      "detail": "still present: end (purpose, goal (where Henry means purpose))",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"It is finished\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"It is finished\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -920,27 +937,131 @@
       "modernizer_packet_hash": "8b0e75bbd793f2278af29ce8cc5a961a69d250a022c6f435370195fb0ee475f9",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "90b28d366271d33e4c5099a6bc026c52759675451e93350dbcf5c2ee0438d3e0",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T16:06:58.353Z"
   }
 }
