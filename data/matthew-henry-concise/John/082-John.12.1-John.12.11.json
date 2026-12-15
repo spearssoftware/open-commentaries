@@ -969,6 +969,122 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "Christ had earlier blamed Martha for being troubled with much serving. But she did not stop serving, as some do: when they are found fault with for going too far one way, they sulkily run too far the other way. She still served, but within hearing of Christ's gracious words. Mary gave a sign of love to Christ, who had given real signs of his love to her and her family. God's Anointed should be our Anointed. Since God has poured on him the oil of gladness above his fellows, let us pour on him the ointment of our best desires. In Judas a foul sin is gilded over with a plausible pretext. We must not think that those who do not serve in our way do no acceptable service. The ruling love of money is theft in the heart. The grace of Christ puts kind interpretations on pious words and actions; it makes the best of what is wrong, and the most of what is good. Opportunities are to be made good use of, and those that are likely to be the shortest are to be used first and most vigorously. To plot to stop the further effect of the miracle by putting Lazarus to death is such wickedness, malice, and folly as cannot be explained except by the desperate hostility of the human heart against God. They resolved that the man whom the Lord had raised to life should die. The success of the gospel often makes wicked men so angry that they speak and act as if they hoped to win a victory over the Almighty himself.",
+      "modernizer_packet_hash": "5ccfdb65f4ee9456f591ef3e2deb0c27c9bda39111d303b176b169614d81d2c4",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "063fbf7d8665dc4606789c5dbf835f2af5b2390f823d52b7cb466ce8f1851ae4",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "'Since God has poured' renders Henry's 'Has God poured...' the same way the extracted idea does. 'best desires' is a replacement the glossary allows for 'affections'."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": "Keeps the full 'such wickedness, malice, and folly as cannot be explained except by...' construction."
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'Opportunities are to be made good use of' reads a little stiff.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],

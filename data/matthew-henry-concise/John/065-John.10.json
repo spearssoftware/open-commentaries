@@ -426,6 +426,60 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": "Chapter Outline",
+      "modern_text": "The parable of the good shepherd. (1-5)\n\nChrist the Door. (6-9)\n\nChrist the good Shepherd. (10-18)\n\nThe Jews' opinion about Jesus. (19-21)\n\nHis discourse at the feast of dedication. (22-30)\n\nThe Jews try to stone Jesus. (31-38)\n\nHe leaves Jerusalem. (39-42)",
+      "modernizer_packet_hash": "dbb72da8f75ccb4a8f744ae856351981375ccafe59909be47ee62fbfae55cc72",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "c1d943947354c05db3fab5f82501e63328d50b2cd7c9af7b2934f6ca35b19ede",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "'opinion about' matches 'opinion concerning'."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'try to stone' matches 'attempt to stone'."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "'leaves' matches 'departs from'; the pronoun 'He' is kept unresolved."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

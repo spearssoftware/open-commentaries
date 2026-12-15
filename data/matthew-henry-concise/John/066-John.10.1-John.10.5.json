@@ -722,6 +722,90 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "Here is a parable, or comparison, taken from the customs of the East in managing sheep. Men, as creatures who depend on their Creator, are called the sheep of his pasture. The church of God in the world is like a sheepfold, exposed to deceivers and persecutors. The great Shepherd of the sheep knows all who are his. He guards them by his providence, guides them by his Spirit and word, and goes before them, as the Eastern shepherds went before their sheep, to set them in the way of his steps. Ministers must serve the sheep in their spiritual concerns. The Spirit of Christ will set an open door before them. The sheep of Christ will pay attention to their Shepherd, and be cautious and wary of strangers, who would draw them away from faith in him to fancies about him.",
+      "modernizer_packet_hash": "0ec82a4aff5f552be83efd27e1ed5261514ab65852f2047ea757a474083dbd94",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "8c6dadf415337a02c18e3b5d5833988cfe44d106ab62242f008c7095686e2f00",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "'pay attention to' renders 'observe' (heed) closely enough."
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": "'cautious and wary' for 'cautious and shy' keeps the sense."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

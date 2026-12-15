@@ -427,6 +427,60 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": "Chapter Outline",
+      "modern_text": "The sickness of Lazarus. (1-6)\n\nChrist returns to Judea. (7-10)\n\nThe death of Lazarus. (11-16)\n\nChrist arrives at Bethany. (17-32)\n\nHe raises Lazarus. (33-46)\n\nThe Pharisees plot together against Jesus. (47-53)\n\nThe Jews look for him. (54-57)",
+      "modernizer_packet_hash": "087a1e02f5448150439d7790aeca930832c899fdc171520528f62add35e6e34e",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "35a3e37eff2633660422b50443f397009b481188b32a2332fa96121ac8f52e70",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'plot together against' renders Henry's 'consult against' (to take counsel against, i.e., conspire); the sense of John 11:53 is kept."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

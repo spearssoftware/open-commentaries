@@ -1,0 +1,17 @@
+{
+  "book": "John",
+  "chapters": "10-15",
+  "percent": 20,
+  "seed": 16376,
+  "from": 40,
+  "sections": [
+    "matthew-henry-concise:John.10-John.10",
+    "matthew-henry-concise:John.10.1-John.10.5",
+    "matthew-henry-concise:John.11-John.11",
+    "matthew-henry-concise:John.11.47-John.11.53",
+    "matthew-henry-concise:John.11.7-John.11.10",
+    "matthew-henry-concise:John.12-John.12",
+    "matthew-henry-concise:John.12.1-John.12.11",
+    "matthew-henry-concise:John.15.18-John.15.25"
+  ]
+}

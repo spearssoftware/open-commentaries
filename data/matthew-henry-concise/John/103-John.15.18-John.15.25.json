@@ -432,6 +432,60 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "How little many people realize that, in opposing the doctrine of Christ as our Prophet, Priest, and King, they show themselves to be ignorant of the one living and true God, whom they claim to worship! The name into which Christ's disciples were baptized is the name they will live and die by. It is a comfort to the greatest sufferers if they suffer for the sake of Christ's name. The world's ignorance is the real cause of its hatred of the disciples of Jesus. The clearer and fuller the revelations of the grace and truth of Christ, the greater our sin is if we do not love him and believe in him.",
+      "modernizer_packet_hash": "a130aaf9831b73f2fc8ed406dad4f207a1e2286546b20fee9ae1ff7e949a5053",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "6e80f0aebbed249fb59e2e3462ffb92166b46110f20370d7658f370460cfcc13",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'show themselves to be ignorant' for 'prove themselves ignorant': in Henry's usage 'prove' means demonstrate, so 'show' keeps the same strength. 'claim to worship' renders 'profess to worship' faithfully."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

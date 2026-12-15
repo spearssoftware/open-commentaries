@@ -680,6 +680,80 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "Christ never brings his people into any danger without going with them in it. We are inclined to think ourselves zealous for the Lord, when really we are only zealous for our wealth, reputation, ease, and safety; so we need to test our principles. But our day will be lengthened out until our work is done and our testimony finished. A man has comfort and satisfaction while he is in the way of his duty, as set out by the word of God and determined by the providence of God. Christ, wherever he went, walked in the day; and so will we, if we follow his steps. If a man walks in the way of his heart, and according to the course of this world, if he consults his own carnal reasonings more than the will and glory of God, he falls into temptations and snares. He stumbles, because there is no light in him; for light in us is to our moral actions what light around us is to our natural actions.",
+      "modernizer_packet_hash": "6c70666880e21f6ba4c0d45d63afe3952cacb3cd35e63d851f0f4a413cd15279",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "d43e1ee3c9507eabcc639f97ce0979d77d7b43379fca7c73c8509de237de1763",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'inclined' for 'apt' and 'reputation' for 'credit' keep the meaning; 'really' and 'only' are kept."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "'so we need to test our principles' keeps 'therefore need to try'."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "'will be lengthened out' keeps the future promise of 'shall'."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "'so will we, if we follow his steps' keeps the condition and the future sense of 'shall'."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "'light around us' for 'light about us' is the same."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],

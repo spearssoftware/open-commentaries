@@ -769,6 +769,87 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 2,
+      "cycle": 0,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "There could hardly be a clearer revelation of the madness that is in man's heart, and of its desperate enmity against God, than what is recorded here. Words of prophecy in the mouth are not clear evidence of a principle of grace in the heart. The calamity we try to escape by sin is the one we take the most effective way to bring on our own heads, as do those who think that by opposing Christ's kingdom they can advance their own worldly interests. The fear of the wicked shall come upon them. The conversion of souls is the gathering of them to Christ as their ruler and refuge, and he died to bring this about. By dying he purchased them for himself, and the gift of the Holy Ghost for them. His love in dying for believers should unite them closely together.",
+      "modernizer_packet_hash": "75afc6e1dc3d5c369e00e040eaf6e76bfcdcef2eeb60a2d8ee0cc9a7bdc64dc6",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "f40ae6dcbe4aa63b8b5bbd989fd72c15f7c25ff340a11caa1b60517341a072f0",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "The plural in 'worldly interests' still means worldly advantage, which is Henry's sense."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "The phrase 'is the one we take the most effective way to bring on our own heads' reads a little awkwardly.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
