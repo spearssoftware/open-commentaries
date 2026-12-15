@@ -16,9 +16,444 @@
     "This we cannot by searching find out to perfection, but we may know and believe these declarations of Christ."
   ],
   "references": [],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "over all, God blessed for evermore",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "by searching find out to perfection",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "4543dee84ba2e49a39204883f5c82a6ba08feeb56fc6be09f86149fa2cc58ca2",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ's works of power and mercy proclaim him to be over all, God blessed for evermore.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's works of power and mercy",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "His works proclaim this so that all may know and believe that he is in the Father and the Father is in him.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "all",
+            "He",
+            "the Father",
+            "Him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Those whom the Father sends, he sanctifies.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Father",
+            "he",
+            "Whom the Father sends"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The holy God will reward no one except those he makes holy.",
+          "modality": "assertion",
+          "strength": "none but",
+          "referents": [
+            "The holy God",
+            "such as he makes holy"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Because of this, the holy God will employ no one except those he makes holy.",
+          "modality": "assertion",
+          "strength": "none but",
+          "referents": [
+            "The holy God",
+            "such as he makes holy"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The Father was in the Son, so that he worked his miracles by Divine power.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Father",
+            "the Son",
+            "he"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The Son was in the Father in such a way that he knew the whole of the Father's mind.",
+          "modality": "assertion",
+          "strength": "the whole",
+          "referents": [
+            "the Son",
+            "the Father",
+            "he",
+            "His mind"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We cannot find this out to perfection by searching.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "we",
+            "This"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "But we may know and believe these declarations of Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "these declarations of Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": [
+        "over all, God blessed for evermore",
+        "by searching find out to perfection"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "4543dee84ba2e49a39204883f5c82a6ba08feeb56fc6be09f86149fa2cc58ca2",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ's works of power and mercy proclaim that he is over all, God blessed for evermore.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ's works proclaim this so that all may know and believe that he is in the Father and the Father is in him.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ",
+            "He",
+            "the Father",
+            "Him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Whoever the Father sends, he sanctifies.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Father",
+            "he",
+            "whom the Father sends"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The holy God will reward only those he makes holy, and so he will employ only those he makes holy.",
+          "modality": "assertion",
+          "strength": "none but",
+          "referents": [
+            "the holy God",
+            "he",
+            "such as he makes holy"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The Father was in the Son, so that he worked his miracles by divine power.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Father",
+            "the Son",
+            "he"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The Son was in the Father in such a way that he knew the whole of the Father's mind.",
+          "modality": "assertion",
+          "strength": "the whole",
+          "referents": [
+            "the Son",
+            "the Father",
+            "he",
+            "His"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We cannot find this out to perfection by searching.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "we",
+            "this"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "But we may know and believe these declarations of Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "these declarations of Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": [
+        "over all, God blessed for evermore",
+        "by searching find out to perfection"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ's works of power and mercy proclaim him to be over all, God blessed for evermore.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ's works of power and mercy",
+        "him",
+        "Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "His works proclaim this so that all may know and believe that he is in the Father and the Father is in him.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "all",
+        "He",
+        "the Father",
+        "Him",
+        "Christ"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Those whom the Father sends, he sanctifies.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Father",
+        "he",
+        "Whom the Father sends",
+        "whom the Father sends"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "The holy God will reward no one except those he makes holy.",
+      "modality": "assertion",
+      "strength": "none but",
+      "referents": [
+        "The holy God",
+        "such as he makes holy",
+        "the holy God",
+        "he"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Because of this, the holy God will employ no one except those he makes holy.",
+      "modality": "assertion",
+      "strength": "none but",
+      "referents": [
+        "The holy God",
+        "such as he makes holy"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "The Father was in the Son, so that he worked his miracles by Divine power.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The Father",
+        "the Son",
+        "he",
+        "the Father"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "The Son was in the Father in such a way that he knew the whole of the Father's mind.",
+      "modality": "assertion",
+      "strength": "the whole",
+      "referents": [
+        "the Son",
+        "the Father",
+        "he",
+        "His mind",
+        "His"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "We cannot find this out to perfection by searching.",
+      "modality": "assertion",
+      "strength": "cannot",
+      "referents": [
+        "we",
+        "This",
+        "this"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "But we may know and believe these declarations of Christ.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "we",
+        "these declarations of Christ"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -32,7 +467,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,
