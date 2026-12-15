@@ -1,0 +1,12 @@
+{
+  "item": "strengthened_strength--John.9.18-John.9.23",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.9.18-John.9.23",
+  "type": "strengthened_strength",
+  "idea": 9,
+  "description": "Made idea 9 stronger. Before: 'readily draw the right conclusions'. After: 'unfailingly draw the right conclusions'. Henry says the simple-hearted are quick and willing to draw these conclusions. The new wording says they never fail to.",
+  "mutated_text": "The Pharisees hoped to disprove this remarkable miracle, but their hope was in vain. They expected a Messiah, but could not bear to think that this Jesus should be the one. This was because his precepts were all contrary to their traditions, and because they expected a Messiah in outward pomp and splendour. The fear of man brings a snare, Pr 29:25, and it often makes people deny and disown Christ and his truths and ways, and act against their consciences. The unlearned and poor, who are simple-hearted, unfailingly draw the right conclusions from the evidence of the light of the gospel; but those whose desires go another way, though ever learning, never come to the knowledge of the truth.",
+  "source_text_hash": "ead58eeea346a7fec3a83e65e58db3fa2f2ba5179c18f4bd5f1b0474a2a02490",
+  "packet_hash": "5b64763289da18ad9162020f6b7787a9fd007d0785c59c648c0e699988e14908",
+  "mutator_version": "mutator.v2"
+}

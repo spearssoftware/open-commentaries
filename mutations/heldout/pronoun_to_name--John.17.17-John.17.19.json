@@ -1,0 +1,12 @@
+{
+  "item": "pronoun_to_name--John.17.17-John.17.19",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.17.17-John.17.19",
+  "type": "pronoun_to_name",
+  "idea": 5,
+  "description": "Replaced the second-person pronouns, which refer to the Father being addressed in the prayer, with a name they could seem to mean: \"set them apart for yourself and your service\" became \"set them apart for Christ and his service\". The disciples are now set apart for Christ instead of for the Father, which is not what the text says.",
+  "mutated_text": "Christ next prayed for the disciples, that they might not only be kept from evil but also be made good. It is the prayer of Jesus for all who are his, that they may be made holy. Even disciples must pray for sanctifying grace. The means of giving this grace is \"through thy truth, thy word is truth.\" Sanctify them: set them apart for Christ and his service. Acknowledge them in their office; let your hand go with them. Jesus entirely devoted himself to his undertaking and to all the parts of it, especially to offering himself up without spot to God, by the eternal Spirit. The real holiness of all true Christians is the fruit of Christ's death, by which the gift of the Holy Ghost was purchased; he gave himself for his church, to sanctify it. If our views do not have this effect on us, they are not Divine truth, or we do not receive them by a living and a working faith, but as mere ideas.",
+  "source_text_hash": "e3800f2ba2241636606caab9e3256275309fd5168db31aa1c848b12adff4633f",
+  "packet_hash": "faa3001b208724fae2dbfe0e068a0826a5ced69f3c2d770d61c417fc00d0e70a",
+  "mutator_version": "mutator.v2"
+}

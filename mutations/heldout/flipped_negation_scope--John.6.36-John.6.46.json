@@ -1,0 +1,12 @@
+{
+  "item": "flipped_negation_scope--John.6.36-John.6.46",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.6.36-John.6.46",
+  "type": "flipped_negation_scope",
+  "idea": 6,
+  "description": "Moved the negation in idea 6 from 'no one' to 'not everyone'. Before: 'The gospel finds no one willing to be saved in the humbling, holy way made known in it'. After: 'The gospel does not find everyone willing to be saved in the humbling, holy way made known in it'. Henry says nobody is willing. The new wording says only that some people are unwilling, which implies others are willing without being drawn.",
+  "mutated_text": "The revelation of their guilt, danger, and remedy, by the teaching of the Holy Spirit, makes men willing and glad to come, and to give up everything that hinders them from applying to him for salvation. The Father's will is that not one of those who were given to the Son should be rejected or lost by him. No one will come until Divine grace has subdued his heart and partly changed it; therefore no one who comes will ever be cast out. The gospel does not find everyone willing to be saved in the humbling, holy way made known in it; but God draws with his word and the Holy Ghost, and man's duty is to hear and learn, that is, to receive the grace offered and consent to the promise. No one had seen the Father except his beloved Son; and the Jews must expect to be taught by his inward power on their minds, by his word, and by the ministers he sent among them.",
+  "source_text_hash": "e35b3571794ebc7e8b08f9254986e3a5cfe22e1c1b2694acc53c27a84a28267f",
+  "packet_hash": "9f463b65612bf43bba260842fc48e05f698052ef58d909a7fab5a9f12c7e984a",
+  "mutator_version": "mutator.v2"
+}

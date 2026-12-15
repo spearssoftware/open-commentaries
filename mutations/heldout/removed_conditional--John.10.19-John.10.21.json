@@ -1,0 +1,12 @@
+{
+  "item": "removed_conditional--John.10.19-John.10.21",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.10.19-John.10.21",
+  "type": "removed_conditional",
+  "idea": 4,
+  "description": "Removed the condition from idea 4, so a possible outcome now reads as a certain one. Before: \"If our zeal and earnestness in the cause of Christ, especially in the blessed work of bringing his sheep into his fold, bring bad names on us, let us not pay attention to it\". After: \"Our zeal and earnestness in the cause of Christ, especially in the blessed work of bringing his sheep into his fold, will bring bad names on us; let us not pay attention to it\".",
+  "mutated_text": "Satan ruins many by turning them against the word and the ordinances. Men would not allow themselves to be laughed out of their necessary food, yet they allow themselves to be laughed in this way out of what is far more necessary. Our zeal and earnestness in the cause of Christ, especially in the blessed work of bringing his sheep into his fold, will bring bad names on us; let us not pay attention to it, but remember that our Master was reproached in the same way before us.",
+  "source_text_hash": "e5dc9cc509467ac02607a4090d7d82701c21c696f64601f5a1da4d921b2d107e",
+  "packet_hash": "a468d6f7de8d5c45eead80d2a72e87a4081b63dd4ab4c61f14dad3cadf1c7648",
+  "mutator_version": "mutator.v2"
+}

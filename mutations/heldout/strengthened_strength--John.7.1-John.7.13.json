@@ -1,0 +1,12 @@
+{
+  "item": "strengthened_strength--John.7.1-John.7.13",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.7.1-John.7.13",
+  "type": "strengthened_strength",
+  "idea": 2,
+  "description": "Strengthened the frequency in idea 2 from 'sometimes' to 'often': 'Ungodly men sometimes take it on themselves to advise' became 'Ungodly men often take it on themselves to advise'. Nothing else was changed.",
+  "mutated_text": "The brothers or relatives of Jesus were disgusted when they found there was no prospect of worldly advantages from him. Ungodly men often take it on themselves to advise those employed in the work of God, but they only advise what seems likely to bring present advantages. The people disagreed about his doctrine and miracles, while those who favoured him did not dare to declare their opinions openly. Those who consider the preachers of the gospel to be deceivers speak out, while many who favour them are afraid of being reproached if they openly show regard for them.",
+  "source_text_hash": "ff7b74727bf971b0b57d6b3079b26fb79172024d90adf0e6e151d2c38f6d6f44",
+  "packet_hash": "ba170459880849683e38e34f1b5cc00eadd2a6f91c7b8221312ed60a5518ae61",
+  "mutator_version": "mutator.v2"
+}

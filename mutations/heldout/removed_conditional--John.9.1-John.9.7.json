@@ -1,0 +1,12 @@
+{
+  "item": "removed_conditional--John.9.1-John.9.7",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.9.1-John.9.7",
+  "type": "removed_conditional",
+  "idea": 6,
+  "description": "Removed the condition from idea 6. Before: 'And if we know or understand anything of Christ, it is because we were first known by him.' After: 'And we know and understand Christ because we were first known by him.' Henry's 'if' leaves open whether we know Christ at all; the new sentence states flatly that we do.",
+  "mutated_text": "Christ cured many people who were blind through disease or accident; here he cured one who was born blind. In this way he showed his power to help in the most desperate cases, and the work of his grace on the souls of sinners, which gives sight to those who are blind by nature. This poor man could not see Christ, but Christ saw him. And we know and understand Christ because we were first known by him. Christ says of uncommon calamities that they are not always to be regarded as special punishments for sin; sometimes they are for the glory of God, and to show his works. Our life is our day, and in it it is our concern to do the work of the day. We must be busy and not waste daytime; there will be time to rest when our day is done, for it is only a day. The approach of death should stir us up to make good use of all our opportunities of doing good and getting good. Whatever good we have an opportunity to do, we should do quickly. And anyone who will never do a good work until there is nothing to object to in it will leave many a good work forever undone, Ec 11:4. Christ magnified his power in making a blind man see, by doing what one would think more likely to make a seeing man blind. Human reason cannot judge the Lord's methods; he uses means and instruments that men despise. Those who want to be healed by Christ must be ruled by him. He came back from the pool wondering and wondered at; he came back seeing. This represents the benefits of attending on Christ's appointed ordinances: souls go weak and come away strengthened; they go doubting and come away satisfied; they go mourning and come away rejoicing; they go blind and come away seeing.",
+  "source_text_hash": "aac58067fdeb211fbfe767c50c1b1314dea00f021440f1ce2eaad116cde750d6",
+  "packet_hash": "a0e6446e4912d9cadb590d4a1e26b8dff0b2f9d0f1ba07d8d506c292ad3ad7d7",
+  "mutator_version": "mutator.v2"
+}

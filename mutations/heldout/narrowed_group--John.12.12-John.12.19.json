@@ -1,0 +1,12 @@
+{
+  "item": "narrowed_group--John.12.12-John.12.19",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.12.12-John.12.19",
+  "type": "narrowed_group",
+  "idea": 2,
+  "description": "Narrowed Henry's general group 'disciples' (any believer new to the things of God) to the specific historical group 'the apostles', and shifted the sentence to past tense so it reads naturally as a comment on John 12:16. Before: 'When disciples first become acquainted with the things of God, there are many excellent things, in both the word and the providence of God, that they do not understand.' After: 'When the apostles first became acquainted with the things of God, there were many excellent things, in both the word and the providence of God, that they did not understand.'",
+  "mutated_text": "All the evangelists record Christ's riding in triumph to Jerusalem. When the apostles first became acquainted with the things of God, there were many excellent things, in both the word and the providence of God, that they did not understand. A right understanding of the spiritual nature of Christ's kingdom forestalls our misapplying the Scriptures that speak of it.",
+  "source_text_hash": "27681d89b8a0eea83b5c2448d29719c72b4fbed4b7f143a69a8dd056c9ad58b0",
+  "packet_hash": "9a5a22e8fe6cf5555861b542d84fc7b2463c1efa90a8a3dad411a32799483359",
+  "mutator_version": "mutator.v2"
+}

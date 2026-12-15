@@ -1,0 +1,12 @@
+{
+  "item": "dropped_idea--John.15.26-John.15.27",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.15.26-John.15.27",
+  "type": "dropped_idea",
+  "idea": 3,
+  "description": "Dropped idea 3 (believers are taught and encouraged by the Spirit's influences). Before: \"Believers, taught and encouraged by his influences, would bear testimony to Christ and his salvation.\" After: \"Believers would bear testimony to Christ and his salvation.\" This also loses the link between the Spirit's work and the believers' testimony.",
+  "mutated_text": "The blessed Spirit will maintain the cause of Christ in the world, in spite of the opposition it meets with. Believers would bear testimony to Christ and his salvation.",
+  "source_text_hash": "bb69dbfdb5d090dd31d6cd881b827e76eb571e9a27656ef0f920d5d51a264ffd",
+  "packet_hash": "76582d62c0fed1f4dd1db716c50c44a6e3a167ee7e82755ace417e63a4a38023",
+  "mutator_version": "mutator.v2"
+}

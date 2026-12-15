@@ -1,0 +1,12 @@
+{
+  "item": "strengthened_strength--John.7.40-John.7.53",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.7.40-John.7.53",
+  "type": "strengthened_strength",
+  "idea": 8,
+  "description": "Made idea 8 stronger by changing 'the folly of men commonly despises those whom God has chosen' to 'the folly of men invariably despises those whom God has chosen'. Henry's 'commonly' (usually) becomes an absolute claim.",
+  "mutated_text": "The malice of Christ's enemies is always against reason, and sometimes the fact that it is held back cannot be accounted for. Never did any man speak with the wisdom, power, and grace, the convincing clearness, and the sweetness with which Christ spoke. How sad that many who are restrained for a time, and who speak highly of the word of Jesus, quickly lose their convictions and go on in their sins! People are foolishly swayed by outward motives in matters of eternal importance; they are willing even to be damned for fashion's sake. As the wisdom of God often chooses things that men despise, so the folly of men invariably despises those whom God has chosen. The Lord brings forward his weak and timid disciples, and sometimes uses them to defeat the purposes of his enemies.",
+  "source_text_hash": "fa2685dcac72f54ef35c86d9e31e95c826b745eda2bbf6b6dfbc8d02f4cfac7f",
+  "packet_hash": "2540bb6d99041091e997e0c78709f2e3e3d0e6a073910ccc3c9f26896ace35a5",
+  "mutator_version": "mutator.v2"
+}

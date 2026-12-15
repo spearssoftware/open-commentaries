@@ -1,0 +1,12 @@
+{
+  "item": "softened_theology--John.15.9-John.15.17",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.15.9-John.15.17",
+  "type": "softened_theology",
+  "idea": 8,
+  "description": "Softened the claim that believers depend completely on God's keeping power. Before: \"we would not remain in it for long\". After: \"we would find it harder to remain in it\". Henry says that without that power we would soon fall away. The new wording says only that staying would be harder, which makes grace a help rather than something we cannot do without.",
+  "mutated_text": "Those whom God loves as a Father may scorn the hatred of all the world. As the Father loved Christ, who was most worthy, so he loved his disciples, who were unworthy. All who love the Saviour should continue in their love for him, and take every opportunity to show it. The joy of the hypocrite lasts only a moment, but the joy of those who remain in Christ's love is a continual feast. They are to show their love for him by keeping his commandments. If the same power that first poured out the love of Christ in our hearts did not keep us in that love, we would find it harder to remain in it. Christ's love for us should lead us to love one another. He speaks as if he were about to give many commands, yet he names only this one; it includes many duties.",
+  "source_text_hash": "3d4d0426fe1f12d659a456a1b7b6f2dfb97521f9bfedcc85b49d3de02c34baa2",
+  "packet_hash": "a5986d6e599f59baaff258b5e13a5e27153f798a755b2cb2a202c9c5275e5de4",
+  "mutator_version": "mutator.v2"
+}

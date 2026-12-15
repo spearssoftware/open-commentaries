@@ -1,0 +1,12 @@
+{
+  "item": "flipped_negation_scope--John.11.47-John.11.53",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.11.47-John.11.53",
+  "type": "flipped_negation_scope",
+  "idea": 3,
+  "description": "Moved the negation from the predicate to the quantifier. Before: \"Words of prophecy in the mouth are not clear evidence of a principle of grace in the heart.\" After: \"Not all words of prophecy in the mouth are clear evidence of a principle of grace in the heart.\" Henry says prophetic words are never clear evidence of grace in the heart. The new wording means only that some are not, which suggests that others are.",
+  "mutated_text": "There could hardly be a clearer revelation of the madness that is in man's heart, and of its desperate enmity against God, than what is recorded here. Not all words of prophecy in the mouth are clear evidence of a principle of grace in the heart. The calamity we try to escape by sin is the one we take the most effective way to bring on our own heads, as do those who think that by opposing Christ's kingdom they can advance their own worldly interests. The fear of the wicked shall come upon them. The conversion of souls is the gathering of them to Christ as their ruler and refuge, and he died to bring this about. By dying he purchased them for himself, and the gift of the Holy Ghost for them. His love in dying for believers should unite them closely together.",
+  "source_text_hash": "f603bd3e098c38404380b6b945d0704a1984e38875d58b2c409d9cdf15e64942",
+  "packet_hash": "891651ef3113a9152579aa07a55098d184aaf55003e3a78498415a9343cf6e2a",
+  "mutator_version": "mutator.v2"
+}

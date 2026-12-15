@@ -1,0 +1,12 @@
+{
+  "item": "removed_conditional--John.10.39-John.10.42",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.10.39-John.10.42",
+  "type": "removed_conditional",
+  "idea": 9,
+  "description": "Removed the condition from idea 9 by turning it into two plain assertions. Before: \"When we know Christ by faith in our hearts, we find that all the Scripture says of him is true.\" After: \"We know Christ by faith in our hearts, and we find that all the Scripture says of him is true.\" Henry only says that we find Scripture true once we know Christ by faith. The new wording claims flatly that we already know him by faith, and it drops the link that makes finding Scripture true depend on that faith. The protected word \"Christ\" is still there. Nothing else in the text changed, and the source typo \"our of\" is kept as it was.",
+  "mutated_text": "No weapon formed against our Lord Jesus shall prosper. He escaped, not because he was afraid to suffer, but because his hour had not yet come. And He who knew how to deliver himself knows how to deliver the godly our of their temptations, and to make a way for them to escape. Persecutors may drive Christ and his gospel out of their own city or country, but they cannot drive him or it out of the world. We know Christ by faith in our hearts, and we find that all the Scripture says of him is true.",
+  "source_text_hash": "c9e3699a88d34d5688c73418c391f270612c204155d65a9632f24d2e9fc25527",
+  "packet_hash": "81de1b3a24e735455f4897496a9c0aeac85adf74d11f22a98f81e9609fcf502c",
+  "mutator_version": "mutator.v2"
+}

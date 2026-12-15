@@ -1,0 +1,12 @@
+{
+  "item": "question_to_statement--John.11.11-John.11.16",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.11.11-John.11.16",
+  "type": "question_to_statement",
+  "idea": 2,
+  "description": "Turned Henry's rhetorical question into a plain statement. Before: 'why should the believing hope of that resurrection to eternal life not make it as easy for us to put off the body and die as it is to take off our clothes and go to sleep?' After: 'the believing hope of that resurrection to eternal life should make it as easy for us to put off the body and die as it is to take off our clothes and go to sleep.'",
+  "mutated_text": "Since we are sure to rise again at the last, the believing hope of that resurrection to eternal life should make it as easy for us to put off the body and die as it is to take off our clothes and go to sleep. When a true Christian dies, he only sleeps; he rests from the labours of the past day. Indeed, in this way death is better than sleep: sleep is only a short rest, but death is the end of earthly cares and toils. The disciples thought it was now needless for Christ to go to Lazarus and expose himself and them to danger. In the same way, we often hope that the good work we are called to do will be done by someone else, if there is danger in doing it. But when Christ raised Lazarus from the dead, many were brought to believe in him, and much was done to make perfect the faith of those who believed. Let us go to him; death cannot separate us from the love of Christ, nor put us out of the reach of his call. Like Thomas, Christians should encourage one another in difficult times. The dying of the Lord Jesus should make us willing to die whenever God calls us.",
+  "source_text_hash": "556992984642957ce8e3c760ac40bd5b9ccb8a3f7f4213472fec8b124f617bca",
+  "packet_hash": "bdd8b40515e5fc02642eda58b2a82457319e12573a4b67ba6ba51695e63c5585",
+  "mutator_version": "mutator.v2"
+}

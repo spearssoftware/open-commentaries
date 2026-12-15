@@ -1,0 +1,12 @@
+{
+  "item": "removed_conditional--John.12.34-John.12.36",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.12.34-John.12.36",
+  "type": "removed_conditional",
+  "idea": 5,
+  "description": "Removed the condition from ideas 5 and 6, so the requirement now applies to everyone and not only to those who want to walk in the light. Before: 'Those who want to walk in the light must believe in it and follow Christ's directions.' After: 'All must believe in the light and follow Christ's directions.'",
+  "mutated_text": "The people drew false ideas from the Scriptures, because they overlooked the prophecies that spoke of Christ's sufferings and death. Our Lord warned them that the light would not continue with them for long, and urged them to walk in it before the darkness overtook them. All must believe in the light and follow Christ's directions. But those who do not have faith cannot see what is set forth in Jesus, lifted up on the cross, and must remain strangers to its influence as the Holy Spirit makes it known. They find a thousand objections to excuse their unbelief.",
+  "source_text_hash": "ac57577346a121c6efd029616da592691f921b450cd940118d7e578215a7ca39",
+  "packet_hash": "bfbd8753c7bcaaf07617d4ab32354230b1e8134af1bb536c8ddead23942a4c5d",
+  "mutator_version": "mutator.v2"
+}

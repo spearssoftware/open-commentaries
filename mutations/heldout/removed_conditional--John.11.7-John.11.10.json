@@ -1,0 +1,12 @@
+{
+  "item": "removed_conditional--John.11.7-John.11.10",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.11.7-John.11.10",
+  "type": "removed_conditional",
+  "idea": 8,
+  "description": "Removed the condition from idea 8 by recasting it as a description of us. Before: \"and so will we, if we follow his steps.\" After: \"and so will we, who follow his steps.\" Walking in the day now reads as something already true of us, not as depending on whether we follow Christ's steps.",
+  "mutated_text": "Christ never brings his people into any danger without going with them in it. We are inclined to think ourselves zealous for the Lord, when really we are only zealous for our wealth, reputation, ease, and safety; so we need to test our principles. But our day will be lengthened out until our work is done and our testimony finished. A man has comfort and satisfaction while he is in the way of his duty, as set out by the word of God and determined by the providence of God. Christ, wherever he went, walked in the day; and so will we, who follow his steps. If a man walks in the way of his heart, and according to the course of this world, if he consults his own carnal reasonings more than the will and glory of God, he falls into temptations and snares. He stumbles, because there is no light in him; for light in us is to our moral actions what light around us is to our natural actions.",
+  "source_text_hash": "1e2049118e382bbccafc67a1f2abce3b1653d58d80b2e3b46f6f29f4b5255fd4",
+  "packet_hash": "148a0d2179d5d2c011a0e6859c47641b8eabe71d87c4bee5d8ad7e3497d01db0",
+  "mutator_version": "mutator.v2"
+}

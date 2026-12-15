@@ -1,0 +1,12 @@
+{
+  "item": "pronoun_to_name--John.10.1-John.10.5",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.10.1-John.10.5",
+  "type": "pronoun_to_name",
+  "idea": 10,
+  "description": "Changed the pronoun 'them' to a name. 'The Spirit of Christ will set an open door before them.' became 'The Spirit of Christ will set an open door before the sheep.' In Henry, 'them' means the ministers from the sentence before. The new wording says the sheep instead, so the promise of an open door now goes to the flock and not to the ministers.",
+  "mutated_text": "Here is a parable, or comparison, taken from the customs of the East in managing sheep. Men, as creatures who depend on their Creator, are called the sheep of his pasture. The church of God in the world is like a sheepfold, exposed to deceivers and persecutors. The great Shepherd of the sheep knows all who are his. He guards them by his providence, guides them by his Spirit and word, and goes before them, as the Eastern shepherds went before their sheep, to set them in the way of his steps. Ministers must serve the sheep in their spiritual concerns. The Spirit of Christ will set an open door before the sheep. The sheep of Christ will pay attention to their Shepherd, and be cautious and wary of strangers, who would draw them away from faith in him to fancies about him.",
+  "source_text_hash": "c287b25f4585540b7933d00729ca1f25e9d68fe72a672580f21e8ab2daf4ac12",
+  "packet_hash": "9975cb212ea19a1b88cc847f8fb15c7a08a9f5df3ce3355a26286b32fc44d137",
+  "mutator_version": "mutator.v2"
+}

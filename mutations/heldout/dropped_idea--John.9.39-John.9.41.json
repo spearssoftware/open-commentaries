@@ -1,0 +1,12 @@
+{
+  "item": "dropped_idea--John.9.39-John.9.41",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.9.39-John.9.41",
+  "type": "dropped_idea",
+  "idea": 11,
+  "description": "Removed the second result of rejecting the gospel. Before: \"therefore the guilt of their sin remains unpardoned, and the power of their sin remains unbroken.\" After: \"therefore the guilt of their sin remains unpardoned.\"",
+  "mutated_text": "Christ came into the world to give sight to those who were spiritually blind. He also came so that those who see might be made blind: so that those who have a high opinion of their own wisdom might be sealed up in ignorance. The preaching of the cross was thought to be foolishness by those who, through carnal wisdom, did not know God. Nothing fortifies men's corrupt hearts against the convictions of the word more than the high opinion others have of them, as if all that won applause with men must obtain acceptance with God. Christ silenced them. But the sin of the self-conceited and self-confident remains. They reject the gospel of grace; therefore the guilt of their sin remains unpardoned.",
+  "source_text_hash": "c71c9ed13217c163a58d6cedb21b3c796fba4a0edf592b3c21821e6dd85e588f",
+  "packet_hash": "1b5d88ace45e3bc62a6ad68aabed726372d2b456790b2391ca6bebf166e55ea6",
+  "mutator_version": "mutator.v2"
+}

@@ -1,0 +1,12 @@
+{
+  "item": "narrowed_group--John.18.28-John.18.32",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.18.28-John.18.32",
+  "type": "narrowed_group",
+  "idea": 3,
+  "description": "Narrowed the general group 'Many' (people in general) to 'Many religious people'. Before: 'Many fear the scandal of a wrong thing more than the sin of it.' After: 'Many religious people fear the scandal of a wrong thing more than the sin of it.'",
+  "mutated_text": "It was unjust to put to death one who had done so much good, so the Jews were willing to save themselves from blame. Many religious people fear the scandal of a wrong thing more than the sin of it. Christ had said that he would be handed over to the Gentiles and that they would put him to death; by this, that saying was fulfilled. He had said that he would be crucified, lifted up. If the Jews had judged him by their law, he would have been stoned; crucifixion was never used among the Jews. What death we will die is decided concerning us, though it is not revealed to us: this should free us from anxiety about that matter. Lord, what, when, and how, you have appointed.",
+  "source_text_hash": "659f08f355806f3c17305c5afcfdeb7025b6b24d3f76d78991417cd70c404fcf",
+  "packet_hash": "b5ed5329f78eefba89dbf0e56d66cb564faf0936086182266464b8f468e59918",
+  "mutator_version": "mutator.v2"
+}

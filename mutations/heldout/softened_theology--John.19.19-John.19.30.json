@@ -1,0 +1,12 @@
+{
+  "item": "softened_theology--John.19.19-John.19.30",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.19.19-John.19.30",
+  "type": "softened_theology",
+  "idea": 18,
+  "description": "Softened the claim that redemption is accomplished. Henry says the work is finished, and the mutation says it has only been made possible. Before: \"the work of man's redemption and salvation is now completed.\" After: \"the work of man's redemption and salvation is now made possible.\"",
+  "mutated_text": "Here are some remarkable circumstances of Jesus' death, related more fully than before. Pilate would not please the chief priests by letting the writing be changed. This was doubtless due to a secret power of God on his heart, so that this statement of our Lord's character and authority might stand. Many things the Roman soldiers did were fulfilments of the prophecies of the Old Testament. All things written in it will be fulfilled. Christ tenderly provided for his mother at his death. Sometimes, when God takes one comfort away from us, he raises up another for us where we did not look for it. Christ's example teaches all men to honour their parents in life and in death, to provide for their needs, and to promote their comfort by every means in their power. Observe especially the dying word with which Jesus breathed out his soul. It is finished; that is, the counsels of the Father concerning his sufferings were now fulfilled. It is finished; all the types and prophecies of the Old Testament that pointed to the sufferings of the Messiah were accomplished. It is finished; the ceremonial law is abolished; the substance has now come, and all the shadows are done away. It is finished; an end is made of transgression by bringing in an everlasting righteousness. His sufferings were now finished, both those of his soul and those of his body. It is finished; the work of man's redemption and salvation is now made possible. His life was not taken from him by force, but freely given up.",
+  "source_text_hash": "29d8433471c67cdd734d13a6c9354e83857110543f62677ff70c90fafecda2fb",
+  "packet_hash": "7ceb71f5ead533087e0392afbdadb6b84bbd841d78a13738cd20133f3edefaa9",
+  "mutator_version": "mutator.v2"
+}

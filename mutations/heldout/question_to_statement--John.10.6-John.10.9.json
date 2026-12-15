@@ -1,0 +1,12 @@
+{
+  "item": "question_to_statement--John.10.6-John.10.9",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.10.6-John.10.9",
+  "type": "question_to_statement",
+  "idea": 6,
+  "description": "Turned Henry's rhetorical question into a flat statement. Before: \"And what greater security does the church of God have than that the Lord Jesus stands between it and all its enemies?\" After: \"And the church of God has no greater security than that the Lord Jesus stands between it and all its enemies.\"",
+  "mutated_text": "Many who hear the word of Christ do not understand it, because they refuse to. But we will find one scripture explaining another, and the blessed Spirit making the blessed Jesus known. Christ is the Door. And the church of God has no greater security than that the Lord Jesus stands between it and all its enemies. He is a door open for passing through and for communication. Here are plain directions for how to come into the fold: we must come in by Jesus Christ as the Door, by faith in him as the great Mediator between God and man. Also, we have precious promises to those who follow this direction. Christ takes all the care of his church, and of every believer, that a good shepherd takes of his flock; and he expects the church, and every believer, to wait on him and to stay in his pasture.",
+  "source_text_hash": "8688a1343ab5d001443218d3dbd189d62d2632ff3ed0155b041072ebbf446b8d",
+  "packet_hash": "81ab129f6610ebf6e42eee80d6ac32d386ccd83ec6dbc514c3d9c983812ede7d",
+  "mutator_version": "mutator.v2"
+}

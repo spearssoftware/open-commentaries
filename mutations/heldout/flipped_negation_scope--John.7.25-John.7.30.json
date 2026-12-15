@@ -1,0 +1,12 @@
+{
+  "item": "flipped_negation_scope--John.7.25-John.7.30",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.7.25-John.7.30",
+  "type": "flipped_negation_scope",
+  "idea": 6,
+  "description": "Moved the negation's scope so it covers a quantifier. Before: 'though he does not turn their hearts' (no hearts are turned). After: 'though he does not turn all their hearts' (some hearts are turned and others are not). Henry says that God restrains the men without changing their hearts. The new wording suggests that some of them were partly converted.",
+  "mutated_text": "Christ proclaimed aloud that they were wrong in what they thought about where he came from. He was sent by God, who showed himself true to his promises. This declaration that they did not know God, together with his claim to special knowledge, provoked the hearers. They tried to seize him, but God can tie men's hands, though he does not turn all their hearts.",
+  "source_text_hash": "ecb43be961808fc931b2a7f4fb83b981f19cb38e3c1ad4da17f7d65dc5b00fa7",
+  "packet_hash": "ff0557b8b3362208ffec218b42b02fc9d8c713716444156759c622e776d63812",
+  "mutator_version": "mutator.v2"
+}

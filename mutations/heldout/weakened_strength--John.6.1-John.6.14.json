@@ -1,0 +1,12 @@
+{
+  "item": "weakened_strength--John.6.1-John.6.14",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.6.1-John.6.14",
+  "type": "weakened_strength",
+  "idea": 6,
+  "description": "Weakened idea 6. The text said the common people knew the MOST about Christ, more than the Pharisees did. It now says they knew only SOME: 'but they knew most about Him who is the end of the law' became 'but they knew something about Him who is the end of the law'.",
+  "mutated_text": "John tells of the miracle of feeding the multitude because of its connection to the discourse that follows. Notice the effect this miracle had on the people. Even the common Jews expected the Messiah to come into the world and to be a great Prophet. The Pharisees despised them as people who did not know the law; but they knew something about Him who is the end of the law. Yet men may acknowledge Christ as that Prophet and still turn a deaf ear to him.",
+  "source_text_hash": "4f807b22965e70fd3b59fbc7ffdf5ef58c10a8e66e368cac7ffff9ef430370a6",
+  "packet_hash": "830947ddf3144fdf213bdd6a48187bc691dd934295b2dae741df9b327a12397b",
+  "mutator_version": "mutator.v2"
+}

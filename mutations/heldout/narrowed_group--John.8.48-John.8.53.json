@@ -1,0 +1,12 @@
+{
+  "item": "narrowed_group--John.8.48-John.8.53",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.8.48-John.8.53",
+  "type": "narrowed_group",
+  "idea": 4,
+  "description": "Narrowed the group in the promise from 'all who do not seek their own' to 'all his disciples who do not seek their own'. Henry's promise covers anyone who does not seek their own honour, but the new wording limits it to Christ's disciples.",
+  "mutated_text": "Notice how Christ disregarded the applause of men. Those who are dead to the praises of men can bear their contempt. God will seek the honor of all his disciples who do not seek their own. In these verses we have the doctrine of the everlasting happiness of believers. We have the character of a believer: he is one who keeps the sayings of the Lord Jesus. And we have the privilege of a believer: he will by no means see death forever. Though now they cannot avoid seeing death, and tasting it too, yet they will shortly be where it will be no more forever, Ex 14:13.",
+  "source_text_hash": "46b72d6cbe4a1b8f226af125989462152b6a75094894e0e4905f8684a248e420",
+  "packet_hash": "c40eb273bdc516da5c02fd2bea08598df5f737cfafb790f93e0e62cc91ade58b",
+  "mutator_version": "mutator.v2"
+}

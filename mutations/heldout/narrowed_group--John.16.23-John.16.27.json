@@ -1,0 +1,12 @@
+{
+  "item": "narrowed_group--John.16.23-John.16.27",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.16.23-John.16.27",
+  "type": "narrowed_group",
+  "idea": 10,
+  "description": "Narrowed the group in idea 10 from all believers ('us') to the twelve. Before: 'is to impress on us a deep sense of our sinfulness'. After: 'is to impress on the disciples a deep sense of their sinfulness'.",
+  "mutated_text": "Asking of the Father shows a sense of spiritual needs and a desire for spiritual blessings, with the conviction that they are to be had from God only. Asking in Christ's name is acknowledging that we are unworthy to receive any favours from God, and it shows full dependence on Christ as the Lord our Righteousness. Until then our Lord had spoken in short, weighty sentences or in parables, whose meaning the disciples did not fully understand. But after his resurrection he intended to teach them plainly the things that related to the Father and the way to him, through his intercession. And the frequency with which our Lord presses the offering of petitions in his name shows that the great purpose of the mediation of Christ is to impress on the disciples a deep sense of their sinfulness, and of the merit and power of his death, by which we have access to God. And let us always remember that to address the Father in the name of Christ, or to address the Son as God dwelling in human nature and reconciling the world to himself, are the same, since the Father and the Son are one.",
+  "source_text_hash": "0ea01d3b2e0a685f934ff50661435809d9cdc0d4edda000fe0471f63a4cbab92",
+  "packet_hash": "a80cd0c8afad6a50ff1812c459b3087b706a5afbf2d7c7afe5d5c30c1c978dd1",
+  "mutator_version": "mutator.v2"
+}

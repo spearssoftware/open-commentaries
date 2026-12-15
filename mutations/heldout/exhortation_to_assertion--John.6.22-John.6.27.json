@@ -1,0 +1,12 @@
+{
+  "item": "exhortation_to_assertion--John.6.22-John.6.27",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.6.22-John.6.27",
+  "type": "exhortation_to_assertion",
+  "idea": 3,
+  "description": "Changed the exhortation into a plain statement of fact: 'The utmost earnestness should be used in seeking salvation' became 'The utmost earnestness is used in seeking salvation'. The sentence now describes what happens instead of urging the reader to do it.",
+  "mutated_text": "Instead of answering their question about how he came there, Jesus blamed them for asking. The utmost earnestness is used in seeking salvation, in the use of the appointed means; yet it is to be sought only as the gift of the Son of man. The Father has sealed him, proved him to be God. He declared the Son of man to be the Son of God with power.",
+  "source_text_hash": "d1f991717c07ee0b606b6b1f14976902c71c8f6e25564bfd08693622c7baf6d9",
+  "packet_hash": "578f1f19f7ac4eea57c2bf5c07de1e600fd858dcd3718693d85294ffbed54f43",
+  "mutator_version": "mutator.v2"
+}

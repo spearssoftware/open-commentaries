@@ -1,0 +1,12 @@
+{
+  "item": "flipped_negation_scope--John.20.1-John.20.10",
+  "set": "heldout",
+  "section": "matthew-henry-concise:John.20.1-John.20.10",
+  "type": "flipped_negation_scope",
+  "idea": 1,
+  "description": "Moved the negation in the consequent from the main clause to the embedded clause: 'it would not have been clear that his giving it was accepted as satisfaction' became 'it would have been clear that his giving it was not accepted as satisfaction'. Henry says acceptance would only have gone unproven. The new wording says it would have been positively shown that the ransom was rejected, which is a stronger and different claim.",
+  "mutated_text": "If Christ had given his life as a ransom and had not taken it back again, it would have been clear that his giving it was not accepted as satisfaction. It was a great trial to Mary that the body was gone. Weak believers often complain about what is really a just ground of hope and a reason for joy. It is good when those who are honoured more than others with the privileges of disciples are more active than others in the duty of disciples, more willing to take pains and run risks in a good work. We must do our best, and neither envy those who can do better nor despise those who do as well as they can, even though they come behind. The disciple whom Jesus loved in a special way, and who therefore loved Jesus in a special way, was foremost. The love of Christ will make us abound in every duty more than anything else. The one who was behind was Peter, who had denied Christ. A sense of guilt holds us back in the service of God. As yet the disciples did not know the Scripture, that Christ must rise again from the dead.",
+  "source_text_hash": "0fe5b8a971df52f2dc3a0f3e702f03003217570a5e872b1aff17f75e8ddbf7b4",
+  "packet_hash": "a47775e7f9515e392c4f1a216789ae6a002c12baaa4a4aff7103d5f32cb837fc",
+  "mutator_version": "mutator.v2"
+}
