@@ -201,12 +201,17 @@
         "text": "Believers, taught and encouraged by his influences, would bear testimony to Christ and his salvation.",
         "modality": "assertion",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "Henry's 'would bear testimony' is an unhedged prediction about what believers will do. He does not frame it as a promise, and the modern text keeps 'would' exactly as he wrote it."
       }
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "The blessed Spirit will maintain the cause of Christ in the world, in spite of the opposition it meets with. Believers, taught and encouraged by his influences, would bear testimony to Christ and his salvation.",
+  "text_hash": "bb69dbfdb5d090dd31d6cd881b827e76eb571e9a27656ef0f920d5d51a264ffd",
   "code_checks": [
     {
       "check": "references",
@@ -264,27 +269,56 @@
       "modernizer_packet_hash": "e73632426b74357597ee5d45c8929dbb9c49c6ffb23396f079c64fa983ad09c8",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "c93a37674617345a50c332b70874de21f956c35423ffae2daf34c7087f289b4a",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'in spite of' renders 'notwithstanding' with the same force."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "'would bear testimony' is kept word for word, so the modality is unchanged."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T05:10:06.863Z"
   }
 }
