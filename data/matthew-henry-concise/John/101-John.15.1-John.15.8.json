@@ -1175,6 +1175,11 @@
         "text": "Let us seek to live more simply on the fullness of Christ and to grow more fruitful in every good word and work.",
         "modality": "exhortation",
         "strength": "every"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "every",
+        "note": "'Let us seek' is a plain exhortation with no hedge. The only quantifier is 'every' in 'every good word and work', and the modern text keeps it."
       }
     },
     {
@@ -1199,8 +1204,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Jesus Christ is the Vine, the true Vine. The union of the human and Divine natures in him, and the fullness of the Spirit that is in him, are like the root of the vine made fruitful by moisture from a rich soil. Believers are branches of this Vine. The root is unseen, and our life is hid with Christ. The root bears up the tree and spreads sap through it, and in Christ are all supports and supplies. The branches of the vine are many, yet because they meet in the root, they are all only one vine. In the same way all true Christians, though far apart from each other in place and opinion, meet in Christ. Believers, like the branches of the vine, are weak, and cannot stand except as they are held up. The Father is the vinedresser. Never was any vinedresser so wise and so watchful over his vineyard as God is over his church, and therefore his church must prosper. We must be fruitful. From a vine we look for grapes, and from a Christian we look for a Christian frame of mind, disposition, and life. We must honour God and do good; this is bearing fruit. The unfruitful are taken away. And even fruitful branches need pruning, for even the best have ideas, passions, and moods that need to be taken away. Christ has promised these prunings to advance the sanctification of believers, and they will be thankful for them. The word of Christ is spoken to all believers, and there is a cleansing power in that word, as it produces grace and drives out corruption. And the more fruit we bear, the more we abound in what is good, the more our Lord is glorified. In order to be fruitful, we must remain in Christ and must have union with him by faith. It is the great concern of all Christ's disciples to keep up constant dependence on Christ and communion with him. True Christians find by experience that any interruption in the exercise of their faith causes their holy desires to decline, their corruptions to revive, and their comforts to droop. Those who do not remain in Christ, though they may flourish for a while in an outward profession of faith, still come to nothing. The fire is the fittest place for withered branches; they are good for nothing else. Let us seek to live more simply on the fullness of Christ, and to grow more fruitful in every good word and work; so may our joy in Him and in his salvation be full.",
+  "text_hash": "ffa12f2cde5a3eb7808d60cbbc838016ed02cef9e493d948dc8e6ef2499b9c76",
   "code_checks": [
     {
       "check": "references",
@@ -1230,7 +1235,8 @@
     {
       "check": "names_and_numbers",
       "result": "warn",
-      "detail": "missing: Husbandman"
+      "detail": "missing: Husbandman",
+      "checker_ruling": "accepted"
     },
     {
       "check": "length_ratio",
@@ -1240,12 +1246,14 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected)); profession (profession of faith)"
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected)); profession (profession of faith)",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"the true Vine\"; \"our life is hid with Christ\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"the true Vine\"; \"our life is hid with Christ\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -1263,27 +1271,171 @@
           "note": "Sentence 12's second half (\"which Christ has promised to forward the sanctification of believers, they will be thankful, for them\") is garbled in the source. I rendered it as idea 17 reads it: Christ has promised these prunings to advance believers' sanctification, and believers will be thankful for them."
         }
       ],
-      "check": null
+      "check": {
+        "packet_hash": "1d4335183a679cd86a81236aac0aa19b68029e91a5a438454b3e6d9db9bd2603",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "'vinedresser' renders 'Husbandman' (one who tends the vine) faithfully."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": "'even the best' adds an 'even' Henry did not repeat, but it only restates the 'even fruitful branches' force; no change in content."
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": "Follows the extracted reading of the garbled source; 'they' refers back to believers as in the original."
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": "'constant dependence' matches 'constantly to keep up dependence' as the idea phrases it."
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 24,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 25,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 26,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 27,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T05:08:11.991Z"
   }
 }
