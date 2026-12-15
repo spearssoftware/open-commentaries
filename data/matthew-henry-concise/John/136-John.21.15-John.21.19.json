@@ -427,6 +427,11 @@
         "text": "He now answered, \"Thou knowest that I love thee.\"",
         "modality": "assertion",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "'now' only marks the time of the answer and does not intensify it."
       }
     },
     {
@@ -451,6 +456,11 @@
         "text": "He did not claim to love Jesus more than others did.",
         "modality": "assertion",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none",
+        "note": "'without professing' is a plain negative statement of fact with no hedge."
       }
     },
     {
@@ -475,6 +485,11 @@
         "text": "If we ourselves have done something that makes our sincerity doubtful, we must not be surprised when it is called into question.",
         "modality": "conditional",
         "strength": "must not"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "must not",
+        "note": "An exhortation with 'must not'. The 'when' clause is the condition it applies under and is part of the same idea."
       }
     },
     {
@@ -499,6 +514,11 @@
         "text": "Every memory of past sins, even sins already forgiven, renews a true penitent's sorrow.",
         "modality": "assertion",
         "strength": "Every; even"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "every; even",
+        "note": "A universal claim ('every'), extended by 'even' to pardoned sins."
       }
     },
     {
@@ -523,6 +543,11 @@
         "text": "Peter, aware of his own integrity, solemnly appealed to Christ as one who knows all things, even the secrets of his heart.",
         "modality": "assertion",
         "strength": "solemnly; all; even"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "solemnly; all; even",
+        "note": "A narrative statement. 'All things' and 'even the secrets' are part of the claim."
       }
     },
     {
@@ -546,6 +571,11 @@
         "text": "It is good when our falls and mistakes make us more humble and watchful.",
         "modality": "conditional",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "well",
+        "note": "An evaluative statement ('it is well when'). The 'when' clause does not make it a true conditional."
       }
     },
     {
@@ -605,6 +635,11 @@
         "text": "No one is qualified to feed Christ's sheep and lambs who does not love the good Shepherd more than any earthly advantage or object.",
         "modality": "assertion",
         "strength": "No one; any"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "no one; any",
+        "note": "An absolute universal negative, compared against any earthly object."
       }
     },
     {
@@ -628,6 +663,11 @@
         "text": "Whatever death he dies, it is the great concern of every good man to glorify God in it.",
         "modality": "assertion",
         "strength": "every; whatever"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "every; whatever",
+        "note": "A universal claim about every good man and whatever death he dies."
       }
     },
     {
@@ -651,12 +691,17 @@
         "text": "What is our chief end but this: to die to the Lord, at the word of the Lord?",
         "modality": "question",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "question",
+        "strength": "but this",
+        "note": "A rhetorical question. 'But this' implies this is the only chief end."
       }
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Our Lord addressed Peter by his original name, as if he had lost the right to the name Peter by denying him. He now answered, \"Thou knowest that I love thee\"; but he did not claim to love Jesus more than others did. We must not be surprised to have our sincerity called into question when we ourselves have done something that makes it doubtful. Every memory of past sins, even pardoned sins, renews the sorrow of a true penitent. Aware of his own integrity, Peter solemnly appealed to Christ as the one who knows all things, even the secrets of his heart. It is good when our falls and mistakes make us more humble and watchful. The sincerity of our love to God must be put to the test; and it is right for us to ask the heart-searching God, in earnest, persevering prayer, to examine and test us, to see whether we are able to stand this test. No one can be qualified to feed the sheep and lambs of Christ who does not love the good Shepherd more than any earthly advantage or object. It is the great concern of every good man, whatever death he dies, to glorify God in it; for what is our chief purpose but this, to die to the Lord, at the word of the Lord?",
+  "text_hash": "8723acd903a1a5b1eb9a90eff2ba564a72f74311437661847b399abc343e8422",
   "code_checks": [
     {
       "check": "references",
@@ -701,7 +746,8 @@
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"Thou knowest that I love thee\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Thou knowest that I love thee\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -719,27 +765,108 @@
           "note": "Sentence 6: 'preserving prayer' rendered as 'persevering prayer', the evident intended word (idea 10 also reads 'persevering')."
         }
       ],
-      "check": null
+      "check": {
+        "packet_hash": "15e41ec909a332177ed3cd80fd7fff4d54dd967810b942b88b05fc237ea7f6a6",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'lost the right to the name Peter' renders 'forfeited'; the 'as if' hedge is kept."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "'it is right for us' is a glossary replacement for 'behoves'. 'persevering' corrects the evident typo 'preserving', which matches the idea text. 'test' renders 'prove'."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": "'chief purpose' renders 'chief end'; it is still a rhetorical question."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'to examine and test us, to see whether we are able to stand this test' repeats 'test' in a slightly clumsy way.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T16:27:22.304Z"
   }
 }
