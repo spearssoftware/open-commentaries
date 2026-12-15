@@ -32,30 +32,1002 @@
       "kjv_text": null,
       "bsb_text": null,
       "bsb_note": null
+    },
+    {
+      "span": "God manifest in the flesh",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "received up into glory",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "while we think we stand, let us take heed lest we fall",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "69697c2c151983d29dfd22eece003956986e58f19808f86fadac7e39e42740e4",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Here is a plain declaration that Christ came from the Father and returns to him.",
+          "modality": "assertion",
+          "strength": "plain",
+          "referents": [
+            "Christ",
+            "the Father",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "When the Redeemer came in, he was God manifest in the flesh.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Redeemer"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When the Redeemer departed, he was received up into glory.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Redeemer"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "By this saying the disciples grew in knowledge.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the disciples"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They also grew in faith, saying \"Now are we sure.\"",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the disciples",
+            "we"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Alas, they did not know their own weakness.",
+          "modality": "assertion",
+          "strength": "Alas!",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Divine nature did not desert the human nature, but supported it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Divine nature",
+            "the human nature"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The Divine nature put comfort and value into Christ's sufferings.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Divine nature",
+            "Christ's sufferings"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "While we have God's favourable presence, we are happy, even if all the world forsakes us.",
+          "modality": "conditional",
+          "strength": "all",
+          "referents": [
+            "we",
+            "God",
+            "the world"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "While we have God's favourable presence, we ought to be at ease, even if all the world forsakes us.",
+          "modality": "exhortation",
+          "strength": "all",
+          "referents": [
+            "we",
+            "God",
+            "the world"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Peace in Christ is the only true peace.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Believers have this peace in him alone.",
+          "modality": "assertion",
+          "strength": "alone",
+          "referents": [
+            "him",
+            "believers"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Through him we have peace with God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him",
+            "we",
+            "God"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "And so in him we have peace in our own minds.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him",
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We ought to be encouraged, because Christ has overcome the world before us.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "We",
+            "Christ",
+            "the world"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "But while we think we stand, let us take heed lest we fall.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "we",
+            "us"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "We do not know how we would act if brought into temptation.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "We"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Let us watch and pray without ceasing, so that we are not left to ourselves.",
+          "modality": "exhortation",
+          "strength": "without ceasing",
+          "referents": [
+            "us",
+            "we"
+          ],
+          "sentences": [
+            11
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Now are we sure.",
+        "God manifest in the flesh",
+        "received up into glory",
+        "while we think we stand, let us take heed lest we fall"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "69697c2c151983d29dfd22eece003956986e58f19808f86fadac7e39e42740e4",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Here is a plain declaration that Christ came from the Father and returns to him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the Father"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "When the Redeemer came, he was God manifest in the flesh.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Redeemer"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When the Redeemer departed, he was received up into glory.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Redeemer"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "By this saying the disciples grew in knowledge.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the disciples"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The disciples also grew in faith, saying, \"Now are we sure.\"",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the disciples",
+            "we"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Alas, they did not know their own weakness.",
+          "modality": "assertion",
+          "strength": "Alas!",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Divine nature did not desert the human nature, but supported it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Divine nature",
+            "the human nature"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The Divine nature put comfort and value into Christ's sufferings.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Divine nature",
+            "Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "While we have God's favourable presence, we are happy, and ought to be at ease, even if all the world forsakes us.",
+          "modality": "conditional",
+          "strength": "all",
+          "referents": [
+            "we",
+            "God",
+            "all the world"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Peace in Christ is the only true peace; believers have it in him alone.",
+          "modality": "assertion",
+          "strength": "only; alone",
+          "referents": [
+            "Christ",
+            "believers"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Through him we have peace with God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him",
+            "we",
+            "God"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "So in him we have peace in our own minds.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him",
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We ought to be encouraged, because Christ has overcome the world before us.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "We",
+            "Christ",
+            "the world"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "While we think we stand, let us take care that we do not fall.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "We do not know how we would act if we were brought into temptation.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "We"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Let us watch and pray without ceasing, so that we are not left to ourselves.",
+          "modality": "exhortation",
+          "strength": "without ceasing",
+          "referents": [
+            "us",
+            "we"
+          ],
+          "sentences": [
+            11
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Now are we sure."
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Here is a plain declaration that Christ came from the Father and returns to him.",
+      "modality": "assertion",
+      "strength": "plain",
+      "referents": [
+        "Christ",
+        "the Father",
+        "him"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Here is a plain declaration that Christ came from the Father and returns to him.",
+        "modality": "assertion",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "plain",
+        "note": "'plain' describes the declaration and must be kept; the modern text keeps 'a plain declaration'."
+      }
+    },
+    {
+      "n": 2,
+      "text": "When the Redeemer came in, he was God manifest in the flesh.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The Redeemer"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "When the Redeemer departed, he was received up into glory.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The Redeemer"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "By this saying the disciples grew in knowledge.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the disciples"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "They also grew in faith, saying \"Now are we sure.\"",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the disciples",
+        "we"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Alas, they did not know their own weakness.",
+      "modality": "assertion",
+      "strength": "Alas!",
+      "referents": [
+        "they"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "The Divine nature did not desert the human nature, but supported it.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The Divine nature",
+        "the human nature"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "The Divine nature put comfort and value into Christ's sufferings.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "The Divine nature",
+        "Christ's sufferings",
+        "Christ"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "While we have God's favourable presence, we are happy, even if all the world forsakes us.",
+      "modality": "conditional",
+      "strength": "all",
+      "referents": [
+        "we",
+        "God",
+        "the world"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "While we have God's favourable presence, we ought to be at ease, even if all the world forsakes us.",
+      "modality": "exhortation",
+      "strength": "all",
+      "referents": [
+        "we",
+        "God",
+        "the world",
+        "all the world"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "While we have God's favourable presence, we are happy, and ought to be at ease, even if all the world forsakes us.",
+        "modality": "conditional",
+        "strength": "all"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "all",
+        "note": "'ought to be easy' is a duty laid on believers, which makes it an exhortation; 'we are happy' is a separate assertion (idea 9)."
+      }
+    },
+    {
+      "n": 11,
+      "text": "Peace in Christ is the only true peace.",
+      "modality": "assertion",
+      "strength": "only",
+      "referents": [
+        "Christ",
+        "believers"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Peace in Christ is the only true peace; believers have it in him alone.",
+        "modality": "assertion",
+        "strength": "only; alone"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "only",
+        "note": "'the only true peace' is an assertion with 'only'; 'alone' belongs to idea 12. Both are kept in the modern text."
+      }
+    },
+    {
+      "n": 12,
+      "text": "Believers have this peace in him alone.",
+      "modality": "assertion",
+      "strength": "alone",
+      "referents": [
+        "him",
+        "believers"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "Through him we have peace with God.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "him",
+        "we",
+        "God"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "And so in him we have peace in our own minds.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "him",
+        "we"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "We ought to be encouraged, because Christ has overcome the world before us.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "We",
+        "Christ",
+        "the world"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "But while we think we stand, let us take heed lest we fall.",
+      "modality": "warning",
+      "strength": "none",
+      "referents": [
+        "we",
+        "us"
+      ],
+      "sentences": [
+        10
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 17,
+      "text": "We do not know how we would act if brought into temptation.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "We"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "Let us watch and pray without ceasing, so that we are not left to ourselves.",
+      "modality": "exhortation",
+      "strength": "without ceasing",
+      "referents": [
+        "us",
+        "we"
+      ],
+      "sentences": [
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Here is a plain declaration of Christ's coming from the Father and his return to him. When he came, the Redeemer was God manifest in the flesh, and when he departed he was received up into glory. By this saying the disciples grew in knowledge. They also grew in faith: \"Now are we sure.\" Alas! They did not know their own weakness. The Divine nature did not desert the human nature, but supported it, and put comfort and value into Christ's sufferings. And while we have God's favourable presence, we are happy, and ought to be at ease, even if all the world forsakes us. Peace in Christ is the only true peace; believers have it in him alone. Through him we have peace with God, and so in him we have peace in our own minds. We ought to be encouraged, because Christ has overcome the world before us. But while we think we stand, let us take heed lest we fall. We do not know how we would act if brought into temptation; let us watch and pray without ceasing, so that we may not be left to ourselves.",
+  "text_hash": "5a3ad0c5972fe20cb3768ed53767487a014234b1e0b54008f5d505e43b4bd630",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.02 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Now are we sure.\"; \"God manifest in the flesh\"; \"received up into glory\"; \"while we think we stand, let us take heed lest we fall\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Here is a plain declaration of Christ's coming from the Father and his return to him. When he came, the Redeemer was God manifest in the flesh, and when he departed he was received up into glory. By this saying the disciples grew in knowledge. They also grew in faith: \"Now are we sure.\" Alas! They did not know their own weakness. The Divine nature did not desert the human nature, but supported it, and put comfort and value into Christ's sufferings. And while we have God's favourable presence, we are happy, and ought to be at ease, even if all the world forsakes us. Peace in Christ is the only true peace; believers have it in him alone. Through him we have peace with God, and so in him we have peace in our own minds. We ought to be encouraged, because Christ has overcome the world before us. But while we think we stand, let us take heed lest we fall. We do not know how we would act if brought into temptation; let us watch and pray without ceasing, so that we may not be left to ourselves.",
+      "modernizer_packet_hash": "c9658cdc29ab8a1bc2589f9b7cac165b035f4feabcb2187e79b36d0a5b98e598",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "720c5e327518e59aaa909b69b47bba62f4d867ed27394af4033549c45ea7a2b7",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T15:36:43.095Z"
   }
 }

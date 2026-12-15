@@ -15,8 +15,151 @@
   ],
   "references": [],
   "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "ed5b90b926ba6c3e5f5f524524ce835df641ed76128720633fb55ede5983dfeb",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Verses 1-5 are Christ's prayer for himself.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "himself"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Verses 6-10 are his prayer for his disciples.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His",
+            "his disciples"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Verses 11-26 are his prayer.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "ed5b90b926ba6c3e5f5f524524ce835df641ed76128720633fb55ede5983dfeb",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Verses 1-5 contain Christ's prayer for himself.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "himself"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Verses 6-10 contain his prayer for his disciples.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his",
+            "his disciples"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Verses 11-26 contain his prayer.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Verses 1-5 are Christ's prayer for himself.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "himself"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Verses 6-10 are his prayer for his disciples.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "His",
+        "his disciples",
+        "his"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Verses 11-26 are his prayer.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "His",
+        "his"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -30,7 +173,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,
