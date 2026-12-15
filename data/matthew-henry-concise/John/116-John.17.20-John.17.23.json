@@ -26,8 +26,343 @@
       "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "1cae7d430c7d53f4dabdb51d803030e1919415289a5aa3b6423da2ca1c069115",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord prayed in particular that all believers might be as one body under one head, given life by one soul.",
+          "modality": "assertion",
+          "strength": "especially; all",
+          "referents": [
+            "Our Lord",
+            "all believers"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "This oneness of believers comes by their union with Christ, and with the Father in him, through the Holy Spirit living in them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "believers",
+            "Christ",
+            "the Father",
+            "the Holy Spirit"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The more they argue about lesser things, the more they cast doubt on Christianity.",
+          "modality": "warning",
+          "strength": "the more",
+          "referents": [
+            "they",
+            "Christianity"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Let us try hard to keep the unity of the Spirit in the bond of peace.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Let us pray that all believers may be more and more united in one mind and one judgment.",
+          "modality": "exhortation",
+          "strength": "all; more and more",
+          "referents": [
+            "us",
+            "all believers"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "In this way we will convince the world of the truth and excellence of our religion.",
+          "modality": "promise",
+          "strength": "shall",
+          "referents": [
+            "we",
+            "the world",
+            "our religion"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "In this way we will also find sweeter fellowship with God and his saints.",
+          "modality": "promise",
+          "strength": "shall; more",
+          "referents": [
+            "we",
+            "God",
+            "his saints"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": [
+        "keep the unity of the Spirit in the bond of peace"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "1cae7d430c7d53f4dabdb51d803030e1919415289a5aa3b6423da2ca1c069115",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord especially prayed that all believers might be as one body under one head, given life by one soul.",
+          "modality": "assertion",
+          "strength": "especially; all",
+          "referents": [
+            "Our Lord",
+            "all believers"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "This oneness comes through their union with Christ, and with the Father in him, through the Holy Spirit living in them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "believers",
+            "Christ",
+            "the Father",
+            "the Holy Spirit"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The more they argue about lesser things, the more doubt they cast on Christianity.",
+          "modality": "warning",
+          "strength": "the more",
+          "referents": [
+            "they",
+            "Christianity"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Let us try to keep the unity of the Spirit in the bond of peace.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Let us pray that all believers may be more and more united in one mind and one judgment.",
+          "modality": "exhortation",
+          "strength": "more and more; all",
+          "referents": [
+            "us",
+            "all believers"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "By doing this we shall convince the world of the truth and excellence of our religion.",
+          "modality": "promise",
+          "strength": "shall",
+          "referents": [
+            "we",
+            "the world",
+            "our religion"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "By doing this we shall also find more sweet communion with God and his saints.",
+          "modality": "promise",
+          "strength": "shall",
+          "referents": [
+            "we",
+            "God",
+            "his saints"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": [
+        "keep the unity of the Spirit in the bond of peace"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Our Lord prayed in particular that all believers might be as one body under one head, given life by one soul.",
+      "modality": "assertion",
+      "strength": "especially; all",
+      "referents": [
+        "Our Lord",
+        "all believers"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "This oneness of believers comes by their union with Christ, and with the Father in him, through the Holy Spirit living in them.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "believers",
+        "Christ",
+        "the Father",
+        "the Holy Spirit"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "The more they argue about lesser things, the more they cast doubt on Christianity.",
+      "modality": "warning",
+      "strength": "the more",
+      "referents": [
+        "they",
+        "Christianity"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "Let us try hard to keep the unity of the Spirit in the bond of peace.",
+      "modality": "exhortation",
+      "strength": "none",
+      "referents": [
+        "us"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "Let us pray that all believers may be more and more united in one mind and one judgment.",
+      "modality": "exhortation",
+      "strength": "all; more and more",
+      "referents": [
+        "us",
+        "all believers"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Let us pray that all believers may be more and more united in one mind and one judgment.",
+        "modality": "exhortation",
+        "strength": "more and more; all"
+      }
+    },
+    {
+      "n": 6,
+      "text": "In this way we will convince the world of the truth and excellence of our religion.",
+      "modality": "promise",
+      "strength": "shall",
+      "referents": [
+        "we",
+        "the world",
+        "our religion"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "In this way we will also find sweeter fellowship with God and his saints.",
+      "modality": "promise",
+      "strength": "shall; more",
+      "referents": [
+        "we",
+        "God",
+        "his saints"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "By doing this we shall also find more sweet communion with God and his saints.",
+        "modality": "promise",
+        "strength": "shall"
+      }
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -41,7 +376,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

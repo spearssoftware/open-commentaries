@@ -445,6 +445,11 @@
         "text": "Even disciples must pray for sanctifying grace.",
         "modality": "exhortation",
         "strength": "Even; must"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "must (with 'even' widening the scope)",
+        "note": "Henry states a binding duty ('must'), and 'Even' adds that disciples are no exception. The modern text keeps both words."
       }
     },
     {
@@ -650,27 +655,167 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Christ next prayed for the disciples, that they might not only be kept from evil but also be made good. It is the prayer of Jesus for all who are his, that they may be made holy. Even disciples must pray for sanctifying grace. The means of giving this grace is \"through thy truth, thy word is truth.\" Sanctify them: set them apart for yourself and your service. Acknowledge them in their office; let your hand go with them. Jesus entirely devoted himself to his undertaking and to all the parts of it, especially to offering himself up without spot to God, by the eternal Spirit. The real holiness of all true Christians is the fruit of Christ's death, by which the gift of the Holy Ghost was purchased; he gave himself for his church, to sanctify it. If our views do not have this effect on us, they are not Divine truth, or we do not receive them by a living and a working faith, but as mere ideas.",
+  "text_hash": "e3800f2ba2241636606caab9e3256275309fd5168db31aa1c848b12adff4633f",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.02 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected))",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"gift of the Holy Ghost\"; \"Sanctify them\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ next prayed for the disciples, that they might not only be kept from evil but also be made good. It is the prayer of Jesus for all who are his, that they may be made holy. Even disciples must pray for sanctifying grace. The means of giving this grace is \"through thy truth, thy word is truth.\" Sanctify them: set them apart for yourself and your service. Acknowledge them in their office; let your hand go with them. Jesus entirely devoted himself to his undertaking and to all the parts of it, especially to offering himself up without spot to God, by the eternal Spirit. The real holiness of all true Christians is the fruit of Christ's death, by which the gift of the Holy Ghost was purchased; he gave himself for his church, to sanctify it. If our views do not have this effect on us, they are not Divine truth, or we do not receive them by a living and a working faith, but as mere ideas.",
+      "modernizer_packet_hash": "7310beeab2424d7e19b8c9f1e7b6c00477cbba883b445829f016c620a6cd65a1",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "38b5eec558dafaf8ac9c275f24f21d6e6e0de17eae91f017079c978a03d1766d",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'Acknowledge them in their office' renders 'Own them in the office' with the same sense; 'their' is implied by the original."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": "'mere ideas' for 'mere notions' is the glossary replacement and keeps the meaning."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T15:46:07.333Z"
   }
 }
