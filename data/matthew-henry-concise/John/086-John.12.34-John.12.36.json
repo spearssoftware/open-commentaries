@@ -413,8 +413,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "The people drew false ideas from the Scriptures, because they overlooked the prophecies that spoke of Christ's sufferings and death. Our Lord warned them that the light would not continue with them for long, and urged them to walk in it before the darkness overtook them. Those who want to walk in the light must believe in it and follow Christ's directions. But those who do not have faith cannot see what is set forth in Jesus, lifted up on the cross, and must remain strangers to its influence as the Holy Spirit makes it known. They find a thousand objections to excuse their unbelief.",
+  "text_hash": "ac57577346a121c6efd029616da592691f921b450cd940118d7e578215a7ca39",
   "code_checks": [
     {
       "check": "references",
@@ -454,7 +454,8 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: want (lack, need)"
+      "detail": "still present: want (lack, need)",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
@@ -472,27 +473,81 @@
       "modernizer_packet_hash": "7a538761f278a73d49e7a1ce2b33b99628c82498dc9b46ea82c1f2ba7c24e8b6",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "658afac8b6ba96b13b8a238657a65cacecc6450c6beb89e6a126cd385d588173",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "'must remain strangers' for 'must be strangers': same claim and strength, and 'its influence' is left as ambiguous as Henry left it."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "Splitting this into its own sentence starting 'They' keeps the referent: those who do not have faith."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T00:28:38.539Z"
   }
 }
