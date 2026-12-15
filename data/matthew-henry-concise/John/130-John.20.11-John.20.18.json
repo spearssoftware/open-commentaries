@@ -663,6 +663,11 @@
         "text": "No one knows, except those who have tasted it, the sorrows of a deserted soul that once had comforting evidence of God's love in Christ and hopes of heaven, but has now lost them and walks in darkness.",
         "modality": "assertion",
         "strength": "None"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "none but those who have tasted it",
+        "note": "Henry's 'None know, but those who have tasted it' is an exclusive universal: no one knows except those with experience. Both readings say the same thing, and the modern 'No one knows, except those who have tasted it' matches."
       }
     },
     {
@@ -936,27 +941,337 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "We are likely to seek and find when we seek with affection, and seek in tears. But many believers complain of the clouds and darkness they are under. These are methods of grace for humbling their souls, putting their sins to death, and making Christ dearer to them. A sight of angels and their smiles will not be enough without a sight of Jesus, and God's smiles in him. No one knows, except those who have tasted it, the sorrows of a deserted soul that once had comforting evidence of the love of God in Christ, and hopes of heaven, but has now lost them and walks in darkness. Such a wounded spirit who can bear? Christ, in showing himself to those who seek him, often goes beyond what they expect. See how earnest Mary's heart was to find Jesus. Christ's way of making himself known to his people is by his word: his word applied to their souls, speaking to them in particular. It might be read, Is it my Master? See with what pleasure those who love Jesus speak of his authority over them. He forbids her to expect his bodily presence to look further than the present state of things. Observe the relation to God that comes from union with Christ. We share in a Divine nature, so Christ's Father is our Father; and he shares in human nature, so our God is his God. Christ's ascension into heaven, to plead for us there, is also an unspeakable comfort. Let them not think this earth is to be their home and rest. Their eye, their aim, and their earnest desires must be on another world, and this must always be on their hearts: I ascend, therefore I must seek the things which are above. And let those who know the word of Christ try to make sure that others benefit from their knowledge.",
+  "text_hash": "d662aa4f19146d64d694f1fe6d0c97f1097ac6ba22729483cf1402773d43f589",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: let (hinder (only in this sense; ordinary 'let' is unaffected)); affections (desires, inclinations of the heart)",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Is it my Master?\"; \"I ascend\"; \"seek the things which are above\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "We are likely to seek and find when we seek with our heart's desires, and seek in tears. But many believers complain of the clouds and darkness they are under. These are methods of grace for humbling their souls, putting their sins to death, and making Christ dearer to them. A sight of angels and their smiles will not be enough without a sight of Jesus, and God's smiles in him. No one knows, except those who have tasted it, the sorrows of a deserted soul that once had comforting evidence of the love of God in Christ, and hopes of heaven, but has now lost them and walks in darkness. Such a wounded spirit who can bear? Christ, in showing himself to those who seek him, often goes beyond what they expect. See how earnest Mary's heart was to find Jesus. Christ's way of making himself known to his people is by his word: his word applied to their souls, speaking to them in particular. It might be read, Is it my Master? See with what pleasure those who love Jesus speak of his authority over them. He forbids her to expect his bodily presence to look further than the present state of things. Observe the relation to God that comes from union with Christ. We share in a Divine nature, so Christ's Father is our Father; and he shares in human nature, so our God is his God. Christ's ascension into heaven, to plead for us there, is also an unspeakable comfort. Let them not think this earth is to be their home and rest. Their eye, their aim, and their earnest desires must be on another world, and this must always be on their hearts: I ascend, therefore I must seek the things which are above. And let those who know the word of Christ try to make sure that others benefit from their knowledge.",
+      "modernizer_packet_hash": "6892f570490839dfe0de1d6f3e694f5f24cf465a2fe40dda3c21034da81add0e",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "d342920953546d06e8926f72f069f48d871096511c7bcb4c9044ee6314f453c6",
+        "role_version": "checker.v2",
+        "verdict": "flags",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "changed",
+            "detail": "\"seek with our heart's desires\" changes what Henry meant. His word is the singular \"affection\" (love, warm feeling), not the plural \"affections\" from the glossary. Seeking with love becomes seeking with desires."
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "changed",
+            "idea": 1,
+            "detail": "\"seek with our heart's desires\" changes what Henry meant. His word is the singular \"affection\" (love, warm feeling), not the plural \"affections\" from the glossary. Seeking with love becomes seeking with desires.",
+            "origin": "checker",
+            "status": "closed"
+          },
+          {
+            "type": "voice",
+            "detail": "'Such a wounded spirit who can bear?' and 'It might be read, Is it my Master?' keep archaic word order and punctuation that read stiffly.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "We are likely to seek and find when we seek with affection, and seek in tears. But many believers complain of the clouds and darkness they are under. These are methods of grace for humbling their souls, putting their sins to death, and making Christ dearer to them. A sight of angels and their smiles will not be enough without a sight of Jesus, and God's smiles in him. No one knows, except those who have tasted it, the sorrows of a deserted soul that once had comforting evidence of the love of God in Christ, and hopes of heaven, but has now lost them and walks in darkness. Such a wounded spirit who can bear? Christ, in showing himself to those who seek him, often goes beyond what they expect. See how earnest Mary's heart was to find Jesus. Christ's way of making himself known to his people is by his word: his word applied to their souls, speaking to them in particular. It might be read, Is it my Master? See with what pleasure those who love Jesus speak of his authority over them. He forbids her to expect his bodily presence to look further than the present state of things. Observe the relation to God that comes from union with Christ. We share in a Divine nature, so Christ's Father is our Father; and he shares in human nature, so our God is his God. Christ's ascension into heaven, to plead for us there, is also an unspeakable comfort. Let them not think this earth is to be their home and rest. Their eye, their aim, and their earnest desires must be on another world, and this must always be on their hearts: I ascend, therefore I must seek the things which are above. And let those who know the word of Christ try to make sure that others benefit from their knowledge.",
+      "modernizer_packet_hash": "3f75f905057511c93ef1844a99f477c61f07b61eaf85a44da9af69704877c153",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "ad0abca16753a6f411c8ddaeffec9045bba29dd1b80cee3a0c53e1ca858136c7",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": "The modern text now keeps Henry's singular 'affection', so the earlier flag is resolved."
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "'These' clearly refers back to 'the clouds and darkness'. 'Putting their sins to death' and 'making Christ dearer' correctly render 'mortifying' and 'endearing'."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": "'so' states the cause that Henry's participle 'partaking of' already implies."
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": "'must always be' carries Henry's 'must' over to 'and this ever upon their hearts', as his syntax intends."
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": "'try to make sure that others benefit' matches 'endeavour that others should get good'."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'Such a wounded spirit who can bear?' and 'It might be read, Is it my Master?' still keep archaic word order and punctuation that read stiffly.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
-      "extractor": "extractor.v2"
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T16:15:17.860Z"
   }
 }
