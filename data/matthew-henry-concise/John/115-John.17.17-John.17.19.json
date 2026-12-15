@@ -38,10 +38,617 @@
       "kjv_text": null,
       "bsb_text": null,
       "bsb_note": null
+    },
+    {
+      "span": "Sanctify them",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "b7f89c76cfead43df53cef301ce1e9fd6d5ab122f2f66c2ce414b380e4eb4135",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ next prayed for the disciples that they would not only be kept from evil but also be made good.",
+          "modality": "assertion",
+          "strength": "not only",
+          "referents": [
+            "Christ",
+            "the disciples",
+            "they"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Jesus prays for all who are his that they may be made holy.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Jesus",
+            "all that are his",
+            "they"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Even disciples must pray for sanctifying grace.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "disciples"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The means by which this grace is given is \"through thy truth, thy word is truth.\"",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this grace",
+            "thy truth",
+            "thy word"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "\"Sanctify them\" means: set them apart for yourself and for your service.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "them",
+            "thyself"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Acknowledge them in their office.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Let your hand go with them.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "thy hand",
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Jesus devoted himself entirely to his undertaking and to every part of it.",
+          "modality": "assertion",
+          "strength": "entirely; all",
+          "referents": [
+            "Jesus",
+            "himself",
+            "his undertaking"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Above all, he devoted himself to offering himself up without spot to God, by the eternal Spirit.",
+          "modality": "assertion",
+          "strength": "especially",
+          "referents": [
+            "himself",
+            "God",
+            "the eternal Spirit"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The real holiness of all true Christians is the fruit of Christ's death.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "all true Christians",
+            "Christ"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Christ's death purchased the gift of the Holy Ghost.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's death",
+            "the Holy Ghost"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He gave himself for his church in order to sanctify it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "his church",
+            "it"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "If our views do not have this effect on us, then either they are not Divine truth, or we do not receive them by a living and working faith but only as mere notions.",
+          "modality": "conditional",
+          "strength": "mere",
+          "referents": [
+            "our views",
+            "us",
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": [
+        "through thy truth, thy word is truth",
+        "gift of the Holy Ghost",
+        "Sanctify them"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "b7f89c76cfead43df53cef301ce1e9fd6d5ab122f2f66c2ce414b380e4eb4135",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Next, Christ prayed for the disciples that they might not only be kept from evil but also be made good.",
+          "modality": "assertion",
+          "strength": "not only",
+          "referents": [
+            "Christ",
+            "the disciples",
+            "they"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Jesus prays for all who are his, that they may be made holy.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Jesus",
+            "all that are his",
+            "they"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Even disciples must pray for sanctifying grace.",
+          "modality": "exhortation",
+          "strength": "Even; must",
+          "referents": [
+            "disciples"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "This grace is given by means of God's truth, because his word is truth.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this grace",
+            "thy truth",
+            "thy word"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ asks the Father to sanctify them, that is, to set them apart for himself and his service.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "them",
+            "thyself"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ asks the Father to own them in their office and to let his hand go with them.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "them",
+            "thy hand"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Jesus devoted himself entirely to his undertaking and to every part of it.",
+          "modality": "assertion",
+          "strength": "entirely; all",
+          "referents": [
+            "Jesus",
+            "himself",
+            "his undertaking"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Above all, he devoted himself to offering himself without spot to God through the eternal Spirit.",
+          "modality": "assertion",
+          "strength": "especially",
+          "referents": [
+            "Jesus",
+            "himself",
+            "God",
+            "the eternal Spirit"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The real holiness of all true Christians is the fruit of Christ's death.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "all true Christians",
+            "Christ's death"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Christ's death purchased the gift of the Holy Ghost.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's death",
+            "the Holy Ghost"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He gave himself for his church in order to sanctify it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "his church"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "If our views do not make us holy in this way, then either they are not Divine truth, or we do not receive them by a living and working faith but only as mere notions.",
+          "modality": "conditional",
+          "strength": "mere",
+          "referents": [
+            "our views",
+            "we",
+            "us"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": [
+        "through thy truth, thy word is truth",
+        "gift of the Holy Ghost",
+        "Sanctify them"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ next prayed for the disciples that they would not only be kept from evil but also be made good.",
+      "modality": "assertion",
+      "strength": "not only",
+      "referents": [
+        "Christ",
+        "the disciples",
+        "they"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Jesus prays for all who are his that they may be made holy.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "Jesus",
+        "all that are his",
+        "they"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Even disciples must pray for sanctifying grace.",
+      "modality": "exhortation",
+      "strength": "must",
+      "referents": [
+        "disciples"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Even disciples must pray for sanctifying grace.",
+        "modality": "exhortation",
+        "strength": "Even; must"
+      }
+    },
+    {
+      "n": 4,
+      "text": "The means by which this grace is given is \"through thy truth, thy word is truth.\"",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "this grace",
+        "thy truth",
+        "thy word"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "\"Sanctify them\" means: set them apart for yourself and for your service.",
+      "modality": "prayer",
+      "strength": "none",
+      "referents": [
+        "them",
+        "thyself"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "Acknowledge them in their office.",
+      "modality": "prayer",
+      "strength": "none",
+      "referents": [
+        "them"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Let your hand go with them.",
+      "modality": "prayer",
+      "strength": "none",
+      "referents": [
+        "thy hand",
+        "them"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "Christ asks the Father to own them in their office and to let his hand go with them.",
+      "modality": "prayer",
+      "strength": "none",
+      "referents": [
+        "them",
+        "thy hand"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Jesus devoted himself entirely to his undertaking and to every part of it.",
+      "modality": "assertion",
+      "strength": "entirely; all",
+      "referents": [
+        "Jesus",
+        "himself",
+        "his undertaking"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "Above all, he devoted himself to offering himself up without spot to God, by the eternal Spirit.",
+      "modality": "assertion",
+      "strength": "especially",
+      "referents": [
+        "himself",
+        "God",
+        "the eternal Spirit",
+        "Jesus"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "The real holiness of all true Christians is the fruit of Christ's death.",
+      "modality": "assertion",
+      "strength": "all",
+      "referents": [
+        "all true Christians",
+        "Christ",
+        "Christ's death"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 12,
+      "text": "Christ's death purchased the gift of the Holy Ghost.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ's death",
+        "the Holy Ghost"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "He gave himself for his church in order to sanctify it.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "his church",
+        "it"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "If our views do not have this effect on us, then either they are not Divine truth, or we do not receive them by a living and working faith but only as mere notions.",
+      "modality": "conditional",
+      "strength": "mere",
+      "referents": [
+        "our views",
+        "us",
+        "we"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -55,7 +662,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,

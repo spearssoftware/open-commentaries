@@ -41,30 +41,1175 @@
       "kjv_text": "And all mine are thine, and thine are mine; and I am glorified in them.",
       "bsb_text": "All I have is Yours, and all You have is Mine; and in them I have been glorified.",
       "bsb_note": null
+    },
+    {
+      "span": "Thou gavest them me",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "to save to the uttermost, all that come unto God by him",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "They are thine",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    },
+    {
+      "span": "All mine are thine",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
     }
   ],
-  "extractions": [],
-  "ideas": [],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "2f5be7ed5af229db099a31428944d26bc2efe2abbfa2144a67098618d3373fd1",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ prays for those who are his.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "those that are his"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Father gave them to Christ like sheep to a shepherd, to be kept.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Thou",
+            "them",
+            "me"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The Father gave them to Christ like a patient to a physician, to be cured.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Thou",
+            "them",
+            "me"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The Father gave them to Christ like children to a tutor, to be taught.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Thou",
+            "them",
+            "me"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "In this way he will hand over his charge.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "his charge"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "As we rely on Christ, it is a great satisfaction to us that he is of God: all he is and has, all he said and did, and all he is doing and will do.",
+          "modality": "assertion",
+          "strength": "great; all",
+          "referents": [
+            "us",
+            "Christ",
+            "he",
+            "God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ offered this prayer only for his people, as believers.",
+          "modality": "assertion",
+          "strength": "alone",
+          "referents": [
+            "Christ",
+            "his people"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He did not offer this prayer for the world at large.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the world at large"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Still, no one who wants to come to the Father and knows he is unworthy to come in his own name needs to be discouraged by the Saviour's declaration.",
+          "modality": "assertion",
+          "strength": "no one",
+          "referents": [
+            "no one who desires to come to the Father",
+            "the Saviour"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He is both able and willing to save to the uttermost all who come to God through him.",
+          "modality": "promise",
+          "strength": "both; to the uttermost; all",
+          "referents": [
+            "he",
+            "all that come unto God by him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Earnest convictions and desires are hopeful signs of a work already done in a person.",
+          "modality": "assertion",
+          "strength": "hopeful",
+          "referents": [
+            "a man"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "These convictions and desires begin to show that he has been chosen for salvation through the sanctification of the Spirit and belief of the truth.",
+          "modality": "assertion",
+          "strength": "begin to",
+          "referents": [
+            "they",
+            "he"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They are the Father's.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "thine"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Will you not provide for your own?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "thou",
+            "thine own"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Will you not keep them safe?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "thou",
+            "them"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Notice the foundation this plea rests on: All mine are thine, and thine are mine.",
+          "modality": "exhortation",
+          "strength": "all",
+          "referents": [
+            "this plea"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "This shows that the Father and the Son are one.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Father",
+            "Son"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "All mine are thine: the Son claims no one as his who is not devoted to the service of the Father.",
+          "modality": "assertion",
+          "strength": "all; none",
+          "referents": [
+            "The Son",
+            "none",
+            "the Father"
+          ],
+          "sentences": [
+            10,
+            11
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Thou gavest them me",
+        "to save to the uttermost, all that come unto God by him",
+        "salvation, through sanctification of the Spirit and belief of the truth",
+        "They are thine",
+        "All mine are thine, and thine are mine",
+        "All mine are thine"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "2f5be7ed5af229db099a31428944d26bc2efe2abbfa2144a67098618d3373fd1",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Christ prays for those who are his.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "those that are his"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Father gave them to him to be kept, as sheep are given to the shepherd.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "them",
+            "me"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The Father gave them to him to be cured, as a patient is given to the physician.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "them",
+            "me"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The Father gave them to him to be taught, as children are given to a tutor.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "them",
+            "me"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "In this way he will hand back his charge.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "his charge"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "As we rely on Christ, it is a great satisfaction to us that he is of God, and so is all he is and has, all he said and did, and all he is doing and will do.",
+          "modality": "assertion",
+          "strength": "great; all",
+          "referents": [
+            "us",
+            "Christ",
+            "he",
+            "God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ offered this prayer only for his people as believers, not for the world at large.",
+          "modality": "assertion",
+          "strength": "alone",
+          "referents": [
+            "Christ",
+            "his people",
+            "believers",
+            "the world at large"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Yet no one who desires to come to the Father, and knows he is unworthy to come in his own name, needs to be discouraged by the Saviour's declaration.",
+          "modality": "assertion",
+          "strength": "no one",
+          "referents": [
+            "no one who desires to come to the Father",
+            "the Saviour"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "For he is both able and willing to save to the uttermost all who come to God by him.",
+          "modality": "promise",
+          "strength": "both; to the uttermost; all",
+          "referents": [
+            "he",
+            "all that come unto God by him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Earnest convictions and desires are hopeful signs of a work already done in a person.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "earnest convictions and desires",
+            "a man"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They begin to show that he has been chosen to salvation through sanctification of the Spirit and belief of the truth.",
+          "modality": "assertion",
+          "strength": "begin to",
+          "referents": [
+            "they",
+            "he"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They are yours; will you not provide for your own?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "they",
+            "thine own"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Will you not keep them safe?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "them"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Note the foundation this plea rests on: All mine are thine, and thine are mine.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "this plea"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "This shows the Father and the Son to be one.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Father",
+            "Son"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "All mine are thine: the Son claims no one as his who is not devoted to the service of the Father.",
+          "modality": "assertion",
+          "strength": "none; all",
+          "referents": [
+            "the Son",
+            "the Father"
+          ],
+          "sentences": [
+            10,
+            11
+          ]
+        }
+      ],
+      "quote_spans": [
+        "Thou gavest them me",
+        "to save to the uttermost, all that come unto God by him",
+        "salvation, through sanctification of the Spirit and belief of the truth",
+        "They are thine",
+        "All mine are thine, and thine are mine",
+        "All mine are thine"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Christ prays for those who are his.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "those that are his"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "The Father gave them to Christ like sheep to a shepherd, to be kept.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Thou",
+        "them",
+        "me"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "The Father gave them to Christ like a patient to a physician, to be cured.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Thou",
+        "them",
+        "me"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "The Father gave them to Christ like children to a tutor, to be taught.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Thou",
+        "them",
+        "me"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "In this way he will hand over his charge.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "his charge"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "As we rely on Christ, it is a great satisfaction to us that he is of God: all he is and has, all he said and did, and all he is doing and will do.",
+      "modality": "assertion",
+      "strength": "great; all",
+      "referents": [
+        "us",
+        "Christ",
+        "he",
+        "God"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "Christ offered this prayer only for his people, as believers.",
+      "modality": "assertion",
+      "strength": "alone",
+      "referents": [
+        "Christ",
+        "his people",
+        "believers",
+        "the world at large"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "He did not offer this prayer for the world at large.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ",
+        "the world at large"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "Still, no one who wants to come to the Father and knows he is unworthy to come in his own name needs to be discouraged by the Saviour's declaration.",
+      "modality": "assertion",
+      "strength": "no one",
+      "referents": [
+        "no one who desires to come to the Father",
+        "the Saviour"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "He is both able and willing to save to the uttermost all who come to God through him.",
+      "modality": "promise",
+      "strength": "both; to the uttermost; all",
+      "referents": [
+        "he",
+        "all that come unto God by him"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "Earnest convictions and desires are hopeful signs of a work already done in a person.",
+      "modality": "assertion",
+      "strength": "hopeful",
+      "referents": [
+        "a man",
+        "earnest convictions and desires"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Earnest convictions and desires are hopeful signs of a work already done in a person.",
+        "modality": "assertion",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "hopeful",
+        "note": "\"hopeful tokens\" is a hedge: the convictions give grounds for hope, not proof. The strength is that hedge."
+      }
+    },
+    {
+      "n": 12,
+      "text": "These convictions and desires begin to show that he has been chosen for salvation through the sanctification of the Spirit and belief of the truth.",
+      "modality": "assertion",
+      "strength": "begin to",
+      "referents": [
+        "they",
+        "he"
+      ],
+      "sentences": [
+        5
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 13,
+      "text": "They are the Father's.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "they",
+        "thine"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 14,
+      "text": "Will you not provide for your own?",
+      "modality": "question",
+      "strength": "none",
+      "referents": [
+        "thou",
+        "thine own",
+        "they"
+      ],
+      "sentences": [
+        6
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 15,
+      "text": "Will you not keep them safe?",
+      "modality": "question",
+      "strength": "none",
+      "referents": [
+        "thou",
+        "them"
+      ],
+      "sentences": [
+        7
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 16,
+      "text": "Notice the foundation this plea rests on: All mine are thine, and thine are mine.",
+      "modality": "exhortation",
+      "strength": "all",
+      "referents": [
+        "this plea"
+      ],
+      "sentences": [
+        8
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Note the foundation this plea rests on: All mine are thine, and thine are mine.",
+        "modality": "exhortation",
+        "strength": "none"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "all",
+        "note": "\"Observe\" is an exhortation. \"All\" comes from the quoted plea \"All mine are thine\" and should be kept."
+      }
+    },
+    {
+      "n": 17,
+      "text": "This shows that the Father and the Son are one.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "the Father",
+        "Son"
+      ],
+      "sentences": [
+        9
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 18,
+      "text": "All mine are thine: the Son claims no one as his who is not devoted to the service of the Father.",
+      "modality": "assertion",
+      "strength": "all; none",
+      "referents": [
+        "The Son",
+        "none",
+        "the Father",
+        "the Son"
+      ],
+      "sentences": [
+        10,
+        11
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "All mine are thine: the Son claims no one as his who is not devoted to the service of the Father.",
+        "modality": "assertion",
+        "strength": "none; all"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "all; none",
+        "note": "Both universals appear in order: \"All mine are thine\", then \"owns none for his\". The order of listing does not change the meaning."
+      }
+    }
+  ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
-  "code_checks": [],
-  "rounds": [],
+  "modern_text": "Christ prays for those who are his. Thou gavest them me: as sheep to the shepherd, to be kept; as a patient to the physician, to be cured; as children to a tutor, to be taught. In this way he will hand over those in his charge. As we rely on Christ, it is a great satisfaction to us that he is of God: all he is and has, all he said and did, and all he is doing and will do. Christ offered this prayer for his people alone, as believers, not for the world at large. Yet no one who wants to come to the Father, and knows he is unworthy to come in his own name, needs to be discouraged by the Saviour's declaration, for he is both able and willing to save to the uttermost, all that come unto God by him. Earnest convictions and desires are hopeful signs of a work already done in a man. They begin to show that he has been chosen for salvation, through sanctification of the Spirit and belief of the truth. They are thine; will you not provide for your own? Will you not keep them safe? Notice the foundation this plea rests on: All mine are thine, and thine are mine. This shows that the Father and the Son are one. All mine are thine. The Son claims no one as his who is not devoted to the service of the Father.",
+  "text_hash": "d726454e68cfdf8dbc45e0379d3d472bf0e3e224b4960aa166ef3e35aa2e5ff8",
+  "code_checks": [
+    {
+      "check": "references",
+      "result": "pass",
+      "detail": "every reference kept"
+    },
+    {
+      "check": "quotations",
+      "result": "pass",
+      "detail": "every quotation verbatim"
+    },
+    {
+      "check": "new_proper_nouns",
+      "result": "pass",
+      "detail": "none added"
+    },
+    {
+      "check": "protected_words",
+      "result": "pass",
+      "detail": "all kept"
+    },
+    {
+      "check": "locked_terms",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "names_and_numbers",
+      "result": "pass",
+      "detail": "all present"
+    },
+    {
+      "check": "length_ratio",
+      "result": "pass",
+      "detail": "modern/original = 0.98 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+    },
+    {
+      "check": "drift_words",
+      "result": "warn",
+      "detail": "still present: want (lack, need); charge (command, responsibility)",
+      "checker_ruling": "accepted"
+    },
+    {
+      "check": "loose_quotations",
+      "result": "warn",
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"Thou gavest them me\"; \"to save to the uttermost, all that come unto God by him\"; \"They are thine\"; \"All mine are thine\"",
+      "checker_ruling": "accepted"
+    }
+  ],
+  "rounds": [
+    {
+      "round": 0,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ prays for those who are his. Thou gavest them me: as sheep to the shepherd, to be kept; as a patient to the physician, to be cured; as children to a tutor, to be taught. In this way he will hand over his responsibility. As we rely on Christ, it is a great satisfaction to us that he is of God: all he is and has, all he said and did, and all he is doing and will do. Christ offered this prayer for his people alone, as believers, not for the world at large. Yet no one who wants to come to the Father, and knows he is unworthy to come in his own name, needs to be discouraged by the Saviour's declaration. He is both able and willing to save to the uttermost, all that come unto God by him. Earnest convictions and desires are hopeful signs of a work already done in a man. They begin to show that he has been chosen for salvation, through sanctification of the Spirit and belief of the truth. They are thine; will you not provide for your own? Will you not keep them safe? Notice the foundation this plea rests on: All mine are thine, and thine are mine. This shows that the Father and the Son are one. All mine are thine. The Son claims no one as his who is not devoted to the service of the Father.",
+      "modernizer_packet_hash": "57f6d239388323abe7f927cfb9daa12b8c5e4d336d3c817b86f425b56e46e343",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "0934f5de46677b81d09df1898c7105d93adb9a720eb6e7a24113997335f763c8",
+        "role_version": "checker.v2",
+        "verdict": "flags",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "changed",
+            "detail": "\"hand over his responsibility\" loses what Henry meant. In \"deliver up his charge\", the charge is the people put in his care, the sheep, patients and children just named. \"Responsibility\" reads as giving up a duty, not handing over the persons entrusted to him."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "form_changed",
+            "detail": "Henry gives this as the reason no one need be discouraged (\"for he is both able and willing...\"). The modern text makes it a separate sentence, \"He is both able and willing...\", and drops the causal \"for\", so the reason is lost."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "changed",
+            "idea": 5,
+            "detail": "\"hand over his responsibility\" loses what Henry meant. In \"deliver up his charge\", the charge is the people put in his care, the sheep, patients and children just named. \"Responsibility\" reads as giving up a duty, not handing over the persons entrusted to him.",
+            "origin": "checker",
+            "status": "closed"
+          },
+          {
+            "type": "form_changed",
+            "idea": 10,
+            "detail": "Henry gives this as the reason no one need be discouraged (\"for he is both able and willing...\"). The modern text makes it a separate sentence, \"He is both able and willing...\", and drops the causal \"for\", so the reason is lost.",
+            "origin": "checker",
+            "status": "closed"
+          },
+          {
+            "type": "voice",
+            "detail": "Archaic and modern forms are mixed in a jarring way: \"They are thine; will you not provide for your own?\" and \"Thou gavest them me\" next to modern prose.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "cycle": 0,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ prays for those who are his. Thou gavest them me: as sheep to the shepherd, to be kept; as a patient to the physician, to be cured; as children to a tutor, to be taught. In this way he will hand over those in his charge. As we rely on Christ, it is a great satisfaction to us that he is of God: all he is and has, all he said and did, and all he is doing and will do. Christ offered this prayer for his people alone, as believers, not for the world at large. Yet no one who wants to come to the Father, and knows he is unworthy to come in his own name, needs to be discouraged by the Saviour's declaration, for he is both able and willing to save to the uttermost, all that come unto God by him. Earnest convictions and desires are hopeful signs of a work already done in a man. They begin to show that he has been chosen for salvation, through sanctification of the Spirit and belief of the truth. They are thine; will you not provide for your own? Will you not keep them safe? Notice the foundation this plea rests on: All mine are thine, and thine are mine. This shows that the Father and the Son are one. All mine are thine. The Son claims no one as his who is not devoted to the service of the Father.",
+      "modernizer_packet_hash": "5e35d9f94920f9621d8b1a3031e2d822e4e9002ad26c4d1c1422743cb6be13eb",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "f3656a92e7db4a5e04254dd3560b302979eae17dc1b1677dfaf326af40f68ac2",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "\"hand over those in his charge\" now carries Henry's sense: the persons entrusted to him, not a duty. The earlier flag is resolved."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "The causal \"for he is both able and willing...\" is back as the reason in the same sentence. The earlier flag is resolved."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "Archaic and modern forms are still mixed in a jarring way: \"They are thine; will you not provide for your own?\" puts \"thine\" and \"your\" in one breath, and \"Thou gavest them me\" sits beside modern prose.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    }
+  ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2",
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
+    },
     "prompt_versions": {},
-    "glossary_hash": null,
-    "modernizer_model": null,
-    "checker_model": null,
+    "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
+    "modernizer_model": "opus",
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T15:43:44.938Z"
   }
 }
