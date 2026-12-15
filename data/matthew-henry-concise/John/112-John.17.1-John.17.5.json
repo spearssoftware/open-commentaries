@@ -16,9 +16,518 @@
     "Thus we are taught that our glorifying God is needed as an evidence of our interest in Christ, through whom eternal life is God's free gift."
   ],
   "references": [],
-  "quotes": [],
-  "extractions": [],
-  "ideas": [],
+  "quotes": [
+    {
+      "span": "the joy set before him, for which he endured the cross and despised the shame",
+      "osis": null,
+      "source": "extractor",
+      "kjv_match": "none",
+      "kjv_text": null,
+      "bsb_text": null,
+      "bsb_note": null
+    }
+  ],
+  "extractions": [
+    {
+      "by": "extractor_1",
+      "packet_hash": "b81675f76e51622b5112d8aa03253c5812951b4abfa71c4b101dd5924498a6d6",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord prayed as a man and as the Mediator of his people.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "his people"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Yet he spoke with majesty and authority, as one who is one with the Father and equal to him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the Father"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Eternal life could not be given to believers unless Christ, their Surety, both glorified the Father and was glorified by him.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "believers",
+            "Christ",
+            "their Surety",
+            "the Father"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This is the sinner's way to eternal life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "the sinner"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "When this knowledge is made perfect, holiness and happiness will be fully enjoyed.",
+          "modality": "promise",
+          "strength": "fully",
+          "referents": [
+            "this knowledge"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The holiness and happiness of the redeemed are especially that glory of Christ and of his Father.",
+          "modality": "assertion",
+          "strength": "especially",
+          "referents": [
+            "the redeemed",
+            "Christ",
+            "his Father"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "This glory was the joy set before him, for which he endured the cross and despised the shame.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him",
+            "he"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "This glory was the end of the sorrow of his soul.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this glory",
+            "his soul"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "In obtaining this glory he was fully satisfied.",
+          "modality": "assertion",
+          "strength": "fully",
+          "referents": [
+            "he",
+            "it"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We are taught by this that our glorifying God is needed as evidence of our interest in Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "God",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Through Christ, eternal life is God's free gift.",
+          "modality": "assertion",
+          "strength": "free",
+          "referents": [
+            "Christ",
+            "whom",
+            "God"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": [
+        "the joy set before him, for which he endured the cross and despised the shame"
+      ]
+    },
+    {
+      "by": "extractor_2",
+      "packet_hash": "b81675f76e51622b5112d8aa03253c5812951b4abfa71c4b101dd5924498a6d6",
+      "role_version": "extractor.v2",
+      "ideas": [
+        {
+          "text": "Our Lord prayed as a man, and as the Mediator of his people.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "his people"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Yet he spoke with majesty and authority, as one who is one with the Father and equal to him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the Father"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Eternal life could not be given to believers unless Christ, their Surety, both glorified the Father and was glorified by him.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "believers",
+            "Christ, their Surety",
+            "the Father"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This is the sinner's way to eternal life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "the sinner"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "When this knowledge is made perfect, holiness and happiness will be fully enjoyed.",
+          "modality": "promise",
+          "strength": "fully",
+          "referents": [
+            "this knowledge"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The holiness and happiness of the redeemed are, above all, that glory of Christ and of his Father.",
+          "modality": "assertion",
+          "strength": "especially",
+          "referents": [
+            "the redeemed",
+            "Christ",
+            "his Father"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "That glory was the joy set before him, for which he endured the cross and despised the shame.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him",
+            "he"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "This glory was the end (goal) of the sorrow of his soul.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this glory",
+            "his soul"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "In obtaining this glory he was fully satisfied.",
+          "modality": "assertion",
+          "strength": "fully",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "So we are taught that our glorifying God is needed as evidence of our interest in Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "God",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Through Christ, eternal life is God's free gift.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "God"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": [
+        "the joy set before him, for which he endured the cross and despised the shame"
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "n": 1,
+      "text": "Our Lord prayed as a man and as the Mediator of his people.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Our Lord",
+        "his people"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 2,
+      "text": "Yet he spoke with majesty and authority, as one who is one with the Father and equal to him.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "he",
+        "the Father"
+      ],
+      "sentences": [
+        0
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 3,
+      "text": "Eternal life could not be given to believers unless Christ, their Surety, both glorified the Father and was glorified by him.",
+      "modality": "conditional",
+      "strength": "none",
+      "referents": [
+        "believers",
+        "Christ",
+        "their Surety",
+        "the Father",
+        "Christ, their Surety"
+      ],
+      "sentences": [
+        1
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 4,
+      "text": "This is the sinner's way to eternal life.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "This",
+        "the sinner"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 5,
+      "text": "When this knowledge is made perfect, holiness and happiness will be fully enjoyed.",
+      "modality": "promise",
+      "strength": "fully",
+      "referents": [
+        "this knowledge"
+      ],
+      "sentences": [
+        2
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 6,
+      "text": "The holiness and happiness of the redeemed are especially that glory of Christ and of his Father.",
+      "modality": "assertion",
+      "strength": "especially",
+      "referents": [
+        "the redeemed",
+        "Christ",
+        "his Father"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 7,
+      "text": "This glory was the joy set before him, for which he endured the cross and despised the shame.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "him",
+        "he"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 8,
+      "text": "This glory was the end of the sorrow of his soul.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "this glory",
+        "his soul"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 9,
+      "text": "In obtaining this glory he was fully satisfied.",
+      "modality": "assertion",
+      "strength": "fully",
+      "referents": [
+        "he",
+        "it"
+      ],
+      "sentences": [
+        3
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 10,
+      "text": "We are taught by this that our glorifying God is needed as evidence of our interest in Christ.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "we",
+        "God",
+        "Christ"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "n": 11,
+      "text": "Through Christ, eternal life is God's free gift.",
+      "modality": "assertion",
+      "strength": "free",
+      "referents": [
+        "Christ",
+        "whom",
+        "God"
+      ],
+      "sentences": [
+        4
+      ],
+      "found_by": [
+        "extractor_1",
+        "extractor_2"
+      ],
+      "disputed": true,
+      "alternative": {
+        "text": "Through Christ, eternal life is God's free gift.",
+        "modality": "assertion",
+        "strength": "none"
+      }
+    }
+  ],
   "modern_heading": null,
   "modern_text": null,
   "text_hash": null,
@@ -32,7 +541,9 @@
   "tags": [],
   "editorial_note": null,
   "provenance": {
-    "role_versions": {},
+    "role_versions": {
+      "extractor": "extractor.v2"
+    },
     "prompt_versions": {},
     "glossary_hash": null,
     "modernizer_model": null,
