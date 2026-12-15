@@ -584,6 +584,11 @@
         "text": "Disciples should openly acknowledge themselves as disciples.",
         "modality": "exhortation",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "exhortation",
+        "strength": "should",
+        "note": "Henry writes 'Disciples should openly own themselves', which is a 'should' exhortation."
       }
     },
     {
@@ -714,6 +719,11 @@
         "text": "Their regard for Christ was not lessened by the shame of the cross.",
         "modality": "assertion",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "not",
+        "note": "This is a plain negated assertion: 'it was not lessened by the reproach of the cross'."
       }
     },
     {
@@ -810,6 +820,11 @@
         "text": "It was very unlikely that these two circumstances would ever be united in the same person.",
         "modality": "assertion",
         "strength": "very unlikely"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "very unlikely; ever",
+        "note": "Henry uses both 'very unlikely' and 'ever', and both count toward the strength."
       }
     },
     {
@@ -850,6 +865,11 @@
         "text": "Therefore no one could say that it was not he but someone else who rose.",
         "modality": "assertion",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "could not",
+        "note": "Henry asserts it as a consequence: 'therefore it could not be said'."
       }
     },
     {
@@ -923,6 +943,11 @@
         "text": "He set in order to rise again in greater glory.",
         "modality": "promise",
         "strength": "none"
+      },
+      "ruling": {
+        "modality": "promise",
+        "strength": "no more",
+        "note": "'to rise again ... and then to set no more' states a purpose or promise, and 'no more' marks it as permanent."
       }
     },
     {
@@ -943,8 +968,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "Joseph of Arimathea was a disciple of Christ, but in secret. Disciples should openly acknowledge themselves to be disciples; yet some who have been fearful in lesser trials have been courageous in greater ones. When God has work to do, he can find people who are fit to do it. The embalming was done by Nicodemus, a secret friend to Christ, though not his constant follower. Grace that at first is like a bruised reed may later resemble a strong cedar. By this these two rich men showed how much they valued Christ's person and doctrine, and that this value was not lessened by the disgrace of the cross. We must do our duty as the present day and opportunity allow, and leave it to God to fulfil his promises in his own way and his own time. The grave of Jesus was appointed with the wicked, as was the case with those who suffered as criminals; but he was with the rich in his death, as prophesied, Is 53:9. It was very unlikely that these two circumstances should ever be united in the same person. He was buried in a new tomb; therefore it could not be said that it was not he, but someone else, who rose. We are also taught here not to be particular about the place of our burial. He was buried in the tomb nearest at hand. Here the Sun of Righteousness is set for a while, to rise again in greater glory, and then to set no more.",
+  "text_hash": "bdf4c0fde814da4d01d66b9306f22ec22ad69f7ca9cd39190e3ab031215ce0eb",
   "code_checks": [
     {
       "check": "references",
@@ -989,7 +1014,8 @@
     {
       "check": "loose_quotations",
       "result": "warn",
-      "detail": "kept verbatim, but they do not match the KJV exactly: \"bruised reed\"; \"with the rich in his death\"; \"Sun of Righteousness\""
+      "detail": "kept verbatim, but they do not match the KJV exactly: \"bruised reed\"; \"with the rich in his death\"; \"Sun of Righteousness\"",
+      "checker_ruling": "accepted"
     }
   ],
   "rounds": [
@@ -1002,27 +1028,141 @@
       "modernizer_packet_hash": "a9c3b430944d7bf6832ee5613bee894fa302bced55e6b153c782fbb5b9ea540c",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "5ffaaea3fdd8da9cc4a624d0e082c58ec5d7769693565a11da846bb4b654e31d",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "'this value' correctly resolves Henry's 'it', which grammatically refers to 'the value they had'. 'disgrace' is a fair rendering of 'reproach'."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "'as the present day and opportunity allow' gives the sense of 'as ... are'."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T16:06:03.307Z"
   }
 }
