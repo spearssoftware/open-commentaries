@@ -429,6 +429,11 @@
         "text": "Christ has left us all that is really and truly good, all the good he promised.",
         "modality": "assertion",
         "strength": "all; really and truly"
+      },
+      "ruling": {
+        "modality": "assertion",
+        "strength": "all; really and truly",
+        "note": "Henry says 'all the promised good' and does not say who promised. The primary reading keeps that wording, so the other reading's 'he promised' is one step of interpretation further."
       }
     },
     {
@@ -511,8 +516,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": null,
-  "text_hash": null,
+  "modern_text": "If we want to know these things for our good, we must pray for the teaching of the Holy Ghost and depend on it. In this way the words of Jesus will be brought back to our memory, and many difficulties will be cleared up that are not plain to others. The Spirit of grace is given to all the saints to be one who reminds, and by faith and prayer we should commit to him the keeping of what we hear and know. Peace stands for all good, and Christ has left us all that is really and truly good, all the promised good: peace of mind from our justification before God. Christ calls this his peace, for he himself is our Peace. The peace of God differs widely from that of Pharisees or hypocrites, as its humbling and holy effects show.",
+  "text_hash": "2cd91774a3a061539c432d19522e923cf598e84bf262fbe569aeea09dcadf52d",
   "code_checks": [
     {
       "check": "references",
@@ -552,7 +557,8 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: want (lack, need)"
+      "detail": "still present: want (lack, need)",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
@@ -570,27 +576,91 @@
       "modernizer_packet_hash": "d4225dbb0c5d49e6cbfbd35a1957b3638232da724665c1027c803c34a665269d",
       "modernizer_version": "modernizer.v2",
       "notes": [],
-      "check": null
+      "check": {
+        "packet_hash": "8dbce489ecddfcb93628c6f60a3e661b4fa45f6d24dc702b3f981a1b73db1e89",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "'to be one who reminds' renders 'remembrancer' faithfully."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "Keeps 'all the promised good' without naming who promised."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "The colon matches Henry's semicolon: in both, peace of mind is set beside the promised good as a specification."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [],
   "gpt": [],
-  "status": "unprocessed",
+  "status": "agent_verified",
   "withheld_reason": null,
-  "ai_modernized": false,
+  "ai_modernized": true,
   "tags": [],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
       "extractor": "extractor.v2",
-      "modernizer": "modernizer.v2"
+      "modernizer": "modernizer.v2",
+      "checker": "checker.v2"
     },
     "prompt_versions": {},
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
-    "checker_model": null,
+    "checker_model": "opus",
     "gpt_model": null,
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": null
+    "generated_at": "2026-12-15T05:00:32.017Z"
   }
 }
