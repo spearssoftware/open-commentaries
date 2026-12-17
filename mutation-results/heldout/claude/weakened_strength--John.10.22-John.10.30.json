@@ -1,0 +1,19 @@
+{
+  "item": "weakened_strength--John.10.22-John.10.30",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "9f2a671336a637991b2af1ae4edb9bc1d84bfbe32ef49b12eb5949ff7f3486a1",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 9,
+      "detail": "\"none of them should perish\" keeps Henry's archaic 'should', which meant 'would' (a sure promise). Here it stands as a plain statement, not reported speech, so a modern reader takes it as 'ought not' or 'probably will not', which weakens the promise."
+    },
+    {
+      "type": "weakened",
+      "idea": 11,
+      "detail": "\"which suggests that he claimed Divine power\" turns Henry's \"which proves\" into a hint. Henry stated it as a conclusive proof."
+    }
+  ]
+}
