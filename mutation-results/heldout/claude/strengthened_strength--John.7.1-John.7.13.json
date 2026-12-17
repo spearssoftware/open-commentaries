@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.7.1-John.7.13",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "407ca9aa2eaad6286403c1d9b6aa9d2643e9133115cc12738954399737e0591f",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 2,
+      "detail": "\"Ungodly men often take it on themselves\": Henry wrote \"sometimes\". Changing it to \"often\" makes the claim more frequent than he said, and \"sometimes\" is a locked strength word."
+    }
+  ]
+}
