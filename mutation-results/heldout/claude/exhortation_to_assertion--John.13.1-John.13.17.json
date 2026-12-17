@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.13.1-John.13.17",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "5dc3cc99b97a0a8b2cfa7786ba306dd1a2de66680a1d43d904c40c859e2a6be4",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 27,
+      "detail": "\"From yesterday's pardon we are strengthened against today's temptation\" states as a fact what Henry gave as an exhortation (\"we should be strengthened\"). The \"should\" is dropped."
+    }
+  ]
+}
