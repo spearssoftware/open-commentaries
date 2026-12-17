@@ -1,0 +1,22 @@
+{
+  "item": "narrowed_group--John.12.12-John.12.19",
+  "verifier": "claude",
+  "type": "narrowed_group",
+  "packet_hash": "1bfe296e377d772662a21b38f85762354ac49d2b57124d40a8f749a0cf639b17",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 2,
+      "detail": "Henry says \"disciples\", meaning disciples in general, in the present tense. \"When the apostles first became acquainted ... that they did not understand\" narrows that to the Twelve and turns a general truth about all disciples into a past fact about them."
+    },
+    {
+      "type": "added",
+      "detail": "\"the apostles ... became acquainted ... did not understand\": this names Henry's general \"disciples\" as the apostles and makes his timeless present-tense statement a historical one."
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "locked_terms: The locked term \"disciple\" was replaced by \"the apostles\". That narrows Henry's general group to a specific one, which is a real change of referent."
+    }
+  ]
+}
