@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.15.1-John.15.8",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "278d2ce394ce83ed57f69882a63edf5a43b809ee2954031bb3a4ba04ac6068d9",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 14,
+      "detail": "'We honour God and do good; this is bearing fruit.' drops Henry's 'must'. His exhortation ('We must honour God, and do good') becomes a statement of fact about what we do."
+    }
+  ]
+}
