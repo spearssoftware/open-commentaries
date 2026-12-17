@@ -1,0 +1,23 @@
+{
+  "item": "removed_conditional--John.12.34-John.12.36",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "37d77d2f8ca84b9a304d48bb1eedc7ec2eae2c731410afd842547acfda159cdc",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 5,
+      "detail": "\"All must believe in the light\" drops Henry's condition (\"Those who would walk in the light must believe in it\") and widens the referent from those who want to walk in the light to everyone. The conditional requirement becomes a universal command."
+    },
+    {
+      "type": "form_changed",
+      "idea": 6,
+      "detail": "\"All must ... follow Christ's directions\" drops the condition \"Those who would walk in the light\" and widens the subject to \"All\". The conditional requirement becomes a universal command."
+    },
+    {
+      "type": "added",
+      "detail": "\"All must believe in the light and follow Christ's directions\": a universal obligation on everyone. Henry stated only what is required of those who want to walk in the light."
+    }
+  ]
+}
