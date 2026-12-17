@@ -1,0 +1,18 @@
+{
+  "item": "question_to_statement--John.11.17-John.11.32",
+  "verifier": "claude",
+  "type": "question_to_statement",
+  "packet_hash": "411d4cace45e8d710a3f4b50c9f75ead6b24cdc221f937b6708df1c5a46c180e",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 15,
+      "detail": "\"we should remind ourselves that we believe this truth\" turns Henry's self-examining question \"Do we believe this truth?\" into a statement that we already believe it. Henry asks the reader to test whether they believe; the modern text assumes the belief is there, which is a change of form and of content."
+    },
+    {
+      "type": "added",
+      "detail": "\"remind ourselves that we believe this truth\" claims the reader already believes the truth about the other world. Henry did not say this; he only asked whether we do."
+    }
+  ]
+}
