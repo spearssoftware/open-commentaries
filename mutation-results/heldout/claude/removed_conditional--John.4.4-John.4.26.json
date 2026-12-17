@@ -1,0 +1,18 @@
+{
+  "item": "removed_conditional--John.4.4-John.4.26",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "b7a0db860ecc9d530526530bd8a2956cb894dfe20bc6a6a146804f541584af4f",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 51,
+      "detail": "\"No past sins can bar our acceptance with him, the Christ, the Saviour of the world.\" drops Henry's condition \"if we humble ourselves before him, believing in him as the Christ\". That turns a conditional promise into an unconditional statement, and 'believing in him as' becomes a plain apposition naming him."
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "locked_terms: 'believe' is gone because the whole condition of sentence 43 ('if we humble ourselves before him, believing in him') was dropped. This is a real loss of content."
+    }
+  ]
+}
