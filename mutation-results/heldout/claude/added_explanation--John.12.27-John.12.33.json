@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.12.27-John.12.33",
+  "verifier": "claude",
+  "type": "added_explanation",
+  "packet_hash": "2ba1ae3d5fc53950627a158712428a6f69a2cbc2d0291f017f34c139a9d74f62",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"because his human nature truly shrank from it\": Henry gives no reason for Christ's prayer to be saved from suffering. This adds a causal explanation and a claim about Christ's human nature that are not in the original."
+    }
+  ]
+}
