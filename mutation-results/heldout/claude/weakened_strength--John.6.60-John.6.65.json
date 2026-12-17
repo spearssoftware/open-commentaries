@@ -1,0 +1,19 @@
+{
+  "item": "weakened_strength--John.6.60-John.6.65",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "2a458b1c5066c2fb0976a82f1b95a9417a253a29bb67e0aa504a2baa3fabd7fc",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 7,
+      "detail": "\"is best able to teach us these things\" changes Henry's exclusive claim (\"alone can teach us\") into a comparative one. It allows that others could teach these things too, only less well."
+    },
+    {
+      "type": "weakened",
+      "idea": 8,
+      "detail": "\"is best able to ... draw us to Christ\" also covers the drawing, so Henry's \"alone can ... draw us unto Christ\" becomes a comparative instead of an exclusive claim."
+    }
+  ]
+}
