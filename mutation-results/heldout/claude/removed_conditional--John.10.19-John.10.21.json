@@ -1,0 +1,18 @@
+{
+  "item": "removed_conditional--John.10.19-John.10.21",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "66936071c96a816cdb722737ff2c5b3f0562fc21d13d3a6410c83d497cb55ea9",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 4,
+      "detail": "\"Our zeal and earnestness in the cause of Christ ... will bring bad names on us\" turns Henry's condition (\"If our zeal ... bring upon us evil names\") into a flat prediction that it will happen. The condition is gone, and the claim is stronger than Henry's."
+    },
+    {
+      "type": "added",
+      "detail": "\"will bring bad names on us\" says as fact that zeal for Christ will earn us bad names. Henry only raised it as a possibility (\"If ...\")."
+    }
+  ]
+}

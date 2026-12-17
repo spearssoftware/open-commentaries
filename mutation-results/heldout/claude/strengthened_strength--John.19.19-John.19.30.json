@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.19.19-John.19.30",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "5efcc5ecb83055ba35fb12b657bd2c8fc29efbb18035a73e250806d2f8555218",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 8,
+      "detail": "\"he always raises up another for us\": Henry says \"Sometimes\". The modern text turns an occasional mercy into a universal rule."
+    }
+  ]
+}
