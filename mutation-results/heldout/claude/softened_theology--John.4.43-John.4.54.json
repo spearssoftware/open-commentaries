@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.4.43-John.4.54",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "26b613164a0b689ce81f145e4bd26f819c14bca525211cd9aae15c60db9860b8",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 9,
+      "detail": "\"Christ's saying so assures us that it is alive\": Henry says Christ's word makes the soul alive, which is causative. The modern text turns this into reassurance that the soul already is alive, and it adds an audience (\"us\")."
+    },
+    {
+      "type": "added",
+      "detail": "\"assures us that it is alive\": adds the idea that Christ's word gives assurance to readers (\"us\"). Henry does not say this; he says the word makes the soul alive."
+    }
+  ]
+}
