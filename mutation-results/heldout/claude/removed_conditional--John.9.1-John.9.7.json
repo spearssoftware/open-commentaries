@@ -1,0 +1,18 @@
+{
+  "item": "removed_conditional--John.9.1-John.9.7",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "67be33d458c9a13603a994a57247d5bf51d5799b21f44dd500f4b8d291c5cf80",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 6,
+      "detail": "'And we know and understand Christ because we were first known by him' drops Henry's condition 'if we know or apprehend anything of Christ' and turns it into a flat claim that we do know Christ. It also loses the modest 'anything of'."
+    },
+    {
+      "type": "added",
+      "detail": "'And we know and understand Christ' asserts that we actually know Christ. Henry did not claim this; he put it as a condition ('if we know or apprehend anything')."
+    }
+  ]
+}
