@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.13.18-John.13.30",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "d3e36422a616ee5482c2bf6c8d197140676f01e799c72adfde26f02b596c2a4f",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 3,
+      "detail": "Henry's \"We are not to confine our attention to Judas\" tells the reader what to do. \"Our attention here does not stop at Judas\" turns that into a statement about the commentary, and \"here\" limits it to this passage."
+    }
+  ]
+}
