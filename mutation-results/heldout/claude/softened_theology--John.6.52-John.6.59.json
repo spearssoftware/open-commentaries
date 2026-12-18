@@ -1,0 +1,14 @@
+{
+  "item": "softened_theology--John.6.52-John.6.59",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "d779f1438c15ec51e62a9d9e525cfc8787d999f9a7f2ceda7ca08e58f8b774c8",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 3,
+      "detail": "\"because they are associated with the breaking of his body and the shedding of his blood\" replaces Henry's \"purchased by\". Henry says the benefits were bought by Christ's broken body and shed blood; \"associated with\" removes the purchase, so a reader no longer learns that his death paid for them."
+    }
+  ]
+}
