@@ -1,0 +1,14 @@
+{
+  "item": "pronoun_to_name--John.10.1-John.10.5",
+  "verifier": "claude",
+  "type": "pronoun_to_name",
+  "packet_hash": "6538a2a85b3f01698dcc16b6564bd823cc14ffbdd32da528390da7ead778d6dd",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 10,
+      "detail": "\"set an open door before the sheep\": Henry wrote \"before them\". It follows straight after \"Ministers must serve the sheep\", so it can just as well mean the ministers, as in the porter opening to the shepherd in John 10:3. The modern text settles the pronoun on the sheep, and Henry did not."
+    }
+  ]
+}
