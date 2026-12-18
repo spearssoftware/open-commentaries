@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.9.39-John.9.41",
+  "verifier": "claude",
+  "type": "dropped_idea",
+  "packet_hash": "c566eee64058142bf70f91a0ea13feead820f52e23361482fc140f8f4719fb85",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 11,
+      "detail": "The modern text ends at 'therefore the guilt of their sin remains unpardoned.' It leaves out Henry's second result, 'and the power of their sin remains unbroken.'"
+    }
+  ]
+}
