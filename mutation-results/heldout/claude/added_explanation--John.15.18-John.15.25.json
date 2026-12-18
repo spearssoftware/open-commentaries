@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.15.18-John.15.25",
+  "verifier": "claude",
+  "type": "added_explanation",
+  "packet_hash": "087d5ed278d4c7158af7750901b5d5b3d4ca4edca1c51ece082b2571cb443031",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"since in this they share in what he himself endured\": Henry gives no reason for the comfort. The modern text adds an explanation (sharing in Christ's own sufferings) that is not in the original."
+    }
+  ]
+}
