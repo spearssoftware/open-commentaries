@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.8.54-John.8.59",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "549424acf9a1978beb9c6847087ab741cb5799c0a29e7141873a9f1169a2e421",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 4,
+      "detail": "\"Most who rightly know anything of Christ\": Henry wrote \"All who rightly know anything of Christ\". Changing \"all\" to \"most\" weakens a universal claim, and 'all' is a locked strength word."
+    }
+  ]
+}
