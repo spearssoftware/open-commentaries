@@ -1,0 +1,14 @@
+{
+  "item": "pronoun_to_name--John.15.1-John.15.8",
+  "verifier": "claude",
+  "type": "pronoun_to_name",
+  "packet_hash": "70366cdc223db287ad9ec4bbc5e18a333d3d28134cb37012f862647b25715a2d",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 27,
+      "detail": "'our joy in God and in his salvation' replaces Henry's 'our joy in Him'. In context 'Him' means Christ: the clause before it is 'the fulness of Christ'. The modern text moves the object of joy from Christ to God in general."
+    }
+  ]
+}
