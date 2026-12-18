@@ -1,0 +1,23 @@
+{
+  "item": "question_to_statement--John.18.33-John.18.40",
+  "verifier": "claude",
+  "type": "question_to_statement",
+  "packet_hash": "5dc4759d8590b013be601f9dbef9feda19474a91f925dbdc52ceec4c707796f1",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 3,
+      "detail": "'You call yourself that, then, and you want to be thought so.' turns Henry's question ('Dost thou call thyself so, and wouldest thou be thought so?') into a statement. It now reads as Pilate concluding something, not asking."
+    },
+    {
+      "type": "form_changed",
+      "idea": 4,
+      "detail": "'You call yourself that, then, and you want to be thought so.' is a statement. Henry asks a direct question, and 'then' adds an inference he did not make."
+    },
+    {
+      "type": "added",
+      "detail": "'You call yourself that, then,': 'then' makes the line an inference drawn from Christ's words. Henry's original is a direct question with no such inference."
+    }
+  ]
+}
