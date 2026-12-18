@@ -73,5 +73,11 @@ Never change a modernizer and checker role file in the same PR. Never edit `conf
 
 ## Usage limits
 
-When a limit stops you, commit what is done, push, and stop. State in git lets the next
-session resume.
+When a limit stops you, commit what is done and push. If the error gives a reset time,
+schedule a resume for just after it (`send_later`) and end the turn; on resume, pick up from
+`just status` (or `just mutation-test <set>`) and keep going. If it gives no reset time, stop.
+State in git lets the next session resume.
+
+A role call that fails with a usage-limit or other API error returned no reply: it is not
+malformed and does not count toward the 2 retries. Rerun the same packet in a fresh subagent
+once the limit clears.
