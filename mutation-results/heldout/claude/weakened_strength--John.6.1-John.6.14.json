@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.6.1-John.6.14",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "c638e39f7ba1c7b0622775e55a907d3e2cf187f2a9192485e6b4f96d116ce8f9",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 6,
+      "detail": "\"they knew something about Him\" weakens Henry's \"they knew most of Him\". Henry says the common people knew the most about Christ, more than the Pharisees did. The modern text says only that they had some knowledge, so the comparison is lost."
+    }
+  ]
+}
