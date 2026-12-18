@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.4.27-John.4.42",
+  "verifier": "claude",
+  "type": "added_explanation",
+  "packet_hash": "7eca02235ea2775ca4421b507beb8e299c213438bc7b54d6c823bb5970eaa64c",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"so no believer should think their own witness too small to matter\": this application is not in the original. Henry only says that the Saviour spread knowledge to a whole town by teaching one poor woman. He does not draw this lesson, which also starts with an asserting \"so\"."
+    }
+  ]
+}
