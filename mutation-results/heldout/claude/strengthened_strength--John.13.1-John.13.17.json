@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.13.1-John.13.17",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "a132a75a31d1dbfbe3e84a01f005931fc1f53c5fe06231dd10eb1c1aca5efc53",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 26,
+      "detail": "\"This must make us all the more cautious\": Henry wrote \"This should make us the more cautious.\" Changing 'should' to 'must' turns his advice into a firm requirement."
+    }
+  ]
+}
