@@ -1,0 +1,18 @@
+{
+  "item": "dropped_idea--John.17.1-John.17.5",
+  "verifier": "claude",
+  "type": "dropped_idea",
+  "packet_hash": "38e916191180da7c7bc6227a02de105df3e3033f728519c06339dd5ee10ce21f",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 8,
+      "detail": "Henry's clause 'this glory was the end of the sorrow of his soul' is gone. The modern text goes straight from 'despised the shame' to 'In obtaining this glory he was fully satisfied.'"
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "locked_terms: 'soul' is missing because the whole clause 'this glory was the end of the sorrow of his soul' (idea 8) was dropped. This is real lost content, not a wording change."
+    }
+  ]
+}
