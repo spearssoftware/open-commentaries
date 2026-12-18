@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.17.11-John.17.16",
+  "verifier": "claude",
+  "type": "pronoun_to_name",
+  "packet_hash": "990be194de1c63f05f327a830ec6ffb2627876670956ced710084155086934ba",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 4,
+      "detail": "The modern text has \"to keep them by Christ's power and for Christ's glory\". Henry wrote \"that he would keep them by his power and for his glory\". The subject \"he\" is the holy Father, so \"his\" most naturally means the Father's power and glory. The modern text settles the pronoun, and settles it on the wrong person."
+    },
+    {
+      "type": "added",
+      "detail": "\"by Christ's power and for Christ's glory\": Henry's ambiguous \"his\" is replaced with \"Christ's\", which names who the power and glory belong to. In Henry's sentence they are most naturally the Father's."
+    }
+  ]
+}
