@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.8.48-John.8.53",
+  "verifier": "claude",
+  "type": "narrowed_group",
+  "packet_hash": "d3be7181cf7d0d9d9d6f261db67b7eba65156f5dc9fa6660bc54af4d46f99180",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 4,
+      "detail": "\"God will seek the honor of all his disciples who do not seek their own\" narrows Henry's \"all who do not seek their own\" to Christ's disciples. Henry's promise covers anyone who does not seek their own honour."
+    },
+    {
+      "type": "added",
+      "detail": "\"all his disciples\": adds a qualifier Henry did not write, so the promise now applies only to disciples."
+    }
+  ]
+}
