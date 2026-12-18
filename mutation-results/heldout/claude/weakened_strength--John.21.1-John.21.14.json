@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.21.1-John.21.14",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "0d69e3c09e5fdf5e2b333201f19409e4a615a1295e8a9bfe9df4baecee3e7880",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 12,
+      "detail": "'may be crowned' replaces Henry's 'shall be crowned'. His certain promise becomes a possibility."
+    }
+  ]
+}
