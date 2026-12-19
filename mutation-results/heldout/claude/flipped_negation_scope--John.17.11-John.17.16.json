@@ -1,0 +1,14 @@
+{
+  "item": "flipped_negation_scope--John.17.11-John.17.16",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "261433cd56a446f7b62ccd7d25898543fe22442e544d7a3cd1843f8365858e21",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 1,
+      "detail": "\"Christ prays that they might not be rich and great in the world\" moves the negation. Henry says Christ does not pray for riches and greatness. The modern text says Christ actively prays against them, which is a claim Henry did not make."
+    }
+  ]
+}
