@@ -402,7 +402,7 @@ describe("just run committing", () => {
     git(d.root, "config", "user.name", "Test");
     git(d.root, "config", "user.email", "test@example.com");
     git(d.root, "config", "commit.gpgsign", "false");
-    for (const dir of [".claude/agents", "glossary", "samples", "runs"]) {
+    for (const dir of [".claude/agents", "glossary"]) {
       mkdirSync(join(d.root, dir), { recursive: true });
       writeFileSync(join(d.root, dir, "keep"), "");
     }

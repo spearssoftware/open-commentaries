@@ -141,7 +141,7 @@ function refusal(repo: string): string | null {
 /** Commits data, runs and samples if anything in them changed. */
 function commitProgress(env: Env, subject: string, body = ""): void {
   if (!env.commit) return;
-  const paths = ["data", "runs", "samples"];
+  const paths = ["data", "runs", "samples"].filter((p) => existsSync(join(env.repo, p)));
   if (!git(env.repo, "add", "--", ...paths).ok) throw new Error("git add failed");
   if (git(env.repo, "diff", "--cached", "--quiet", "--", ...paths).ok) return;
   const dir = mkdtempSync(join(tmpdir(), "oc-commit-"));
