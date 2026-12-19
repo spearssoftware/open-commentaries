@@ -319,9 +319,23 @@ describe("hooks, plugins, and other tool-call block types", () => {
     expect((await runClaude(textCall)).output).toEqual({ answer: "x" });
   });
 
-  test("a non-empty plugins list fails the call", async () => {
-    script("claude", [{ output: { answer: "x" }, initPlugins: ["thing"] }]);
-    expect(await runClaude(textCall).catch((e: unknown) => e)).toBeInstanceOf(IsolationError);
+  test("an installed plugin fails the call", async () => {
+    const plugins = [
+      { name: "verbs", path: "builtin" },
+      { name: "thing", path: "/Users/x/.claude/plugins/thing" },
+    ];
+    script("claude", [{ output: { answer: "x" }, initPlugins: plugins }]);
+    const error = await runClaude(textCall).catch((e: unknown) => e);
+    expect(error).toBeInstanceOf(IsolationError);
+    expect(String(error)).toContain("thing");
+    expect(String(error)).not.toContain("verbs");
+  });
+
+  test("built-in plugins are allowed", async () => {
+    script("claude", [
+      { output: { answer: "x" }, initPlugins: [{ name: "verbs", path: "builtin" }] },
+    ]);
+    expect((await runClaude(textCall)).output).toEqual({ answer: "x" });
   });
 
   test("an empty plugins list is fine", async () => {

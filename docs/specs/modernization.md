@@ -181,8 +181,9 @@ enforced, not assumed.
   role file, its reasoning, or earlier drafts.
 - **Runner checks (laptop).** Every call gets a fresh empty working directory, stdin only, and an
   env allowlist. It runs with `--tools ""`, `--safe-mode`, and `--setting-sources ""`. The call
-  fails if the init event lists any tool, MCP server, slash command, or skill, if the model
-  calls a tool, or if any file is left in the working directory. Output is checked against the
+  fails if the init event lists any tool, MCP server, slash command, skill, or installed plugin
+  (the CLI's built-in plugins cannot be turned off and are allowed), if a hook event appears, if
+  the model calls a tool, or if any file is left in the working directory. Output is checked against the
   role's schema, and the record checks (packet hash, sentence indexes, empty text, judgment
   coverage) share the same 2 retries. Not checked per call: managed (admin) settings and
   managed-plugin hooks, which `--safe-mode` does not disable.

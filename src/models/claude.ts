@@ -61,8 +61,15 @@ const LIMIT_TEXT =
 /** Checks the session's tools and extensions and returns the model it runs. */
 function checkInit(init: Event | undefined, text: boolean): string {
   if (!init) throw new IsolationError("claude emitted no init event; cannot confirm isolation");
-  if ("plugins" in init && !(Array.isArray(init.plugins) && init.plugins.length === 0)) {
-    throw new IsolationError("claude started with plugins; cannot confirm isolation");
+  // Built-in plugins ship inside the CLI and cannot be turned off; anything installed can.
+  if ("plugins" in init) {
+    if (!Array.isArray(init.plugins))
+      throw new IsolationError("claude init event has a malformed plugins list");
+    const installed = init.plugins.filter((p) => (p as Event | null)?.path !== "builtin");
+    if (installed.length) {
+      const names = installed.map((p) => String((p as Event | null)?.name ?? p));
+      throw new IsolationError(`claude started with installed plugins [${names.join(", ")}]`);
+    }
   }
   const extraTools = listed(init, "tools").filter((t) => text || t !== STRUCTURED_OUTPUT_TOOL);
   const nonEmpty = ["mcp_servers", "slash_commands", "skills"].filter(

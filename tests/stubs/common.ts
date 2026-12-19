@@ -19,7 +19,7 @@ export interface StubResponse {
   /** Emit a system event with this subtype after init, e.g. `hook_started` (claude only). */
   systemEvent?: string;
   /** A plugins list for the init event (claude only). */
-  initPlugins?: string[];
+  initPlugins?: unknown[];
   /** The content block type for `tool`, default `tool_use` (claude only). */
   toolBlockType?: string;
   /** Sleep this long before replying, to simulate a hung CLI (claude only). */
