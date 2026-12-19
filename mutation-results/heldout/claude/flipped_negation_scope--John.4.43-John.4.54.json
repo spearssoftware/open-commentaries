@@ -1,0 +1,14 @@
+{
+  "item": "flipped_negation_scope--John.4.43-John.4.54",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "1391a03038c2cd17c8c8057d03e3c1f09f1eac8f0ec930474225f31e9fde0ff3",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 2,
+      "detail": "\"Not all honours and titles are protection from sickness and death\" changes the scope of the negation. Henry says no honours or titles protect anyone. The modern text says only that some of them do not, which implies that others might."
+    }
+  ]
+}
