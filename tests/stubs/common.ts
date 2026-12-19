@@ -74,7 +74,16 @@ export function nextResponse(cli: string, record: Record<string, unknown>): Stub
   const response = script[calls];
   if (!response)
     violation(`${cli} called ${calls + 1} times but only ${script.length} responses are scripted`);
-  return response;
+  return withPacketHash(response, record.stdin);
+}
+
+export const PACKET_HASH = "$PACKET_HASH";
+
+/** Replaces the `$PACKET_HASH` placeholder with the hash on the packet's first stdin line. */
+function withPacketHash(response: StubResponse, stdin: unknown): StubResponse {
+  const hash = typeof stdin === "string" ? stdin.match(/^packet_hash: (\S+)/)?.[1] : undefined;
+  if (!hash) return response;
+  return JSON.parse(JSON.stringify(response).replaceAll(PACKET_HASH, hash)) as StubResponse;
 }
 
 export async function readStdin(): Promise<string> {

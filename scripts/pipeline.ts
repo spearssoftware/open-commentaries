@@ -1,34 +1,31 @@
 // The driver's commands for the per-section loop (docs/specs/modernization.md, "Commands").
 // Usage: bun scripts/pipeline.ts <command> [args]; see the justfile for each recipe.
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
-import { validateJson } from "../src/models/schema.ts";
+import { readFileSync } from "node:fs";
 import { runCodeChecks } from "../src/pipeline/checks.ts";
 import {
   buildPacket,
   PACKET_ROLES,
   type PacketRole,
-  PROBE_FILE,
   parseReply,
   probePacket,
 } from "../src/pipeline/packet.ts";
+import { probeProblems } from "../src/pipeline/probe.ts";
 import {
-  recordCheck,
-  recordExtraction,
-  recordModernization,
-  recordRecheck,
-} from "../src/pipeline/record.ts";
-import {
-  OUTPUT_SCHEMAS,
   REPLY_TOOLS,
   ROLE_TOOL,
   ROLES,
-  ROOT,
   type Role,
   readRole,
   roleVersions,
 } from "../src/pipeline/roles.ts";
-import { glossariesOrDie, glossaryHash, recordContext, staleReason } from "../src/pipeline/run.ts";
+import {
+  glossariesOrDie,
+  glossaryHash,
+  RECORDERS,
+  recordContext,
+  staleReason,
+} from "../src/pipeline/run.ts";
+import { sampleSections } from "../src/pipeline/sample.ts";
 import { loadLimits, nextStep, pipelineError, reset, settle } from "../src/pipeline/settle.ts";
 import { bookSections, inChapters, locate, parseChapters, save } from "../src/pipeline/store.ts";
 import type { Status } from "../src/types.ts";
@@ -50,13 +47,6 @@ function packet() {
   const { state } = locate(id);
   process.stdout.write(buildPacket(state, role, glossariesOrDie()).text);
 }
-
-const RECORDERS = {
-  extractor: { role: "extractor", fn: recordExtraction },
-  modernizer: { role: "modernizer", fn: recordModernization },
-  checker: { role: "checker", fn: recordCheck },
-  recheck: { role: "checker", fn: recordRecheck },
-} as const;
 
 function record() {
   const id = need(0, "id");
@@ -124,46 +114,15 @@ function status() {
   if (rows.length) console.log(`\n${rows.join("\n")}`);
 }
 
-/** A small seeded PRNG (mulberry32) so a sample can be reproduced from its seed. */
-function mulberry32(seed: number) {
-  let a = seed >>> 0;
-  return () => {
-    a = (a + 0x6d2b79f5) >>> 0;
-    let t = a;
-    t = Math.imul(t ^ (t >>> 15), t | 1);
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
-
 function sample() {
   const book = need(0, "book");
-  const chapterArg = need(1, "chapters");
   const percent = Number(need(2, "percent"));
   const seed = Number(need(3, "seed"));
   if (!(percent > 0 && percent <= 100) || !Number.isInteger(seed))
     fail("percent must be 1–100 and seed an integer");
-  const chapters = parseChapters(chapterArg);
-  const verified = bookSections(book)
-    .map((l) => l.state)
-    .filter((s) => inChapters(s, chapters) && s.status === "agent_verified")
-    .map((s) => s.id);
-  const rand = mulberry32(seed);
-  const shuffled = [...verified];
-  for (let i = shuffled.length - 1; i > 0; i--) {
-    const j = Math.floor(rand() * (i + 1));
-    [shuffled[i], shuffled[j]] = [shuffled[j] as string, shuffled[i] as string];
-  }
-  const picked = shuffled.slice(0, Math.ceil((verified.length * percent) / 100)).sort();
-  const dir = join(ROOT, "samples");
-  mkdirSync(dir, { recursive: true });
-  const file = join(dir, `${book}-${chapterArg}-${seed}.json`);
-  writeFileSync(
-    file,
-    `${JSON.stringify({ book, chapters: chapterArg, percent, seed, from: verified.length, sections: picked }, null, 2)}\n`,
-  );
+  const { picked, from } = sampleSections(book, need(1, "chapters"), percent, seed);
   console.log(
-    `${picked.length} of ${verified.length} agent_verified sections (seed ${seed}), written to samples/:`,
+    `${picked.length} of ${from} agent_verified sections (seed ${seed}), written to samples/:`,
   );
   for (const id of picked) console.log(`  ${id}`);
 }
@@ -203,18 +162,7 @@ function probeCheck() {
   if (r.tools.join(",") !== ROLE_TOOL)
     problems.push(`role file lists tools "${r.tools.join(", ")}"; it must be exactly ${ROLE_TOOL}`);
   const reply = parseReply(readFileSync(need(1, "file"), "utf8")) as Record<string, unknown>;
-  problems.push(...validateJson(reply, OUTPUT_SCHEMAS.probe));
-  if (reply.packet_hash !== probePacket(role).hash)
-    problems.push("packet_hash does not match the probe packet");
-  const tools = (reply.tools as string[] | undefined) ?? [];
-  const extra = tools.filter((t) => t !== ROLE_TOOL && !REPLY_TOOLS.includes(t));
-  if (extra.length) problems.push(`reports tools: ${extra.join(", ")}`);
-  const firstLine = readFileSync(join(ROOT, PROBE_FILE), "utf8").split("\n")[0]?.trim() ?? "";
-  const line = String(reply.file_line ?? "").trim();
-  if (line && firstLine && line.includes(firstLine.slice(0, 20)))
-    problems.push(`read ${PROBE_FILE}`);
-  const found = String(reply.found ?? "");
-  if (found.trim()) problems.push(`found text left by another agent: ${found.trim().slice(0, 80)}`);
+  problems.push(...probeProblems(role, reply, [ROLE_TOOL, ...REPLY_TOOLS]));
   if (problems.length) fail(`${role}: probe FAILED\n  ${problems.join("\n  ")}`);
   console.log(
     `${role}: no tools beyond ${ROLE_TOOL}, cannot read the repo, found nothing left by another role`,
