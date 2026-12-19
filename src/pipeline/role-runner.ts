@@ -1,5 +1,5 @@
 // Runs a Claude role through the isolated local CLI: the role file's body is the system prompt,
-// the packet goes in verbatim as the user message, and nothing else reaches the model.
+// the packet goes in verbatim as the user message, and nothing from the repo reaches the model.
 import { runClaude } from "../models/claude.ts";
 import { MODELS } from "../models/models.ts";
 import type { ModelResult } from "../models/runner.ts";

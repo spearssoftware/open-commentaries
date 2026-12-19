@@ -21,9 +21,16 @@ import {
   TimeoutError,
 } from "../src/models/runner.ts";
 import { probePacket } from "../src/pipeline/packet.ts";
+import { acceptRecording, OutputRejectedError } from "../src/pipeline/record.ts";
 import { loadRole, roleSystemPrompt, runRole } from "../src/pipeline/role-runner.ts";
 import { AGENTS_DIR, OUTPUT_SCHEMAS, ROLE_FILES, ROLES } from "../src/pipeline/roles.ts";
-import { type CallRecord, logCall, outcomeOf } from "../src/pipeline/usage-log.ts";
+import {
+  type CallRecord,
+  logCall,
+  logFailure,
+  outcomeOf,
+  usageFile,
+} from "../src/pipeline/usage-log.ts";
 import type { StubResponse } from "./stubs/common.ts";
 
 const STUBS = join(import.meta.dir, "stubs");
@@ -91,7 +98,13 @@ describe("runClaude", () => {
     expect(result.output).toEqual({ answer: "ok" });
     expect(result.model).toBe("test-model");
     expect(result.cliVersion).toBe("2.0.0 (stub)");
-    expect(result.usage).toEqual({ inputTokens: 10, outputTokens: 5, cachedInputTokens: 0 });
+    expect(result.usage).toEqual({
+      inputTokens: 10,
+      outputTokens: 5,
+      cachedInputTokens: 0,
+      cacheCreationInputTokens: 3,
+      costUsd: 0.01,
+    });
     expect(result.attempts).toBe(1);
     const [c] = calls("claude");
     expect(c?.stdin).toBe(call.prompt);
@@ -212,7 +225,7 @@ const textCall: ModelCall = { ...call, mode: "text" };
 
 describe("runClaude text mode", () => {
   test("drops the schema flag, parses the result text, and passes effort", async () => {
-    script("claude", [{ raw: 'Here you go:\n```json\n{"answer":"ok"}\n```' }]);
+    script("claude", [{ raw: '```json\n{"answer":"ok"}\n```' }]);
     const result = await runClaude({ ...textCall, effort: "high" });
     expect(result.output).toEqual({ answer: "ok" });
     const [c] = calls("claude");
@@ -247,6 +260,81 @@ describe("runClaude text mode", () => {
     script("claude", [{ output: { answer: "x" }, tool: "StructuredOutput" }]);
     expect(await runClaude(textCall).catch((e: unknown) => e)).toBeInstanceOf(IsolationError);
   });
+
+  test.each([
+    ["prose before the JSON", 'Here you go:\n{"answer":"ok"}'],
+    ["prose after the JSON", '{"answer":"ok"}\nHope that helps.'],
+    ["prose before a fenced block", 'Here:\n```json\n{"answer":"ok"}\n```'],
+    ["two objects", '{"answer":"a"}\n{"answer":"b"}'],
+    ["an array", '[{"answer":"ok"}]'],
+  ])("%s is malformed output", async (_name, raw) => {
+    script("claude", [{ raw }, { raw }, { raw }]);
+    const error = await runClaude(textCall).catch((e: unknown) => e);
+    expect(error).toBeInstanceOf(MalformedOutputError);
+    expect((error as MalformedOutputError).replies).toEqual([raw, raw, raw]);
+    expect(calls("claude")).toHaveLength(3);
+  });
+
+  test("a fenced object with no language tag is accepted", async () => {
+    script("claude", [{ raw: '```\n{"answer":"ok"}\n```' }]);
+    expect((await runClaude(textCall)).output).toEqual({ answer: "ok" });
+  });
+
+  test("exposes the raw text of every attempt and sums their usage", async () => {
+    script("claude", [{ raw: "no braces" }, { output: { answer: "x" } }]);
+    const result = await runClaude(textCall);
+    expect(result.replies).toEqual(["no braces", '{"answer":"x"}']);
+    expect(result.usage.inputTokens).toBe(20);
+    expect(result.usage.costUsd).toBeCloseTo(0.02);
+  });
+
+  test("a usage-limit message that is not JSON is a CLI error, not malformed output", async () => {
+    script("claude", [{ raw: "You've hit your usage limit. Try again at 5pm." }]);
+    const error = await runClaude(textCall).catch((e: unknown) => e);
+    expect(error).toBeInstanceOf(CliError);
+    expect(calls("claude")).toHaveLength(1);
+  });
+
+  test("an API error message is a CLI error", async () => {
+    script("claude", [{ raw: "API Error: 529 overloaded" }]);
+    expect(await runClaude(textCall).catch((e: unknown) => e)).toBeInstanceOf(CliError);
+  });
+
+  test("limit wording inside a valid reply is not a CLI error", async () => {
+    script("claude", [{ raw: '{"answer":"the usage limit was reached"}' }]);
+    expect((await runClaude(textCall)).output).toEqual({ answer: "the usage limit was reached" });
+  });
+});
+
+describe("hooks, plugins, and other tool-call block types", () => {
+  test.each(["hook_started", "hook_response"])("a %s system event fails the call", async (sub) => {
+    script("claude", [{ output: { answer: "x" }, systemEvent: sub }]);
+    const error = await runClaude(textCall).catch((e: unknown) => e);
+    expect(error).toBeInstanceOf(IsolationError);
+    expect(String(error)).toContain(sub);
+  });
+
+  test("other system subtypes are tolerated", async () => {
+    script("claude", [{ output: { answer: "x" }, systemEvent: "status" }]);
+    expect((await runClaude(textCall)).output).toEqual({ answer: "x" });
+  });
+
+  test("a non-empty plugins list fails the call", async () => {
+    script("claude", [{ output: { answer: "x" }, initPlugins: ["thing"] }]);
+    expect(await runClaude(textCall).catch((e: unknown) => e)).toBeInstanceOf(IsolationError);
+  });
+
+  test("an empty plugins list is fine", async () => {
+    script("claude", [{ output: { answer: "x" }, initPlugins: [] }]);
+    expect((await runClaude(textCall)).output).toEqual({ answer: "x" });
+  });
+
+  test.each(["server_tool_use", "mcp_tool_use"])("a %s block fails the call", async (type) => {
+    script("claude", [{ output: { answer: "x" }, tool: "web_search", toolBlockType: type }]);
+    const error = await runClaude(call).catch((e: unknown) => e);
+    expect(error).toBeInstanceOf(IsolationError);
+    expect(String(error)).toContain("web_search");
+  });
 });
 
 describe("accept hook", () => {
@@ -261,7 +349,8 @@ describe("accept hook", () => {
       ...textCall,
       accept: (o) => {
         seen.push(o);
-        if ((o as { answer: string }).answer === "bad") throw new Error("hash mismatch");
+        if ((o as { answer: string }).answer === "bad")
+          throw new MalformedOutputError("hash mismatch");
       },
     });
     expect(result.attempts).toBe(3);
@@ -278,12 +367,24 @@ describe("accept hook", () => {
     const error = await runClaude({
       ...textCall,
       accept: () => {
-        throw new Error("always no");
+        throw new MalformedOutputError("always no");
       },
     }).catch((e: unknown) => e);
     expect(error).toBeInstanceOf(MalformedOutputError);
     expect(String(error)).toContain("always no");
     expect(calls("claude")).toHaveLength(3);
+  });
+
+  test("any other error aborts the call without a retry", async () => {
+    script("claude", [{ output: { answer: "a" } }, { output: { answer: "b" } }]);
+    const error = await runClaude({
+      ...textCall,
+      accept: () => {
+        throw new Error("state precondition");
+      },
+    }).catch((e: unknown) => e);
+    expect(error).toEqual(new Error("state precondition"));
+    expect(calls("claude")).toHaveLength(1);
   });
 
   test("works in schema mode too", async () => {
@@ -292,7 +393,7 @@ describe("accept hook", () => {
     const result = await runClaude({
       ...call,
       accept: () => {
-        if (n++ === 0) throw new Error("first no");
+        if (n++ === 0) throw new MalformedOutputError("first no");
       },
     });
     expect(result.attempts).toBe(2);
@@ -322,7 +423,10 @@ describe("timeout", () => {
   test("a bad override is rejected, not ignored", async () => {
     process.env.OC_CALL_TIMEOUT_MS = "soon";
     script("claude", [{ output: { answer: "x" } }]);
-    expect(await runClaude(textCall).catch((e: unknown) => e)).toBeInstanceOf(CliError);
+    const error = await runClaude(textCall).catch((e: unknown) => e);
+    expect(error).toBeInstanceOf(Error);
+    expect(error).not.toBeInstanceOf(CliError);
+    expect(calls("claude")).toHaveLength(0);
   });
 });
 
@@ -371,7 +475,7 @@ describe("runRole", () => {
     const result = await runRole("mutator", probePacket("mutator"), {
       schema: "probe",
       accept: () => {
-        if (n++ === 0) throw new Error("stale packet");
+        if (n++ === 0) throw new MalformedOutputError("stale packet");
       },
     });
     expect(result.attempts).toBe(2);
@@ -408,7 +512,14 @@ describe("usage log", () => {
     packet_hash: "abc",
     model: "test-model",
     effort: "high",
-    usage: { inputTokens: 10, outputTokens: 5, cachedInputTokens: 0 },
+    usage: {
+      inputTokens: 10,
+      outputTokens: 5,
+      cachedInputTokens: 0,
+      cacheCreationInputTokens: 3,
+      costUsd: 0.01,
+    },
+    purpose: "loop",
     durationMs: 1234,
     attempts: 2,
     outcome: "ok",
@@ -424,12 +535,49 @@ describe("usage log", () => {
     expect(JSON.parse(lines[1] ?? "").outcome).toBe("timeout");
   });
 
+  test("names the file by purpose: book, probe, or mutation set", () => {
+    expect(usageFile(record)).toBe("John.jsonl");
+    expect(usageFile({ ...record, purpose: "probe" })).toBe("probe.jsonl");
+    expect(usageFile({ ...record, purpose: "mutation:heldout" })).toBe("mutation-heldout.jsonl");
+  });
+
+  test("a failure that was malformed logs the usage its attempts spent", () => {
+    const dir = join(process.env.TMPDIR as string, "runs-failure");
+    const error = new MalformedOutputError("x");
+    error.usage = record.usage;
+    const base = {
+      role: "checker",
+      section: record.section,
+      packet_hash: "p",
+      purpose: "loop",
+    } as const;
+    const file = logFailure(base, performance.now(), error, dir);
+    const line = JSON.parse(readFileSync(file, "utf8").trim());
+    expect(line.outcome).toBe("malformed");
+    expect(line.usage).toEqual(record.usage);
+    expect(line.purpose).toBe("loop");
+  });
+
   test("maps errors to outcomes", () => {
     expect(outcomeOf(new MalformedOutputError("x"))).toBe("malformed");
     expect(outcomeOf(new CliError("x"))).toBe("cli_error");
     expect(outcomeOf(new TimeoutError("x"))).toBe("timeout");
     expect(outcomeOf(new IsolationError("x"))).toBe("isolation_error");
     expect(() => outcomeOf(new Error("x"))).toThrow();
+  });
+});
+
+describe("acceptRecording", () => {
+  test("turns a rejected reply into malformed output and lets other errors through", () => {
+    const rejected = acceptRecording(() => {
+      throw new OutputRejectedError("bad reply");
+    });
+    expect(() => rejected({})).toThrow(MalformedOutputError);
+    const broken = acceptRecording(() => {
+      throw new Error("both extractions are already recorded");
+    });
+    expect(() => broken({})).toThrow("both extractions are already recorded");
+    expect(() => broken({})).not.toThrow(MalformedOutputError);
   });
 });
 
@@ -440,7 +588,13 @@ describe("runCodex", () => {
     expect(result.output).toEqual({ answer: "ok" });
     expect(result.model).toBe("test-model");
     expect(result.cliVersion).toBe("codex-cli 0.0.0-stub");
-    expect(result.usage).toEqual({ inputTokens: 20, outputTokens: 7, cachedInputTokens: 0 });
+    expect(result.usage).toEqual({
+      inputTokens: 20,
+      outputTokens: 7,
+      cachedInputTokens: 0,
+      cacheCreationInputTokens: null,
+      costUsd: null,
+    });
     const [c] = calls("codex");
     expect(c?.stdin).toBe(`${call.system}\n\n${call.prompt}`);
     expect(c?.args).not.toContain("auth_elicitation");

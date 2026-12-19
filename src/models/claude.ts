@@ -1,7 +1,5 @@
-import { parseReply } from "../pipeline/packet.ts";
 import { childEnv } from "./env.ts";
 import {
-  acceptOutput,
   CliError,
   checkOutput,
   IsolationError,
@@ -12,6 +10,7 @@ import {
   runIsolated,
   spawnCli,
   summarize,
+  type Usage,
 } from "./runner.ts";
 
 /** --json-schema adds this one tool; nothing else may be present. */
@@ -55,9 +54,16 @@ const listed = (init: Event, key: string): unknown[] => {
   return value;
 };
 
+/** A usage-limit or API failure that the CLI reports as ordinary reply text. */
+const LIMIT_TEXT =
+  /usage limit|rate limit|limit (reached|exceeded)|api error|overloaded|credit balance/i;
+
 /** Checks the session's tools and extensions and returns the model it runs. */
 function checkInit(init: Event | undefined, text: boolean): string {
   if (!init) throw new IsolationError("claude emitted no init event; cannot confirm isolation");
+  if ("plugins" in init && !(Array.isArray(init.plugins) && init.plugins.length === 0)) {
+    throw new IsolationError("claude started with plugins; cannot confirm isolation");
+  }
   const extraTools = listed(init, "tools").filter((t) => text || t !== STRUCTURED_OUTPUT_TOOL);
   const nonEmpty = ["mcp_servers", "slash_commands", "skills"].filter(
     (key) => listed(init, key).length > 0,
@@ -72,27 +78,57 @@ function checkInit(init: Event | undefined, text: boolean): string {
   return init.model;
 }
 
+function checkHooks(events: Event[]): void {
+  const hook = events.find(
+    (e) => e.type === "system" && typeof e.subtype === "string" && e.subtype.startsWith("hook"),
+  );
+  if (hook) throw new IsolationError(`claude ran a hook (${String(hook.subtype)})`);
+}
+
 function checkToolUse(events: Event[], text: boolean): void {
   for (const e of events) {
     if (e.type !== "assistant") continue;
     const content = ((e.message as Event | undefined)?.content as Event[] | undefined) ?? [];
     for (const block of content) {
-      if (block.type === "tool_use" && (text || block.name !== STRUCTURED_OUTPUT_TOOL)) {
-        throw new IsolationError(`claude called tool ${String(block.name)}`);
+      const type = typeof block.type === "string" ? block.type : "";
+      const structured = type === "tool_use" && block.name === STRUCTURED_OUTPUT_TOOL && !text;
+      if (type.endsWith("tool_use") && !structured) {
+        throw new IsolationError(`claude called tool ${String(block.name ?? type)}`);
       }
     }
   }
 }
 
+const FENCED = /^```(?:json)?\s*([\s\S]*?)\s*```$/;
+
+/** The reply must be exactly one JSON object, optionally inside one surrounding code fence. */
 function parseTextReply(result: unknown): unknown {
   if (typeof result !== "string") throw new MalformedOutputError("claude result has no text");
+  const trimmed = result.trim();
+  const body = (FENCED.exec(trimmed)?.[1] ?? trimmed).trim();
   try {
-    return parseReply(result);
-  } catch (error) {
-    throw new MalformedOutputError(
-      `claude reply is not a JSON object: ${error instanceof Error ? error.message : String(error)}`,
-    );
+    const value: unknown = JSON.parse(body);
+    if (typeof value === "object" && value !== null && !Array.isArray(value)) return value;
+  } catch {
+    // Falls through to the shared failure below.
   }
+  if (LIMIT_TEXT.test(trimmed)) {
+    throw new CliError(`claude reported a limit or API error: ${summarize(trimmed)}`);
+  }
+  throw new MalformedOutputError(
+    "claude reply is not exactly one JSON object (no text before or after it)",
+  );
+}
+
+function usageOf(final: Event): Usage {
+  const usage = (final.usage as Record<string, number> | undefined) ?? {};
+  return {
+    inputTokens: usage.input_tokens ?? null,
+    outputTokens: usage.output_tokens ?? null,
+    cachedInputTokens: usage.cache_read_input_tokens ?? null,
+    cacheCreationInputTokens: usage.cache_creation_input_tokens ?? null,
+    costUsd: typeof final.total_cost_usd === "number" ? final.total_cost_usd : null,
+  };
 }
 
 export async function runClaude<T = unknown>(call: ModelCall): Promise<ModelResult<T>> {
@@ -109,6 +145,7 @@ export async function runClaude<T = unknown>(call: ModelCall): Promise<ModelResu
     if (exitCode !== 0 && !final) {
       throw new CliError(`claude exited ${exitCode}: ${summarize(stderr || stdout)}`);
     }
+    checkHooks(events);
     const text = call.mode === "text";
     const model = checkInit(
       events.find((e) => e.type === "system" && e.subtype === "init"),
@@ -116,28 +153,29 @@ export async function runClaude<T = unknown>(call: ModelCall): Promise<ModelResu
     );
     checkToolUse(events, text);
     if (!final) throw new CliError(`claude produced no result event: ${summarize(stderr)}`);
-    if (final.subtype !== "success" || final.is_error === true) {
-      const detail = summarize(String(final.result ?? final.subtype ?? stderr));
-      if (String(final.subtype).includes("structured_output")) {
-        throw new MalformedOutputError(`claude could not produce schema output: ${detail}`);
+    const usage = usageOf(final);
+    const reply = typeof final.result === "string" ? final.result : undefined;
+    try {
+      if (final.subtype !== "success" || final.is_error === true) {
+        const detail = summarize(String(final.result ?? final.subtype ?? stderr));
+        if (String(final.subtype).includes("structured_output")) {
+          throw new MalformedOutputError(`claude could not produce schema output: ${detail}`);
+        }
+        throw new CliError(`claude returned ${String(final.subtype)}: ${detail}`);
       }
-      throw new CliError(`claude returned ${String(final.subtype)}: ${detail}`);
+      const parsed = text ? parseTextReply(final.result) : final.structured_output;
+      if (parsed === undefined) {
+        throw new MalformedOutputError("claude result has no structured_output");
+      }
+      const output = checkOutput<T>(parsed, call.schema);
+      call.accept?.(output);
+      return { output, model, usage, reply };
+    } catch (error) {
+      if (error instanceof MalformedOutputError) {
+        error.reply = reply ?? null;
+        error.usage = usage;
+      }
+      throw error;
     }
-    const reply = text ? parseTextReply(final.result) : final.structured_output;
-    if (reply === undefined) {
-      throw new MalformedOutputError("claude result has no structured_output");
-    }
-    const output = checkOutput<T>(reply, call.schema);
-    acceptOutput(output, call.accept);
-    const usage = (final.usage as Record<string, number> | undefined) ?? {};
-    return {
-      output,
-      model,
-      usage: {
-        inputTokens: usage.input_tokens ?? null,
-        outputTokens: usage.output_tokens ?? null,
-        cachedInputTokens: usage.cache_read_input_tokens ?? null,
-      },
-    };
   });
 }

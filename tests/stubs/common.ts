@@ -16,6 +16,12 @@ export interface StubResponse {
   initTools?: string[];
   /** Non-empty lists for the init event's extension keys (claude only). */
   initExtensions?: Partial<Record<"mcp_servers" | "slash_commands" | "skills", string[]>>;
+  /** Emit a system event with this subtype after init, e.g. `hook_started` (claude only). */
+  systemEvent?: string;
+  /** A plugins list for the init event (claude only). */
+  initPlugins?: string[];
+  /** The content block type for `tool`, default `tool_use` (claude only). */
+  toolBlockType?: string;
   /** Sleep this long before replying, to simulate a hung CLI (claude only). */
   delayMs?: number;
   /** Write a file into the working directory, before any failure or reply. */

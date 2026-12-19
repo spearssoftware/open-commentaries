@@ -43,10 +43,15 @@ emit({
   mcp_servers: r.initExtensions?.mcp_servers ?? [],
   slash_commands: r.initExtensions?.slash_commands ?? [],
   skills: r.initExtensions?.skills ?? [],
+  ...(r.initPlugins ? { plugins: r.initPlugins } : {}),
   model,
 });
+if (r.systemEvent) emit({ type: "system", subtype: r.systemEvent });
 if (r.tool) {
-  emit({ type: "assistant", message: { content: [{ type: "tool_use", name: r.tool, input: {} }] } });
+  emit({
+    type: "assistant",
+    message: { content: [{ type: r.toolBlockType ?? "tool_use", name: r.tool, input: {} }] },
+  });
 }
 if (!textMode) {
   emit({
@@ -60,6 +65,12 @@ emit({
   is_error: false,
   result: r.raw ?? JSON.stringify(r.output),
   ...(r.raw === undefined && !textMode ? { structured_output: r.output } : {}),
-  usage: { input_tokens: 10, output_tokens: 5, cache_read_input_tokens: 0 },
+  usage: {
+    input_tokens: 10,
+    output_tokens: 5,
+    cache_read_input_tokens: 0,
+    cache_creation_input_tokens: 3,
+  },
+  total_cost_usd: 0.01,
   modelUsage: { [model]: {} },
 });

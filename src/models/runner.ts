@@ -15,7 +15,7 @@ export interface ModelCall {
   mode?: "schema" | "text";
   /** Reasoning effort passed to the CLI, e.g. `high`. */
   effort?: string;
-  /** Runs on each validated output; a throw counts as malformed output and is retried. */
+  /** Runs on each validated output; throw MalformedOutputError to reject it and retry. Any other error aborts the call. */
   accept?: (output: unknown) => void;
 }
 
@@ -23,6 +23,26 @@ export interface Usage {
   inputTokens: number | null;
   outputTokens: number | null;
   cachedInputTokens: number | null;
+  cacheCreationInputTokens: number | null;
+  costUsd: number | null;
+}
+
+const add = (a: number | null, b: number | null): number | null =>
+  a === null && b === null ? null : (a ?? 0) + (b ?? 0);
+
+/** Totals the usage of several attempts; null when none reported any. */
+export function sumUsage(parts: (Usage | null)[]): Usage | null {
+  return parts.reduce<Usage | null>((total, u) => {
+    if (!u) return total;
+    if (!total) return u;
+    return {
+      inputTokens: add(total.inputTokens, u.inputTokens),
+      outputTokens: add(total.outputTokens, u.outputTokens),
+      cachedInputTokens: add(total.cachedInputTokens, u.cachedInputTokens),
+      cacheCreationInputTokens: add(total.cacheCreationInputTokens, u.cacheCreationInputTokens),
+      costUsd: add(total.costUsd, u.costUsd),
+    };
+  }, null);
 }
 
 export interface ModelResult<T = unknown> {
@@ -32,6 +52,8 @@ export interface ModelResult<T = unknown> {
   usage: Usage;
   durationMs: number;
   attempts: number;
+  /** The raw reply text of every attempt, for callers that scan it. */
+  replies: string[];
 }
 
 /** The CLI itself failed (usage limit, auth, crash). Not retried. */
@@ -52,6 +74,12 @@ export class IsolationError extends Error {
 /** The model's reply was not valid JSON for the schema. Retried up to MAX_RETRIES times. */
 export class MalformedOutputError extends Error {
   override name = "MalformedOutputError";
+  /** The raw reply text of the attempt that raised this, when there was one. */
+  reply: string | null = null;
+  /** What that attempt used; across all attempts once the retries are spent. */
+  usage: Usage | null = null;
+  /** Every attempt's raw reply, set when the retries are spent. */
+  replies: string[] = [];
 }
 
 const MAX_RETRIES = 2;
@@ -65,6 +93,7 @@ interface Attempt<T> {
   output: T;
   model: string;
   usage: Usage;
+  reply?: string;
 }
 
 interface Spawned {
@@ -81,9 +110,7 @@ export function callTimeoutMs(): number {
   if (raw === undefined) return DEFAULT_CALL_TIMEOUT_MS;
   const ms = Number(raw);
   if (!Number.isFinite(ms) || ms <= 0) {
-    throw new CliError(
-      `OC_CALL_TIMEOUT_MS must be a positive number of milliseconds, got "${raw}"`,
-    );
+    throw new Error(`OC_CALL_TIMEOUT_MS must be a positive number of milliseconds, got "${raw}"`);
   }
   return ms;
 }
@@ -92,6 +119,7 @@ export async function spawnCli(
   argv: string[],
   options: { stdin: string; cwd: string; env: Record<string, string>; timeoutMs?: number },
 ): Promise<Spawned> {
+  const timeoutMs = options.timeoutMs ?? callTimeoutMs();
   const proc = Bun.spawn(argv, {
     cwd: options.cwd,
     env: options.env,
@@ -99,7 +127,6 @@ export async function spawnCli(
     stdout: "pipe",
     stderr: "pipe",
   });
-  const timeoutMs = options.timeoutMs ?? callTimeoutMs();
   let timedOut = false;
   const timer = setTimeout(() => {
     timedOut = true;
@@ -144,16 +171,6 @@ export function checkOutput<T>(output: unknown, schema: JsonSchema): T {
   return output as T;
 }
 
-/** Runs the caller's acceptance check; its failure is malformed output, so it shares the retries. */
-export function acceptOutput(output: unknown, accept: ModelCall["accept"]): void {
-  if (!accept) return;
-  try {
-    accept(output);
-  } catch (error) {
-    throw new MalformedOutputError(error instanceof Error ? error.message : String(error));
-  }
-}
-
 /** Parses JSON-lines CLI output; a line that is not JSON means the CLI itself misbehaved. */
 export function parseJsonLines(cli: string, stdout: string): Record<string, unknown>[] {
   return stdout
@@ -181,6 +198,8 @@ export async function runIsolated<T>(
   const version = cliVersion(bin, env);
   const started = performance.now();
   let lastError: MalformedOutputError | undefined;
+  const spent: (Usage | null)[] = [];
+  const replies: string[] = [];
   for (let i = 0; i <= MAX_RETRIES; i++) {
     const root = process.env.TMPDIR ?? tmpdir();
     const dirs = {
@@ -199,18 +218,28 @@ export async function runIsolated<T>(
       if ("error" in outcome) {
         if (!(outcome.error instanceof MalformedOutputError)) throw outcome.error;
         lastError = outcome.error;
+        spent.push(outcome.error.usage);
+        if (outcome.error.reply !== null) replies.push(outcome.error.reply);
         continue;
       }
+      const { reply, ...result } = outcome.result;
+      spent.push(result.usage);
+      if (reply !== undefined) replies.push(reply);
       return {
-        ...outcome.result,
+        ...result,
+        usage: sumUsage(spent) ?? result.usage,
         cliVersion: version,
         durationMs: Math.round(performance.now() - started),
         attempts: i + 1,
+        replies,
       };
     } finally {
       rmSync(dirs.work, { recursive: true, force: true });
       rmSync(dirs.io, { recursive: true, force: true });
     }
   }
-  throw lastError ?? new MalformedOutputError(`${cli} returned no output`);
+  const spentError = lastError ?? new MalformedOutputError(`${cli} returned no output`);
+  spentError.usage = sumUsage(spent);
+  spentError.replies = replies;
+  throw spentError;
 }
