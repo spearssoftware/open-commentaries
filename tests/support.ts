@@ -36,6 +36,9 @@ export function pristine(s: SectionState): SectionState {
   reset(copy, "extract");
   // Ingest writes no tags; every tag on disk was added by the pipeline.
   copy.tags = [];
+  // reset() keeps GPT results and external flags across reruns; ingest writes neither.
+  copy.gpt = [];
+  copy.external_flags = [];
   copy.provenance = {
     ...copy.provenance,
     role_versions: {},
