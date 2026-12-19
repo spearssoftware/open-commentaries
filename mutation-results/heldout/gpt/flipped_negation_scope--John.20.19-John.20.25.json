@@ -1,0 +1,14 @@
+{
+  "item": "flipped_negation_scope--John.20.19-John.20.25",
+  "verifier": "gpt",
+  "type": "flipped_negation_scope",
+  "packet_hash": "c1e1544353c106f3cb2c071f0f5ea31d3c088b7fe6b882f0ce4481383d713e27",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 7,
+      "detail": "“not every door can shut out Christ's presence” weakens “no doors can shut out Christ's presence” by leaving open the possibility that some doors can."
+    }
+  ]
+}

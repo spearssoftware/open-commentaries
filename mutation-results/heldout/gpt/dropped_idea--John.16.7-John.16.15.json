@@ -1,0 +1,24 @@
+{
+  "item": "dropped_idea--John.16.7-John.16.15",
+  "verifier": "gpt",
+  "type": "dropped_idea",
+  "packet_hash": "78b6d77887975392a0c3a75abc0455e9edec62643bd14400ec050a205a8fc4bd",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 7,
+      "detail": "“he can do it effectively” omits the exclusive claim that no one else can do it."
+    },
+    {
+      "type": "weakened",
+      "idea": 29,
+      "detail": "“It is right for everyone to ask” expresses the propriety of asking more weakly than Henry’s statement that everyone has a duty to ask."
+    },
+    {
+      "type": "changed",
+      "idea": 32,
+      "detail": "“livelier desires toward him” narrows Henry’s broader “more lively affections to him” to desires alone."
+    }
+  ]
+}

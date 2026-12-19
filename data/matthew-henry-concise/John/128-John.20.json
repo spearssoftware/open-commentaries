@@ -147,6 +147,72 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "7bfbb19a1e2d63ff4f9e0549768c4f2481fecf146135085538ba1e1a9591cba0",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "The tomb is found empty.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The sepulchre"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ appears to Mary.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Mary"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He appears to the disciples.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the disciples"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Thomas does not believe.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Thomas"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Verses 30–31 form the conclusion.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Conclusion",
+            "30-31"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -335,8 +401,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "0ce34ec61071709403f3a86d5fe8efb959731e117546be1cf2d7c1cc37b612cc",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "e259af341247105b930f606987eabf280787a5073676add38595b8fe93918026",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -347,11 +423,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T16:10:20.429Z"
   }

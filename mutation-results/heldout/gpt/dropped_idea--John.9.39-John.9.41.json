@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.9.39-John.9.41",
+  "verifier": "gpt",
+  "type": "dropped_idea",
+  "packet_hash": "f81f0e4a9d824985a00c8f8fffefdb1953753a4db91ab1229b8801d5d7cfd44e",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 11,
+      "detail": "The modern text ends with “the guilt of their sin remains unpardoned,” omitting the consequence that the power of their sin remains unbroken."
+    }
+  ]
+}

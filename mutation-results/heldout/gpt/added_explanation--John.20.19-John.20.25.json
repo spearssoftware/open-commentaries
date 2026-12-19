@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.20.19-John.20.25",
+  "verifier": "gpt",
+  "type": "added_explanation",
+  "packet_hash": "1a3696bafa869093f2bdeb9c941f193ad502abadd4d05545394e6d708fa64c75",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "“as Thomas's doubts were prolonged because he was absent when the others gathered” adds a specific application of the general warning, identifies Thomas as absent from the gathering, and attributes his prolonged doubts to that absence as punishment for negligence."
+    }
+  ]
+}

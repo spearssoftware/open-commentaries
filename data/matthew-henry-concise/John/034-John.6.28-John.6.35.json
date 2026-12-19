@@ -499,6 +499,341 @@
         "Lord, evermore give us this Bread",
         "Bread of God"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "21a4322ba838d066a5b50e22c87aaab273f6d1b92510bcaa72df0f04be60861b",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Constantly exercising faith in Christ is the most important part of the obedience required of us as sinners seeking salvation.",
+          "modality": "assertion",
+          "strength": "Constant; most",
+          "referents": [
+            "faith in Christ",
+            "us",
+            "sinners seeking salvation"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Constantly exercising faith in Christ is the most difficult part of the obedience required of us as sinners seeking salvation.",
+          "modality": "assertion",
+          "strength": "Constant; most",
+          "referents": [
+            "faith in Christ",
+            "us",
+            "sinners seeking salvation"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "When his grace enables us to live a life of faith in the Son of God, holy dispositions follow.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "his grace",
+            "we",
+            "the Son of God",
+            "holy tempers"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When his grace enables us to live a life of faith in the Son of God, we may perform acceptable acts of service.",
+          "modality": "conditional",
+          "strength": "may",
+          "referents": [
+            "his grace",
+            "we",
+            "the Son of God",
+            "acceptable services"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "God, his Father, gave their fathers that food from heaven to sustain their physical lives.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "his Father",
+            "their fathers",
+            "that food from heaven",
+            "their natural lives"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "God, his Father, now gave them the true Bread to save their souls.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "his Father",
+            "them",
+            "the true Bread",
+            "their souls"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Coming to Jesus and believing in him mean the same thing.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Coming to Jesus",
+            "believing on him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ shows that he is the true Bread.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "he",
+            "the true Bread"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He is to the soul what bread is to the body.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the soul",
+            "bread",
+            "the body"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He nourishes spiritual life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the spiritual life"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He sustains spiritual life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the spiritual life"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He is the Bread of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the Bread of God"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He is the Bread the Father gives.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "Bread",
+            "the Father"
+          ],
+          "sentences": [
+            5,
+            6
+          ]
+        },
+        {
+          "text": "The Father has made this Bread the food of our souls.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Bread",
+            "the Father",
+            "he",
+            "our souls"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Bread nourishes only through the powers of a living body.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "Bread",
+            "the powers of a living body"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Christ is himself living Bread.",
+          "modality": "assertion",
+          "strength": "himself",
+          "referents": [
+            "Christ",
+            "living Bread"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Christ nourishes by his own power.",
+          "modality": "assertion",
+          "strength": "own",
+          "referents": [
+            "Christ",
+            "his own power"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The teaching of Christ crucified strengthens a believer as much now as it ever did.",
+          "modality": "assertion",
+          "strength": "as strengthening and comforting to a believer as ever it was",
+          "referents": [
+            "The doctrine of Christ crucified",
+            "a believer",
+            "it"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "The teaching of Christ crucified comforts a believer as much now as it ever did.",
+          "modality": "assertion",
+          "strength": "as strengthening and comforting to a believer as ever it was",
+          "referents": [
+            "The doctrine of Christ crucified",
+            "a believer",
+            "it"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He is the Bread that came down from heaven.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the Bread",
+            "heaven"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "His coming down from heaven signifies that Christ is divine in his person.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "It",
+            "Christ's person"
+          ],
+          "sentences": [
+            9,
+            10
+          ]
+        },
+        {
+          "text": "His coming down from heaven signifies his authority.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "It",
+            "his authority"
+          ],
+          "sentences": [
+            9,
+            10
+          ]
+        },
+        {
+          "text": "His coming down from heaven signifies that all the good that comes to us through him originates with God.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "It",
+            "all the good",
+            "us",
+            "him"
+          ],
+          "sentences": [
+            9,
+            10
+          ]
+        },
+        {
+          "text": "May we make this request with understanding and earnestness.",
+          "modality": "prayer",
+          "strength": "with understanding and earnestness",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Lord, always give us this Bread.",
+          "modality": "prayer",
+          "strength": "evermore",
+          "referents": [
+            "Lord",
+            "us",
+            "this Bread"
+          ],
+          "sentences": [
+            11
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1141,8 +1476,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "7e47c2bcc79dfeb4f0dc4a6aafc809fcd5e49107f71ffa884e50e1b6eb993949",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "481c2dc1b824d0f45f2d1eb895320e353d41953fec63145e38450005129ec1e6",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1153,11 +1498,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:17:11.999Z"
   }

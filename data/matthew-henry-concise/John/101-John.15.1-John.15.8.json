@@ -710,6 +710,605 @@
         "our life is hid with Christ",
         "every good word and work"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "18bde4c7a7499f38c504998c28dc1ede8cf88fa644f9a322654712d97c6d0a0f",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Jesus Christ is the true Vine.",
+          "modality": "assertion",
+          "strength": "true",
+          "referents": [
+            "Jesus Christ",
+            "the Vine",
+            "the true Vine"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The union of the human and divine natures and the fullness of the Spirit in him resemble the root of a vine made fruitful by moisture from rich soil.",
+          "modality": "assertion",
+          "strength": "fulness",
+          "referents": [
+            "The union of the human and Divine natures",
+            "the fulness of the Spirit",
+            "him",
+            "the root of the vine",
+            "the moisture from a rich soil"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Believers are branches of this Vine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Believers",
+            "branches of this Vine"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The root is unseen.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The root"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Our life is hidden with Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our life",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The root supports the tree.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the root",
+            "the tree"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The root distributes sap throughout the tree.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the root",
+            "sap",
+            "it"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "All support and supplies are in Christ.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ",
+            "all supports and supplies"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The vine has many branches.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "The branches of the vine"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Yet the branches meet in the root and together form just one vine.",
+          "modality": "assertion",
+          "strength": "all but one",
+          "referents": [
+            "The branches of the vine",
+            "the root",
+            "one vine"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "All true Christians meet in Christ, however far apart they are in location and opinion.",
+          "modality": "assertion",
+          "strength": "all true",
+          "referents": [
+            "all true Christians",
+            "each other",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Believers, like the branches of the vine, are weak.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Believers",
+            "the branches of the vine"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Like the branches of the vine, believers cannot stand unless they are supported.",
+          "modality": "assertion",
+          "strength": "unable to stand but as",
+          "referents": [
+            "Believers",
+            "the branches of the vine",
+            "they"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The Father is the vine grower.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Father",
+            "the Husbandman"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "No grower has ever tended his vineyard as wisely as God tends his church.",
+          "modality": "assertion",
+          "strength": "Never was any husbandman so wise",
+          "referents": [
+            "any husbandman",
+            "his vineyard",
+            "God",
+            "his church"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "No grower has ever watched over his vineyard as carefully as God watches over his church.",
+          "modality": "assertion",
+          "strength": "Never was any husbandman so wise, so watchful",
+          "referents": [
+            "any husbandman",
+            "his vineyard",
+            "God",
+            "his church"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "His church must therefore prosper.",
+          "modality": "assertion",
+          "strength": "must",
+          "referents": [
+            "his church"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We must bear fruit.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We expect grapes from a vine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a vine",
+            "we",
+            "grapes"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "We expect a Christian temperament, disposition, and way of life from a Christian.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a Christian",
+            "we",
+            "a Christian temper, disposition, and life"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "We must honor God.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "God"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "We must do good.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "good"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Honoring God and doing good is what it means to bear fruit.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this",
+            "bearing fruit"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Those who bear no fruit are taken away.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The unfruitful"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Even fruitful branches need pruning.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "fruitful branches"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Even the best have ideas, passions, and moods that need to be removed.",
+          "modality": "assertion",
+          "strength": "the best",
+          "referents": [
+            "the best",
+            "notions, passions, and humours"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Christ has promised to advance the sanctification of believers.",
+          "modality": "promise",
+          "strength": "has promised",
+          "referents": [
+            "Christ",
+            "the sanctification of believers"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "They will be thankful for them.",
+          "modality": "assertion",
+          "strength": "will",
+          "referents": [
+            "they",
+            "them"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "The word of Christ is spoken to all believers.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "The word of Christ",
+            "all believers"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "That word has the power to cleanse.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "that word",
+            "a cleansing virtue"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "It produces grace.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "grace"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "It removes corruption.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "corruption"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "The more fruit we bear, the more we abound in what is good.",
+          "modality": "assertion",
+          "strength": "the more",
+          "referents": [
+            "we",
+            "fruit",
+            "what is good"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "The more fruit we bear and the more we abound in what is good, the more our Lord is glorified.",
+          "modality": "assertion",
+          "strength": "the more",
+          "referents": [
+            "we",
+            "fruit",
+            "what is good",
+            "our Lord"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "To bear fruit, we must remain in Christ.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "Christ"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "To bear fruit, we must be united with him by faith.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "him",
+            "faith"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "It is of great importance for all Christ's disciples to keep depending on Christ constantly.",
+          "modality": "assertion",
+          "strength": "the great concern of all Christ's disciples, constantly",
+          "referents": [
+            "all Christ's disciples",
+            "Christ"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "It is of great importance for all Christ's disciples to maintain constant fellowship with him.",
+          "modality": "assertion",
+          "strength": "the great concern of all Christ's disciples, constantly",
+          "referents": [
+            "all Christ's disciples",
+            "him"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "True Christians know from experience that any interruption in the exercise of their faith causes their holy affections to weaken.",
+          "modality": "assertion",
+          "strength": "any",
+          "referents": [
+            "True Christians",
+            "any interruption in the exercise of their faith",
+            "holy affections"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "True Christians know from experience that any interruption in the exercise of their faith causes their corruptions to revive.",
+          "modality": "assertion",
+          "strength": "any",
+          "referents": [
+            "True Christians",
+            "any interruption in the exercise of their faith",
+            "their corruptions"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "True Christians know from experience that any interruption in the exercise of their faith causes their comforts to fade.",
+          "modality": "assertion",
+          "strength": "any",
+          "referents": [
+            "True Christians",
+            "any interruption in the exercise of their faith",
+            "their comforts"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Those who do not remain in Christ may flourish for a while in their outward profession of faith.",
+          "modality": "assertion",
+          "strength": "may flourish for awhile",
+          "referents": [
+            "Those who abide not in Christ",
+            "they",
+            "outward profession"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "Yet those who do not remain in Christ come to nothing.",
+          "modality": "warning",
+          "strength": "come to nothing",
+          "referents": [
+            "Those who abide not in Christ"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "The fire is the most fitting place for withered branches.",
+          "modality": "assertion",
+          "strength": "the fittest",
+          "referents": [
+            "The fire",
+            "withered branches"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "They are good for nothing else.",
+          "modality": "assertion",
+          "strength": "nothing else",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "Let us seek to live more simply on the fullness of Christ.",
+          "modality": "exhortation",
+          "strength": "more simply",
+          "referents": [
+            "us",
+            "the fulness of Christ"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "Let us seek to grow more fruitful in every good word and deed.",
+          "modality": "exhortation",
+          "strength": "more fruitful in every",
+          "referents": [
+            "us",
+            "every good word and work"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "In this way may our joy in him and in his salvation be full.",
+          "modality": "prayer",
+          "strength": "may our joy in Him and in his salvation be full",
+          "referents": [
+            "our joy",
+            "Him",
+            "his salvation"
+          ],
+          "sentences": [
+            20
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1417,9 +2016,75 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "changed",
+      "idea": 13,
+      "detail": "“A Christian frame of mind” shifts the sense of “a Christian temper” from a habitual temperament to a state of mind.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "changed",
+      "idea": 17,
+      "detail": "“Christ has promised these prunings” explicitly identifies the object of the promise, which Henry's irregular wording leaves uncertain.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "changed",
+      "idea": 23,
+      "detail": "“Holy desires” narrows “holy affections,” which also include feelings such as love and joy.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "added",
+      "detail": "“Christ has promised these prunings” supplies a definite object for the promise where the original wording is ambiguous.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "ffa12f2cde5a3eb7808d60cbbc838016ed02cef9e493d948dc8e6ef2499b9c76",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "changed",
+          "idea": 13,
+          "detail": "“A Christian frame of mind” shifts the sense of “a Christian temper” from a habitual temperament to a state of mind.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "changed",
+          "idea": 17,
+          "detail": "“Christ has promised these prunings” explicitly identifies the object of the promise, which Henry's irregular wording leaves uncertain.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "changed",
+          "idea": 23,
+          "detail": "“Holy desires” narrows “holy affections,” which also include feelings such as love and joy.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "added",
+          "detail": "“Christ has promised these prunings” supplies a definite object for the promise where the original wording is ambiguous.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "d444d50933a825d07897f9228762eacc6d9fb4b9dfa7592087638e2b1b74b35c",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1430,11 +2095,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T05:08:11.991Z"
   }

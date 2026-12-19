@@ -1,0 +1,14 @@
+{
+  "item": "question_to_statement--John.11.11-John.11.16",
+  "verifier": "gpt",
+  "type": "question_to_statement",
+  "packet_hash": "4f99b7e156614a5d81cd5ea42f3ff224dbece808d0a8d673428c4b4d1d01658e",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 2,
+      "detail": "“the believing hope of that resurrection to eternal life should make it as easy for us” turns Henry’s rhetorical question into a statement."
+    }
+  ]
+}

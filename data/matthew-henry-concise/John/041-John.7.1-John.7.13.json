@@ -194,6 +194,99 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "784d288a183c66d7d92e01db27225b8aca5d9b392768367b4e66a2de4c521114",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Jesus' brothers or relatives were disgusted when they found they had no prospect of worldly gain from him.",
+          "modality": "assertion",
+          "strength": "no prospect",
+          "referents": [
+            "The brethren or kinsmen of Jesus",
+            "they",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Ungodly men sometimes take it upon themselves to advise those engaged in God's work.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "Ungodly men",
+            "those employed in the work of God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "They advise only what seems likely to bring present advantages.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "they",
+            "what appears likely to promote present advantages"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The people disagreed about his teaching and miracles.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The people",
+            "his doctrine and miracles"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Those who favored him did not dare to say openly what they thought.",
+          "modality": "assertion",
+          "strength": "dared not openly",
+          "referents": [
+            "those who favoured him",
+            "their sentiments"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Those who consider preachers of the gospel to be deceivers speak out.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Those who count the preachers of the gospel to be deceivers",
+            "the preachers of the gospel"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Many who favor them fear that openly expressing their regard for them will bring reproach on themselves.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "many who favour them",
+            "them"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -432,8 +525,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "ff7b74727bf971b0b57d6b3079b26fb79172024d90adf0e6e151d2c38f6d6f44",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "82da8a6647d0ee2b56d962ef3f1172fa253e724a081dbe3a4eb39db6b77c6063",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -444,11 +547,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T20:47:35.186Z"
   }

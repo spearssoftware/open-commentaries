@@ -1,0 +1,33 @@
+{
+  "item": "strengthened_strength--John.16.1-John.16.6",
+  "verifier": "gpt",
+  "type": "strengthened_strength",
+  "packet_hash": "77a45053a77ce0e3bc443358fd9067adee5f47564f767eb2c3c550f4024f6409",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 2,
+      "detail": "“It is common” asserts frequency where Henry says only that it is possible."
+    },
+    {
+      "type": "form_changed",
+      "idea": 8,
+      "detail": "“to ask where troubles come from” turns Henry’s direct question into an indirect one."
+    },
+    {
+      "type": "form_changed",
+      "idea": 9,
+      "detail": "“to ask where they are going” turns Henry’s direct question into an indirect one."
+    },
+    {
+      "type": "changed",
+      "idea": 13,
+      "detail": "“too great a desire for this present life” replaces excessive affection for this life with excessive desire for it."
+    },
+    {
+      "type": "added",
+      "detail": "“It is common for those who are real enemies of God's service to pretend zeal for it” adds a claim about how frequently this happens."
+    }
+  ]
+}

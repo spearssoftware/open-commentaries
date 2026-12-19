@@ -765,6 +765,543 @@
         "food convenient",
         "acknowledge God in all their ways"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "3a2aed3f7e058a6b20e142405a313f3e408a373b72caac28950ea95a5a9b76ec",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ usually makes himself known to his people through his ordinances.",
+          "modality": "assertion",
+          "strength": "usually",
+          "referents": [
+            "Christ",
+            "himself",
+            "his people",
+            "his ordinances"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Sometimes Christ visits his people by his Spirit while they are at work.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "his Spirit",
+            "he",
+            "them",
+            "their business"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "It is good for Christ's disciples to be together in everyday conversation.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the disciples of Christ",
+            "common conversation"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "It is good for Christ's disciples to work together in everyday business.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the disciples of Christ",
+            "common business"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The time for them to begin their work had not yet come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The hour",
+            "their entering upon action"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They intended to help support themselves.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "themselves"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "They intended to be a burden to no one.",
+          "modality": "assertion",
+          "strength": "not be burdensome to any",
+          "referents": [
+            "They",
+            "any"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ makes himself known to his people when they are most at a loss.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "Christ",
+            "himself",
+            "his people",
+            "they"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He knows his people's material needs.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the temporal wants of his people"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He has promised them sufficient grace.",
+          "modality": "promise",
+          "strength": "sufficient",
+          "referents": [
+            "He",
+            "them",
+            "grace sufficient"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He has also promised them food suited to their needs.",
+          "modality": "promise",
+          "strength": "not only grace sufficient, but food convenient",
+          "referents": [
+            "He",
+            "them",
+            "food convenient"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Divine providence extends to the smallest details.",
+          "modality": "assertion",
+          "strength": "most minute",
+          "referents": [
+            "Divine Providence",
+            "things most minute"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Those who acknowledge God in all their ways are happy.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "those",
+            "God",
+            "all their ways"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The efforts of those who are humble, diligent, and patient may meet with setbacks.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "Those who are humble, diligent, and patient",
+            "their labours"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Those who are humble, diligent, and patient will be crowned even if their efforts meet with setbacks.",
+          "modality": "promise",
+          "strength": "though their labours may be crossed, shall",
+          "referents": [
+            "Those who are humble, diligent, and patient",
+            "their labours"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "They sometimes live to see their affairs take a happy turn after many struggles.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "they",
+            "their affairs",
+            "many struggles"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Nothing is lost by obeying Christ's orders.",
+          "modality": "assertion",
+          "strength": "nothing",
+          "referents": [
+            "observing Christ's orders"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Obeying Christ's orders is casting the net on the right side of the ship.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "the net",
+            "the right side of the ship"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Jesus makes himself known to his people by doing for them what no one else can do.",
+          "modality": "assertion",
+          "strength": "none else can do",
+          "referents": [
+            "Jesus",
+            "himself",
+            "his people",
+            "them",
+            "none else"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Jesus makes himself known to his people by doing things they did not expect.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "himself",
+            "his people",
+            "things which they looked not for"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He would see to it that those who left everything for him lacked no good thing.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "He",
+            "those who left all for him",
+            "any good thing"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Later favors should remind us of earlier favors so that we do not forget the bread we have already eaten.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "latter favours",
+            "former favours",
+            "eaten bread"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "The one Jesus loved was the first to say, “It is the Lord.”",
+          "modality": "assertion",
+          "strength": "the first",
+          "referents": [
+            "He whom Jesus loved",
+            "the Lord"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "John had stayed closest to his Master during his Master's sufferings.",
+          "modality": "assertion",
+          "strength": "most closely",
+          "referents": [
+            "John",
+            "his Master",
+            "his sufferings"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "John recognized him first.",
+          "modality": "assertion",
+          "strength": "soonest",
+          "referents": [
+            "John",
+            "him"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Peter was the most zealous.",
+          "modality": "assertion",
+          "strength": "the most zealous",
+          "referents": [
+            "Peter"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Peter reached Christ first.",
+          "modality": "assertion",
+          "strength": "the first",
+          "referents": [
+            "Peter",
+            "Christ"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "How varied are the ways God distributes his gifts!",
+          "modality": "assertion",
+          "strength": "How variously",
+          "referents": [
+            "God",
+            "his gifts"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "How differently some believers may honor Christ from others!",
+          "modality": "assertion",
+          "strength": "what difference there may be",
+          "referents": [
+            "some believers",
+            "others",
+            "Christ"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "Yet Christ may accept them all.",
+          "modality": "assertion",
+          "strength": "all may",
+          "referents": [
+            "they",
+            "him"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "Others stay in the ship.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Others",
+            "the ship"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "They drag the net.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Others",
+            "the net"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "They bring the fish to shore.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Others",
+            "the fish",
+            "shore"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Such people should not be blamed for being worldly.",
+          "modality": "exhortation",
+          "strength": "ought not",
+          "referents": [
+            "such persons"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "In their own places, they serve Christ just as truly as the others do.",
+          "modality": "assertion",
+          "strength": "as truly",
+          "referents": [
+            "they",
+            "their places",
+            "Christ",
+            "the others"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "The Lord Jesus had food ready for them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Lord Jesus",
+            "provision",
+            "them"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "We need not be curious about where this food came from.",
+          "modality": "exhortation",
+          "strength": "need not",
+          "referents": [
+            "We",
+            "this"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "We may take comfort in Christ's care for his disciples.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "we",
+            "Christ's care",
+            "his disciples"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "Although the fish were so numerous and so large, they lost none of them.",
+          "modality": "assertion",
+          "strength": "so many, and such great fishes",
+          "referents": [
+            "such great fishes",
+            "they",
+            "none"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "Although the fish were so numerous and so large, they did no damage to their net.",
+          "modality": "assertion",
+          "strength": "so many, and such great fishes",
+          "referents": [
+            "such great fishes",
+            "they",
+            "their net"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "The gospel net has caught multitudes.",
+          "modality": "assertion",
+          "strength": "multitudes",
+          "referents": [
+            "The net of the gospel",
+            "multitudes"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "Yet the gospel net is as strong as ever to bring souls to God.",
+          "modality": "assertion",
+          "strength": "as strong as ever",
+          "referents": [
+            "it",
+            "souls",
+            "God"
+          ],
+          "sentences": [
+            20
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1574,9 +2111,47 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "changed",
+      "idea": 3,
+      "detail": "“their ordinary way of life” broadens “common conversation” beyond ordinary social interaction.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "added",
+      "detail": "“their ordinary way of life” extends the recommendation for disciples to be together to ordinary life generally.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "4d4206efac8191d61de9762f788019b56cd9f7c3d909e9b6f363b808d78b83e8",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "changed",
+          "idea": 3,
+          "detail": "“their ordinary way of life” broadens “common conversation” beyond ordinary social interaction.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "added",
+          "detail": "“their ordinary way of life” extends the recommendation for disciples to be together to ordinary life generally.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "979cb60c4710ef9f1e79998a4b736b51cd6c548d37a30d032e8f2b0e083a0573",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1587,11 +2162,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T16:29:28.114Z"
   }

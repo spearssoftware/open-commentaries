@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.8.48-John.8.53",
+  "verifier": "gpt",
+  "type": "narrowed_group",
+  "packet_hash": "48e00c4289a08b7305976dfb9941a1e526f7ac72928641ac600679f337884abe",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 4,
+      "detail": "“all his disciples who do not seek their own” narrows the promise from all who do not seek their own honor to his disciples who do not seek it."
+    },
+    {
+      "type": "added",
+      "detail": "“his disciples” introduces a restriction on who receives the promise that Henry does not give."
+    }
+  ]
+}

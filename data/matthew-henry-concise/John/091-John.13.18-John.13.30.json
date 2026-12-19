@@ -316,6 +316,160 @@
         "lift up the heel against Him",
         "love darkness rather than light"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "67d4bd8fa5ae17258064ccbe8fca262a080674276aedf2f46751fec32b46f003",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Our Lord had often spoken of his own sufferings and death without showing as much distress as he now showed when he spoke of Judas.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "Our Lord",
+            "his own sufferings and death",
+            "he",
+            "Judas"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The sins of Christians grieve Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The sins of Christians",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We should not limit our attention to Judas.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "We",
+            "our attention",
+            "Judas"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The prophecy of his treachery may apply to all who receive God's mercies and respond to them with ingratitude.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "The prophecy of his treachery",
+            "all who partake of God's mercies",
+            "them"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Consider the unbeliever who looks at the Scriptures only to strip them of their authority and destroy their influence.",
+          "modality": "exhortation",
+          "strength": "only",
+          "referents": [
+            "the infidel",
+            "who",
+            "the Scriptures",
+            "their authority",
+            "their influence"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Consider the hypocrite who claims to believe the Scriptures but refuses to govern himself by them.",
+          "modality": "exhortation",
+          "strength": "will not",
+          "referents": [
+            "the hypocrite",
+            "who",
+            "the Scriptures",
+            "himself",
+            "them"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Consider the apostate who turns away from Christ for something worthless.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the apostate",
+            "who",
+            "Christ",
+            "a thing of naught"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "God's providence sustains mankind.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "mankind",
+            "God's providence"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "After eating bread with Him, mankind turn against Him!",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "mankind",
+            "Him"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Judas went out like someone tired of Jesus and his apostles.",
+          "modality": "assertion",
+          "strength": "as one",
+          "referents": [
+            "Judas",
+            "Jesus",
+            "his apostles"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Those whose deeds are evil love darkness more than light.",
+          "modality": "assertion",
+          "strength": "rather than",
+          "referents": [
+            "Those whose deeds are evil",
+            "darkness",
+            "light"
+          ],
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -634,8 +788,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "0295410fbc8542151894f4f94999d45d2ed78b84c16edf3307521cbd9f964853",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "2f3d38c31e7d3c1ffe138fe922e2ce0e9ad58fd5517186b5ee63c61c41bc22b0",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [
@@ -648,11 +812,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T04:54:20.384Z"
   }

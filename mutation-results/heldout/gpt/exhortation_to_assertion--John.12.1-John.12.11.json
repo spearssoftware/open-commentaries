@@ -1,0 +1,28 @@
+{
+  "item": "exhortation_to_assertion--John.12.1-John.12.11",
+  "verifier": "gpt",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "3f95f31a8e3d05217b08cf153900e179be644965fae77755b7710ee1052bd1cf",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 6,
+      "detail": "“God's Anointed is our Anointed” turns Henry's exhortation “should be” into an assertion of fact."
+    },
+    {
+      "type": "changed",
+      "idea": 7,
+      "detail": "“Our best desires” narrows “our best affections” to desires, losing the broader sense of love and devotion."
+    },
+    {
+      "type": "form_changed",
+      "idea": 19,
+      "detail": "“Since God has poured on him the oil of gladness above his fellows” converts Henry's rhetorical question into an asserted premise."
+    },
+    {
+      "type": "added",
+      "detail": "“God's Anointed is our Anointed” asserts that the relationship already exists, whereas Henry says it should exist."
+    }
+  ]
+}

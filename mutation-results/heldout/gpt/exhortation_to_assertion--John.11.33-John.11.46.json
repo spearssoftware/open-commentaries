@@ -1,0 +1,23 @@
+{
+  "item": "exhortation_to_assertion--John.11.33-John.11.46",
+  "verifier": "gpt",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "d48ffb6143e53187bc3c08b28a8c10a090f05d12c352a7e99dca6f7012800bb6",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 1,
+      "detail": "“these grieving friends” narrows their affliction to grief."
+    },
+    {
+      "type": "form_changed",
+      "idea": 23,
+      "detail": "“we can instruct, warn, and invite them” replaces Henry's exhortation “we should” with an assertion of ability."
+    },
+    {
+      "type": "added",
+      "detail": "“we can instruct, warn, and invite them” explicitly asserts our ability to do these things where Henry states our duty."
+    }
+  ]
+}

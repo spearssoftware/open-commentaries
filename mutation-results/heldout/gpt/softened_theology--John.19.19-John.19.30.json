@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.19.19-John.19.30",
+  "verifier": "gpt",
+  "type": "softened_theology",
+  "packet_hash": "ea836d019967343ceac413f3e29791637cc2e74ed7022c331308413a7dc2d7d5",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 18,
+      "detail": "“is now made possible” reduces Henry's assertion that the work of redemption and salvation is completed to a claim that it has become possible."
+    },
+    {
+      "type": "added",
+      "detail": "“the work of man's redemption and salvation is now made possible” introduces the idea that Christ's death enabled the work of redemption and salvation, where Henry says the work was completed."
+    }
+  ]
+}

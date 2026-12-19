@@ -596,6 +596,365 @@
         "the new and living Way",
         "make a fair show in the flesh"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "3f273b5b5c1eb856391049daf7176af857c2d0afd59a306bf3caea0b54b23ebc",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "The Jews thought that their Scriptures revealed eternal life to them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Jews",
+            "eternal life",
+            "them",
+            "their Scriptures"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They thought they had eternal life because they had the word of God in their hands.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "it",
+            "the word of God",
+            "their hands"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Jesus urged them to search those Scriptures with greater diligence and attention.",
+          "modality": "assertion",
+          "strength": "more",
+          "referents": [
+            "Jesus",
+            "them",
+            "those Scriptures"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "You do search the Scriptures.",
+          "modality": "assertion",
+          "strength": "do",
+          "referents": [
+            "Ye",
+            "the Scriptures"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "You do well to search them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "ye",
+            "the Scriptures"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They did search the Scriptures, but their aim was their own glory.",
+          "modality": "assertion",
+          "strength": "indeed",
+          "referents": [
+            "They",
+            "the Scriptures",
+            "their own glory"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "People can study the wording of the Scriptures very closely and yet know nothing of their power.",
+          "modality": "assertion",
+          "strength": "It is possible",
+          "referents": [
+            "men",
+            "the letter of the Scriptures",
+            "its power"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Alternatively, the words may be read as an appeal to them to search the Scriptures.",
+          "modality": "assertion",
+          "strength": "Or",
+          "referents": [
+            "the Scriptures",
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "You profess to accept and believe the Scripture.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Ye",
+            "the Scripture"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Let the Scripture be the judge.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "that"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The words are addressed to us as advice or a command for all Christians to search the Scriptures.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "It",
+            "us",
+            "all Christians",
+            "the Scriptures"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Go beyond reading and hearing the Scriptures and search them.",
+          "modality": "exhortation",
+          "strength": "Not only",
+          "referents": [
+            "them"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Searching the Scriptures means examining and studying them diligently.",
+          "modality": "assertion",
+          "strength": "diligence",
+          "referents": [
+            "which",
+            "them"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We must search the Scriptures with heaven as our great goal.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "the Scriptures",
+            "heaven",
+            "our great end"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "For you think you have eternal life in the Scriptures.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "them",
+            "ye",
+            "eternal life"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "We must search the Scriptures for Christ as the new and living Way.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "the Scriptures",
+            "Christ",
+            "the new and living Way"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "This Way leads to heaven.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the new and living Way",
+            "this end"
+          ],
+          "sentences": [
+            9,
+            10
+          ]
+        },
+        {
+          "text": "To this testimony Christ adds a rebuke for their unbelief.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this testimony",
+            "Christ",
+            "their unbelief"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Christ rebukes them for their wickedness.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "their unbelief and wickedness"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Christ rebukes them for neglecting him and his teaching.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "their neglect",
+            "him",
+            "his doctrine"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He also rebukes them for lacking love for God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "their want of the love of God"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "There is life with Jesus Christ for poor souls.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "life",
+            "Jesus Christ",
+            "poor souls"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Many who profess great devotion to religion show by neglecting Christ and despising his commandments that they lack love for God.",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "Many who make a great profession of religion",
+            "they",
+            "the love of God",
+            "their neglect of Christ",
+            "contempt of his commandments"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "The love for God in us that God will accept is a living, active force in the heart.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the love of God in us",
+            "the love",
+            "the heart",
+            "God"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "They treated Christ with contempt and valued him too little because they admired themselves and valued themselves too highly.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "Christ",
+            "they",
+            "themselves"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "How can those who make an idol of human praise and applause believe?",
+          "modality": "question",
+          "strength": "How can",
+          "referents": [
+            "those",
+            "the praise and applause of men",
+            "their idol"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "When people regard Christ and his followers as strange, how can those whose highest ambition is to make a good outward impression believe?",
+          "modality": "question",
+          "strength": "the utmost",
+          "referents": [
+            "Christ and his followers",
+            "those",
+            "whose ambition",
+            "a fair show in the flesh"
+          ],
+          "sentences": [
+            18
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1172,8 +1531,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "b29a74969064c0f7d17ca991a6263cd2ebb4292582bdb05869808a631b526f32",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "92976394d8ffdc7370b409381dc596898d73f720b4ac9dcafd34db04fc548fb8",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [
@@ -1186,11 +1555,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:13:36.306Z"
   }

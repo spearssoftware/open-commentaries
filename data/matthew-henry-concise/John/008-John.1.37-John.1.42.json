@@ -366,6 +366,191 @@
         "What seek ye?",
         "Now is the accepted time"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "13a9b08306e3e6664071ceedd8006decb36b5c46122b3a9a36d8b9fa9d8cecea",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ alone takes away sin.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "he",
+            "sin"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "That Christ alone takes away sin is the strongest and most persuasive reason for an awakened soul to follow him.",
+          "modality": "assertion",
+          "strength": "strongest and most prevailing",
+          "referents": [
+            "an awakened soul",
+            "Christ",
+            "he",
+            "sin"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Whatever communion there is between our souls and Christ, he starts the conversation.",
+          "modality": "assertion",
+          "strength": "Whatever",
+          "referents": [
+            "our souls",
+            "Christ",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He asked, “What are you looking for?”",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "He",
+            "ye"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "When we begin to follow him, we should all ask ourselves the question Jesus asked them.",
+          "modality": "exhortation",
+          "strength": "should all",
+          "referents": [
+            "Jesus",
+            "them",
+            "we",
+            "ourselves",
+            "Him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "What do we intend and desire?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "In following Christ, are we seeking God's favor and eternal life?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "we",
+            "the favour of God",
+            "eternal life"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He invites them to come without delay.",
+          "modality": "assertion",
+          "strength": "without delay",
+          "referents": [
+            "He",
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Now is the accepted time.",
+          "modality": "assertion",
+          "strength": "Now",
+          "referents": [
+            "the accepted time"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "It is good for us to be where Christ is, wherever that may be.",
+          "modality": "assertion",
+          "strength": "wherever it be",
+          "referents": [
+            "us",
+            "Christ"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We ought to work for the spiritual welfare of those related to us.",
+          "modality": "exhortation",
+          "strength": "ought",
+          "referents": [
+            "We",
+            "the spiritual welfare of those related to us"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We ought to try to bring them to him.",
+          "modality": "exhortation",
+          "strength": "ought",
+          "referents": [
+            "We",
+            "them",
+            "Him"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Those who come to Christ must come firmly resolved to remain faithful and constant to him, solid and steadfast like a stone.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those who come to Christ",
+            "him",
+            "a stone"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "It is by his grace that they remain firm and constant to him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his grace",
+            "they",
+            "him"
+          ],
+          "sentences": [
+            9
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -754,8 +939,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "91f02bed8b12385958a470ef7d03e28fa9d10c65cb73f16e63f29fad16d6eda6",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "1dd475d882b409f25c11eb291caf40ff6b0cd6cedcfdc0ea2196eb1bad584acf",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -766,11 +961,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T17:02:11.093Z"
   }

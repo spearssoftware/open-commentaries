@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.16.28-John.16.33",
+  "verifier": "gpt",
+  "type": "added_explanation",
+  "packet_hash": "fb33c183c09f4942e07a0629e3b183afc809ea315febc44b4fcbf91a27644c0e",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"for within hours they would be scattered and would leave him alone\" adds a prediction, a specific timeframe, and an explanation of the disciples' ignorance of their own weakness."
+    }
+  ]
+}

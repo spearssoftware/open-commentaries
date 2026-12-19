@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.10.31-John.10.38",
+  "verifier": "gpt",
+  "type": "pronoun_to_name",
+  "packet_hash": "978bd5a18625bd738ed80c19a5182d84fb145a09036089e5558559e69fcbe5ec",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 6,
+      "detail": "“the Father worked his miracles” resolves the original pronoun “he” to “the Father,” explicitly assigning the miracles to the Father."
+    },
+    {
+      "type": "added",
+      "detail": "“the Father worked his miracles” explicitly identifies the Father as the one who worked the miracles, where Henry uses “he.”"
+    }
+  ]
+}

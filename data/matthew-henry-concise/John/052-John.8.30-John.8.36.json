@@ -377,6 +377,264 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "cc320c89a5014f62ce6460a4ef4fbe999e6e286edeb0b6c1cd0259988f296a0d",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Our Lord's words had such power that many were convinced.",
+          "modality": "assertion",
+          "strength": "Such power",
+          "referents": [
+            "our Lord's words",
+            "many"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Many professed to believe in him.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "many",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He encouraged them to pay attention to his teaching despite all temptations to evil.",
+          "modality": "exhortation",
+          "strength": "notwithstanding all temptations to evil",
+          "referents": [
+            "He",
+            "them",
+            "his teaching"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He encouraged them to rely on his promises despite all temptations to evil.",
+          "modality": "exhortation",
+          "strength": "notwithstanding all temptations to evil",
+          "referents": [
+            "He",
+            "them",
+            "his promises"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He encouraged them to obey his commands despite all temptations to evil.",
+          "modality": "exhortation",
+          "strength": "notwithstanding all temptations to evil",
+          "referents": [
+            "He",
+            "them",
+            "his commands"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "If they did these things, they would truly be his disciples.",
+          "modality": "conditional",
+          "strength": "truly",
+          "referents": [
+            "they",
+            "his disciples"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "If they did these things, the teaching of his word and Spirit would show them where their hope and strength lay.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "they",
+            "his word and Spirit",
+            "their hope and strength"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ spoke of spiritual freedom.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "spiritual liberty"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Worldly hearts feel aggrieved only by things that trouble the body or disrupt their worldly affairs.",
+          "modality": "assertion",
+          "strength": "no other grievances than",
+          "referents": [
+            "carnal hearts",
+            "the body",
+            "their worldly affairs"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "If you talk to them about their freedom and property, they understand you very well.",
+          "modality": "conditional",
+          "strength": "very well",
+          "referents": [
+            "them",
+            "their liberty and property",
+            "they",
+            "you"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If you tell them about harm done to their lands or damage to their houses, they understand you very well.",
+          "modality": "conditional",
+          "strength": "very well",
+          "referents": [
+            "them",
+            "their lands",
+            "their houses",
+            "they",
+            "you"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If you speak to them about slavery to sin, captivity to Satan, and freedom through Christ, these things sound strange to them.",
+          "modality": "conditional",
+          "strength": "strange things",
+          "referents": [
+            "you",
+            "them",
+            "the bondage of sin",
+            "captivity to Satan",
+            "liberty by Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If you tell them about wrong done to their precious souls and the danger to their eternal welfare, these things sound strange to them.",
+          "modality": "conditional",
+          "strength": "precious",
+          "referents": [
+            "you",
+            "them",
+            "their precious souls",
+            "their eternal welfare"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Jesus plainly reminded them that anyone who practiced any sin was in fact a slave to that sin.",
+          "modality": "assertion",
+          "strength": "plainly, any, in fact",
+          "referents": [
+            "Jesus",
+            "them",
+            "the man who practised any sin",
+            "that sin"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Most of them were slaves to the sin they practiced.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "most of them",
+            "that sin"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "In the gospel Christ offers us freedom.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the gospel",
+            "us",
+            "freedom"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "He has the power to set us free.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "us"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Those whom Christ sets free are truly free.",
+          "modality": "assertion",
+          "strength": "really",
+          "referents": [
+            "those whom Christ makes free",
+            "Christ"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We often see people arguing about every kind of freedom while they are slaves to some sinful desire.",
+          "modality": "assertion",
+          "strength": "often, every kind",
+          "referents": [
+            "we",
+            "persons",
+            "liberty of every kind",
+            "they",
+            "some sinful lust"
+          ],
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -847,8 +1105,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "7382dabcb6d5415ff34191cb49f45974d3de50b29793721a3f6559a82ed9bb39",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "1fc36998e9e367786846460e7ae0fed6dab65ec36567b271d88fafa9d77856fb",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -859,11 +1127,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:37:15.186Z"
   }

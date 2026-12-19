@@ -255,6 +255,145 @@
       "quote_spans": [
         "Go, and sin no more"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "3860ad0ee0b13f0b3287d683ad77d2cdc13834e8402c01a7590af8cd976d3e61",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Once the fear and restraint are gone, those relieved of the punishment for sin are in danger of returning to sin unless divine grace dries up the source of sin.",
+          "modality": "warning",
+          "strength": "in danger of",
+          "referents": [
+            "Those eased of the punishment of sin",
+            "the terror and restraint",
+            "Divine grace",
+            "the fountain"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The misery from which believers have been healed warns us to sin no more, since we have felt the pain of sin.",
+          "modality": "warning",
+          "strength": "no more",
+          "referents": [
+            "The misery believers are made whole from",
+            "us",
+            "the smart of sin"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Every act of providence tells us to go and sin no more.",
+          "modality": "exhortation",
+          "strength": "every",
+          "referents": [
+            "every providence"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ saw the need to give this warning.",
+          "modality": "assertion",
+          "strength": "necessary",
+          "referents": [
+            "Christ",
+            "this caution"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "It is common for people to promise much when they are sick.",
+          "modality": "assertion",
+          "strength": "common",
+          "referents": [
+            "people"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "It is common for people to do only some of what they promised when they have just recovered.",
+          "modality": "assertion",
+          "strength": "common",
+          "referents": [
+            "people"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "It is common for people to forget all their promises after a while.",
+          "modality": "assertion",
+          "strength": "common",
+          "referents": [
+            "people"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ spoke of the wrath to come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the wrath to come"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Some wicked men have to suffer many hours, even weeks and years, of pain because of their unlawful indulgences.",
+          "modality": "assertion",
+          "strength": "many hours, nay, weeks and years",
+          "referents": [
+            "some wicked men",
+            "their unlawful indulgences"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The wrath to come is incomparably worse than that pain.",
+          "modality": "assertion",
+          "strength": "beyond compare worse",
+          "referents": [
+            "the wrath to come",
+            "the many hours, nay, weeks and years of pain"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If such afflictions are severe, how dreadful will the everlasting punishment of the wicked be!",
+          "modality": "conditional",
+          "strength": "how dreadful",
+          "referents": [
+            "such afflictions",
+            "the everlasting punishment of the wicked"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -605,9 +744,35 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "weakened",
+      "idea": 2,
+      "detail": "“are in danger of returning to sin” expresses risk, not certainty. The modern text faithfully preserves the original here. The ledger overstates Henry’s claim.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "23e2880272bde273ba60fc024a3efde2c9e84126d5854616df522eea189735fb",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "weakened",
+          "idea": 2,
+          "detail": "“are in danger of returning to sin” expresses risk, not certainty. The modern text faithfully preserves the original here. The ledger overstates Henry’s claim.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "7331fdcd8c552748577df2eba30c3791a2e151a7b62120a255ee7163d8453f71",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -618,11 +783,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:09:24.120Z"
   }

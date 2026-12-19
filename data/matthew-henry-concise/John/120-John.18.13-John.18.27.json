@@ -410,6 +410,229 @@
       "quote_spans": [
         "The beginning of sin is as the letting forth of water"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "0b80304e23629718a97e7c2b0cee73fed63fcfd17592749c5188a9a1ac454c5c",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Simon Peter denied his Master.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Simon Peter",
+            "his Master"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The details have been discussed in the comments on the other Gospels.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The particulars",
+            "the remarks on the other Gospels"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The beginning of sin is like letting water loose.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The beginning of sin",
+            "the letting forth of water"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The sin of lying produces many more sins.",
+          "modality": "assertion",
+          "strength": "fruitful",
+          "referents": [
+            "The sin of lying"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "One lie needs another to support it, and that lie in turn needs another.",
+          "modality": "assertion",
+          "strength": "needs",
+          "referents": [
+            "one lie",
+            "another",
+            "it",
+            "that",
+            "another"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "If the call to expose ourselves to danger is clear, we may hope that God will enable us to honor him.",
+          "modality": "conditional",
+          "strength": "may hope",
+          "referents": [
+            "a call to expose ourselves to danger",
+            "we",
+            "God",
+            "us",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If the call is not clear, we may fear that God will leave us to bring shame on ourselves.",
+          "modality": "conditional",
+          "strength": "may fear",
+          "referents": [
+            "it",
+            "we",
+            "God",
+            "us",
+            "ourselves"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "They said nothing about the miracles of Jesus.",
+          "modality": "assertion",
+          "strength": "nothing",
+          "referents": [
+            "They",
+            "the miracles of Jesus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He had done so much good through those miracles.",
+          "modality": "assertion",
+          "strength": "so much",
+          "referents": [
+            "he",
+            "the miracles of Jesus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Those miracles proved his teaching true.",
+          "modality": "assertion",
+          "strength": "proved",
+          "referents": [
+            "the miracles of Jesus",
+            "his doctrine"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "In this way, the enemies of Christ deliberately close their eyes to his truth while they argue against it.",
+          "modality": "assertion",
+          "strength": "wilfully",
+          "referents": [
+            "the enemies of Christ",
+            "they",
+            "his truth",
+            "their eyes",
+            "it"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "He appeals to those who heard him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "those who heard him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Christ's teaching may safely appeal to everyone who knows it.",
+          "modality": "assertion",
+          "strength": "may safely",
+          "referents": [
+            "The doctrine of Christ",
+            "all that know it"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Those who judge truthfully testify in favor of it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "those who judge in truth",
+            "it"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We must never let our resentment of wrongs done to us become heated.",
+          "modality": "exhortation",
+          "strength": "must never",
+          "referents": [
+            "Our resentment of injuries"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He reasoned with the man who wronged him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the man that did him the injury",
+            "him"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "We too may reason with someone who wrongs us.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "we",
+            "the man that did him the injury"
+          ],
+          "sentences": [
+            10
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -893,8 +1116,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "cba72481b8400338579b11e72f2b90600d29be74b52c5ef3bf8161085877a6d0",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "7ed35e67cf55990660c1ad1fd6c6d1121ca3962b06e4dddf02a7705db79ac5c1",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -905,11 +1138,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:53:32.643Z"
   }

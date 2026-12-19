@@ -296,6 +296,181 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "3e8431185e96d32dd293be462bf30bcb5a97c16a3e8d9cf85bc687300743f201",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "If we want to know these things for our good, we must pray for the teaching of the Holy Spirit.",
+          "modality": "conditional",
+          "strength": "must",
+          "referents": [
+            "we",
+            "these things",
+            "the teaching of the Holy Ghost"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "If we want to know these things for our good, we must depend on the teaching of the Holy Spirit.",
+          "modality": "conditional",
+          "strength": "must",
+          "referents": [
+            "we",
+            "these things",
+            "the teaching of the Holy Ghost"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "In this way we will be reminded of the words of Jesus.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "we",
+            "the words of Jesus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "In this way many difficulties that are not clear to others will be cleared up for us.",
+          "modality": "promise",
+          "strength": "many",
+          "referents": [
+            "many difficulties",
+            "others",
+            "we"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Spirit of grace is given to all the saints to remind them of what they have learned.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "all the saints",
+            "the Spirit of grace"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Through faith and prayer we should entrust him with keeping what we hear and know.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "we",
+            "him",
+            "what we hear and know"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Peace stands for all good.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Peace",
+            "all good"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ has left us everything that is really and truly good, everything promised to us as good.",
+          "modality": "assertion",
+          "strength": "all that is really and truly good, all the promised good",
+          "referents": [
+            "Christ",
+            "us",
+            "all that is really and truly good",
+            "all the promised good"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ has left us peace of mind that comes from our justification before God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "us",
+            "peace of mind",
+            "our justification before God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ calls this peace his own.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "Christ",
+            "his peace"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He calls it his peace because he himself is our Peace.",
+          "modality": "assertion",
+          "strength": "himself",
+          "referents": [
+            "he",
+            "his peace",
+            "our Peace"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The peace of God differs greatly from the peace of Pharisees or hypocrites.",
+          "modality": "assertion",
+          "strength": "widely",
+          "referents": [
+            "The peace of God",
+            "that of Pharisees or hypocrites"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The humbling and holy effects of God's peace show this difference.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The peace of God",
+            "that of Pharisees or hypocrites",
+            "its humbling and holy effects"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -643,8 +818,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "2cd91774a3a061539c432d19522e923cf598e84bf262fbe569aeea09dcadf52d",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "9f226f1fb6a7779efa6a468090f0d5c60824e0ab8629be233fe45417efbab56a",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -655,11 +840,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T05:00:32.017Z"
   }

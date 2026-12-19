@@ -78,6 +78,38 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "30646f77750845a1a25bb8694ebf2b945019d81e869043e5df3b382bf67cfa0e",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Verses 1–11 concern the Pharisees and the woman who committed adultery.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Pharisees",
+            "the adulteress"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Verses 12–59 concern Christ's discussion with the Pharisees.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the Pharisees"
+          ],
+          "sentences": [
+            1
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -255,8 +287,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "7cd58e066f2614b2d63bf01c5b00cb8f3d8fbc9225e5397b3610a123fee28457",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "89837994e34361e3dc0fb0ea73283223704040b2f42f6721eb1dc717f9357283",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -267,11 +309,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T20:41:39.045Z"
   }

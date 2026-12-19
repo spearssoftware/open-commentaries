@@ -163,6 +163,122 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "de2e456afb4c5953d9f431c3c92d96aa59c7ef16169497e8d76aad7e02d21019",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Before our gospel Passover, we must renew our repentance.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "our gospel passover",
+            "our repentance"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Many who were more devout than their neighbors spent some time in Jerusalem before the Passover voluntarily purifying themselves and engaging in religious exercises.",
+          "modality": "assertion",
+          "strength": "many, more devout than their neighbours",
+          "referents": [
+            "many",
+            "their neighbours",
+            "a voluntary purification",
+            "religious exercises",
+            "the passover",
+            "Jerusalem"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When we expect to meet God, we must prepare solemnly.",
+          "modality": "exhortation",
+          "strength": "must solemnly",
+          "referents": [
+            "we",
+            "God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "No human scheme can change God's purposes.",
+          "modality": "assertion",
+          "strength": "No devices of man can",
+          "referents": [
+            "devices of man",
+            "the purposes of God"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Hypocrites amuse themselves with outward forms and disputes.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "hypocrites",
+            "themselves",
+            "forms and disputes"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Worldly people pursue their own plans.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "worldly men",
+            "their own plans"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "While hypocrites and worldly people do these things, Jesus still directs all things for his own glory.",
+          "modality": "assertion",
+          "strength": "still",
+          "referents": [
+            "hypocrites",
+            "worldly men",
+            "Jesus",
+            "all things",
+            "his own glory"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "While hypocrites and worldly people do these things, Jesus still directs all things for the salvation of his people.",
+          "modality": "assertion",
+          "strength": "still",
+          "referents": [
+            "hypocrites",
+            "worldly men",
+            "Jesus",
+            "all things",
+            "the salvation of his people"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -387,8 +503,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "8d100d6761a40351f12a2ea06d4b912c0c495176784a2e1c28ffe0fd638f70e6",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "57248a7a01220cede08014590ad2f977e1a4c518853d763931087c5b6371e6aa",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -399,11 +525,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:20:24.694Z"
   }

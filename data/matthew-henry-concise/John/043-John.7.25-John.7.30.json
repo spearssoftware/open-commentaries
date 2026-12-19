@@ -183,6 +183,115 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "1a6f8d0234ec77fd460b44a9c2e7ad1d39f6aa1676ec16b508951bdf994c175c",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ proclaimed aloud that they were mistaken about where he came from.",
+          "modality": "assertion",
+          "strength": "aloud",
+          "referents": [
+            "Christ",
+            "they",
+            "his origin"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "God sent him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "God showed himself true to his promises.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "himself",
+            "his promises"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He declared that they did not know God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He claimed to have special knowledge of God.",
+          "modality": "assertion",
+          "strength": "peculiar",
+          "referents": [
+            "his",
+            "God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "This declaration and his claim to special knowledge angered the hearers.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This declaration",
+            "his claim to peculiar knowledge",
+            "the hearers"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They tried to seize him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "God can tie men's hands even when he does not change their hearts.",
+          "modality": "assertion",
+          "strength": "can",
+          "referents": [
+            "God",
+            "men's hands",
+            "he",
+            "their hearts"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -403,8 +512,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "ecb43be961808fc931b2a7f4fb83b981f19cb38e3c1ad4da17f7d65dc5b00fa7",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "7fb5bc8a495747d385a44e0ff5a035e891afb439f45c281c6de8201fcab1f155",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -415,11 +534,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T20:44:04.630Z"
   }

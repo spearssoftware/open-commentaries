@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.14.25-John.14.27",
+  "verifier": "gpt",
+  "type": "added_explanation",
+  "packet_hash": "23f6ac2a2988f1993db636e90689b8a09a442c103c04c08b43f0c43fecf85db9",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "“since true peace with God never leaves a person proud or careless” adds an absolute claim about the effects of true peace with God and introduces carelessness as a specific consequence it excludes."
+    }
+  ]
+}

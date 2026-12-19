@@ -408,6 +408,290 @@
       "quote_spans": [
         "the words which the Holy Ghost teaches"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "0dfc17f847bff496900f06acf59e164b93afe3b33f5dc100faa0b9986617aa3e",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Suffering, pain, and death will seem frightening even to an experienced Christian.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "Sufferings, pains, and death",
+            "the experienced Christian"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "In the hope of glorifying God, leaving a sinful world, and being with his Lord, he becomes ready to obey the Redeemer’s call.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "God",
+            "a sinful world",
+            "his Lord",
+            "the Redeemer's call"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "In that same hope, he becomes ready to follow Him through death to glory.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "Him",
+            "death",
+            "glory"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ wants his disciples to attend to their own duty.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his disciples",
+            "their own duty"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ wants his disciples to refrain from being curious about future events concerning either themselves or others.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his disciples",
+            "future events",
+            "themselves",
+            "others"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We tend to worry about many things that are no concern of ours.",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "Many things",
+            "we",
+            "us"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "It is no business of ours to meddle in other people’s affairs.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Other people's affairs",
+            "us"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We must work quietly.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We must mind our own business.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "our own business"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "People ask many questions out of curiosity about God’s plans and the state of the unseen world.",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "Many curious questions",
+            "the counsels of God",
+            "the state of the unseen world"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "About such questions we may ask, “What does this have to do with us?”",
+          "modality": "question",
+          "strength": "may",
+          "referents": [
+            "we",
+            "this",
+            "us"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If we attend to our duty to follow Christ, we will have no desire to meddle in matters that are no concern of ours.",
+          "modality": "conditional",
+          "strength": "shall",
+          "referents": [
+            "we",
+            "the duty of following Christ",
+            "that which does not belong to us"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "If we attend to our duty to follow Christ, we will have no time to meddle in matters that are no concern of ours.",
+          "modality": "conditional",
+          "strength": "shall",
+          "referents": [
+            "we",
+            "the duty of following Christ",
+            "that which does not belong to us"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "How little we can rely on any unwritten traditions!",
+          "modality": "warning",
+          "strength": "How little",
+          "referents": [
+            "any unwritten traditions"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Let Scripture interpret and explain itself.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the Scripture",
+            "itself"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "To a great extent, Scripture supplies its own evidence and proves itself.",
+          "modality": "assertion",
+          "strength": "in a great measure",
+          "referents": [
+            "it",
+            "its own evidence",
+            "itself"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "It is light.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "See how easily Christ’s word corrects such mistakes.",
+          "modality": "exhortation",
+          "strength": "easy",
+          "referents": [
+            "such mistakes",
+            "the word of Christ"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Scripture’s own language is the safest way to convey Scripture’s truth.",
+          "modality": "assertion",
+          "strength": "safest",
+          "referents": [
+            "Scripture language",
+            "Scripture truth"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "The words of Scripture are the words the Holy Spirit teaches.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Scripture language",
+            "the words which the Holy Ghost teaches"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Those who cannot agree on technical terms and how to apply them may still agree on the same words of Scripture.",
+          "modality": "assertion",
+          "strength": "may yet",
+          "referents": [
+            "Those who cannot agree in the same terms of art, and the application of them",
+            "the same Scripture terms"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Those who cannot agree on technical terms and how to apply them may still agree to love one another.",
+          "modality": "assertion",
+          "strength": "may yet",
+          "referents": [
+            "Those who cannot agree in the same terms of art, and the application of them",
+            "one another"
+          ],
+          "sentences": [
+            10
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -840,8 +1124,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "8f67b4d51ae67a46f8682124c8a4283f5373e7e6f1505ea9cf80a15b787a1341",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "dee4b299c077a0be906799e341a6f5d5dd8a10c65c4d0b48c6391f29aa430f4f",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -852,11 +1146,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T16:28:07.812Z"
   }

@@ -459,6 +459,299 @@
         "over all, God blessed for evermore",
         "the Light of the world"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "b7c591a641ee3c79482c58e3d3d43228b6bf235d905da6854ab5067cb7e39219",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Those who live in unbelief are ruined forever if they die in unbelief.",
+          "modality": "conditional",
+          "strength": "for ever",
+          "referents": [
+            "Those that live in unbelief",
+            "they"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Jews belonged to this present evil world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Jews",
+            "this present evil world"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Jesus had a heavenly and divine nature.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "a heavenly and Divine nature"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "As a result, his teaching, kingdom, and blessings would not suit their taste.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his doctrine, kingdom, and blessings",
+            "their taste"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The curse of the law is removed for all who submit to the grace of the gospel.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the curse of the law",
+            "all that submit to the grace of the gospel"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Only the teaching of Christ's grace is an argument powerful enough to turn us from sin to God.",
+          "modality": "assertion",
+          "strength": "Nothing but",
+          "referents": [
+            "the doctrine of Christ's grace",
+            "us",
+            "sin",
+            "God"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Only the Spirit of Christ's grace is an agent powerful enough to turn us from sin to God.",
+          "modality": "assertion",
+          "strength": "none but",
+          "referents": [
+            "the Spirit of Christ's grace",
+            "us",
+            "sin",
+            "God"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "That Spirit is given to work only on those who believe in Christ.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "that Spirit",
+            "those only who believe in Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "That teaching is given to work only on those who believe in Christ.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "that doctrine",
+            "those only who believe in Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Some ask, “Who is this Jesus?”",
+          "modality": "question",
+          "strength": "Some",
+          "referents": [
+            "Some",
+            "this Jesus"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "They admit that he was a prophet.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "him",
+            "a Prophet"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They admit that he was an excellent teacher.",
+          "modality": "assertion",
+          "strength": "excellent",
+          "referents": [
+            "They",
+            "him",
+            "an excellent Teacher"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They admit that he was even more than a created being.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "They",
+            "him",
+            "a creature"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They cannot acknowledge him as God over all, blessed forevermore.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "They",
+            "him",
+            "over all, God blessed for evermore"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Won't this be enough?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "this"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Jesus answers the question here.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "the question"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Does this honor him as the Father is honored?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "this",
+            "him",
+            "the Father"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Does this acknowledge that he is the Light of the world?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "this",
+            "his",
+            "the Light of the world"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Does this acknowledge that he is the Life of men?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "this",
+            "his",
+            "the Life of men"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Does this acknowledge that he is one with the Father?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "this",
+            "his",
+            "the Father"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Everyone will know, either through their conversion or in their condemnation, that he always said what pleased the Father, even when he claimed the highest honors for himself.",
+          "modality": "assertion",
+          "strength": "All shall know; always; even; highest",
+          "referents": [
+            "All",
+            "their conversion",
+            "their condemnation",
+            "he",
+            "the Father",
+            "the highest honours",
+            "himself"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Everyone will know, either through their conversion or in their condemnation, that he always did what pleased the Father, even when he claimed the highest honors for himself.",
+          "modality": "assertion",
+          "strength": "All shall know; always; even; highest",
+          "referents": [
+            "All",
+            "their conversion",
+            "their condemnation",
+            "he",
+            "the Father",
+            "the highest honours",
+            "himself"
+          ],
+          "sentences": [
+            10
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -928,8 +1221,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "3fe6ed1954e46d0124d8c069ee8ff6ea226c36c5b68e668651579676a02c6bec",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "031d2a649067f4a300086546a4138f3b487e53232693a423f28744566b8de5b3",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [
@@ -942,11 +1245,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:36:25.596Z"
   }

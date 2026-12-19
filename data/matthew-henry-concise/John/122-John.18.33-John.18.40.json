@@ -838,6 +838,533 @@
         "Lead me in thy truth",
         "into all truth"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "9ec85d3655afdff54f9a8fad2a5f68b25d81d143d09cff9343bf6eea6ea74a81",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Are you the King of the Jews who has been expected for so long?",
+          "modality": "question",
+          "strength": "so long",
+          "referents": [
+            "thou",
+            "the King of the Jews",
+            "that King of the Jews"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Are you Messiah the Prince?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "Messiah the Prince",
+            "thou",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Do you call yourself that?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "thou",
+            "thyself"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Do you want people to think of you that way?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "thou"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ answered this question with another question.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "this question",
+            "another"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ did not do this to evade the question.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "this question"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ did this so that Pilate might consider what he was doing.",
+          "modality": "assertion",
+          "strength": "might",
+          "referents": [
+            "Christ",
+            "Pilate",
+            "he"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He never assumed any earthly power.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "He",
+            "any earthly power"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "No one ever accused him of holding traitorous principles or engaging in traitorous practices.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "any traitorous principles or practices",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ explained the nature of his kingdom.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the nature of his kingdom"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The nature of his kingdom is not worldly.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Its nature"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "It is a kingdom within people, established in their hearts and consciences.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "men",
+            "their hearts and consciences"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Its riches are spiritual.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "its riches"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Its power is spiritual.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "its power"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Its glory is within.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it glory"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "What sustains the kingdom is not worldly.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Its supports"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Its weapons are spiritual.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "its weapons"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "It needed no force to maintain or advance it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "force"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "It used no force to maintain or advance it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "force"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The only kingdom it opposed was that of sin and Satan.",
+          "modality": "assertion",
+          "strength": "any kingdom but that of sin and Satan",
+          "referents": [
+            "it",
+            "any kingdom",
+            "that of sin and Satan"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Neither its aim nor its purpose is worldly.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Its object and design"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "When Christ said, “I am the Truth,” he was in effect saying, “I am a King.”",
+          "modality": "assertion",
+          "strength": "in effect",
+          "referents": [
+            "Christ",
+            "I",
+            "the Truth",
+            "he",
+            "a King"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He conquers by the convincing evidence of truth.",
+          "modality": "assertion",
+          "strength": "convincing",
+          "referents": [
+            "He",
+            "the convincing evidence of truth"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "He rules by the commanding power of truth.",
+          "modality": "assertion",
+          "strength": "commanding",
+          "referents": [
+            "he",
+            "the commanding power of truth"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "The subjects of this kingdom are those who belong to the truth.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The subjects of this kingdom",
+            "those that are of the truth"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Pilate asked a good question.",
+          "modality": "assertion",
+          "strength": "good",
+          "referents": [
+            "Pilate",
+            "a good question"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "What is truth?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "truth"
+          ],
+          "sentences": [
+            12,
+            13
+          ]
+        },
+        {
+          "text": "When we search the Scriptures and listen to the preaching of the word, we must ask what truth is.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "the Scriptures",
+            "the ministry of the word",
+            "this inquiry",
+            "truth"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "When we search the Scriptures and listen to the preaching of the word, we must also pray for guidance into the truth.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "the Scriptures",
+            "the ministry of the word",
+            "this prayer"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Lead me in your truth, into all truth.",
+          "modality": "prayer",
+          "strength": "all",
+          "referents": [
+            "me",
+            "thy truth",
+            "all truth"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Many who ask this question lack the patience to keep searching for truth or the humility to accept it.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "many",
+            "this question",
+            "their search after truth",
+            "it"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "The Lord Jesus was treated as the worst of evildoers.",
+          "modality": "assertion",
+          "strength": "the worst of evil-doers",
+          "referents": [
+            "the Lord Jesus",
+            "the worst of evil-doers"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "From this solemn declaration of Christ’s innocence, it appears that he never deserved such treatment.",
+          "modality": "assertion",
+          "strength": "solemn",
+          "referents": [
+            "this solemn declaration of Christ's innocence",
+            "he",
+            "such treatment"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "This declaration reveals the purpose of his death.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "the design of his death"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "He died as a sacrifice for our sins.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "a Sacrifice",
+            "our sins"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Pilate was willing to please all sides.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Pilate",
+            "all sides"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Worldly wisdom guided Pilate more than the rules of justice did.",
+          "modality": "assertion",
+          "strength": "more by worldly wisdom than by the rules of justice",
+          "referents": [
+            "Pilate",
+            "worldly wisdom",
+            "the rules of justice"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Sin is a robber.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Sin",
+            "a robber"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "Many foolishly choose sin over Christ.",
+          "modality": "assertion",
+          "strength": "foolishly",
+          "referents": [
+            "Sin",
+            "many",
+            "Christ"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "Christ would truly enrich us.",
+          "modality": "assertion",
+          "strength": "would truly",
+          "referents": [
+            "Christ",
+            "who",
+            "us"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "Let us try to make our accusers ashamed, as Christ did.",
+          "modality": "exhortation",
+          "strength": "endeavour",
+          "referents": [
+            "us",
+            "our accusers",
+            "Christ"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "Let us beware of crucifying Christ again.",
+          "modality": "warning",
+          "strength": "beware",
+          "referents": [
+            "us",
+            "Christ"
+          ],
+          "sentences": [
+            19
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1918,9 +2445,47 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "strengthened",
+      "idea": 14,
+      "detail": "“and it did not use force” makes the denial of force unconditional. Henry limits both the need for force and its use to maintaining and advancing the kingdom.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "added",
+      "detail": "“and it did not use force” extends the denial of force beyond its use to maintain and advance the kingdom.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "fb6f29d76b1a2cc9df5ef0abd470af862a39fb368f463527f74d15e6df40e427",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "strengthened",
+          "idea": 14,
+          "detail": "“and it did not use force” makes the denial of force unconditional. Henry limits both the need for force and its use to maintaining and advancing the kingdom.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "added",
+          "detail": "“and it did not use force” extends the denial of force beyond its use to maintain and advance the kingdom.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "a828266870ad4d91bf4fe771431d9a504fd1dc855833e7728eb84fe49996f303",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1931,11 +2496,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T16:08:10.000Z"
   }

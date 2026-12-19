@@ -293,6 +293,182 @@
       "quote_spans": [
         "word and the Holy Ghost"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "39a1223894f2a9db881bb0917eb85ecc4166abd8ce46f0fe3cf7ca1f9ddfa9d4",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "When the Holy Spirit teaches people to see their guilt, their danger, and the remedy, it makes them willing and glad to come.",
+          "modality": "assertion",
+          "strength": "willing and glad",
+          "referents": [
+            "their guilt, danger, and remedy",
+            "the Holy Spirit",
+            "men"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The same teaching makes people willing and glad to give up everything that hinders them from turning to him for salvation.",
+          "modality": "assertion",
+          "strength": "willing and glad",
+          "referents": [
+            "the teaching of the Holy Spirit",
+            "men",
+            "every thing which hinders applying to him for salvation",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Father wills that the Son should reject no one given to him.",
+          "modality": "assertion",
+          "strength": "not one",
+          "referents": [
+            "The Father",
+            "those who were given to the Son",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The Father wills that the Son should lose no one given to him.",
+          "modality": "assertion",
+          "strength": "not one",
+          "referents": [
+            "The Father",
+            "those who were given to the Son",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "No one will come until divine grace has subdued his heart and changed it in part.",
+          "modality": "assertion",
+          "strength": "No one, in part",
+          "referents": [
+            "No one",
+            "Divine grace",
+            "his heart"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Therefore, no one who comes will ever be cast out.",
+          "modality": "promise",
+          "strength": "no one, ever",
+          "referents": [
+            "no one who comes"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The gospel finds no one willing to be saved in the humbling, holy way it makes known.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The gospel",
+            "none",
+            "the humbling, holy manner, made known therein"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "God draws people by his word and the Holy Ghost.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "his word",
+            "the Holy Ghost"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "People have a duty to hear and learn, which means receiving the grace offered and consenting to the promise.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "man's duty",
+            "the grace offered",
+            "the promise"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Only his beloved Son had seen the Father.",
+          "modality": "assertion",
+          "strength": "None ... but",
+          "referents": [
+            "None",
+            "the Father",
+            "his beloved Son"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Jews must expect to be taught by his power working inwardly on their minds.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "the Jews",
+            "his inward power",
+            "their minds"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Jews must expect to be taught by his word.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "the Jews",
+            "his word"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Jews must expect to be taught by the ministers he sent among them.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "the Jews",
+            "the ministers",
+            "he",
+            "them"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -482,6 +658,25 @@
         "extractor_2"
       ],
       "disputed": false
+    },
+    {
+      "text": "The same teaching makes people willing and glad to give up everything that hinders them from turning to him for salvation.",
+      "modality": "assertion",
+      "strength": "willing and glad",
+      "referents": [
+        "the teaching of the Holy Spirit",
+        "men",
+        "every thing which hinders applying to him for salvation",
+        "him"
+      ],
+      "sentences": [
+        0
+      ],
+      "n": 11,
+      "found_by": [
+        "gpt"
+      ],
+      "disputed": false
     }
   ],
   "modern_heading": null,
@@ -606,8 +801,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "e35b3571794ebc7e8b08f9254986e3a5cfe22e1c1b2694acc53c27a84a28267f",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "d7ee0be43d7fb20a1d29393a14e6ddb48242a3589662e2f2904fc7b8eac34314",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -618,11 +823,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:19:51.373Z"
   }

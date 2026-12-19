@@ -1,0 +1,8 @@
+{
+  "item": "control--John.14.28-John.14.31",
+  "verifier": "gpt",
+  "type": null,
+  "packet_hash": "ea23d93447b908ddc9fd391509e41542b09a907934e232fb6bfaa6fbd5b98d66",
+  "role_version": "gpt-verify.v1",
+  "flags": []
+}

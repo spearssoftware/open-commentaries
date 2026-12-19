@@ -1,0 +1,14 @@
+{
+  "item": "question_to_statement--John.17.6-John.17.10",
+  "verifier": "gpt",
+  "type": "question_to_statement",
+  "packet_hash": "db0db6000ab359434de4e157a79497192992edcdf8244eae73939a3b38daf3d1",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 15,
+      "detail": "“You will keep them safe.” turns Henry’s rhetorical question into an affirmative declaration."
+    }
+  ]
+}

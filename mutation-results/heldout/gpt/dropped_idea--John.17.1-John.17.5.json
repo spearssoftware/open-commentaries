@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.17.1-John.17.5",
+  "verifier": "gpt",
+  "type": "dropped_idea",
+  "packet_hash": "af2561819a9f8e501d605b2e0d993cb35ce079194db2377ff35c21018e2bc7f9",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 8,
+      "detail": "The modern text proceeds directly from “despised the shame” to “In obtaining this glory he was fully satisfied,” omitting the assertion that this glory was the end of the sorrow of his soul."
+    }
+  ]
+}

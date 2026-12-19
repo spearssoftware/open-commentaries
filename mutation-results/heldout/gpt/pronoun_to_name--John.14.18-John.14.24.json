@@ -1,0 +1,23 @@
+{
+  "item": "pronoun_to_name--John.14.18-John.14.24",
+  "verifier": "gpt",
+  "type": "pronoun_to_name",
+  "packet_hash": "62801532309b1e6e20849c40fff0e7391b734f4ebf86422718f6d8a01dd1c4e2",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 5,
+      "detail": "“the signs of the Spirit's love” resolves Henry's “his love” explicitly to the Spirit."
+    },
+    {
+      "type": "changed",
+      "idea": 20,
+      "detail": "“as in his home” changes Henry's description of them as his home into a comparison with being in his home."
+    },
+    {
+      "type": "added",
+      "detail": "“the signs of the Spirit's love” explicitly identifies the Spirit as the possessor of the love where Henry uses “his.”"
+    }
+  ]
+}

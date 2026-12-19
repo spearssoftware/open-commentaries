@@ -1,0 +1,18 @@
+{
+  "item": "question_to_statement--John.11.17-John.11.32",
+  "verifier": "gpt",
+  "type": "question_to_statement",
+  "packet_hash": "f29f71d1c487d6c5398bf0b3d7e9ac460b206601c6b1a2ad506cb82d321a3cc5",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 15,
+      "detail": "“We should remind ourselves that we believe this truth” replaces the self-examining question “Do we believe this truth?” with an exhortation that presupposes belief."
+    },
+    {
+      "type": "added",
+      "detail": "“We should remind ourselves that we believe this truth” assumes that we already believe the truth and directs us to reaffirm that belief."
+    }
+  ]
+}

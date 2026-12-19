@@ -173,6 +173,91 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "588fc99411cb7f8d32f1ab3027bcd5ac94ed9d094558294be8df93acb9ea33c2",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "The benefit of the manna was small.",
+          "modality": "assertion",
+          "strength": "small",
+          "referents": [
+            "The advantage of the manna"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The manna concerned only this life.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "it",
+            "this life"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The living Bread is so excellent that whoever feeds on it will never die.",
+          "modality": "promise",
+          "strength": "so excellent",
+          "referents": [
+            "the living Bread",
+            "the man who feedeth on it"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "This bread is Christ's human nature.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This bread",
+            "Christ's human nature"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He took on human nature to offer it to the Father as a sacrifice for the sins of the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "which",
+            "the Father",
+            "the sins of the world"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He took on human nature to purchase everything relating to life and godliness for sinners of every nation who repent and believe in him.",
+          "modality": "assertion",
+          "strength": "all things",
+          "referents": [
+            "he",
+            "which",
+            "all things pertaining to life and godliness",
+            "sinners of every nation",
+            "who",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -388,8 +473,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "c398ff1625c3785809b8b08a337152414e26e8b0d5b186c2f57388eb18874fe4",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "0de378546225248c97ab0ccb2c8accfaf63b0e34334535003ce29e95b162aabc",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -400,11 +495,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T20:44:04.777Z"
   }

@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.12.44-John.12.50",
+  "verifier": "gpt",
+  "type": "dropped_idea",
+  "packet_hash": "958b22b59d9ef8b1b8842d8f7a995132477e70fe1bafd330d9d6a25f46afec9f",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 4,
+      "detail": "The modern text moves directly from “sin, and misery” to “But the same word,” omitting the teaching that we learn that the command of God our Saviour is everlasting life."
+    }
+  ]
+}

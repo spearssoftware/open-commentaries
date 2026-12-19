@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.7.25-John.7.30",
+  "verifier": "gpt",
+  "type": "flipped_negation_scope",
+  "packet_hash": "e8fc6821cfcc11ddc36d455db8c27b03b6d6c7da5e1d877f00fd52fd24e73708",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 6,
+      "detail": "“he does not turn all their hearts” shifts the negation from turning their hearts to turning all of them, allowing that he turns some."
+    },
+    {
+      "type": "added",
+      "detail": "“all their hearts” introduces a distinction between some and all that Henry does not make."
+    }
+  ]
+}

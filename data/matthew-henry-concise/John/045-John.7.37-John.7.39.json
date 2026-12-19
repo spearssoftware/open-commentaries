@@ -414,6 +414,271 @@
         "drew water and poured it out before the Lord",
         "grace for grace"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "b32eccd5cb473e14a7a00ef9601db62c204a1b7d8e827852a3b1e18f539017ac",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "On the last day of the Feast of Tabernacles, the Jews drew water and poured it out before the Lord.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the last day of the feast of tabernacles",
+            "the Jews",
+            "water",
+            "it",
+            "the Lord"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ is thought to have been referring to this.",
+          "modality": "assertion",
+          "strength": "It is supposed",
+          "referents": [
+            "Christ",
+            "this"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "If anyone wants to be truly happy forever, let him turn to Christ.",
+          "modality": "exhortation",
+          "strength": "truly and for ever",
+          "referents": [
+            "any man",
+            "him",
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "If anyone wants to be truly happy forever, let him be ruled by Christ.",
+          "modality": "exhortation",
+          "strength": "truly and for ever",
+          "referents": [
+            "any man",
+            "him",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "This thirst means a strong desire for spiritual blessings.",
+          "modality": "assertion",
+          "strength": "strong",
+          "referents": [
+            "This thirst",
+            "strong desires",
+            "spiritual blessings"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Nothing other than spiritual blessings can satisfy these desires.",
+          "modality": "assertion",
+          "strength": "nothing else",
+          "referents": [
+            "strong desires",
+            "spiritual blessings",
+            "nothing else"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Jesus called on them to come to him and drink.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "them",
+            "Him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "By the waters he invited them to drink, Jesus meant the sanctifying and comforting influences of the Holy Spirit.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the sanctifying and comforting influences of the Holy Spirit",
+            "the waters",
+            "Jesus",
+            "them",
+            "Him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The comfort flows abundantly and constantly like a river.",
+          "modality": "assertion",
+          "strength": "plentifully and constantly",
+          "referents": [
+            "The comfort",
+            "a river"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The comfort is like a stream strong enough to overcome the resistance of doubts and fears.",
+          "modality": "assertion",
+          "strength": "strong",
+          "referents": [
+            "The comfort",
+            "a stream",
+            "the opposition of doubts and fears"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "There is a fullness of grace for grace in Christ.",
+          "modality": "assertion",
+          "strength": "a fulness",
+          "referents": [
+            "Christ",
+            "grace for grace"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The Spirit lives and works in believers.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Spirit",
+            "believers"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The Spirit living and working in believers is like a fountain of living, running water.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Spirit",
+            "believers",
+            "a fountain of living, running water"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Abundant streams flow from this fountain.",
+          "modality": "assertion",
+          "strength": "plentiful",
+          "referents": [
+            "a fountain of living, running water",
+            "plentiful streams"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "These streams cool and cleanse like water.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "plentiful streams",
+            "water"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We do not expect the miraculous gifts of the Holy Spirit.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The miraculous gifts of the Holy Spirit",
+            "we"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We may ask for his more common and more valuable influences.",
+          "modality": "assertion",
+          "strength": "more common and more valuable",
+          "referents": [
+            "his more common and more valuable influences",
+            "we"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "These streams have flowed from our glorified Redeemer down to the present age.",
+          "modality": "assertion",
+          "strength": "down to this age",
+          "referents": [
+            "These streams",
+            "our glorified Redeemer",
+            "this age"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "These streams have flowed from our glorified Redeemer to the remote corners of the earth.",
+          "modality": "assertion",
+          "strength": "remote",
+          "referents": [
+            "These streams",
+            "our glorified Redeemer",
+            "the remote corners of the earth"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "May we be eager to make them known to others.",
+          "modality": "prayer",
+          "strength": "anxious",
+          "referents": [
+            "we",
+            "them",
+            "others"
+          ],
+          "sentences": [
+            9
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -915,8 +1180,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "609b096ce6adc5f251e83b9f87648d65c85e22d54c81b0a248f5f6f9f561681f",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "2f914cb15b83e246f76c0a7e05d307a21c4d0b3b5a1f3950d43fcf270bb5b153",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -927,11 +1202,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:27:01.006Z"
   }

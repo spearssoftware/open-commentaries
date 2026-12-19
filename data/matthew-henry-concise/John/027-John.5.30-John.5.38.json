@@ -251,6 +251,146 @@
         "power of the Holy Ghost",
         "this is the beloved Son, in whom the Father is well pleased"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "eb2c6c67a1273ec7e005215468e1a9265962603052f3d664e1422c0022ced8dc",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Our Lord returns to his declaration that the Father and the Son agree completely.",
+          "modality": "assertion",
+          "strength": "entire",
+          "referents": [
+            "Our Lord",
+            "the Father",
+            "the Son"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Our Lord declared himself to be the Son of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "himself",
+            "the Son of God"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He had greater testimony than John's.",
+          "modality": "assertion",
+          "strength": "higher",
+          "referents": [
+            "He",
+            "John"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His works bore witness to everything he had said.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "his works",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The divine word had no lasting place in their hearts because they refused to believe in the one the Father had sent.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "the Divine word",
+            "their hearts",
+            "they",
+            "Him",
+            "the Father"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The Father had sent him in keeping with his ancient promises.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Father",
+            "Him",
+            "his ancient promises"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The power of the Holy Ghost accompanies the voice of God and makes it effective in converting sinners.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The voice of God",
+            "the power of the Holy Ghost",
+            "sinners"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The voice of God still proclaims that this is the beloved Son.",
+          "modality": "assertion",
+          "strength": "still",
+          "referents": [
+            "The voice of God",
+            "this",
+            "the beloved Son"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The Father is well pleased with the beloved Son.",
+          "modality": "assertion",
+          "strength": "well",
+          "referents": [
+            "the Father",
+            "the beloved Son"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "When people's hearts are full of pride, ambition, and love of the world, there is no room for the word of God to remain in them.",
+          "modality": "conditional",
+          "strength": "full of, no room",
+          "referents": [
+            "the hearts of men",
+            "pride",
+            "ambition",
+            "the love of the world",
+            "the word of God",
+            "them"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -527,8 +667,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "c2c102a9352d708023d97f312312029b481f2bf29866af0fe2546f0f23168de6",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "ce95f129dbeefde0f6a686fb6ef062ec89095026462166c24473ca0d535e35b1",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -539,11 +689,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:12:31.732Z"
   }

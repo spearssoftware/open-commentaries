@@ -120,6 +120,70 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "087fb10f125587a873356a775d7ec97f429ef1cc7f7305a44437d607023738e4",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ was condemned.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ was crucified.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ was on the cross.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the cross"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His side was pierced.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His side"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Jesus was buried.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -304,8 +368,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "ce1014afea55a6fcc5f360f646a35ee18d2188a1af1c0e8c5667adb651798329",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "30f11c34efdc2949a3c4ce8841ec5a47d5ba4472f8d598c46665c0b13ec5da5d",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -316,11 +390,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:56:29.102Z"
   }

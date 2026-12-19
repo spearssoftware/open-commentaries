@@ -2666,6 +2666,1620 @@
         "lie down in sorrow",
         "Depart from me, I know you not, ye workers of iniquity?"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "6a63e6ab6acda2da66f0c161089af5aaad97d3cf2fd9e41feba66dc49b0586be",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Nicodemus was afraid or ashamed to be seen with Christ, so he came at night.",
+          "modality": "assertion",
+          "strength": "or",
+          "referents": [
+            "Nicodemus",
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "When religion is out of fashion, there are many people like Nicodemus.",
+          "modality": "conditional",
+          "strength": "many",
+          "referents": [
+            "religion",
+            "many Nicodemites"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Jesus welcomed him even though he came at night.",
+          "modality": "assertion",
+          "strength": "though",
+          "referents": [
+            "he",
+            "Jesus",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "By welcoming him, Jesus taught us to encourage good beginnings, however weak they are.",
+          "modality": "exhortation",
+          "strength": "although weak",
+          "referents": [
+            "Jesus",
+            "us",
+            "good beginnings"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Though he came at night on this occasion, he later acknowledged Christ publicly.",
+          "modality": "assertion",
+          "strength": "though",
+          "referents": [
+            "he",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Though he was a ruler, he did not discuss affairs of state with Christ.",
+          "modality": "assertion",
+          "strength": "though",
+          "referents": [
+            "He",
+            "Christ",
+            "state affairs",
+            "a ruler"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He went straight to the concerns of his own soul and its salvation in his conversation with Christ.",
+          "modality": "assertion",
+          "strength": "at once",
+          "referents": [
+            "He",
+            "Christ",
+            "his own soul",
+            "its salvation"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Our Saviour spoke about why regeneration, or the new birth, is necessary and what it is.",
+          "modality": "assertion",
+          "strength": "necessity",
+          "referents": [
+            "Our Saviour",
+            "regeneration or the new birth"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Our Saviour immediately directed Nicodemus to the source of holiness in the heart.",
+          "modality": "assertion",
+          "strength": "at once",
+          "referents": [
+            "Our Saviour",
+            "Nicodemus",
+            "the source of holiness of the heart"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Birth is the beginning of life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Birth",
+            "life"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "To be born again is to begin life anew, as people who have lived very badly or to little purpose do.",
+          "modality": "assertion",
+          "strength": "much amiss, or to little purpose",
+          "referents": [
+            "to be born again",
+            "those who have lived much amiss, or to little purpose"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We must have a new nature.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "a new nature"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We must have new principles.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "new principles"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We must have new affections.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "new affections"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We must have new aims.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "new aims"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "By our first birth we were corrupt, formed in sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our first birth",
+            "we",
+            "sin"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We must therefore be made new creatures.",
+          "modality": "assertion",
+          "strength": "must",
+          "referents": [
+            "we",
+            "new creatures"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "No stronger expression could have been chosen to describe so great and remarkable a change in our state and character.",
+          "modality": "assertion",
+          "strength": "No stronger expression could have been chosen",
+          "referents": [
+            "a great and most remarkable change of state and character"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "We must be entirely different from what we were before.",
+          "modality": "assertion",
+          "strength": "must be entirely different",
+          "referents": [
+            "We",
+            "what we were before"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "What begins to exist at any given time is not and cannot be the same as what existed before.",
+          "modality": "assertion",
+          "strength": "is not, and cannot be",
+          "referents": [
+            "that which begins to be at any time",
+            "that which was before"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "The new birth comes from heaven.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This new birth",
+            "heaven"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "The new birth leads toward heaven.",
+          "modality": "assertion",
+          "strength": "tendency",
+          "referents": [
+            "its",
+            "heaven"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "The new birth is a great change in a sinner's heart brought about by the power of the Holy Spirit.",
+          "modality": "assertion",
+          "strength": "great",
+          "referents": [
+            "It",
+            "the heart of a sinner",
+            "the power of the Holy Spirit"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "The new birth means that something is done in us and for us that we cannot do for ourselves.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "It",
+            "us",
+            "we",
+            "ourselves"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Something is wrong, and through it a life begins that will last forever.",
+          "modality": "assertion",
+          "strength": "shall last for ever",
+          "referents": [
+            "Something",
+            "such a life"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Without the new birth we cannot expect any benefit from Christ.",
+          "modality": "assertion",
+          "strength": "cannot otherwise expect any benefit",
+          "referents": [
+            "We",
+            "Christ"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "The new birth is necessary for our happiness both now and in the life to come.",
+          "modality": "assertion",
+          "strength": "necessary",
+          "referents": [
+            "it",
+            "our happiness here and hereafter"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "Nicodemus misunderstood Christ's words, as though the only way to regenerate and reshape an immortal soul were to remake the body.",
+          "modality": "assertion",
+          "strength": "as if there had been no other way",
+          "referents": [
+            "Christ",
+            "Nicodemus",
+            "an immortal soul",
+            "the body"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "He admitted his ignorance.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "his ignorance"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "His admission shows a desire to learn more.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "which",
+            "a desire to be better informed"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "The Lord Jesus then explained it further.",
+          "modality": "assertion",
+          "strength": "further",
+          "referents": [
+            "It",
+            "the Lord Jesus"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "He showed who brings about this blessed change.",
+          "modality": "assertion",
+          "strength": "blessed",
+          "referents": [
+            "He",
+            "the Author of this blessed change"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "No wisdom or power of our own brings about this change.",
+          "modality": "assertion",
+          "strength": "not wrought by any",
+          "referents": [
+            "It",
+            "any wisdom or power of our own"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "The power of the blessed Spirit brings about this change.",
+          "modality": "assertion",
+          "strength": "blessed",
+          "referents": [
+            "It",
+            "the power of the blessed Spirit"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "We are formed in sin, which makes a change in our nature necessary.",
+          "modality": "assertion",
+          "strength": "necessary",
+          "referents": [
+            "We",
+            "iniquity",
+            "our nature"
+          ],
+          "sentences": [
+            21
+          ]
+        },
+        {
+          "text": "We should not be amazed at this.",
+          "modality": "exhortation",
+          "strength": "are not to",
+          "referents": [
+            "We",
+            "this"
+          ],
+          "sentences": [
+            22
+          ]
+        },
+        {
+          "text": "When we consider God's holiness, the corruption of our nature and the happiness set before us, we will see nothing strange in the great emphasis placed on this change.",
+          "modality": "conditional",
+          "strength": "shall not think it strange",
+          "referents": [
+            "we",
+            "the holiness of God",
+            "the depravity of our nature",
+            "the happiness set before us",
+            "this"
+          ],
+          "sentences": [
+            22
+          ]
+        },
+        {
+          "text": "The Holy Spirit's work of regeneration is compared to water.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The regenerating work of the Holy Spirit",
+            "water"
+          ],
+          "sentences": [
+            23
+          ]
+        },
+        {
+          "text": "Christ probably also had the ordinance of baptism in mind.",
+          "modality": "assertion",
+          "strength": "probable",
+          "referents": [
+            "Christ",
+            "the ordinance of baptism"
+          ],
+          "sentences": [
+            24
+          ]
+        },
+        {
+          "text": "This does not mean that everyone who is baptized is saved.",
+          "modality": "assertion",
+          "strength": "Not that all those",
+          "referents": [
+            "all those, and those only, that are baptized"
+          ],
+          "sentences": [
+            25
+          ]
+        },
+        {
+          "text": "This does not mean that only those who are baptized are saved.",
+          "modality": "assertion",
+          "strength": "those only",
+          "referents": [
+            "those only, that are baptized"
+          ],
+          "sentences": [
+            25
+          ]
+        },
+        {
+          "text": "The Spirit brings about the new birth.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "that new birth",
+            "the Spirit"
+          ],
+          "sentences": [
+            25
+          ]
+        },
+        {
+          "text": "Baptism signifies the new birth.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "that new birth",
+            "baptism"
+          ],
+          "sentences": [
+            25
+          ]
+        },
+        {
+          "text": "Without that new birth, no one will be a subject of the kingdom of heaven.",
+          "modality": "warning",
+          "strength": "none shall",
+          "referents": [
+            "that new birth",
+            "none",
+            "the kingdom of heaven"
+          ],
+          "sentences": [
+            25
+          ]
+        },
+        {
+          "text": "The same word means both the wind and the Spirit.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "The same word",
+            "the wind",
+            "the Spirit"
+          ],
+          "sentences": [
+            26
+          ]
+        },
+        {
+          "text": "As far as we are concerned, the wind blows wherever it pleases.",
+          "modality": "assertion",
+          "strength": "for us",
+          "referents": [
+            "The wind",
+            "it",
+            "us"
+          ],
+          "sentences": [
+            27
+          ]
+        },
+        {
+          "text": "God directs the wind.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "it"
+          ],
+          "sentences": [
+            27
+          ]
+        },
+        {
+          "text": "The Spirit sends his influences wherever and whenever he pleases, to whomever he pleases and to whatever extent he pleases.",
+          "modality": "assertion",
+          "strength": "where, and when, on whom, and in what measure and degree, he pleases",
+          "referents": [
+            "The Spirit",
+            "his influences",
+            "he"
+          ],
+          "sentences": [
+            28
+          ]
+        },
+        {
+          "text": "The causes of this work are hidden.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the causes"
+          ],
+          "sentences": [
+            29
+          ]
+        },
+        {
+          "text": "The effects are plain when the soul is brought to mourn over sin and long for Christ.",
+          "modality": "conditional",
+          "strength": "plain",
+          "referents": [
+            "the effects",
+            "the soul",
+            "sin",
+            "Christ"
+          ],
+          "sentences": [
+            29
+          ]
+        },
+        {
+          "text": "It seems that Christ's statement of the doctrine of regeneration and its necessity made it no clearer to Nicodemus.",
+          "modality": "assertion",
+          "strength": "it should seem",
+          "referents": [
+            "Christ's stating of the doctrine and the necessity of regeneration",
+            "it",
+            "Nicodemus"
+          ],
+          "sentences": [
+            30
+          ]
+        },
+        {
+          "text": "The things of God's Spirit seem foolish to the natural man.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the things of the Spirit of God",
+            "the natural man"
+          ],
+          "sentences": [
+            31
+          ]
+        },
+        {
+          "text": "Many people think that what they cannot believe cannot be proved.",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "Many",
+            "they",
+            "that",
+            "which"
+          ],
+          "sentences": [
+            32
+          ]
+        },
+        {
+          "text": "Christ's teaching about gospel truths in verses 11–13 shows the foolishness of those who treat these things as strange.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's discourse of gospel truths",
+            "those who make these things strange unto them"
+          ],
+          "sentences": [
+            33
+          ]
+        },
+        {
+          "text": "Christ's teaching encourages us to search out these gospel truths.",
+          "modality": "exhortation",
+          "strength": "recommends",
+          "referents": [
+            "it",
+            "us",
+            "them"
+          ],
+          "sentences": [
+            33
+          ]
+        },
+        {
+          "text": "Jesus Christ is fully able to reveal God's will to us.",
+          "modality": "assertion",
+          "strength": "every way able",
+          "referents": [
+            "Jesus Christ",
+            "the will of God",
+            "us"
+          ],
+          "sentences": [
+            34
+          ]
+        },
+        {
+          "text": "He came down from heaven and yet is in heaven.",
+          "modality": "assertion",
+          "strength": "yet",
+          "referents": [
+            "he",
+            "heaven"
+          ],
+          "sentences": [
+            34
+          ]
+        },
+        {
+          "text": "Here we see Christ's two distinct natures in one person.",
+          "modality": "assertion",
+          "strength": "distinct",
+          "referents": [
+            "We",
+            "Christ's two distinct natures in one person"
+          ],
+          "sentences": [
+            35
+          ]
+        },
+        {
+          "text": "Even while he is the Son of man, he is in heaven.",
+          "modality": "assertion",
+          "strength": "yet",
+          "referents": [
+            "he",
+            "the Son of man",
+            "heaven"
+          ],
+          "sentences": [
+            35
+          ]
+        },
+        {
+          "text": "God is the one who is.",
+          "modality": "assertion",
+          "strength": "HE THAT IS",
+          "referents": [
+            "God",
+            "HE THAT IS"
+          ],
+          "sentences": [
+            36
+          ]
+        },
+        {
+          "text": "Heaven is the dwelling place of his holiness.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "heaven",
+            "his holiness"
+          ],
+          "sentences": [
+            36
+          ]
+        },
+        {
+          "text": "Knowledge of this must come from above.",
+          "modality": "assertion",
+          "strength": "must",
+          "referents": [
+            "The knowledge of this"
+          ],
+          "sentences": [
+            37
+          ]
+        },
+        {
+          "text": "This knowledge can be received only by faith.",
+          "modality": "assertion",
+          "strength": "by faith alone",
+          "referents": [
+            "The knowledge of this",
+            "faith"
+          ],
+          "sentences": [
+            37
+          ]
+        },
+        {
+          "text": "Jesus Christ came to save us by healing us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus Christ",
+            "us"
+          ],
+          "sentences": [
+            38
+          ]
+        },
+        {
+          "text": "In the same way, the Israelites bitten by fiery serpents were healed and lived by looking up at the bronze serpent.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the children of Israel",
+            "fiery serpents",
+            "the brazen serpent"
+          ],
+          "sentences": [
+            38
+          ]
+        },
+        {
+          "text": "Notice in this how deadly and destructive sin is.",
+          "modality": "exhortation",
+          "strength": "deadly and destructive",
+          "referents": [
+            "this",
+            "sin"
+          ],
+          "sentences": [
+            39
+          ]
+        },
+        {
+          "text": "Ask those whose consciences have awakened and sinners who are damned.",
+          "modality": "exhortation",
+          "strength": "Ask awakened consciences, ask damned sinners",
+          "referents": [
+            "awakened consciences",
+            "damned sinners"
+          ],
+          "sentences": [
+            40
+          ]
+        },
+        {
+          "text": "They will tell you that however attractive sin's temptations may be, in the end sin bites like a serpent.",
+          "modality": "warning",
+          "strength": "how charming soever",
+          "referents": [
+            "they",
+            "you",
+            "the allurements of sin",
+            "it",
+            "a serpent"
+          ],
+          "sentences": [
+            40
+          ]
+        },
+        {
+          "text": "Look at the powerful remedy for this fatal disease.",
+          "modality": "exhortation",
+          "strength": "powerful",
+          "referents": [
+            "the powerful remedy",
+            "this fatal malady"
+          ],
+          "sentences": [
+            41
+          ]
+        },
+        {
+          "text": "The gospel plainly presents Christ to us.",
+          "modality": "assertion",
+          "strength": "plainly",
+          "referents": [
+            "Christ",
+            "us",
+            "the gospel"
+          ],
+          "sentences": [
+            42
+          ]
+        },
+        {
+          "text": "The one we offended is our peace.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He whom we offended",
+            "our Peace"
+          ],
+          "sentences": [
+            43
+          ]
+        },
+        {
+          "text": "We seek the cure by believing.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the way of applying for a cure",
+            "believing"
+          ],
+          "sentences": [
+            43
+          ]
+        },
+        {
+          "text": "If people take either their disease of sin or Christ's way of curing it so lightly that they refuse to receive Christ on his own terms, they are responsible for their own ruin.",
+          "modality": "conditional",
+          "strength": "so far slight",
+          "referents": [
+            "any",
+            "their disease by sin",
+            "the method of cure by Christ",
+            "Christ",
+            "his own terms",
+            "their ruin",
+            "their own heads"
+          ],
+          "sentences": [
+            44
+          ]
+        },
+        {
+          "text": "He has said to look and be saved, to look and live.",
+          "modality": "exhortation",
+          "strength": "Look and be saved, look and live",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            45
+          ]
+        },
+        {
+          "text": "Look up in faith to Christ crucified.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the eyes of your faith",
+            "Christ crucified"
+          ],
+          "sentences": [
+            45
+          ]
+        },
+        {
+          "text": "Until we have the grace to do this, we will not be cured.",
+          "modality": "warning",
+          "strength": "until",
+          "referents": [
+            "we",
+            "grace",
+            "this"
+          ],
+          "sentences": [
+            46
+          ]
+        },
+        {
+          "text": "Until then, we remain wounded by Satan's stings and in a dying state.",
+          "modality": "warning",
+          "strength": "still",
+          "referents": [
+            "we",
+            "the stings of Satan",
+            "a dying state"
+          ],
+          "sentences": [
+            46
+          ]
+        },
+        {
+          "text": "Jesus Christ came to save us by pardoning us so that we might escape the death sentence of the law.",
+          "modality": "assertion",
+          "strength": "might not",
+          "referents": [
+            "Jesus Christ",
+            "us",
+            "we",
+            "the sentence of the law"
+          ],
+          "sentences": [
+            47
+          ]
+        },
+        {
+          "text": "This is the gospel, truly good news.",
+          "modality": "assertion",
+          "strength": "indeed",
+          "referents": [
+            "gospel",
+            "good news"
+          ],
+          "sentences": [
+            48
+          ]
+        },
+        {
+          "text": "Here we see God's love in giving his Son for the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God's love",
+            "his Son",
+            "the world"
+          ],
+          "sentences": [
+            49
+          ]
+        },
+        {
+          "text": "God loved the world so truly and so richly.",
+          "modality": "assertion",
+          "strength": "so really, so richly",
+          "referents": [
+            "God",
+            "the world"
+          ],
+          "sentences": [
+            50
+          ]
+        },
+        {
+          "text": "Look and marvel that the great God should love such a worthless world.",
+          "modality": "exhortation",
+          "strength": "great",
+          "referents": [
+            "the great God",
+            "such a worthless world"
+          ],
+          "sentences": [
+            51
+          ]
+        },
+        {
+          "text": "The great duty of the gospel is to believe in Jesus Christ.",
+          "modality": "assertion",
+          "strength": "great",
+          "referents": [
+            "the great gospel duty",
+            "Jesus Christ"
+          ],
+          "sentences": [
+            52
+          ]
+        },
+        {
+          "text": "God has given him to be our Prophet, Priest and King.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "him",
+            "our Prophet, Priest, and King"
+          ],
+          "sentences": [
+            53
+          ]
+        },
+        {
+          "text": "We must therefore surrender ourselves to him to be ruled, taught and saved by him.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "ourselves",
+            "him"
+          ],
+          "sentences": [
+            53
+          ]
+        },
+        {
+          "text": "The great benefit of the gospel is that whoever believes in Christ will not perish.",
+          "modality": "promise",
+          "strength": "whoever",
+          "referents": [
+            "the great gospel benefit",
+            "whoever believes in Christ"
+          ],
+          "sentences": [
+            54
+          ]
+        },
+        {
+          "text": "Whoever believes in Christ will have everlasting life.",
+          "modality": "promise",
+          "strength": "shall have everlasting life",
+          "referents": [
+            "whoever believes in Christ",
+            "everlasting life"
+          ],
+          "sentences": [
+            54
+          ]
+        },
+        {
+          "text": "God was in Christ reconciling the world to himself and thereby saving it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "Christ",
+            "the world",
+            "himself",
+            "it"
+          ],
+          "sentences": [
+            55
+          ]
+        },
+        {
+          "text": "The world could be saved only through him. There is no salvation in anyone else.",
+          "modality": "assertion",
+          "strength": "could not be saved, but through him",
+          "referents": [
+            "It",
+            "him",
+            "any other"
+          ],
+          "sentences": [
+            56
+          ]
+        },
+        {
+          "text": "All this shows the happiness of true believers.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "all this",
+            "the happiness of true believers"
+          ],
+          "sentences": [
+            57
+          ]
+        },
+        {
+          "text": "Whoever believes in Christ is not condemned.",
+          "modality": "assertion",
+          "strength": "not condemned",
+          "referents": [
+            "he that believeth in Christ"
+          ],
+          "sentences": [
+            57
+          ]
+        },
+        {
+          "text": "Even if he has been a great sinner, he is spared the treatment his sins deserve.",
+          "modality": "assertion",
+          "strength": "Though he has been a great sinner",
+          "referents": [
+            "he",
+            "his sins"
+          ],
+          "sentences": [
+            58
+          ]
+        },
+        {
+          "text": "How great the sin of unbelievers is!",
+          "modality": "assertion",
+          "strength": "How great",
+          "referents": [
+            "the sin of unbelievers"
+          ],
+          "sentences": [
+            59
+          ]
+        },
+        {
+          "text": "God sent the one dearest to himself to save us.",
+          "modality": "assertion",
+          "strength": "dearest",
+          "referents": [
+            "God",
+            "One",
+            "us",
+            "himself"
+          ],
+          "sentences": [
+            60
+          ]
+        },
+        {
+          "text": "Shouldn't he be dearest to us?",
+          "modality": "question",
+          "strength": "dearest",
+          "referents": [
+            "he",
+            "us"
+          ],
+          "sentences": [
+            60
+          ]
+        },
+        {
+          "text": "How great the misery of unbelievers is!",
+          "modality": "assertion",
+          "strength": "How great",
+          "referents": [
+            "the misery of unbelievers"
+          ],
+          "sentences": [
+            61
+          ]
+        },
+        {
+          "text": "They are already condemned. Their condemnation is present now.",
+          "modality": "assertion",
+          "strength": "already",
+          "referents": [
+            "they",
+            "a present condemnation"
+          ],
+          "sentences": [
+            61
+          ]
+        },
+        {
+          "text": "Their condemnation is certain.",
+          "modality": "assertion",
+          "strength": "certain",
+          "referents": [
+            "a certain condemnation"
+          ],
+          "sentences": [
+            61
+          ]
+        },
+        {
+          "text": "God's wrath now takes hold of them.",
+          "modality": "assertion",
+          "strength": "now",
+          "referents": [
+            "The wrath of God",
+            "them"
+          ],
+          "sentences": [
+            62
+          ]
+        },
+        {
+          "text": "Their own hearts condemn them.",
+          "modality": "assertion",
+          "strength": "own",
+          "referents": [
+            "their own hearts",
+            "them"
+          ],
+          "sentences": [
+            62
+          ]
+        },
+        {
+          "text": "There is also a condemnation based on their previous guilt.",
+          "modality": "assertion",
+          "strength": "also",
+          "referents": [
+            "a condemnation",
+            "their former guilt"
+          ],
+          "sentences": [
+            63
+          ]
+        },
+        {
+          "text": "They are liable under the law for all their sins because they have no share through faith in the pardon offered in the gospel.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "they",
+            "the law",
+            "all their sins",
+            "faith",
+            "the gospel pardon"
+          ],
+          "sentences": [
+            63
+          ]
+        },
+        {
+          "text": "Unbelief is a sin against the remedy.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Unbelief",
+            "the remedy"
+          ],
+          "sentences": [
+            64
+          ]
+        },
+        {
+          "text": "Unbelief springs from the hostility of the human heart toward God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "It",
+            "the enmity of the heart of man to God"
+          ],
+          "sentences": [
+            65
+          ]
+        },
+        {
+          "text": "Unbelief springs from love of sin in some form.",
+          "modality": "assertion",
+          "strength": "in some form",
+          "referents": [
+            "It",
+            "love of sin in some form"
+          ],
+          "sentences": [
+            65
+          ]
+        },
+        {
+          "text": "Read also the fate of those who refused to know Christ.",
+          "modality": "exhortation",
+          "strength": "also",
+          "referents": [
+            "the doom of those that would not know Christ"
+          ],
+          "sentences": [
+            66
+          ]
+        },
+        {
+          "text": "Sinful deeds are deeds of darkness.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Sinful works",
+            "works of darkness"
+          ],
+          "sentences": [
+            67
+          ]
+        },
+        {
+          "text": "The wicked world stays as far from this light as possible for fear that its deeds will be exposed and rebuked.",
+          "modality": "assertion",
+          "strength": "as far from this light as they can",
+          "referents": [
+            "The wicked world",
+            "this light",
+            "they",
+            "their deeds"
+          ],
+          "sentences": [
+            68
+          ]
+        },
+        {
+          "text": "People hate Christ because they love sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "sin"
+          ],
+          "sentences": [
+            69
+          ]
+        },
+        {
+          "text": "If they had not hated the knowledge that saves, they would not be content to remain in the ignorance that condemns them.",
+          "modality": "conditional",
+          "strength": "would not",
+          "referents": [
+            "they",
+            "saving knowledge",
+            "condemning ignorance"
+          ],
+          "sentences": [
+            70
+          ]
+        },
+        {
+          "text": "Renewed hearts welcome this light.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "renewed hearts",
+            "this light"
+          ],
+          "sentences": [
+            71
+          ]
+        },
+        {
+          "text": "A good man acts truthfully and sincerely in everything he does.",
+          "modality": "assertion",
+          "strength": "in all he does",
+          "referents": [
+            "A good man",
+            "he"
+          ],
+          "sentences": [
+            72
+          ]
+        },
+        {
+          "text": "He wants to know God's will.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the will of God"
+          ],
+          "sentences": [
+            73
+          ]
+        },
+        {
+          "text": "He wants to do God's will even when it goes against his own worldly interests.",
+          "modality": "assertion",
+          "strength": "though against his own worldly interest",
+          "referents": [
+            "He",
+            "it",
+            "his own worldly interest"
+          ],
+          "sentences": [
+            73
+          ]
+        },
+        {
+          "text": "His whole character and conduct have changed.",
+          "modality": "assertion",
+          "strength": "whole",
+          "referents": [
+            "his whole character and conduct"
+          ],
+          "sentences": [
+            74
+          ]
+        },
+        {
+          "text": "The Holy Spirit has poured the love of God into his heart.",
+          "modality": "assertion",
+          "strength": "shed abroad",
+          "referents": [
+            "The love of God",
+            "his heart",
+            "the Holy Ghost"
+          ],
+          "sentences": [
+            75
+          ]
+        },
+        {
+          "text": "The love of God has become the guiding principle that governs his actions.",
+          "modality": "assertion",
+          "strength": "commanding",
+          "referents": [
+            "The love of God",
+            "his actions"
+          ],
+          "sentences": [
+            75
+          ]
+        },
+        {
+          "text": "As long as he remains burdened with unforgiven guilt, he can feel little besides a slave's fear of God.",
+          "modality": "conditional",
+          "strength": "So long as",
+          "referents": [
+            "he",
+            "a load of unforgiven guilt",
+            "slavish fear of God"
+          ],
+          "sentences": [
+            76
+          ]
+        },
+        {
+          "text": "When his doubts are removed and he sees the righteous basis of this forgiveness, he rests on it as his own.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "his doubts",
+            "he",
+            "the righteous ground whereon this forgiveness is built",
+            "it"
+          ],
+          "sentences": [
+            76
+          ]
+        },
+        {
+          "text": "When his doubts are removed and he sees the righteous basis of this forgiveness, genuine love unites him to God.",
+          "modality": "conditional",
+          "strength": "unfeigned",
+          "referents": [
+            "his doubts",
+            "he",
+            "the righteous ground whereon this forgiveness is built",
+            "God",
+            "unfeigned love"
+          ],
+          "sentences": [
+            76
+          ]
+        },
+        {
+          "text": "Our works are good when God's will is their rule and God's glory is their aim.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "Our works",
+            "the will of God",
+            "the glory of God"
+          ],
+          "sentences": [
+            77
+          ]
+        },
+        {
+          "text": "Our works are good when we do them in his strength and for his sake.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "Our works",
+            "they",
+            "his strength",
+            "his sake"
+          ],
+          "sentences": [
+            77
+          ]
+        },
+        {
+          "text": "Our works are good when we do them for him and not for people.",
+          "modality": "conditional",
+          "strength": "to him, and not to men",
+          "referents": [
+            "Our works",
+            "they",
+            "him",
+            "men"
+          ],
+          "sentences": [
+            77
+          ]
+        },
+        {
+          "text": "The world strongly dislikes the subject of regeneration, or the new birth.",
+          "modality": "assertion",
+          "strength": "very averse",
+          "referents": [
+            "Regeneration, or the new birth",
+            "the world"
+          ],
+          "sentences": [
+            78
+          ]
+        },
+        {
+          "text": "The new birth is the great concern compared with which everything else is trivial.",
+          "modality": "assertion",
+          "strength": "the grand concern, in comparison with which every thing else is but trifling",
+          "referents": [
+            "it",
+            "the grand concern",
+            "every thing else"
+          ],
+          "sentences": [
+            78
+          ]
+        },
+        {
+          "text": "What good is it to have plenty of food and a variety of clothes if we are not born again?",
+          "modality": "question",
+          "strength": "in plenty",
+          "referents": [
+            "we",
+            "food",
+            "variety of raiment"
+          ],
+          "sentences": [
+            79
+          ]
+        },
+        {
+          "text": "What good are these things if, after a few days and nights of thoughtless merriment, bodily pleasure and wild living, we die in our sins and lie down in sorrow?",
+          "modality": "question",
+          "strength": "a few mornings and evenings",
+          "referents": [
+            "we",
+            "food",
+            "variety of raiment",
+            "unthinking mirth, carnal pleasure, and riot",
+            "our sins",
+            "sorrow"
+          ],
+          "sentences": [
+            79
+          ]
+        },
+        {
+          "text": "What good is it to be fully capable of fulfilling our roles in life in every other respect if in the end we hear the Supreme Judge say, “Depart from me. I do not know you, you who practice wickedness”?",
+          "modality": "question",
+          "strength": "well able",
+          "referents": [
+            "we",
+            "our parts in life",
+            "the Supreme Judge",
+            "me",
+            "I",
+            "you",
+            "ye workers of iniquity"
+          ],
+          "sentences": [
+            80
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -6807,9 +8421,35 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "changed",
+      "idea": 13,
+      "detail": "“New desires” narrows “new affections,” which encompasses feelings and attachments as well as desires.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "57c01da3dda0e52684761438f6d28611d9b8bc1b9292ec174b62889b8eece2a3",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "changed",
+          "idea": 13,
+          "detail": "“New desires” narrows “new affections,” which encompasses feelings and attachments as well as desires.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "c7ec8c4196f4d631aecb38822ec0df8f1e644cc2a81276a7925833ba0a40fa8a",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [
@@ -6822,11 +8462,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T17:41:09.306Z"
   }

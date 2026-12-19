@@ -1,0 +1,18 @@
+{
+  "item": "exhortation_to_assertion--John.8.1-John.8.11",
+  "verifier": "gpt",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "fb9a37e22ccd27392ce3271110df36d72b1375db4dbd31d0d9465c78b019a582",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 13,
+      "detail": "“we do not leave our own work” turns Henry's exhortation “we should not leave our own work” into an assertion about what we actually do."
+    },
+    {
+      "type": "added",
+      "detail": "“we do not leave our own work to take on ourselves what we are not called to do” asserts that we already follow Henry's instruction."
+    }
+  ]
+}

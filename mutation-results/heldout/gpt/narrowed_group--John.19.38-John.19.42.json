@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.19.38-John.19.42",
+  "verifier": "gpt",
+  "type": "narrowed_group",
+  "packet_hash": "f7895fb34ba830fa24e2e8797a2e473670de60bb21e409c12906b65f7478e30a",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 4,
+      "detail": "“people of wealth and standing who are fit to do it” narrows the group from anyone fit to do the work to people with wealth and social standing."
+    },
+    {
+      "type": "added",
+      "detail": "“people of wealth and standing” introduces wealth and social standing into Henry’s general assertion about God's ability to find suitable people for his work."
+    }
+  ]
+}

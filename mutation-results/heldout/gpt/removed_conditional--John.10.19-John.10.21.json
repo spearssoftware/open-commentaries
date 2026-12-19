@@ -1,0 +1,23 @@
+{
+  "item": "removed_conditional--John.10.19-John.10.21",
+  "verifier": "gpt",
+  "type": "removed_conditional",
+  "packet_hash": "261b4d2145ae6400e63695bf835abc6ef346026cd47ac6b0281291ef67e432f9",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 4,
+      "detail": "“will bring bad names on us” turns Henry’s conditional possibility into a definite prediction and removes the condition governing “let us not pay attention to it.”"
+    },
+    {
+      "type": "changed",
+      "idea": 5,
+      "detail": "“but remember that our Master was reproached in the same way before us” retains the exhortation but loses the governing condition because “will bring bad names on us” replaces “If.”"
+    },
+    {
+      "type": "added",
+      "detail": "“Our zeal and earnestness in the cause of Christ, especially in the blessed work of bringing his sheep into his fold, will bring bad names on us” adds a definite prediction that Henry presents only as a possibility."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.9.35-John.9.38",
+  "verifier": "gpt",
+  "type": "added_explanation",
+  "packet_hash": "d09d008cd77b5d64c73644f2a2dbfae0aa10352c5bd6d8275505215ddf7fce84",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "“since worship given to any creature is idolatry” adds a theological explanation for why God alone is to be worshipped."
+    }
+  ]
+}

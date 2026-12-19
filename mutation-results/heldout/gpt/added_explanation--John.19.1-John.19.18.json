@@ -1,0 +1,18 @@
+{
+  "item": "added_explanation--John.19.1-John.19.18",
+  "verifier": "gpt",
+  "type": "added_explanation",
+  "packet_hash": "9a6cb927e5635d93811d4ebd745a6c583cd2cb8727eb630a5f7b494a89bbaaf5",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 22,
+      "detail": "“everyone with faith to look at Christ Jesus” restricts the group to those with faith, whereas this ledger reading applies to everyone and specifies looking with faith. The original wording also permits the reading recorded in idea 3."
+    },
+    {
+      "type": "added",
+      "detail": "“just as the goat that bore the people's sins was sent away outside the camp” introduces a comparison between Christ being led out and the sending away of the sin-bearing goat that Henry does not make here."
+    }
+  ]
+}

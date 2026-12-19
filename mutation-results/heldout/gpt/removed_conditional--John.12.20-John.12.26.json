@@ -1,0 +1,14 @@
+{
+  "item": "removed_conditional--John.12.20-John.12.26",
+  "verifier": "gpt",
+  "type": "removed_conditional",
+  "packet_hash": "17bc9c728038b593b7bff8275fd420cd607d7cabf6c740811326983fd3c4b9d8",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 7,
+      "detail": "“but no sinner of the human race could have been saved” omits “then,” leaving the dependence on the preceding hypothetical implicit."
+    }
+  ]
+}

@@ -460,6 +460,280 @@
         "Go, and sin no more",
         "Go then, and sin no more"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "91cfd299aa76b7e952f0b57d2fc3182a0e2e07d13de31f01fcf5411369acb637",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ found no fault with the law.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the law"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ did not excuse the prisoner's guilt.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the prisoner's guilt"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He did not approve of the Pharisees' pretended zeal.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the pretended zeal of the Pharisees"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Those who judge others yet do the same thing condemn themselves.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Those",
+            "others"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "All who are called in any way to point out the faults of others have a special duty to watch themselves.",
+          "modality": "exhortation",
+          "strength": "All who are any way called; especially",
+          "referents": [
+            "All who are any way called to blame the faults of others",
+            "themselves"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "All who are called in any way to point out the faults of others have a special duty to keep themselves pure.",
+          "modality": "exhortation",
+          "strength": "All who are any way called; especially",
+          "referents": [
+            "All who are any way called to blame the faults of others",
+            "themselves"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "In this matter Christ devoted himself to the great work he came into the world to do, bringing sinners to repentance.",
+          "modality": "assertion",
+          "strength": "great",
+          "referents": [
+            "Christ",
+            "the great work",
+            "he",
+            "the world",
+            "sinners"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He did not come to destroy sinners.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "sinners"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He came to save sinners.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "sinners"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He aimed to bring the accused to repentance by showing her his mercy.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the accused",
+            "her",
+            "his mercy"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He also aimed to bring the prosecutors to repentance by showing them their sins.",
+          "modality": "assertion",
+          "strength": "also",
+          "referents": [
+            "He",
+            "the prosecutors",
+            "them",
+            "their sins"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "They intended to trap him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He sought to convince them of their sins.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "them",
+            "their sins"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He sought to convert them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He declined to interfere with the magistrate's duties.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the magistrate's office"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Many crimes deserve far more severe punishment than they receive.",
+          "modality": "assertion",
+          "strength": "Many; far more severe",
+          "referents": [
+            "Many crimes",
+            "punishment",
+            "they"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We should not leave our own work to take on work we are not called to do.",
+          "modality": "exhortation",
+          "strength": "should not",
+          "referents": [
+            "we",
+            "our own work",
+            "ourselves",
+            "that upon ourselves to which we are not called"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "When Christ sent her away, he warned her to go and sin no more.",
+          "modality": "warning",
+          "strength": "no more",
+          "referents": [
+            "Christ",
+            "her"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Those who help save a criminal's life should help save the criminal's soul by giving the same warning.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "Those who help to save the life of a criminal",
+            "the soul",
+            "the same caution"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Those whom Christ does not condemn are truly happy.",
+          "modality": "assertion",
+          "strength": "truly",
+          "referents": [
+            "Those",
+            "whom",
+            "Christ"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Christ's kindness in forgiving our past sins should move us to go and sin no more.",
+          "modality": "exhortation",
+          "strength": "should prevail with us; no more",
+          "referents": [
+            "Christ's favour to us",
+            "the forgiveness of past sins",
+            "us"
+          ],
+          "sentences": [
+            10
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1051,8 +1325,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "eb1c15e0e8fbac679f1110f7fa433de3295857c72730a33b123a4e802f95f94e",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "ba8aec44274bf0dc7dfeeeee197979037442235b45a15ea4c9f2a6e19dd42797",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1063,11 +1347,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:30:00.019Z"
   }

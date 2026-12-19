@@ -227,6 +227,169 @@
         "making himself equal with God",
         "all men might honour the Son, as they honour the Father"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "ae0620be8cdf1dc21c6239fec78d57bec91ac859cc2f330033ac1b9658c8ed38",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "The divine power of the miracle proved that Jesus was the Son of God.",
+          "modality": "assertion",
+          "strength": "proved",
+          "referents": [
+            "The Divine power of the miracle",
+            "Jesus",
+            "the Son of God"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He declared that he worked with his Father as he saw fit.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "his Father"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He declared that he worked like his Father as he saw fit.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "his Father"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "These ancient enemies of Christ understood him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "These ancient enemies of Christ",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "They became more violent.",
+          "modality": "assertion",
+          "strength": "more",
+          "referents": [
+            "These ancient enemies of Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "They accused him of breaking the Sabbath.",
+          "modality": "assertion",
+          "strength": "not only",
+          "referents": [
+            "These ancient enemies of Christ",
+            "him",
+            "sabbath-breaking"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "They also accused him of blasphemy for calling God his own Father and making himself equal with God.",
+          "modality": "assertion",
+          "strength": "not only with sabbath-breaking, but blasphemy",
+          "referents": [
+            "These ancient enemies of Christ",
+            "him",
+            "blasphemy",
+            "God",
+            "his own Father",
+            "himself"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "All things are entrusted to the Son now.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "all things",
+            "the Son"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "All things are entrusted to the Son at the final judgment.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "all things",
+            "the final judgment",
+            "the Son"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The express purpose of entrusting all things to the Son is that everyone might honour the Son as they honour the Father.",
+          "modality": "assertion",
+          "strength": "purposely",
+          "referents": [
+            "all things",
+            "the Son",
+            "all men",
+            "they",
+            "the Father"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Everyone who fails to honour the Son in this way fails to honour the Father who sent him, whatever he may think or claim.",
+          "modality": "assertion",
+          "strength": "every one, whatever he may think or pretend",
+          "referents": [
+            "every one who does not thus honour the Son",
+            "he",
+            "the Father",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The Father sent him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Father",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -557,9 +720,47 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "changed",
+      "idea": 3,
+      "detail": "“These long-standing enemies of Christ” interprets “ancient” as describing the duration of their hostility, whereas the original may describe enemies who lived long ago.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "added",
+      "detail": "“These long-standing enemies of Christ” specifies that their hostility had persisted for a long time, resolving an ambiguity in “ancient.”",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "ed3c3431bf5ea49a7c1c69d625bf5be93c19d75165f0d0fd482eb6795bf11f58",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "changed",
+          "idea": 3,
+          "detail": "“These long-standing enemies of Christ” interprets “ancient” as describing the duration of their hostility, whereas the original may describe enemies who lived long ago.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "added",
+          "detail": "“These long-standing enemies of Christ” specifies that their hostility had persisted for a long time, resolving an ambiguity in “ancient.”",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "b949a784228879972fd33d99b2908c289e45e8c1da6f51ed4301c047f55ae90e",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -570,11 +771,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T20:52:09.860Z"
   }

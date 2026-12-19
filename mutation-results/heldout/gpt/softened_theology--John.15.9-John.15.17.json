@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.15.9-John.15.17",
+  "verifier": "gpt",
+  "type": "softened_theology",
+  "packet_hash": "a1e7b685ad405efceee7c75f175328a62921879e85ab01505922e4dd28a1c863",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 8,
+      "detail": "“We would find it harder to remain in it” replaces the definite consequence that we would not remain in that love for long with mere increased difficulty."
+    },
+    {
+      "type": "added",
+      "detail": "“We would find it harder to remain in it” introduces a claim about increased difficulty that Henry does not make."
+    }
+  ]
+}

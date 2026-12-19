@@ -1,0 +1,18 @@
+{
+  "item": "removed_conditional--John.13.31-John.13.35",
+  "verifier": "gpt",
+  "type": "removed_conditional",
+  "packet_hash": "c3ee705d178c248e86b6372c0f1d2cc509b9d1d10418a416c470821737f59f09",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 5,
+      "detail": "“but we will follow him later” drops the condition “if we truly believe in him,” making the promise unconditional."
+    },
+    {
+      "type": "added",
+      "detail": "“but we will follow him later” gives an unconditional assurance that the original makes conditional on truly believing in him."
+    }
+  ]
+}

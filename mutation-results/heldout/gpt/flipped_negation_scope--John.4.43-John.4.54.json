@@ -1,0 +1,14 @@
+{
+  "item": "flipped_negation_scope--John.4.43-John.4.54",
+  "verifier": "gpt",
+  "type": "flipped_negation_scope",
+  "packet_hash": "12e768e8b75fa84208f4c1305fda395ec8e7c9222ca2de12c5574a6ca76ccff9",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 2,
+      "detail": "“Not all honours and titles are protection” leaves open the possibility that some offer protection. Henry categorically denies that honours and titles provide security from sickness and death."
+    }
+  ]
+}

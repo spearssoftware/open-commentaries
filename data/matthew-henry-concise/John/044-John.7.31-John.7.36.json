@@ -230,6 +230,174 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "b2084cb632cebdf01dedc12eccebfa2d987f64f0b591cef1efa666bd3f7a0fd6",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "What Jesus said convinced many that he was the Messiah.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "The discourses of Jesus",
+            "many",
+            "he",
+            "the Messiah"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They lacked the courage to acknowledge it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "it"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Those who are in the world but do not belong to it are therefore hated by it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "those who are in the world, but not of it",
+            "it"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Those who are in the world but do not belong to it are therefore weary of it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "those who are in the world, but not of it",
+            "it"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "It comforts them that they will not be in the world forever.",
+          "modality": "assertion",
+          "strength": "not ... always",
+          "referents": [
+            "those who are in the world, but not of it",
+            "they",
+            "it"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "It comforts them that they will not be in the world long.",
+          "modality": "assertion",
+          "strength": "not ... long",
+          "referents": [
+            "those who are in the world, but not of it",
+            "they",
+            "it"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Our days are evil.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our days"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Because our days are evil, it is good that they are few.",
+          "modality": "assertion",
+          "strength": "few",
+          "referents": [
+            "Our days",
+            "they"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The days of life and of grace do not last long.",
+          "modality": "assertion",
+          "strength": "do not last long",
+          "referents": [
+            "The days of life and of grace"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Sinners now despise the help they will be glad to have when they are in misery.",
+          "modality": "assertion",
+          "strength": "now",
+          "referents": [
+            "sinners",
+            "the help",
+            "they"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "When sinners are in misery, they will be glad to have the help they now despise.",
+          "modality": "conditional",
+          "strength": "will",
+          "referents": [
+            "sinners",
+            "the help",
+            "they"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "People argue about such sayings.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Men",
+            "such sayings"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "What happens will explain those sayings.",
+          "modality": "assertion",
+          "strength": "will",
+          "referents": [
+            "the event",
+            "them"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -540,8 +708,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "84edb12cc79da4459c9f2717e90fbb1a4821b25074d68ae60527d7762fa72b30",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "2383aedb78942d05085f8333ac6e4b5da437476fa1824c2d7998de1410b16081",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -552,11 +730,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T20:48:33.846Z"
   }

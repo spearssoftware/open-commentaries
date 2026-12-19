@@ -410,6 +410,287 @@
       "quote_spans": [
         "Lo, I come."
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "77a5913bd099e13ab5c287ca78edf2ebfbb67874be9a581b5b22ae3a34066339",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ is a good Shepherd.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "a good Shepherd"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Many who were not thieves were nevertheless careless in their duty.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "many who were not thieves",
+            "their duty"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Their neglect greatly harmed the flock.",
+          "modality": "assertion",
+          "strength": "much",
+          "referents": [
+            "their neglect",
+            "the flock"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Bad principles are the root of bad practices.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Bad principles",
+            "bad practices"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The Lord Jesus knows whom he has chosen.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Lord Jesus",
+            "whom he has chosen"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He is sure of them.",
+          "modality": "assertion",
+          "strength": "sure",
+          "referents": [
+            "The Lord Jesus",
+            "them"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They too know whom they have trusted.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "whom they have trusted"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They are sure of him.",
+          "modality": "assertion",
+          "strength": "sure",
+          "referents": [
+            "they",
+            "Him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "See the grace of Christ here.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the grace of Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "No one could demand his life from him.",
+          "modality": "assertion",
+          "strength": "none could",
+          "referents": [
+            "none",
+            "his life",
+            "him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He laid down his life of his own accord for our redemption.",
+          "modality": "assertion",
+          "strength": "of himself",
+          "referents": [
+            "he",
+            "it",
+            "himself",
+            "our redemption"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He offered himself to be the Savior, saying, “Look, I come.”",
+          "modality": "assertion",
+          "strength": "Lo",
+          "referents": [
+            "He",
+            "himself",
+            "the Saviour",
+            "I"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Our situation made a sacrifice necessary.",
+          "modality": "assertion",
+          "strength": "necessity",
+          "referents": [
+            "the necessity of our case",
+            "it"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He offered himself as the sacrifice.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "himself",
+            "the Sacrifice"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He was both the one who made the offering and the offering itself.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "He",
+            "the offerer",
+            "the offering"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "So in laying down his life, he offered himself up.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his laying down his life",
+            "his offering up himself"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "It is clear from this that he died in the place of men.",
+          "modality": "assertion",
+          "strength": "it is plain",
+          "referents": [
+            "he",
+            "men"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He died to secure their release from the punishment of sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "their being set free",
+            "the punishment of sin"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He died to obtain forgiveness for their sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the pardon of their sin"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "It is clear that his death would obtain that forgiveness.",
+          "modality": "assertion",
+          "strength": "it is plain",
+          "referents": [
+            "his death",
+            "that pardon"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Our Lord did not lay down his life for his teaching.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "his life",
+            "his doctrine"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Our Lord laid down his life for his sheep.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "his life",
+            "his sheep"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -858,8 +1139,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "911b856fd185330b626f43fd8360b021fb3629b6acc52d346f654bad39ca3660",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "0ded7ba19010bab8372ede1177a33e912c7155b4ee4119ec274c5def5b980bb5",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -870,11 +1161,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:01:40.480Z"
   }

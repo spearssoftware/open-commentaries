@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.15.18-John.15.25",
+  "verifier": "gpt",
+  "type": "added_explanation",
+  "packet_hash": "01ff7ab8f405527c379c6a6d773432c9a172fca5d6ef3df30eaac60fc98d318e",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "“since in this they share in what he himself endured” adds the claim that sufferers share in Christ’s suffering and gives this as the reason for their comfort."
+    }
+  ]
+}

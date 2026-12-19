@@ -122,6 +122,60 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "be7aafd9f847fc8ddd5aa476db1c5add643faecedfded8ba7dd358ab0595a7c0",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "A cure took place at the pool of Bethesda.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The cure",
+            "the pool of Bethesda"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Jews were displeased.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Jews"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ rebukes the Jews.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the Jews"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ gives a discourse.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's discourse"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -287,8 +341,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "6656726f9d6718ba7c19ffe95b7d306f49fd3378e36493b325f2acb26d3bd029",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "05bb3e76468d56c7278dab995ba4262fce28a1fe892f81288bd859c357399220",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -299,11 +363,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T20:38:41.582Z"
   }

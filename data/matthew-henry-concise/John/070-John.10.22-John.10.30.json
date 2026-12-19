@@ -308,6 +308,204 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "21f084b88dc93abd857e992e53b03231cfc54546fa9fdf2f4bcb3aed532c872e",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "All who have anything to say to Christ may find him in the temple.",
+          "modality": "assertion",
+          "strength": "All, may",
+          "referents": [
+            "All who have any thing to say to Christ",
+            "him",
+            "the temple"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ wants to make us believe.",
+          "modality": "assertion",
+          "strength": "would",
+          "referents": [
+            "Christ",
+            "us"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We make ourselves doubt.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "ourselves"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The Jews understood what he meant.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Jews",
+            "his meaning"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They could not turn his words into a full charge against him.",
+          "modality": "assertion",
+          "strength": "could not, full",
+          "referents": [
+            "The Jews",
+            "his words",
+            "a full charge",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He described the gracious disposition of his sheep.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the gracious disposition",
+            "his sheep"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He described the happy state of his sheep.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "happy state",
+            "his sheep"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "They heard his word.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "his word"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "They believed his word.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "his word"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "They followed him as his faithful disciples.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "him",
+            "his faithful disciples"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Not one of them would perish.",
+          "modality": "promise",
+          "strength": "none of them",
+          "referents": [
+            "none of them"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The reason was that the Son and the Father were one.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Son",
+            "the Father"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Because of this, he was able to defend his sheep against all their enemies.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "he",
+            "his sheep",
+            "all their enemies"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "His ability to defend his sheep proves that he claimed divine power equal to the Father's.",
+          "modality": "assertion",
+          "strength": "proves, equally",
+          "referents": [
+            "he",
+            "his sheep",
+            "Divine power",
+            "the Father"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "His ability to defend his sheep proves that he claimed divine perfection equal to the Father's.",
+          "modality": "assertion",
+          "strength": "proves, equally",
+          "referents": [
+            "he",
+            "his sheep",
+            "perfection",
+            "the Father"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -644,8 +842,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "1085f20616f30341088632c46f1c8a2bf208a937299594dbc8141b52b2c4013a",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "7695f0b69f723bf951ed232bcacfb75f0a802e1bdc32a790ddcdea063b318f30",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -656,11 +864,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:04:59.347Z"
   }

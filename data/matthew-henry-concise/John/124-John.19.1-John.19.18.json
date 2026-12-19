@@ -586,6 +586,357 @@
         "rejected of men",
         "Was ever sorrow like unto his sorrow?"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "2860aa9cb50eeba854885150a53dc95a55f4c1f10a87a5d783c5013af2d80882",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Pilate had little idea of the holy reverence with which the best and greatest of men in later ages would think and speak of these sufferings of Christ.",
+          "modality": "assertion",
+          "strength": "Little; holy; best and greatest",
+          "referents": [
+            "Pilate",
+            "these sufferings of Christ",
+            "the best and greatest of men"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Our Lord Jesus came out.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord Jesus"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He was willing to be exposed to their scorn.",
+          "modality": "assertion",
+          "strength": "willing",
+          "referents": [
+            "Our Lord Jesus",
+            "their scorn"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "It is good for everyone to look with faith at Christ Jesus in his sufferings.",
+          "modality": "assertion",
+          "strength": "every one",
+          "referents": [
+            "every one",
+            "Christ Jesus",
+            "his sufferings"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Look at him.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Love him.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Keep looking to Jesus.",
+          "modality": "exhortation",
+          "strength": "still",
+          "referents": [
+            "Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Did their hatred spur them to greater efforts against him?",
+          "modality": "question",
+          "strength": "sharpen",
+          "referents": [
+            "their hatred",
+            "their endeavours",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Shouldn’t our love for him spur us to greater efforts for him and his kingdom?",
+          "modality": "question",
+          "strength": "shall not; quicken",
+          "referents": [
+            "our love for him",
+            "our endeavours",
+            "him",
+            "his kingdom"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Pilate seems to have thought that Jesus might be someone above the ordinary rank of men.",
+          "modality": "assertion",
+          "strength": "seems; might",
+          "referents": [
+            "Pilate",
+            "Jesus",
+            "some person above the common order"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Even natural conscience makes people afraid of being found fighting against God.",
+          "modality": "assertion",
+          "strength": "Even",
+          "referents": [
+            "natural conscience",
+            "men",
+            "God"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Our Lord suffered for the sins of both Jews and Gentiles.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "our Lord",
+            "the sins both of Jews and Gentiles"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Because our Lord suffered for the sins of both peoples, it was a special part of the plan of divine wisdom that the Jews should first plan his death and the Gentiles should carry out that plan.",
+          "modality": "assertion",
+          "strength": "special; first",
+          "referents": [
+            "our Lord",
+            "the counsel of Divine Wisdom",
+            "the Jews",
+            "his death",
+            "the Gentiles",
+            "that purpose"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "If men had not rejected Christ in this way, God would have rejected us forever.",
+          "modality": "conditional",
+          "strength": "for ever",
+          "referents": [
+            "Christ",
+            "men",
+            "we",
+            "God"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "The Son of man was now handed over to wicked and unreasonable men.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Son of man",
+            "wicked and unreasonable men"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He was led out for us so that we might escape.",
+          "modality": "assertion",
+          "strength": "might",
+          "referents": [
+            "He",
+            "us",
+            "we"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "He was nailed to the cross like a sacrifice tied to the altar.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the cross",
+            "a Sacrifice",
+            "the altar"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Scripture was fulfilled.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Scripture"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He did not die at the altar among the sacrifices.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the altar",
+            "the sacrifices"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He died among criminals put to death to satisfy public justice.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "criminals",
+            "public justice"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Let us pause now.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Let us look at Jesus with faith.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "Jesus"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Was there ever any sorrow like his?",
+          "modality": "question",
+          "strength": "ever",
+          "referents": [
+            "sorrow",
+            "his sorrow"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "See him bleeding.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "him"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "See him dying.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "him"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "Look at him.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "him"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "Love him!",
+          "modality": "exhortation",
+          "strength": "love him! love him",
+          "referents": [
+            "him"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "Live for him!",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "him"
+          ],
+          "sentences": [
+            15
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -988,6 +1339,24 @@
         "extractor_2"
       ],
       "disputed": false
+    },
+    {
+      "text": "It is good for everyone to look with faith at Christ Jesus in his sufferings.",
+      "modality": "assertion",
+      "strength": "every one",
+      "referents": [
+        "every one",
+        "Christ Jesus",
+        "his sufferings"
+      ],
+      "sentences": [
+        2
+      ],
+      "n": 22,
+      "found_by": [
+        "gpt"
+      ],
+      "disputed": false
     }
   ],
   "modern_heading": null,
@@ -1326,9 +1695,35 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "referent_changed",
+      "idea": 22,
+      "detail": "“It is good for everyone with faith to look” attaches faith to the people addressed, narrowing the group to those who have faith. The independent reading takes faith as the manner in which everyone should look.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "acf6ae081a86f0f52779116d065ffa0cbe203eb23311b447ac9850517bd6cbab",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "referent_changed",
+          "idea": 22,
+          "detail": "“It is good for everyone with faith to look” attaches faith to the people addressed, narrowing the group to those who have faith. The independent reading takes faith as the manner in which everyone should look.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "6c6d98ea829fea54092d376152c65f51c60dcd5ad06ff431a7c00e875979e84b",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [
@@ -1341,11 +1736,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T16:01:01.057Z"
   }

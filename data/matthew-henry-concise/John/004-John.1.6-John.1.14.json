@@ -684,6 +684,484 @@
         "full of grace",
         "full of truth"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "4aa36d40f3b99f9aea060690412e706656cb87171074e95ecc5adcdfb2ce19a6",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "John the Baptist came to testify about Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John the Baptist",
+            "Jesus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Even after the Light appeared, a witness was needed to draw attention to it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Light",
+            "a witness",
+            "it"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Nothing shows the darkness of people's minds more fully than this need for a witness.",
+          "modality": "assertion",
+          "strength": "Nothing more fully",
+          "referents": [
+            "the darkness of men's minds",
+            "the Light",
+            "a witness"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ was the true Light.",
+          "modality": "assertion",
+          "strength": "true",
+          "referents": [
+            "Christ",
+            "the true Light"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "That great Light deserves to be called the true Light.",
+          "modality": "assertion",
+          "strength": "great",
+          "referents": [
+            "that great Light"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Through his Spirit and grace he enlightens everyone who is enlightened to salvation.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "his Spirit and grace",
+            "he",
+            "all that are enlightened to salvation"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Those whom he does not enlighten perish in darkness.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "those that are not enlightened by him",
+            "him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ was in the world when he took on our nature and lived among us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the world",
+            "he",
+            "our nature",
+            "us"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Son of the Highest was here in this lower world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Son of the Highest",
+            "this lower world"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He was in the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the world"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "He did not belong to the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "it"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "He came to save a lost world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "a lost world"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He came to save it because he himself had made it.",
+          "modality": "assertion",
+          "strength": "his own",
+          "referents": [
+            "He",
+            "it",
+            "a world of his own making"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Yet the world did not know him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the world",
+            "him"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "When he comes as a Judge, the world will know him.",
+          "modality": "assertion",
+          "strength": "shall",
+          "referents": [
+            "he",
+            "a Judge",
+            "the world",
+            "him"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Many say they belong to Christ.",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "Many",
+            "they",
+            "Christ's own"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Yet they do not receive him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "him"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "One reason they do not receive him is that they refuse to give up their sins.",
+          "modality": "assertion",
+          "strength": "will not",
+          "referents": [
+            "they",
+            "him",
+            "their sins"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "They also refuse to receive him because they are unwilling to let him rule over them.",
+          "modality": "assertion",
+          "strength": "nor",
+          "referents": [
+            "they",
+            "him",
+            "them"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "All God's children are born again.",
+          "modality": "assertion",
+          "strength": "All",
+          "referents": [
+            "All the children of God"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "The word of God is the means through which this new birth takes place.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This new birth",
+            "the word of God"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "The Spirit of God is the author of this new birth.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This new birth",
+            "the Spirit of God",
+            "the Author"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Christ was always in the world through his divine presence.",
+          "modality": "assertion",
+          "strength": "always",
+          "referents": [
+            "his Divine presence",
+            "Christ",
+            "the world"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Now the appointed time had fully come.",
+          "modality": "assertion",
+          "strength": "the fulness of time",
+          "referents": [
+            "the fulness of time"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "He was now present in a different way, as God revealed in the flesh.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "God manifested in the flesh"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Notice the rays of his divine glory that shone through this veil of flesh.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the beams of his Divine glory",
+            "this veil of flesh"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "People reveal their weaknesses to those who know them best.",
+          "modality": "assertion",
+          "strength": "most familiar",
+          "referents": [
+            "Men",
+            "their weaknesses",
+            "those most familiar with them"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Christ did not reveal weaknesses to those closest to him as people do.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "those most intimate with him"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Those closest to him saw the most of his glory.",
+          "modality": "assertion",
+          "strength": "most intimate; most",
+          "referents": [
+            "those most intimate with him",
+            "his glory"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "In his outward circumstances he had the form of a servant.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the form of a servant",
+            "outward circumstances"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Yet in his graces his form was like that of the Son of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "graces",
+            "his form",
+            "the Son of God"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "His divine glory showed in the holiness of his teaching.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His Divine glory",
+            "the holiness of his doctrine"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "His divine glory showed in his miracles.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His Divine glory",
+            "his miracles"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "He was full of grace.",
+          "modality": "assertion",
+          "strength": "full",
+          "referents": [
+            "He",
+            "grace"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "He was fully acceptable to his Father.",
+          "modality": "assertion",
+          "strength": "fully",
+          "referents": [
+            "He",
+            "his Father"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "He was therefore qualified to plead for us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "us"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "He was full of truth.",
+          "modality": "assertion",
+          "strength": "full",
+          "referents": [
+            "He",
+            "truth"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "He was fully aware of what he was to reveal.",
+          "modality": "assertion",
+          "strength": "fully",
+          "referents": [
+            "He",
+            "the things he was to reveal"
+          ],
+          "sentences": [
+            18
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1316,8 +1794,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "3162a8dfed6d67962c28a10ef5ccb7c1432d877e7ec1101d9f796cc02f2d6eb1",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "bcffbb7c1fca609c77cc47f8fe4762b85d6c35069bf681b1cbad0da4e4a7828b",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1328,11 +1816,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T16:51:01.781Z"
   }

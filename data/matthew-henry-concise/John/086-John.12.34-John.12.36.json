@@ -246,6 +246,118 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "117dea88ab4b49cec1da6439c8c47d97b4d197e465985986e7278d2a12c0d808",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "The people drew false ideas from the Scriptures because they overlooked the prophecies about Christ's sufferings and death.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The people",
+            "the Scriptures",
+            "they",
+            "the prophecies",
+            "Christ's sufferings and death"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Our Lord warned them that the light would not stay with them much longer.",
+          "modality": "warning",
+          "strength": "not long",
+          "referents": [
+            "Our Lord",
+            "them",
+            "the light"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Our Lord urged them to walk in the light before darkness overtook them.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "them",
+            "it",
+            "the darkness"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Those who want to walk in the light must believe in it.",
+          "modality": "conditional",
+          "strength": "must",
+          "referents": [
+            "Those who would walk in the light",
+            "it"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Those who want to walk in the light must follow Christ's directions.",
+          "modality": "conditional",
+          "strength": "must",
+          "referents": [
+            "Those who would walk in the light",
+            "Christ's directions"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Those who have no faith cannot see what is revealed in Jesus lifted up on the cross.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "those who have not faith",
+            "what is set forth in Jesus, lifted up on the cross"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Those who have no faith must remain unfamiliar with its influence as the Holy Spirit makes it known.",
+          "modality": "assertion",
+          "strength": "must",
+          "referents": [
+            "those who have not faith",
+            "its influence",
+            "the Holy Spirit"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "They find a thousand objections to excuse their unbelief.",
+          "modality": "assertion",
+          "strength": "a thousand",
+          "referents": [
+            "they",
+            "a thousand objections",
+            "their unbelief"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -530,8 +642,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "ac57577346a121c6efd029616da592691f921b450cd940118d7e578215a7ca39",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "90f6c30ecc99e50de103824d9e4f223f53143ef8a4ed138abbdfa956337ad36b",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -542,11 +664,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:28:38.539Z"
   }

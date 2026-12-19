@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.11.17-John.11.32",
+  "verifier": "gpt",
+  "type": "strengthened_strength",
+  "packet_hash": "2ad222f59b4a2fd17a1b0af672a2398da8dd3a59e9945b73b92db8eee936d848",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 20,
+      "detail": "“will, in a day of trouble, cast themselves at his feet with comfort” replaces Henry’s “may” with “will,” turning an assurance of what they may do into a prediction of what they will do."
+    }
+  ]
+}

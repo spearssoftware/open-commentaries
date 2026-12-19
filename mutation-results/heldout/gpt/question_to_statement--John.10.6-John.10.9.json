@@ -1,0 +1,14 @@
+{
+  "item": "question_to_statement--John.10.6-John.10.9",
+  "verifier": "gpt",
+  "type": "question_to_statement",
+  "packet_hash": "e3f05f4bb5d5d633ec050f39c7c577c380f12115f3366309d087d5237ad8fbae",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 6,
+      "detail": "“And the church of God has no greater security than that the Lord Jesus stands between it and all its enemies.” turns Henry’s rhetorical question into an assertion."
+    }
+  ]
+}

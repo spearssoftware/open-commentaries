@@ -249,6 +249,152 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "24ff5cf31b4920f0f173b612d47e66b33dca77fe8a5c1d21949c50cb2224b535",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "It is good to consider how close our times of grace are to ending, so that we may be stirred to make good use of them.",
+          "modality": "assertion",
+          "strength": "how near",
+          "referents": [
+            "our seasons of grace",
+            "we",
+            "them"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The disciples’ sorrows would soon turn to joy, like a mother’s sorrows when she sees her baby.",
+          "modality": "assertion",
+          "strength": "soon",
+          "referents": [
+            "the sorrows of the disciples",
+            "those of a mother",
+            "her infant"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The Holy Spirit would be their Comforter.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Holy Spirit",
+            "their Comforter"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Neither people nor devils nor suffering in life or in death would ever take their joy away from them.",
+          "modality": "promise",
+          "strength": "neither men nor devils, neither sufferings in life nor in death, would ever",
+          "referents": [
+            "men",
+            "devils",
+            "sufferings in life",
+            "in death",
+            "them",
+            "their joy"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Believers experience joy or sorrow according to their sight of Christ and the signs of his presence.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Believers",
+            "joy or sorrow",
+            "their sight of Christ",
+            "the tokens of his presence"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Sorrow is coming upon the ungodly.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "Sorrow",
+            "the ungodly"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Nothing can lessen that sorrow.",
+          "modality": "assertion",
+          "strength": "nothing",
+          "referents": [
+            "Sorrow",
+            "nothing"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The believer is an heir to joy.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the believer",
+            "joy"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "No one can take that joy away.",
+          "modality": "promise",
+          "strength": "no one",
+          "referents": [
+            "joy",
+            "no one"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Where is the joy of those who murdered our Lord now?",
+          "modality": "question",
+          "strength": "now",
+          "referents": [
+            "the joy of the murderers of our Lord"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Where is the sorrow of his friends now?",
+          "modality": "question",
+          "strength": "now",
+          "referents": [
+            "the sorrow of his friends"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -624,8 +770,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "d42858e9c83ca50b0dae290cd3f9afdc63deb56d223be5b67b3343605ed3770f",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "4fab65f1905f545dd4220d8c3a70a43144427462bf73cc731c6f9d82fcd6e0d5",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -636,11 +792,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:33:45.057Z"
   }

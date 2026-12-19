@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.7.1-John.7.13",
+  "verifier": "gpt",
+  "type": "strengthened_strength",
+  "packet_hash": "5f0003d60d5a05f5c4863a5c01905e5c85f123d14810f80e884a5fe0ef347a55",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 2,
+      "detail": "“often” increases the frequency from Henry’s “sometimes.”"
+    }
+  ]
+}

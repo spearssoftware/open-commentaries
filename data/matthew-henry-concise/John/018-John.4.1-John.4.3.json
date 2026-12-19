@@ -132,6 +132,66 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "ad0d730c32e8ba1dba22f81c13fc8dc2f18258ce7aae276393bcb2cd0ee18303",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Jesus devoted himself more to preaching than to baptizing.",
+          "modality": "assertion",
+          "strength": "more",
+          "referents": [
+            "Jesus",
+            "preaching",
+            "baptism"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Preaching was the more excellent work.",
+          "modality": "assertion",
+          "strength": "more excellent",
+          "referents": [
+            "preaching",
+            "baptism"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He intended to honour his disciples by giving them the work of baptizing.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "his disciples",
+            "them"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He teaches us that the benefit of the sacraments does not depend on who administers them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "us",
+            "the benefit of sacraments",
+            "the hand that administers them"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -320,8 +380,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "6e29d24d6a3be7f1ffd355cf680a52b59c23750794099c4e442fac94d860495e",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "773527561475236c5ade784390519180a6d1ff5ab7f100c528a4da2a3f0eba7b",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -332,11 +402,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T20:38:41.714Z"
   }

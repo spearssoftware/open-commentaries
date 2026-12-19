@@ -361,6 +361,229 @@
         "the Lord our Righteousness",
         "reconciling the world to himself"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "1407c1b36553ea30513e90f9793718fbac8262b48fa998720cdf26fddce3d37a",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Asking the Father shows that we are aware of our spiritual needs.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Asking of the Father",
+            "spiritual wants"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Asking the Father shows that we desire spiritual blessings.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Asking of the Father",
+            "spiritual blessings"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Asking the Father shows that we are convinced that spiritual blessings can come only from God.",
+          "modality": "assertion",
+          "strength": "conviction",
+          "referents": [
+            "Asking of the Father",
+            "they",
+            "God only"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Asking in Christ's name acknowledges that we are unworthy to receive any favors from God.",
+          "modality": "assertion",
+          "strength": "any",
+          "referents": [
+            "Asking in Christ's name",
+            "our unworthiness",
+            "any favours from God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Asking in Christ's name shows that we depend entirely on Christ as the Lord our Righteousness.",
+          "modality": "assertion",
+          "strength": "full",
+          "referents": [
+            "Asking in Christ's name",
+            "Christ",
+            "the Lord our Righteousness"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Up to that time our Lord had spoken in short, weighty sentences or in parables.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "short and weighty sentences",
+            "parables"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The disciples did not fully understand the meaning of what our Lord had said.",
+          "modality": "assertion",
+          "strength": "not fully",
+          "referents": [
+            "the disciples",
+            "the import of which"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Our Lord intended, after his resurrection, to teach them plainly about the Father.",
+          "modality": "assertion",
+          "strength": "plainly",
+          "referents": [
+            "he",
+            "his resurrection",
+            "them",
+            "the Father"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Our Lord intended, after his resurrection, to teach them plainly about the way to the Father through his intercession.",
+          "modality": "assertion",
+          "strength": "plainly",
+          "referents": [
+            "he",
+            "his resurrection",
+            "them",
+            "the way to him",
+            "his intercession"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Our Lord frequently urges us to offer our petitions in his name.",
+          "modality": "assertion",
+          "strength": "the frequency with which",
+          "referents": [
+            "our Lord",
+            "offering up petitions in his name"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The frequency of this urging shows that a great purpose of Christ's mediation is to give us a deep sense of our sinfulness.",
+          "modality": "assertion",
+          "strength": "the great end",
+          "referents": [
+            "the frequency with which our Lord enforces offering up petitions in his name",
+            "the mediation of Christ",
+            "us",
+            "our sinfulness"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The frequency of this urging shows that a great purpose of Christ's mediation is to give us a deep sense of the merit of his death.",
+          "modality": "assertion",
+          "strength": "a deep sense",
+          "referents": [
+            "the frequency with which our Lord enforces offering up petitions in his name",
+            "the mediation of Christ",
+            "us",
+            "the merit and power of his death"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The frequency of this urging shows that a great purpose of Christ's mediation is to give us a deep sense of the power of his death.",
+          "modality": "assertion",
+          "strength": "a deep sense",
+          "referents": [
+            "the frequency with which our Lord enforces offering up petitions in his name",
+            "the mediation of Christ",
+            "us",
+            "the merit and power of his death"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Through Christ's death we have access to God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his death",
+            "we",
+            "God"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Let us always remember that addressing the Father in Christ's name is the same as addressing the Son as God dwelling in human nature and reconciling the world to himself.",
+          "modality": "exhortation",
+          "strength": "ever",
+          "referents": [
+            "us",
+            "the Father",
+            "Christ",
+            "the Son",
+            "God",
+            "human nature",
+            "the world",
+            "himself"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The two ways of addressing God are the same because the Father and Son are one.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "to address the Father in the name of Christ",
+            "to address the Son as God dwelling in human nature, and reconciling the world to himself",
+            "the Father and Son"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -768,8 +991,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "0ea01d3b2e0a685f934ff50661435809d9cdc0d4edda000fe0471f63a4cbab92",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "ef1edd0ea48dea0714ef61163f0494591db0ab548782dd7627a0421a682e83be",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -780,11 +1013,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:34:43.808Z"
   }

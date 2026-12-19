@@ -316,6 +316,204 @@
       "quote_spans": [
         "the joy set before him, for which he endured the cross and despised the shame"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "7dbbc4a3f060ef4cf53bb6fd29dd34a5035fbda44bf61346fbefd097977ff39e",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Our Lord prayed as a man.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Our Lord prayed as the Mediator of his people.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "the Mediator of his people"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Yet he spoke with majesty and authority, as one who was one with the Father.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the Father"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He spoke as one equal to the Father.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the Father"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Eternal life could not be given to believers unless Christ, their Surety, both glorified the Father and was glorified by him.",
+          "modality": "conditional",
+          "strength": "could not be given unless both",
+          "referents": [
+            "Eternal life",
+            "believers",
+            "Christ",
+            "their Surety",
+            "the Father",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This knowledge is the sinner's way to eternal life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "the sinner",
+            "eternal life",
+            "this knowledge"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "When this knowledge is made perfect, holiness and happiness will be fully enjoyed.",
+          "modality": "conditional",
+          "strength": "fully",
+          "referents": [
+            "this knowledge",
+            "holiness and happiness"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The holiness and happiness of the redeemed are especially what makes up the glory of Christ and his Father.",
+          "modality": "assertion",
+          "strength": "especially",
+          "referents": [
+            "The holiness and happiness of the redeemed",
+            "Christ",
+            "his Father"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "That glory was the joy set before him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "that glory",
+            "him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "For that joy he endured the cross.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the joy set before him",
+            "he",
+            "the cross"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "For that joy he regarded the shame as of little account.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the joy set before him",
+            "he",
+            "the shame"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "This glory was the purpose of the sorrow of his soul.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this glory",
+            "the sorrow of his soul"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He was fully satisfied when he obtained this glory.",
+          "modality": "assertion",
+          "strength": "fully",
+          "referents": [
+            "he",
+            "it"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We are thus taught that our glorifying God is necessary as evidence that we have a share in Christ.",
+          "modality": "assertion",
+          "strength": "needed",
+          "referents": [
+            "we",
+            "our glorifying God",
+            "our interest in Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Through Christ, eternal life is God's free gift.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "whom",
+            "eternal life",
+            "God's free gift"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -668,8 +866,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "c671eb48d3b1565e356b3a75ebd54d0f716b2a8baf84324096485279da4488af",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "195f0688bb03b5671edf387b3763ae69dcccc9b34966c3865f1b400e7b4c5b58",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -680,11 +888,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:38:33.376Z"
   }

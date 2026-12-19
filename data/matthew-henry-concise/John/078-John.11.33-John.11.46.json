@@ -699,6 +699,505 @@
         "lay aside every weight",
         "come forth"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "636da1df5fa3dafe491b0cec50bfe8f262c39f84cb6f7ff41b2097390470c06d",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "The distress in Christ's spirit showed his tender sympathy for these suffering friends.",
+          "modality": "assertion",
+          "strength": "tender",
+          "referents": [
+            "Christ",
+            "these afflicted friends",
+            "his spirit"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He suffers in all the sufferings of believers.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "he",
+            "believers"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His kind inquiry about the remains of his dead friend showed his concern for them.",
+          "modality": "assertion",
+          "strength": "kind",
+          "referents": [
+            "His",
+            "them",
+            "the remains of his deceased friend"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Having appeared in human form, he acts as human beings do.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "a man",
+            "the sons of men"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "His tears showed his concern for them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "It",
+            "his tears"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He was a man of sorrows.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He knew grief firsthand.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "grief"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Tears of compassion are like Christ's tears.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Tears of compassion",
+            "those of Christ"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Christ never approved of the kind of sensitivity that many take pride in.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "Christ",
+            "that sensibility",
+            "many"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Many take pride in this sensitivity even as they weep over mere stories of distress while remaining hardhearted toward real suffering.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "many",
+            "that sensibility",
+            "they",
+            "mere tales of distress",
+            "real woe"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He sets us an example of leaving scenes of frivolous amusement so that we may comfort those who suffer.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "us",
+            "scenes of giddy mirth",
+            "we",
+            "the afflicted"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Our High Priest can feel sympathy for our weaknesses.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "a High Priest",
+            "our infirmities"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Taking away the stone is a good step toward raising a soul to spiritual life. This means removing and overcoming prejudices and making way for the word to enter the heart.",
+          "modality": "assertion",
+          "strength": "a good step",
+          "referents": [
+            "a soul",
+            "the stone",
+            "prejudices",
+            "the word",
+            "the heart"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "If we take Christ at his word and rely on his power and faithfulness, we will see the glory of God.",
+          "modality": "conditional",
+          "strength": "shall",
+          "referents": [
+            "we",
+            "Christ's word",
+            "his power and faithfulness",
+            "the glory of God"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "If we take Christ at his word and rely on his power and faithfulness, we will be happy to see God's glory.",
+          "modality": "conditional",
+          "strength": "shall",
+          "referents": [
+            "we",
+            "Christ's word",
+            "his power and faithfulness",
+            "the glory of God",
+            "the sight"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "By his own example, our Lord Jesus has taught us to call God Father in prayer.",
+          "modality": "assertion",
+          "strength": "his own example",
+          "referents": [
+            "Our Lord Jesus",
+            "us",
+            "God",
+            "Father"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "By his own example, our Lord Jesus has taught us to approach God as children approach a father, with humble reverence and yet with holy boldness.",
+          "modality": "assertion",
+          "strength": "his own example",
+          "referents": [
+            "Our Lord Jesus",
+            "us",
+            "him",
+            "children",
+            "a father"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He addressed God openly, with his eyes raised and in a loud voice.",
+          "modality": "assertion",
+          "strength": "openly",
+          "referents": [
+            "He",
+            "God",
+            "uplifted eyes",
+            "loud voice"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "He did this to convince them that the Father had sent him into the world as his beloved Son.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "they",
+            "the Father",
+            "him",
+            "his beloved Son",
+            "the world"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "He could have raised Lazarus by silently exercising his power and will and through the unseen work of the Spirit of life.",
+          "modality": "assertion",
+          "strength": "could have",
+          "referents": [
+            "He",
+            "Lazarus",
+            "his power and will",
+            "the Spirit of life"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "He raised Lazarus with a loud call.",
+          "modality": "assertion",
+          "strength": "loud",
+          "referents": [
+            "he",
+            "Lazarus",
+            "a loud call"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "This call pictured the gospel call.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "the gospel call"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "The gospel call brings dead souls out of the grave of sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the gospel call",
+            "dead souls",
+            "the grave of sin"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "This call also pictured the sound of the archangel's trumpet on the last day.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "the sound of the archangel's trumpet",
+            "the last day"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "At the sound of the archangel's trumpet on the last day, all who sleep in the dust will be awakened.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the sound of the archangel's trumpet",
+            "the last day",
+            "all that sleep in the dust"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "At that sound, all who sleep in the dust will be summoned before the great tribunal.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the sound of the archangel's trumpet",
+            "all that sleep in the dust",
+            "the great tribunal"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "The grave of sin and this world is no place for those Christ has brought to life.",
+          "modality": "assertion",
+          "strength": "no place",
+          "referents": [
+            "The grave of sin and this world",
+            "those whom Christ has quickened"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "They must come out.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Lazarus was fully restored to life.",
+          "modality": "assertion",
+          "strength": "thoroughly",
+          "referents": [
+            "Lazarus",
+            "life"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Lazarus also regained his health.",
+          "modality": "assertion",
+          "strength": "not only to life, but to health",
+          "referents": [
+            "Lazarus",
+            "health"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "The sinner cannot bring his own soul to life.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "The sinner",
+            "his own soul"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "He is to use the means of grace.",
+          "modality": "exhortation",
+          "strength": "is to",
+          "referents": [
+            "he",
+            "the means of grace"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "The believer cannot make himself holy.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "the believer",
+            "himself"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "He is to put aside every burden and obstacle.",
+          "modality": "exhortation",
+          "strength": "is to",
+          "referents": [
+            "he",
+            "every weight and hinderance"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "We cannot convert our relatives and friends.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "We",
+            "our relatives and friends"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "We should instruct them.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "we",
+            "them"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "We should warn them.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "we",
+            "them"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "We should invite them.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "we",
+            "them"
+          ],
+          "sentences": [
+            19
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1358,9 +1857,35 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "changed",
+      "idea": 1,
+      "detail": "“these grieving friends” narrows their affliction to grief, whereas Henry says “these afflicted friends.”",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "edc1a739c941d8fe9ca2dd60e2bfb312453f2c7a4ebaf7c2eddbfe634eac31f1",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "changed",
+          "idea": 1,
+          "detail": "“these grieving friends” narrows their affliction to grief, whereas Henry says “these afflicted friends.”",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "5441610cf180032d320716d8cb5864bf883f5d962ac6b77f466c0a05ddcdc27b",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1371,11 +1896,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:16:00.407Z"
   }

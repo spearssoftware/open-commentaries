@@ -321,6 +321,152 @@
         "gift of the Holy Ghost",
         "The fear of the wicked shall come upon them"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "02a5938b5c3650cca61c3c24dee52988de614a8aab37554bcaedac5166abb606",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "There can hardly be a clearer revelation of the madness in the human heart than what is recorded here.",
+          "modality": "assertion",
+          "strength": "can hardly be a more clear",
+          "referents": [
+            "the madness that is in man's heart",
+            "what is here recorded"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "There can hardly be a clearer revelation of the human heart's desperate hostility toward God than what is recorded here.",
+          "modality": "assertion",
+          "strength": "can hardly be a more clear",
+          "referents": [
+            "its desperate enmity against God",
+            "what is here recorded"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Speaking words of prophecy does not give clear evidence that grace is at work in the heart.",
+          "modality": "assertion",
+          "strength": "not clear evidence",
+          "referents": [
+            "Words of prophecy in the mouth",
+            "a principle of grace in the heart"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When we try to escape a calamity by sinning, we take the most effective course to bring that very calamity upon ourselves.",
+          "modality": "assertion",
+          "strength": "most effectual",
+          "referents": [
+            "The calamity",
+            "we",
+            "sin",
+            "our own heads"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Those who think they can advance their own worldly interests by opposing Christ's kingdom take the most effective course to bring upon themselves the calamity they seek to escape.",
+          "modality": "assertion",
+          "strength": "most effectual",
+          "referents": [
+            "those who think by opposing Christ's kingdom, to advance their own worldly interest",
+            "The calamity"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "What the wicked fear will come upon them.",
+          "modality": "warning",
+          "strength": "shall",
+          "referents": [
+            "The fear of the wicked",
+            "them"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The conversion of souls is the gathering of them to Christ as their ruler and refuge.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The conversion of souls",
+            "them",
+            "Christ",
+            "their ruler and refuge"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He died to bring about this gathering.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "this"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "By dying he purchased them for himself.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "them",
+            "himself"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "By dying he purchased the gift of the Holy Spirit for them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the gift of the Holy Ghost",
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "His love in dying for believers should unite them closely together.",
+          "modality": "exhortation",
+          "strength": "should unite them closely together",
+          "referents": [
+            "his love in dying for believers",
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -853,8 +999,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "f603bd3e098c38404380b6b945d0704a1984e38875d58b2c409d9cdf15e64942",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "341b04b71624f0f95f50158438981941c090ab057105216ba2e6ab9c4c36822b",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -865,11 +1021,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:21:58.881Z"
   }

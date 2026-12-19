@@ -390,6 +390,188 @@
       "quote_spans": [
         "Whereas I was blind, now I see"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "d3680789603c25fe2422603c53b00f12df73df5aef7adf3710fbd879d6717f64",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Those who have felt the lack of Christ's mercies, who were blind and now see, value them most.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "Christ's mercies",
+            "those who have felt the want of them, that have been blind, and now see"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The strongest and most lasting feelings of love for Christ come from actually knowing him.",
+          "modality": "assertion",
+          "strength": "most powerful and lasting",
+          "referents": [
+            "the most powerful and lasting affections to Christ",
+            "actual knowledge of him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Even if we cannot tell when, how, or by what steps grace brought about the blessed change in the soul, we may take comfort if, through grace, we can say, “I was blind, but now I see.”",
+          "modality": "conditional",
+          "strength": "though we cannot tell",
+          "referents": [
+            "we",
+            "the work of grace in the soul",
+            "the blessed change",
+            "I"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "I used to live a worldly life devoted to sensual pleasures.",
+          "modality": "assertion",
+          "strength": "did",
+          "referents": [
+            "I",
+            "a worldly, sensual life"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Thanks be to God, I no longer live that way.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "me"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "It is truly astonishing that those who have the means to know and be convinced still do not believe.",
+          "modality": "assertion",
+          "strength": "indeed marvellous",
+          "referents": [
+            "The unbelief of those who enjoy the means of knowledge and conviction"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Everyone who has felt the power and grace of the Lord Jesus is amazed at the willfulness of others who reject him.",
+          "modality": "assertion",
+          "strength": "All",
+          "referents": [
+            "All who have felt the power and grace of the Lord Jesus",
+            "the wilfulness of others who reject him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He argues forcefully against them that Jesus was not a sinner.",
+          "modality": "assertion",
+          "strength": "strongly",
+          "referents": [
+            "He",
+            "them",
+            "Jesus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He also argues forcefully against them that Jesus was from God.",
+          "modality": "assertion",
+          "strength": "strongly",
+          "referents": [
+            "He",
+            "them",
+            "he",
+            "God"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Each of us may know by this whether or not we are of God.",
+          "modality": "assertion",
+          "strength": "may each of us",
+          "referents": [
+            "We",
+            "each of us",
+            "this",
+            "we",
+            "God"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "What do we do?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "What do we do for God?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "we",
+            "God"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "What do we do for our souls?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "we",
+            "our souls"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "What do we do beyond what others do?",
+          "modality": "question",
+          "strength": "more than others",
+          "referents": [
+            "we",
+            "others"
+          ],
+          "sentences": [
+            10
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -797,9 +979,35 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "changed",
+      "idea": 2,
+      "detail": "“feelings toward Christ” broadens Henry's affectionate love for Christ to feelings of any kind.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "fac69668564ca467f5a26704265f5d0c3820e7d1afb65b3dc1aac901b1390bce",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "changed",
+          "idea": 2,
+          "detail": "“feelings toward Christ” broadens Henry's affectionate love for Christ to feelings of any kind.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "7b5c30333efda809dd6054dbf168989f64fee36cebe7f2087606dfebac206162",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -810,11 +1018,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:56:30.784Z"
   }

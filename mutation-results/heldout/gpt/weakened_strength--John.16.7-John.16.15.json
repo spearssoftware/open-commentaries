@@ -1,0 +1,33 @@
+{
+  "item": "weakened_strength--John.16.7-John.16.15",
+  "verifier": "gpt",
+  "type": "weakened_strength",
+  "packet_hash": "960aec9efd96cee6cd09ff283ad930d31ba475452d43056b4b70e6d63b5b8144",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 7,
+      "detail": "“No one does it as well as he” replaces the Spirit's exclusive ability to convince effectively with comparative superiority."
+    },
+    {
+      "type": "weakened",
+      "idea": 29,
+      "detail": "“It is right for everyone to ask” expresses propriety rather than the duty conveyed by “It behoves every one to ask.”"
+    },
+    {
+      "type": "changed",
+      "idea": 30,
+      "detail": "“A clear revelation of our guilt and danger” introduces the suggestion of revealed knowledge where “clear discovery” leaves the manner of coming to recognize our guilt and danger open."
+    },
+    {
+      "type": "changed",
+      "idea": 32,
+      "detail": "“Livelier desires toward him” narrows Henry's broader “more lively affections to him” to desires."
+    },
+    {
+      "type": "added",
+      "detail": "“No one does it as well as he” implies that others can also perform the convincing work to a lesser degree."
+    }
+  ]
+}

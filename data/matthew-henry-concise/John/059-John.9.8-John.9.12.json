@@ -240,6 +240,171 @@
       "quote_spans": [
         "which thou hearest the sound of, but canst not tell whence it comes, nor whither it goes"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "a3746d73fb8dc0ee1983ed079d959d330f3b9d5fa2fd422695b4aacf5ef3af9c",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Those whose eyes are opened and whose hearts are cleansed by grace are recognized as the same people they were before.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Those whose eyes are opened, and whose hearts are cleansed by grace",
+            "the same person"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Their character is widely different from what it was before.",
+          "modality": "assertion",
+          "strength": "widely",
+          "referents": [
+            "Those whose eyes are opened, and whose hearts are cleansed by grace",
+            "character"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They live as monuments to the Redeemer's glory.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Those whose eyes are opened, and whose hearts are cleansed by grace",
+            "the Redeemer's glory"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They recommend his grace to everyone who desires the same precious salvation.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Those whose eyes are opened, and whose hearts are cleansed by grace",
+            "his grace",
+            "all who desire the same precious salvation"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "It is good to observe how God goes about his works.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the way and method of God's works"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Observing how God goes about his works will make them seem all the more wonderful.",
+          "modality": "assertion",
+          "strength": "the more wonderful",
+          "referents": [
+            "the way and method of God's works",
+            "they"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Apply this spiritually.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "this"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "In the work of grace on the soul, we see the change.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the work of grace wrought upon the soul",
+            "we",
+            "the change"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We do not see the hand that makes the change.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "the hand that makes it"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The way of the Spirit is like the way of the wind.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the way of the Spirit",
+            "that of the wind"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "You hear the sound of the wind.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "thou",
+            "the sound",
+            "the wind"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "You cannot tell where the wind comes from.",
+          "modality": "assertion",
+          "strength": "canst not",
+          "referents": [
+            "thou",
+            "it"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "You cannot tell where the wind goes.",
+          "modality": "assertion",
+          "strength": "canst not",
+          "referents": [
+            "thou",
+            "it"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -511,8 +676,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "df416a3e7f16697d677d17f58aa530beeacf51cf267987f608a0427d4f761c5f",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "243beca57c3d6ddf911680684cffa733d0aaa45810a67ac8267ba52b8760b4db",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -523,11 +698,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T20:53:43.929Z"
   }

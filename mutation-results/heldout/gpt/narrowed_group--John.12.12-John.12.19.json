@@ -1,0 +1,14 @@
+{
+  "item": "narrowed_group--John.12.12-John.12.19",
+  "verifier": "gpt",
+  "type": "narrowed_group",
+  "packet_hash": "874169fcd2875d8db6debd49d697e00c7d0a17c463937e66d7b190fb9d4862f5",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 2,
+      "detail": "“When the apostles first became acquainted” and “they did not understand” narrow disciples generally to the apostles and turn a general present-tense observation into a historical claim."
+    }
+  ]
+}

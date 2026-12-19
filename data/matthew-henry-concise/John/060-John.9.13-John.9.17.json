@@ -313,6 +313,189 @@
       "quote_spans": [
         "silence the ignorance of foolish men"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "2d76bded6404f014b0f776e928cb997ae34c46f80ead68717e19c238425f489d",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ worked miracles on the Sabbath.",
+          "modality": "assertion",
+          "strength": "not only",
+          "referents": [
+            "Christ",
+            "miracles",
+            "the sabbath"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ worked those miracles in a way that would offend the Jews.",
+          "modality": "assertion",
+          "strength": "in such a manner as would",
+          "referents": [
+            "Christ",
+            "miracles",
+            "the Jews"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He would not even appear to yield to the scribes and Pharisees.",
+          "modality": "assertion",
+          "strength": "would not seem to",
+          "referents": [
+            "he",
+            "the scribes and Pharisees"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Their zeal for mere rituals swallowed up the essential matters of religion.",
+          "modality": "assertion",
+          "strength": "mere",
+          "referents": [
+            "Their zeal",
+            "mere rites",
+            "the substantial matters of religion"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "For that reason Christ would not give way to them.",
+          "modality": "assertion",
+          "strength": "would not",
+          "referents": [
+            "Christ",
+            "them"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Works of necessity and mercy are permitted on the Sabbath.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "works of necessity and mercy",
+            "the sabbath"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The Sabbath rest is to be observed so that the Sabbath work can be done.",
+          "modality": "exhortation",
+          "strength": "is to be kept",
+          "referents": [
+            "the sabbath rest",
+            "the sabbath work"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "How many blind eyes have been opened by the preaching of the gospel on the Lord's Day!",
+          "modality": "assertion",
+          "strength": "How many",
+          "referents": [
+            "blind eyes",
+            "the preaching of the gospel",
+            "the Lord's day"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "How many helpless souls have been healed on that day!",
+          "modality": "assertion",
+          "strength": "how many",
+          "referents": [
+            "impotent souls",
+            "that day"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Much unjust and unloving judgment comes from people adding their own notions to what God has ordained.",
+          "modality": "assertion",
+          "strength": "Much",
+          "referents": [
+            "unrighteous and uncharitable judging",
+            "men's",
+            "their own fancies",
+            "God's appointments"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "How perfect our Redeemer was in wisdom and holiness!",
+          "modality": "assertion",
+          "strength": "How perfect",
+          "referents": [
+            "our Redeemer",
+            "wisdom and holiness"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "His enemies could find nothing against him except the charge of breaking the Sabbath.",
+          "modality": "assertion",
+          "strength": "nothing against him, but",
+          "referents": [
+            "his enemies",
+            "him",
+            "the oft-refuted charge of breaking the sabbath"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The charge of breaking the Sabbath had often been refuted.",
+          "modality": "assertion",
+          "strength": "oft-refuted",
+          "referents": [
+            "the oft-refuted charge of breaking the sabbath"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "May we be enabled to silence the ignorance of foolish people by doing good.",
+          "modality": "prayer",
+          "strength": "May we be enabled",
+          "referents": [
+            "we",
+            "well-doing",
+            "the ignorance of foolish men"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -681,8 +864,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "1d2c49096fd4a5e062a5cfac61d87416525aae6c87464e585e80155cb0924c6f",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "a932dd336a106625a5d7a678632106d137c0c8257c9c423da6ef4989d599c132",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [
@@ -695,11 +888,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:52:46.247Z"
   }

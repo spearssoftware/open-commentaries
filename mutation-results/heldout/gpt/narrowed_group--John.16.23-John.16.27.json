@@ -1,0 +1,19 @@
+{
+  "item": "narrowed_group--John.16.23-John.16.27",
+  "verifier": "gpt",
+  "type": "narrowed_group",
+  "packet_hash": "6607649ab5476118882990f791bf3d7c8be0e91cd66ba57c059d9687aa526787",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 10,
+      "detail": "“on the disciples a deep sense of their sinfulness” replaces “us” and “our sinfulness,” narrowing the intended recipients to the disciples."
+    },
+    {
+      "type": "referent_changed",
+      "idea": 11,
+      "detail": "“to impress on the disciples a deep sense” also governs “of the merit and power of his death,” narrowing the recipients from “us” to the disciples."
+    }
+  ]
+}

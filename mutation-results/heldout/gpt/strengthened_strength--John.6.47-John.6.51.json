@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.6.47-John.6.51",
+  "verifier": "gpt",
+  "type": "strengthened_strength",
+  "packet_hash": "e3b2eb77bd7d2331b8a24a12d2680b747485f9d3072a87c3e184fda5ae7ceb61",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 1,
+      "detail": "“negligible” implies an advantage too small to merit consideration, going beyond Henry’s “small.”"
+    }
+  ]
+}

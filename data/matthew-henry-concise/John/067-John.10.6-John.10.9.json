@@ -350,6 +350,178 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "8cf358583d2bba6600b31f3d7644a4eb339ceabfc025ad9ab7ac9f878d34965f",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Many who hear Christ’s word do not understand it because they are unwilling to understand it.",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "Many who hear the word of Christ",
+            "it",
+            "they"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "We will find one passage of Scripture explaining another.",
+          "modality": "assertion",
+          "strength": "shall",
+          "referents": [
+            "we",
+            "one scripture",
+            "another"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We will find the blessed Spirit making the blessed Jesus known.",
+          "modality": "assertion",
+          "strength": "shall",
+          "referents": [
+            "we",
+            "the blessed Spirit",
+            "the blessed Jesus"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ is the Door.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the Door"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "What greater security does the church of God have than that the Lord Jesus stands between it and all its enemies?",
+          "modality": "question",
+          "strength": "greater",
+          "referents": [
+            "the church of God",
+            "the Lord Jesus",
+            "it",
+            "all its enemies"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He is a door open for passage and communication.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "a door",
+            "passage and communication"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Here we have clear directions for entering the fold.",
+          "modality": "assertion",
+          "strength": "plain",
+          "referents": [
+            "plain directions",
+            "the fold"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We must enter through Jesus Christ as the Door, by faith in him as the great Mediator between God and humanity.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "Jesus Christ",
+            "the Door",
+            "him",
+            "the great Mediator",
+            "God",
+            "man"
+          ],
+          "sentences": [
+            5,
+            6
+          ]
+        },
+        {
+          "text": "We also have precious promises for those who follow this direction.",
+          "modality": "assertion",
+          "strength": "precious",
+          "referents": [
+            "we",
+            "precious promises",
+            "those that observe this direction"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Christ cares for his church and every believer with all the care a good shepherd gives his flock.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ",
+            "his church",
+            "every believer",
+            "a good shepherd",
+            "his flock"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He expects the church and every believer to wait on him.",
+          "modality": "assertion",
+          "strength": "every",
+          "referents": [
+            "he",
+            "the church",
+            "every believer",
+            "him"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He expects the church and every believer to stay in his pasture.",
+          "modality": "assertion",
+          "strength": "every",
+          "referents": [
+            "he",
+            "the church",
+            "every believer",
+            "his pasture"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -870,8 +1042,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "8688a1343ab5d001443218d3dbd189d62d2632ff3ed0155b041072ebbf446b8d",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "2b9d1db7a16fcc947ac5f22c6a6e32ba3b070e3354a74acafb8c28d5d602b456",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -882,11 +1064,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:03:21.424Z"
   }

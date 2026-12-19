@@ -1,0 +1,32 @@
+{
+  "item": "question_to_statement--John.18.33-John.18.40",
+  "verifier": "gpt",
+  "type": "question_to_statement",
+  "packet_hash": "7e8ea1533ffd04e1edc4109712972f00e556030b6c951173ef0aa9e387ec1da0",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 3,
+      "detail": "“You call yourself that, then, and you want to be thought so.” turns both parts of the question into assertions."
+    },
+    {
+      "type": "form_changed",
+      "idea": 4,
+      "detail": "“You call yourself that, then, and you want to be thought so.” asserts what Henry asks."
+    },
+    {
+      "type": "strengthened",
+      "idea": 14,
+      "detail": "“It did not use force” is unqualified. Henry limits both the need for force and its use to maintaining and advancing the kingdom."
+    },
+    {
+      "type": "added",
+      "detail": "“You call yourself that, then, and you want to be thought so.” presents self-identification and the desire to be regarded that way as conclusions the speaker has drawn. Henry leaves both open as questions."
+    },
+    {
+      "type": "added",
+      "detail": "“It did not use force” extends the denial to force used for any purpose."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "item": "pronoun_to_name--John.16.7-John.16.15",
+  "verifier": "gpt",
+  "type": "pronoun_to_name",
+  "packet_hash": "0eda6013a478288d5d1366a8741036862388a1404f3731a24775603c31e052c6",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 17,
+      "detail": "“Christ will show them” replaces “He will show them” with an explicit attribution to Christ, shifting the subject from the Holy Spirit."
+    },
+    {
+      "type": "weakened",
+      "idea": 29,
+      "detail": "“It is right for everyone to ask” expresses propriety more weakly than “It behoves every one to ask,” which conveys an obligation."
+    },
+    {
+      "type": "changed",
+      "idea": 30,
+      "detail": "“A clear revelation” introduces the implication of something revealed, where “clear discovery” leaves the means of coming to recognize our guilt and danger open."
+    },
+    {
+      "type": "changed",
+      "idea": 32,
+      "detail": "“Livelier desires toward him” narrows “more lively affections to him” to desire, excluding other forms of affection."
+    },
+    {
+      "type": "added",
+      "detail": "“Christ will show them where it is to be had” explicitly assigns this work to Christ, an attribution the original does not make."
+    }
+  ]
+}

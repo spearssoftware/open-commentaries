@@ -525,6 +525,329 @@
         "All mine are thine, and thine are mine",
         "All mine are thine"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "1a3d1075d9faff4f959902ab2391202b2e80d54695a09c46c9a1f7563c889b83",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ prays for those who belong to him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "those that are his"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "You gave them to me as sheep are given to a shepherd to be kept safe.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Thou",
+            "them",
+            "me",
+            "sheep",
+            "the shepherd"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "You gave them to me as a patient is given to a physician to be cured.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Thou",
+            "them",
+            "me",
+            "a patient",
+            "the physician"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "You gave them to me as children are given to a tutor to be taught.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Thou",
+            "them",
+            "me",
+            "children",
+            "a tutor"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This is how he will hand back those entrusted to his care.",
+          "modality": "assertion",
+          "strength": "will",
+          "referents": [
+            "he",
+            "his charge"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "As we rely on Christ, it gives us great satisfaction that he himself comes from God.",
+          "modality": "assertion",
+          "strength": "great",
+          "referents": [
+            "us",
+            "Christ",
+            "he",
+            "God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Everything he is and has comes from God.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "he",
+            "God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Everything he said and did comes from God.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "he",
+            "God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Everything he is doing and will do comes from God.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "he",
+            "God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ offered this prayer for his people alone, as believers.",
+          "modality": "assertion",
+          "strength": "alone",
+          "referents": [
+            "Christ",
+            "this prayer",
+            "his people",
+            "believers"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ did not offer this prayer for the world at large.",
+          "modality": "assertion",
+          "strength": "not for the world at large",
+          "referents": [
+            "Christ",
+            "this prayer",
+            "the world at large"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "No one who wants to come to the Father and knows he is unworthy to come in his own name needs to be discouraged by the Saviour’s declaration.",
+          "modality": "assertion",
+          "strength": "no one",
+          "referents": [
+            "no one who desires to come to the Father",
+            "the Father",
+            "he",
+            "his own name",
+            "the Saviour's declaration"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He is able to save completely everyone who comes to God through him.",
+          "modality": "assertion",
+          "strength": "both able and willing",
+          "referents": [
+            "he",
+            "all that come unto God by him",
+            "God",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He is willing to save completely everyone who comes to God through him.",
+          "modality": "assertion",
+          "strength": "to the uttermost, all",
+          "referents": [
+            "he",
+            "all that come unto God by him",
+            "God",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Earnest convictions and desires are hopeful signs of a work already done in a person.",
+          "modality": "assertion",
+          "strength": "Earnest",
+          "referents": [
+            "Earnest convictions and desires",
+            "a work already wrought in a man",
+            "a man"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They begin to show that he has been chosen for salvation through the Spirit’s work of making him holy and through belief in the truth.",
+          "modality": "assertion",
+          "strength": "begin to evidence",
+          "referents": [
+            "they",
+            "he",
+            "salvation",
+            "sanctification of the Spirit",
+            "belief of the truth"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They belong to you.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "thine"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Won’t you provide for your own?",
+          "modality": "question",
+          "strength": "wilt thou not",
+          "referents": [
+            "thou",
+            "thine own"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Won’t you keep them safe?",
+          "modality": "question",
+          "strength": "Wilt thou not",
+          "referents": [
+            "thou",
+            "them"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Notice the foundation of this plea.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the foundation",
+            "this plea"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "All who are mine are yours.",
+          "modality": "assertion",
+          "strength": "All",
+          "referents": [
+            "mine",
+            "thine"
+          ],
+          "sentences": [
+            8,
+            10
+          ]
+        },
+        {
+          "text": "Those who are yours are mine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "thine",
+            "mine"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "This shows that the Father and the Son are one.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "the Father and Son"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "The Son recognizes as his own only those who are devoted to serving the Father.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Son",
+            "his",
+            "the Father"
+          ],
+          "sentences": [
+            11
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1192,8 +1515,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "d726454e68cfdf8dbc45e0379d3d472bf0e3e224b4960aa166ef3e35aa2e5ff8",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "86fd3276e480dd20f6b88b18d444de0dd7f11793f2018bdfed89829cb8cbb99c",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1204,11 +1537,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:43:44.938Z"
   }

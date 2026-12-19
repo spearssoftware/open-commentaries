@@ -344,6 +344,257 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "6903d86f8ca7635d8a506d93db1f7cdff32d755d481ba131d61fb3e08cd10f2c",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ does not pray for them to be rich and great in the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "they",
+            "the world"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ prays for them to be kept from sin.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "they",
+            "sin"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ prays for them to be strengthened for their duty.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "they",
+            "their duty"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ prays for them to be brought safely to heaven.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "they",
+            "heaven"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The prosperity of the soul is the best kind of prosperity.",
+          "modality": "assertion",
+          "strength": "best",
+          "referents": [
+            "The prosperity of the soul",
+            "prosperity"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He pleaded with his holy Father to keep them by his power and for his glory.",
+          "modality": "prayer",
+          "strength": "pleaded",
+          "referents": [
+            "He",
+            "his holy Father",
+            "them",
+            "his power",
+            "his glory"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He pleaded that they might be united in affection and in their work, just as the Father and the Son are united.",
+          "modality": "prayer",
+          "strength": "pleaded, even",
+          "referents": [
+            "He",
+            "they",
+            "affection and labours",
+            "the Father and the Son"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He did not pray for his disciples to be taken out of the world so they could escape the rage of men.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "his disciples",
+            "the world",
+            "they",
+            "the rage of men"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "They had a great work to do for the glory of God and the good of mankind.",
+          "modality": "assertion",
+          "strength": "great",
+          "referents": [
+            "they",
+            "a great work",
+            "the glory of God",
+            "the benefit of mankind"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He prayed that the Father would keep them from evil.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the Father",
+            "them",
+            "the evil"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He prayed that the Father would keep them from being corrupted by the world.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the Father",
+            "them",
+            "the world"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He prayed that the Father would keep them from the sin that remained in their hearts.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the Father",
+            "them",
+            "the remains of sin in their hearts"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He prayed that the Father would keep them from Satan's power and cunning.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the Father",
+            "them",
+            "the power and craft of Satan"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He prayed that they might pass through the world as through an enemy's country, as he had done.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "he",
+            "they",
+            "the world",
+            "an enemy's country"
+          ],
+          "sentences": [
+            4,
+            5
+          ]
+        },
+        {
+          "text": "They are not left here to pursue the same goals as the people around them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "the same objects",
+            "the men around them"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "They are left here to glorify God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "God"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "They are left here to serve their generation.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "their generation"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The Spirit of God in true Christians opposes the spirit of the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Spirit of God",
+            "true Christians",
+            "the spirit of the world"
+          ],
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -717,8 +968,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "391af49ff1b0f9897af07cce5163f3a7d6dc32934ee06e022dfb71329210110a",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "98d17f06511d60b24cdce3411ff5924c4c49a1f9dc280d2e96ad222f33ab900e",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -729,11 +990,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:44:25.700Z"
   }

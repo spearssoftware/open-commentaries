@@ -716,6 +716,399 @@
         "most holy faith",
         "limited the Holy One of Israel"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "482d6c4c8c3e088c5d881a899ed569af3dd7c20dca83807c35b4893dfaf2e2ff",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "This was the first day of the week.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "the first day of the week"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The sacred writers often mention this day afterward.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "this day",
+            "the sacred writers"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The reason is that this day was evidently set apart as the Christian Sabbath in memory of Christ's resurrection.",
+          "modality": "assertion",
+          "strength": "evidently",
+          "referents": [
+            "it",
+            "the Christian sabbath",
+            "Christ's resurrection"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The disciples had shut the doors because they feared the Jews.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The disciples",
+            "the doors",
+            "the Jews"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When the disciples were not expecting him to come, Jesus himself came and stood among them.",
+          "modality": "assertion",
+          "strength": "no such expectation",
+          "referents": [
+            "they",
+            "Jesus himself",
+            "them"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Jesus had opened the doors miraculously but silently.",
+          "modality": "assertion",
+          "strength": "miraculously, though silently",
+          "referents": [
+            "Jesus himself",
+            "the doors"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "No doors can keep Christ's presence out.",
+          "modality": "assertion",
+          "strength": "no doors",
+          "referents": [
+            "no doors",
+            "Christ's presence"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "This comforts Christ's disciples when they can meet only in private.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "Christ's disciples",
+            "their assemblies",
+            "Christ's presence"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "When he shows believers his love through the comforts of his Spirit, he assures them that because he lives, they too will live.",
+          "modality": "promise",
+          "strength": "shall live also",
+          "referents": [
+            "He",
+            "his love",
+            "believers",
+            "his Spirit",
+            "he",
+            "them",
+            "they"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Seeing Christ will gladden a disciple's heart at any time.",
+          "modality": "assertion",
+          "strength": "at any time",
+          "referents": [
+            "A sight of Christ",
+            "the heart of a disciple"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The more we see of Jesus, the more we will rejoice.",
+          "modality": "assertion",
+          "strength": "the more we see of Jesus, the more we shall rejoice",
+          "referents": [
+            "we",
+            "Jesus"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He told them to receive the Holy Spirit.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "He",
+            "ye",
+            "the Holy Ghost"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "By saying this, he showed that their spiritual life would come from him and depended on him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "their spiritual life",
+            "him"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He also showed that all their ability to do their work would come from him and depended on him.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "He",
+            "all their ability for their work",
+            "him"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "This divine breath accompanies every word of Christ received in the heart by faith.",
+          "modality": "assertion",
+          "strength": "Every",
+          "referents": [
+            "Every word of Christ",
+            "the heart",
+            "faith",
+            "this Divine breathing"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Without this divine breath there is no light and no life.",
+          "modality": "assertion",
+          "strength": "neither light nor life",
+          "referents": [
+            "this",
+            "light",
+            "life"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Only through this divine breath can anything of God be seen, known, discerned, or felt.",
+          "modality": "assertion",
+          "strength": "Nothing",
+          "referents": [
+            "God",
+            "this"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "After this, Christ directed the apostles to declare the only way sin would be forgiven.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "Christ",
+            "the apostles",
+            "the only method",
+            "sin"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "The apostles had no authority at all to pass judgment.",
+          "modality": "assertion",
+          "strength": "not exist at all",
+          "referents": [
+            "This power",
+            "the apostles",
+            "a power to give judgment"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Their authority was limited to declaring what kind of people God would accept or reject on judgment day.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "This power",
+            "the apostles",
+            "the character of those whom God would accept or reject",
+            "the day of judgment"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "They have clearly set out the marks by which a child of God can be recognized and distinguished from someone who falsely professes faith.",
+          "modality": "assertion",
+          "strength": "clearly",
+          "referents": [
+            "They",
+            "the marks",
+            "a child of God",
+            "a false professor"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "On judgment day every case will be decided according to what they have declared.",
+          "modality": "assertion",
+          "strength": "every case",
+          "referents": [
+            "what they have declared",
+            "every case",
+            "the day of judgment"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "When we gather in Christ's name, especially on his holy day, he will meet with us.",
+          "modality": "promise",
+          "strength": "especially on his holy day",
+          "referents": [
+            "we",
+            "Christ's name",
+            "his holy day",
+            "he",
+            "us"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "When we gather in Christ's name, especially on his holy day, he will speak peace to us.",
+          "modality": "promise",
+          "strength": "especially on his holy day",
+          "referents": [
+            "we",
+            "Christ's name",
+            "his holy day",
+            "he",
+            "us"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Christ's disciples should try to build one another up in their most holy faith by repeating what they heard to those who were absent.",
+          "modality": "exhortation",
+          "strength": "should endeavour",
+          "referents": [
+            "The disciples of Christ",
+            "one another",
+            "their most holy faith",
+            "what they have heard",
+            "those that were absent"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Christ's disciples should also try to build one another up in their most holy faith by sharing what they have experienced.",
+          "modality": "exhortation",
+          "strength": "should endeavour",
+          "referents": [
+            "The disciples of Christ",
+            "one another",
+            "their most holy faith",
+            "what they have experienced"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Thomas limited the Holy One of Israel by insisting that he would be convinced only in his own way or not at all.",
+          "modality": "assertion",
+          "strength": "by his own method or not at all",
+          "referents": [
+            "Thomas",
+            "the Holy One of Israel",
+            "he",
+            "his own method"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "After rejecting such abundant evidence, he might justly have been left in his unbelief.",
+          "modality": "assertion",
+          "strength": "might justly",
+          "referents": [
+            "He",
+            "his unbelief",
+            "such abundant proofs"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "The disciples' fears and sorrows are often prolonged to punish their negligence.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "The fears and sorrows of the disciples",
+            "their negligence"
+          ],
+          "sentences": [
+            15
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1231,6 +1624,25 @@
         "extractor_2"
       ],
       "disputed": false
+    },
+    {
+      "text": "The reason the sacred writers often mention this day afterward is that it was evidently set apart as the Christian Sabbath in memory of Christ's resurrection.",
+      "modality": "assertion",
+      "strength": "evidently",
+      "referents": [
+        "this day",
+        "the sacred writers",
+        "the Christian sabbath",
+        "Christ's resurrection"
+      ],
+      "sentences": [
+        0
+      ],
+      "n": 26,
+      "found_by": [
+        "gpt"
+      ],
+      "disputed": false
     }
   ],
   "modern_heading": null,
@@ -1430,9 +1842,35 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "changed",
+      "idea": 12,
+      "detail": "“would come from him and depend on him” makes the dependence prospective, whereas Henry says they already “depended upon him.”",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "8ddc50ae43b5b97568942460774ec3c33a7836d11af6b850312e1ea47d84ecd1",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "changed",
+          "idea": 12,
+          "detail": "“would come from him and depend on him” makes the dependence prospective, whereas Henry says they already “depended upon him.”",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "219a038fd4be88c6a8b796de994d018eea5d9ee433a8eb879522d25158874d00",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1443,11 +1881,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T16:18:05.975Z"
   }

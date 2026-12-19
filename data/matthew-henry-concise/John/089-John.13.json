@@ -101,6 +101,50 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "f96cd06d818d1aa8e61a15e1b007c5f781ece699b9338b02b8db2f985f389ab2",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ washes the disciples' feet.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the disciples' feet"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Judas's treachery is foretold.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The treachery of Judas"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ commands the disciples to love one another.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the disciples",
+            "one another"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -245,8 +289,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "53bd3c4108d860b7162b1ebcdf5c5d86cc9a98e7791e73f2669dcfb96f3f96a3",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "851693da6cf891669409e8c5dbb91e708a0e2831e10de7a3da35518a787bfbe3",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -257,11 +311,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:32:52.844Z"
   }

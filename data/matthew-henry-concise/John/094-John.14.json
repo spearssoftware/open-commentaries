@@ -103,6 +103,50 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "a74a3f96afabe7dc0dd19e837df366df0274e7b8e9a66623b5058664a1efd636",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ comforts his disciples in verses 1–11.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his disciples"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He gives his disciples further comfort in verses 12–17.",
+          "modality": "assertion",
+          "strength": "further",
+          "referents": [
+            "He",
+            "his disciples"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He gives his disciples still further comfort in verses 18–31.",
+          "modality": "assertion",
+          "strength": "still further",
+          "referents": [
+            "He",
+            "his disciples"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -248,8 +292,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "fdbb1ddf94019e8e5d56ae645deaa7db9c31d13eb10a3d4e145a90b1de3ce2a1",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "b66fc2ccd9a262452878a2be3045d4765723b1d15173b89f874dad8a909a568e",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -260,11 +314,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T04:54:22.536Z"
   }

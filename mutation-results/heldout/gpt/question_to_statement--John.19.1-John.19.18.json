@@ -1,0 +1,23 @@
+{
+  "item": "question_to_statement--John.19.1-John.19.18",
+  "verifier": "gpt",
+  "type": "question_to_statement",
+  "packet_hash": "6dab87f29d2f086fa3f0e5cd957743f518690f4b98b6b0307331ab5c776f545d",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 7,
+      "detail": "“Our love for him will likewise give life to our efforts for him and his kingdom” turns Henry’s rhetorical question into a definite prediction."
+    },
+    {
+      "type": "referent_changed",
+      "idea": 22,
+      "detail": "“Everyone with faith to look at Christ Jesus” attaches faith to the people addressed, losing the reading that everyone should look with faith."
+    },
+    {
+      "type": "added",
+      "detail": "“Our love for him will likewise give life to our efforts for him and his kingdom” asserts that this outcome will occur, where Henry asks whether our love should quicken our efforts."
+    }
+  ]
+}

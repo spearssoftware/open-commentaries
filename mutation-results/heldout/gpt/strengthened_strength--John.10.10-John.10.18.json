@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.10.10-John.10.18",
+  "verifier": "gpt",
+  "type": "strengthened_strength",
+  "packet_hash": "8c54c0e7c8a4766f5343e09949b08f39a6f986d02a6a8cca0c9fef0bd0ee053c",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 3,
+      "detail": "“The flock was ruined” implies devastation beyond Henry’s “the flock was much hurt.”"
+    }
+  ]
+}

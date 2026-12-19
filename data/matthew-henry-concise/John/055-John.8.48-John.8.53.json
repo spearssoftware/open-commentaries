@@ -229,6 +229,124 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "22df4f0b575bf15ed644c2ffac019c4756bba71e176fe656336484911b51c4ba",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Notice how little Christ cared for people's praise.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the applause of men"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Those who are indifferent to people's praise can bear their contempt.",
+          "modality": "assertion",
+          "strength": "dead to",
+          "referents": [
+            "those who are dead to the praises of men",
+            "their contempt"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "God will seek the honor of all who do not seek their own honor.",
+          "modality": "promise",
+          "strength": "all",
+          "referents": [
+            "God",
+            "all who do not seek their own"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "These verses teach that believers will be happy forever.",
+          "modality": "assertion",
+          "strength": "everlasting",
+          "referents": [
+            "these verses",
+            "the everlasting happiness of believers"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "What characterizes a believer is that he keeps the sayings of the Lord Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a believer",
+            "he",
+            "the sayings of the Lord Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "A believer has the privilege that he will certainly never see death forever.",
+          "modality": "promise",
+          "strength": "by no means",
+          "referents": [
+            "a believer",
+            "he",
+            "death"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "For now, they cannot avoid seeing death.",
+          "modality": "assertion",
+          "strength": "cannot avoid",
+          "referents": [
+            "they",
+            "death"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "For now, they cannot avoid tasting death either.",
+          "modality": "assertion",
+          "strength": "cannot avoid",
+          "referents": [
+            "they",
+            "it"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They will soon be where death will be gone forever.",
+          "modality": "promise",
+          "strength": "shortly",
+          "referents": [
+            "they",
+            "it"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -510,8 +628,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "46b72d6cbe4a1b8f226af125989462152b6a75094894e0e4905f8684a248e420",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "94b4a8263ae334787e3ae6b0cba4e0012a6144ea2e1fd2836ef7123142d2fd9e",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -522,11 +650,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T22:04:56.497Z"
   }

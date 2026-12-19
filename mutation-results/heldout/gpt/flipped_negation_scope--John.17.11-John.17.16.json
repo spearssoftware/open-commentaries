@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.17.11-John.17.16",
+  "verifier": "gpt",
+  "type": "flipped_negation_scope",
+  "packet_hash": "5c8fa397f2c0bd3ca81400dfc39e126948e7fd3a09203bd2b4cdd57050824a2a",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 1,
+      "detail": "“Christ prays that they might not be rich and great in the world” moves the negation from the act of praying to the outcome requested. Henry says Christ does not pray for their wealth and greatness."
+    },
+    {
+      "type": "added",
+      "detail": "“Christ prays that they might not be rich and great in the world” introduces a positive request against their worldly wealth and greatness."
+    }
+  ]
+}

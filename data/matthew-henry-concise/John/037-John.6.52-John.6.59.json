@@ -337,6 +337,295 @@
         "God manifest in the flesh",
         "because he lives we shall live also"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "ea36aa61a0792811e97714d518b0932153451ac92eba1380675c3ca2dbddb508",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "The flesh and blood of the Son of Man signify the Redeemer in his human nature.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The flesh and blood of the Son of man",
+            "the Redeemer in the nature of man"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They signify Christ crucified.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The flesh and blood of the Son of man",
+            "Christ and him crucified"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They signify the redemption Christ accomplished, with all its precious benefits.",
+          "modality": "assertion",
+          "strength": "all the precious",
+          "referents": [
+            "The flesh and blood of the Son of man",
+            "the redemption wrought out by him",
+            "all the precious benefits of redemption"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The benefits of redemption include forgiveness of sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the precious benefits of redemption",
+            "pardon of sin"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The benefits of redemption include acceptance with God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the precious benefits of redemption",
+            "acceptance with God"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The benefits of redemption include access to the throne of grace.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the precious benefits of redemption",
+            "the way to the throne of grace"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The benefits of redemption include the promises of the covenant.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the precious benefits of redemption",
+            "the promises of the covenant"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The benefits of redemption include eternal life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the precious benefits of redemption",
+            "eternal life"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "These are called the flesh and blood of Christ because they were purchased by the breaking of his body and the shedding of his blood.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "These",
+            "the flesh and blood of Christ",
+            "they",
+            "his body",
+            "his blood"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "They are also called the flesh and blood of Christ because they are food and drink for our souls.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "the flesh and blood of Christ",
+            "our souls"
+          ],
+          "sentences": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Eating this flesh and drinking this blood mean believing in Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Eating this flesh and drinking this blood",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "By faith we share in Christ and his benefits.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "We",
+            "Christ and his benefits",
+            "faith"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The soul that rightly understands its condition and needs finds in the Redeemer everything that can calm the conscience.",
+          "modality": "assertion",
+          "strength": "rightly, whatever can",
+          "referents": [
+            "The soul",
+            "its state and wants",
+            "the conscience",
+            "the redeemer"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The soul that rightly understands its condition and needs finds in the Redeemer everything that can foster true holiness.",
+          "modality": "assertion",
+          "strength": "rightly, whatever can, true",
+          "referents": [
+            "The soul",
+            "its state and wants",
+            "true holiness",
+            "the redeemer"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The Redeemer is God revealed in the flesh.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the redeemer",
+            "God manifest in the flesh"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Meditating on the cross of Christ gives life to our repentance.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Meditating upon the cross of Christ",
+            "our repentance"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Meditating on the cross of Christ gives life to our love.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Meditating upon the cross of Christ",
+            "love"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Meditating on the cross of Christ gives life to our gratitude.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Meditating upon the cross of Christ",
+            "gratitude"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We live by him as our bodies live by our food.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "We",
+            "him",
+            "our bodies",
+            "our food"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We live by him as the parts of the body live by the head.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "We",
+            "him",
+            "the members",
+            "the head"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We live by him as the branches live by the root.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "We",
+            "him",
+            "the branches",
+            "the root"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Because he lives, we too will live.",
+          "modality": "promise",
+          "strength": "shall",
+          "referents": [
+            "he",
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -755,9 +1044,35 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "referent_changed",
+      "idea": 10,
+      "detail": "“the limbs” narrows Henry’s “the members,” which includes the parts of the body generally.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "ec5853490c9bfb14cc0e18b6a7112ac1e10727e262a2ae5ed594702e5bba6fa1",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "referent_changed",
+          "idea": 10,
+          "detail": "“the limbs” narrows Henry’s “the members,” which includes the parts of the body generally.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "484e9bb2b54a6fae25372e11400c24d4949a164bd7b0a91734b194cb9dda3b72",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -768,11 +1083,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:19:51.809Z"
   }

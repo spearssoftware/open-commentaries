@@ -203,6 +203,104 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "d879364d515e0042d768ddf665f765598ba8e3fbf77685b353ac7bb454e30539",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "John recounts the miracle of feeding the crowd because of its connection with the discourse that follows.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "the miracle of feeding the multitude",
+            "the following discourse"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Notice the effect this miracle had on the people.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "this miracle",
+            "the people"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Even the ordinary Jews expected the Messiah to come into the world.",
+          "modality": "assertion",
+          "strength": "Even",
+          "referents": [
+            "the common Jews",
+            "the Messiah",
+            "the world"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Even the ordinary Jews expected the Messiah to be a great prophet.",
+          "modality": "assertion",
+          "strength": "Even",
+          "referents": [
+            "the common Jews",
+            "the Messiah",
+            "a great Prophet"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The Pharisees looked down on them because they thought they did not know the law.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Pharisees",
+            "them",
+            "the law"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Yet they knew the most about Him who is the end of the law.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "they",
+            "Him who is the end of the law"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Yet people may acknowledge Christ as that Prophet and still refuse to listen to him.",
+          "modality": "warning",
+          "strength": "may",
+          "referents": [
+            "men",
+            "Christ",
+            "that Prophet",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -506,8 +604,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "4f807b22965e70fd3b59fbc7ffdf5ef58c10a8e66e368cac7ffff9ef430370a6",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "d63810ccaea142c223ca93c4828f23c7968b19af26608962e1087f62ee20e9c6",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -518,11 +626,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T20:49:04.364Z"
   }

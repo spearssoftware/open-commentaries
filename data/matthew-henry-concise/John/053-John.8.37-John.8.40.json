@@ -286,6 +286,175 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "52f39da63927e06c0562571bf16cbf33e83c7d1c7451ce551b61c72aaccd4a62",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Our Lord opposed the proud and groundless confidence of these Jews.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "the proud and vain confidence of these Jews"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Our Lord showed that descent from Abraham could do no good to those whose spirit was contrary to his.",
+          "modality": "assertion",
+          "strength": "could not",
+          "referents": [
+            "Our Lord",
+            "their descent from Abraham",
+            "those of a contrary spirit to him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Where the word of God has no place, no good is to be expected.",
+          "modality": "conditional",
+          "strength": "no good",
+          "referents": [
+            "the word of God",
+            "no good"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Where the word of God has no place, there is room for all wickedness.",
+          "modality": "conditional",
+          "strength": "all",
+          "referents": [
+            "the word of God",
+            "all wickedness"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "A sick person who turns away from his doctor and refuses both remedies and food is beyond hope of recovery.",
+          "modality": "assertion",
+          "strength": "past hope of recovery",
+          "referents": [
+            "A sick person",
+            "his physician",
+            "remedies",
+            "food"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The truth heals the hearts of those who receive it.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "The truth",
+            "the hearts of those who receive it"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The truth nourishes the hearts of those who receive it.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "The truth",
+            "the hearts of those who receive it"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The truth taught by philosophers has neither the power nor the effect of healing and nourishing hearts.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The truth taught by philosophers",
+            "this power and effect"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Only the truth of God has this power and effect.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "the truth of God",
+            "this power and effect"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Those who claim Abraham’s privileges must do Abraham’s works.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those who claim the privileges of Abraham",
+            "Abraham's works"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Those who claim Abraham’s privileges must live as strangers and temporary residents in this world.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those who claim the privileges of Abraham",
+            "strangers and sojourners",
+            "this world"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Those who claim Abraham’s privileges must keep up the worship of God in their families.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those who claim the privileges of Abraham",
+            "the worship of God",
+            "their families"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Those who claim Abraham’s privileges must always walk before God.",
+          "modality": "exhortation",
+          "strength": "must; always",
+          "referents": [
+            "Those who claim the privileges of Abraham",
+            "God"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -619,8 +788,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "dabef885465c9e37118f86cc12a68872c415833e152f7a034e1dbb0fe6851b4a",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "8d428c938d5d32683f18311a7944e76fece3b05a91ca4051367136022d9f5516",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -631,11 +810,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:39:24.973Z"
   }

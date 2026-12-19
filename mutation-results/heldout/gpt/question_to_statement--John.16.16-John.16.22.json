@@ -1,0 +1,18 @@
+{
+  "item": "question_to_statement--John.16.16-John.16.22",
+  "verifier": "gpt",
+  "type": "question_to_statement",
+  "packet_hash": "5bb708d627fcb2d6dba8a461d324247cfcc09665a356b2a8e74690d740e0062a",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 10,
+      "detail": "“The joy of the murderers of our Lord, and the sorrow of his friends, have now both passed away” turns Henry’s rhetorical question into a categorical assertion."
+    },
+    {
+      "type": "added",
+      "detail": "“have now both passed away” supplies an explicit answer to the question Henry leaves for the reader."
+    }
+  ]
+}

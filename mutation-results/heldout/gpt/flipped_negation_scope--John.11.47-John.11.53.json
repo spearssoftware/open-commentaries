@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.11.47-John.11.53",
+  "verifier": "gpt",
+  "type": "flipped_negation_scope",
+  "packet_hash": "f64a1d073bfc2625591dfda35985fd609644aa7b0b0df1c01c3575c71dc47a3b",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 3,
+      "detail": "“Not all words of prophecy in the mouth are clear evidence” shifts the negation from a general denial to a denial that all such words are clear evidence, leaving room for exceptions."
+    },
+    {
+      "type": "added",
+      "detail": "“Not all words of prophecy in the mouth are clear evidence” implies that some prophetic words may be clear evidence of a principle of grace in the heart."
+    }
+  ]
+}

@@ -776,6 +776,489 @@
         "the Resurrection and the Life",
         "Father of lights"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "2b931edcfecbe5177a964efed4ea3248af712152e07eeafa3147f3cdd6e49d65",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "There are three words here, any one of which may be emphasized.",
+          "modality": "assertion",
+          "strength": "any of which",
+          "referents": [
+            "three words"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The word “troubled” may be emphasized.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "the word troubled"
+          ],
+          "sentences": [
+            0,
+            1
+          ]
+        },
+        {
+          "text": "Do not be downcast or distressed.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The word “heart” may be emphasized.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "The word heart"
+          ],
+          "sentences": [
+            0,
+            3
+          ]
+        },
+        {
+          "text": "Keep your heart trusting fully in God.",
+          "modality": "exhortation",
+          "strength": "full",
+          "referents": [
+            "your heart",
+            "God"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The word “your” may be emphasized.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "The word your"
+          ],
+          "sentences": [
+            0,
+            5
+          ]
+        },
+        {
+          "text": "However overwhelmed others may be by the sorrows of the present time, do not let those sorrows overwhelm you.",
+          "modality": "exhortation",
+          "strength": "However",
+          "referents": [
+            "others",
+            "the sorrows of this present time",
+            "you"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Christ's disciples, more than others, should keep their minds calm when everything else is in turmoil.",
+          "modality": "exhortation",
+          "strength": "more than others",
+          "referents": [
+            "Christ's disciples",
+            "others",
+            "their minds",
+            "everything else"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The remedy for this trouble of mind is to believe.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the remedy",
+            "this trouble of mind"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Believe.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We gain comfort by believing in Christ as the Mediator between God and humanity.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ",
+            "the Mediator between God and man"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "The happiness of heaven is described as happiness in a father's house.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The happiness of heaven",
+            "a father's house"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "There are many mansions.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "many mansions"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "There are many mansions because many sons are to be brought to glory.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "many mansions",
+            "many sons",
+            "glory"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Mansions are lasting homes.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Mansions",
+            "lasting dwellings"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Christ will finish what he begins.",
+          "modality": "assertion",
+          "strength": "will",
+          "referents": [
+            "Christ",
+            "the Finisher",
+            "he",
+            "the Author or Beginner"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "If he has prepared the place for us, he will prepare us for it.",
+          "modality": "conditional",
+          "strength": "will",
+          "referents": [
+            "he",
+            "the place",
+            "us",
+            "it"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Christ is the sinner's Way to the Father and to heaven in his person as God revealed in the flesh.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the sinner's Way",
+            "the Father",
+            "heaven",
+            "his person",
+            "God manifest in the flesh"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Christ is the sinner's Way to the Father and to heaven through his atoning sacrifice.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the sinner's Way",
+            "the Father",
+            "heaven",
+            "his atoning sacrifice"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Christ is the sinner's Way to the Father and to heaven as our Advocate.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the sinner's Way",
+            "the Father",
+            "heaven",
+            "our Advocate"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "He is the Truth because he fulfills all the prophecies of a Savior.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "He",
+            "the Truth",
+            "all the prophecies of a Saviour"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "By believing these prophecies, sinners come through him as the Way.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "which",
+            "sinners",
+            "him",
+            "the Way"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "He is the Life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the Life"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "His life-giving Spirit brings those who are dead in sin to life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "whose life-giving Spirit",
+            "the dead in sin"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "No one can approach God as a Father unless he has been brought to life by Him as the Life and taught by Him as the Truth to come through Him as the Way.",
+          "modality": "assertion",
+          "strength": "Nor can any man",
+          "referents": [
+            "any man",
+            "God",
+            "a Father",
+            "Him",
+            "the Life",
+            "the Truth",
+            "the Way"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Through Christ as the Way, our prayers go to God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the Way",
+            "our prayers",
+            "God"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "Through Christ as the Way, God's blessings come to us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the Way",
+            "his blessings",
+            "us"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "This is the Way that leads to rest.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this",
+            "the Way",
+            "rest"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "This is the good old Way.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this",
+            "the good old Way"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "He is the Resurrection and the Life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the Resurrection",
+            "the Life"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "Everyone who saw Christ by faith saw the Father in Him.",
+          "modality": "assertion",
+          "strength": "All",
+          "referents": [
+            "All that saw Christ by faith",
+            "the Father",
+            "Him"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "In the light of Christ's teaching, they saw God as the Father of lights.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's doctrine",
+            "they",
+            "God",
+            "the Father of lights"
+          ],
+          "sentences": [
+            21
+          ]
+        },
+        {
+          "text": "In Christ's miracles, they saw God as the God of power.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's miracles",
+            "they",
+            "God",
+            "the God of power"
+          ],
+          "sentences": [
+            21
+          ]
+        },
+        {
+          "text": "God's holiness shone in the spotless purity of Christ's life.",
+          "modality": "assertion",
+          "strength": "spotless",
+          "referents": [
+            "The holiness of God",
+            "the spotless purity of Christ's life"
+          ],
+          "sentences": [
+            22
+          ]
+        },
+        {
+          "text": "We are to believe what God has revealed to humanity in Christ.",
+          "modality": "exhortation",
+          "strength": "are to",
+          "referents": [
+            "We",
+            "the revelation of God to man in Christ"
+          ],
+          "sentences": [
+            23
+          ]
+        },
+        {
+          "text": "The Redeemer's works reveal his own glory.",
+          "modality": "assertion",
+          "strength": "own",
+          "referents": [
+            "the works of the Redeemer",
+            "his own glory"
+          ],
+          "sentences": [
+            23
+          ]
+        },
+        {
+          "text": "The Redeemer's works reveal God in him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the works of the Redeemer",
+            "God",
+            "him"
+          ],
+          "sentences": [
+            23
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1491,8 +1974,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "6c5269b684e9b93563e66dab70d34276e6f181524e6499fa6b5f8e6cdb99c69e",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "8c04659438da53afec1db3cc5a777a623eca4b49b60ccd14af4181c3ff3a5454",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1503,11 +1996,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T05:00:31.322Z"
   }

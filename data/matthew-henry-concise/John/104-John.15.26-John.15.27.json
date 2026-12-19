@@ -119,6 +119,42 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "60f8d422ce6fa39ed356ab090c8714c8d7af774ec58054b162526d6bc61e5b84",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "The blessed Spirit will uphold Christ’s cause in the world despite the opposition it faces.",
+          "modality": "assertion",
+          "strength": "notwithstanding the opposition it meets with",
+          "referents": [
+            "The blessed Spirit",
+            "the cause of Christ",
+            "the world",
+            "it"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Believers taught and encouraged by his influence would testify to Christ and his salvation.",
+          "modality": "assertion",
+          "strength": "would",
+          "referents": [
+            "Believers",
+            "his influences",
+            "Christ",
+            "his salvation"
+          ],
+          "sentences": [
+            1
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -301,8 +337,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "bb69dbfdb5d090dd31d6cd881b827e76eb571e9a27656ef0f920d5d51a264ffd",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "d71f6fba959a378ab66fb5b0666c357c3e2289bd72c356af768c4ba0f0d5c6ba",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -313,11 +359,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T05:10:06.863Z"
   }

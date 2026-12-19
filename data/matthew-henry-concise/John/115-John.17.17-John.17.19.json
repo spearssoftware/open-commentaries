@@ -384,6 +384,213 @@
         "gift of the Holy Ghost",
         "Sanctify them"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "7e8238fff1a8f986184ad9f8083aff3f2b8dedd66bc2afa98b189c02c155533c",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ next prayed that the disciples might be kept from evil.",
+          "modality": "prayer",
+          "strength": "not only",
+          "referents": [
+            "Christ",
+            "the disciples",
+            "they",
+            "evil"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ also prayed that the disciples might be made good.",
+          "modality": "prayer",
+          "strength": "but",
+          "referents": [
+            "Christ",
+            "the disciples",
+            "they"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Jesus prays that all who belong to him may be made holy.",
+          "modality": "prayer",
+          "strength": "all",
+          "referents": [
+            "Jesus",
+            "all that are his",
+            "they"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Even disciples must pray for grace to make them holy.",
+          "modality": "exhortation",
+          "strength": "Even disciples must",
+          "referents": [
+            "disciples",
+            "sanctifying grace"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "This grace is given through your truth.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this grace",
+            "thy truth"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Your word is truth.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "thy word",
+            "truth"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Make them holy by setting them apart for yourself and your service.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "them",
+            "thyself",
+            "thy service"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Acknowledge them as yours in their office.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "them",
+            "the office"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Let your hand go with them.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "thy hand",
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Jesus devoted himself completely to his undertaking and every part of it.",
+          "modality": "assertion",
+          "strength": "entirely",
+          "referents": [
+            "Jesus",
+            "himself",
+            "his undertaking",
+            "all the parts of it"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Jesus devoted himself especially to offering himself without blemish to God through the eternal Spirit.",
+          "modality": "assertion",
+          "strength": "especially",
+          "referents": [
+            "Jesus",
+            "himself",
+            "God",
+            "the eternal Spirit"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The genuine holiness of all true Christians is the fruit of Christ's death.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "The real holiness of all true Christians",
+            "Christ's death"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Christ's death purchased the gift of the Holy Spirit.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's death",
+            "the gift of the Holy Ghost"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He gave himself for his church to make it holy.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "himself",
+            "his church",
+            "it"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "If our views do not make us holy, either they are not divine truth or we receive them as mere notions instead of receiving them by a faith that is alive and active.",
+          "modality": "conditional",
+          "strength": "mere",
+          "referents": [
+            "our views",
+            "this effect",
+            "us",
+            "they",
+            "Divine truth",
+            "we",
+            "them",
+            "a living and a working faith",
+            "mere notions"
+          ],
+          "sentences": [
+            7,
+            8
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -887,8 +1094,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "e3800f2ba2241636606caab9e3256275309fd5168db31aa1c848b12adff4633f",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "156cba1e95305f38b4c798c27986f66140130d6db090d3927e7da87df140c81a",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -899,11 +1116,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:46:07.333Z"
   }

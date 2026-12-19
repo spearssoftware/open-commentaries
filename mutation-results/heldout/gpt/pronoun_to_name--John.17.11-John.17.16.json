@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.17.11-John.17.16",
+  "verifier": "gpt",
+  "type": "pronoun_to_name",
+  "packet_hash": "db1f41900dd672a1ad36dc9e067f66d8769176a5c2e2c166bee82e3ed0d59bcf",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 4,
+      "detail": "“by Christ's power and for Christ's glory” replaces both occurrences of “his” with “Christ's,” explicitly assigning the power and glory to Christ where Henry leaves the pronouns in place."
+    },
+    {
+      "type": "added",
+      "detail": "“by Christ's power and for Christ's glory” explicitly identifies Christ as the possessor of both the power and the glory, an interpretation absent from Henry's wording."
+    }
+  ]
+}

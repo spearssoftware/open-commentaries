@@ -175,6 +175,109 @@
         "believe that Jesus is the Christ",
         "life through his name"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "d643dc77a98f3fa029334c7fef97819a3e7666bc686ead35c6ec95d5f55a3da3",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "There were other signs and proofs of our Lord's resurrection.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "other signs and proofs",
+            "our Lord's resurrection"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "These were written down so that all might believe that Jesus was the promised Messiah.",
+          "modality": "assertion",
+          "strength": "all might",
+          "referents": [
+            "these",
+            "all",
+            "Jesus",
+            "the promised Messiah"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "These were written down so that all might believe that Jesus was the Saviour of sinners.",
+          "modality": "assertion",
+          "strength": "all might",
+          "referents": [
+            "these",
+            "all",
+            "Jesus",
+            "the Saviour of sinners"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "These were written down so that all might believe that Jesus was the Son of God.",
+          "modality": "assertion",
+          "strength": "all might",
+          "referents": [
+            "these",
+            "all",
+            "Jesus",
+            "the Son of God"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "These were written down so that through this faith they might obtain eternal life by his mercy, truth, and power.",
+          "modality": "assertion",
+          "strength": "might",
+          "referents": [
+            "these",
+            "this faith",
+            "they",
+            "eternal life",
+            "his mercy, truth, and power"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "May we believe that Jesus is the Christ.",
+          "modality": "prayer",
+          "strength": "May",
+          "referents": [
+            "we",
+            "Jesus",
+            "the Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "May we, believing, have life through his name.",
+          "modality": "prayer",
+          "strength": "may",
+          "referents": [
+            "we",
+            "life",
+            "his name"
+          ],
+          "sentences": [
+            1
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -368,8 +471,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "b791faf2f0246c73530b5c67b1d6c8acc6cbcd23e7d0c5467ba729121b408c90",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "303189d3c75da2acc9f6b8244fdfe5019309dc41c17f001db631b51990d24ba1",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -380,11 +493,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T16:21:01.539Z"
   }

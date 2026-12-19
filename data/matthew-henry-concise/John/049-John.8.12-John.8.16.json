@@ -338,6 +338,162 @@
         "image of the invisible God",
         "shall not walk in darkness"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "0046287585a885e6be231c2cf07b55954229b2e6490e22162a4aeb2a0378c4c7",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ is the Light of the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the world"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "God is light.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ is the image of the invisible God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the invisible God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "One sun gives light to the whole world.",
+          "modality": "assertion",
+          "strength": "One, whole",
+          "referents": [
+            "One sun",
+            "the whole world"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "One Christ gives light to the whole world.",
+          "modality": "assertion",
+          "strength": "one, whole",
+          "referents": [
+            "one Christ",
+            "the whole world"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "No more than one Christ is needed.",
+          "modality": "assertion",
+          "strength": "no more",
+          "referents": [
+            "one Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "What a dark dungeon the world would be without the sun!",
+          "modality": "conditional",
+          "strength": "What a dark dungeon",
+          "referents": [
+            "the world",
+            "the sun"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Without Jesus, the world would likewise be a dark dungeon.",
+          "modality": "conditional",
+          "strength": "So",
+          "referents": [
+            "it",
+            "Jesus"
+          ],
+          "sentences": [
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Light came into the world through Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "whom",
+            "light",
+            "the world"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Those who follow Christ will not walk in darkness.",
+          "modality": "promise",
+          "strength": "shall not",
+          "referents": [
+            "Those who follow Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They will be given the truths necessary to keep them from error that would destroy them.",
+          "modality": "promise",
+          "strength": "shall not be left without, necessary",
+          "referents": [
+            "They",
+            "the truths",
+            "them",
+            "destroying error"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "They will be given the guidance in the way of duty necessary to keep them from sin that would condemn them.",
+          "modality": "promise",
+          "strength": "shall not be left without, necessary",
+          "referents": [
+            "They",
+            "the directions in the way of duty",
+            "them",
+            "condemning sin"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -705,8 +861,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "ad76ea458ea8813ffeed978cce3c47a4bdae6fd4c0219922fcb4376b310c9625",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "38a8b89084ed9cf9b295e8ab770b317791ecf74064f344480e15a350f824be2e",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -717,11 +883,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:32:48.037Z"
   }

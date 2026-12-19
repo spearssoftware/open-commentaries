@@ -364,6 +364,212 @@
         "of his government and peace there would be no end",
         "not by measure"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "03cbcdd88129c434d010a66413e2ceefe44a3b331f227c2272bf712b034e4691",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "John was fully satisfied with the position and work given to him.",
+          "modality": "assertion",
+          "strength": "fully",
+          "referents": [
+            "John",
+            "the place and work assigned him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Jesus came to do more important work.",
+          "modality": "assertion",
+          "strength": "more important",
+          "referents": [
+            "Jesus",
+            "a more important work"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He also knew that Jesus would grow in honour and influence.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "Jesus",
+            "honour and influence"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His rule and peace would never end.",
+          "modality": "assertion",
+          "strength": "no end",
+          "referents": [
+            "his government and peace"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He knew that fewer people would follow him himself.",
+          "modality": "assertion",
+          "strength": "less",
+          "referents": [
+            "He",
+            "he himself"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "John knew that Jesus came from heaven as the Son of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "Jesus",
+            "heaven",
+            "the Son of God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "John knew that he was a sinful man.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "he",
+            "a sinful, mortal man"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "John knew that he was mortal.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "he",
+            "a sinful, mortal man"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "John knew that he could speak only about the simpler matters of religion.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "John",
+            "who",
+            "the more plain subjects of religion"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The words of Jesus were God's words.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The words of Jesus",
+            "the words of God"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The prophets had the Spirit in limited measure.",
+          "modality": "assertion",
+          "strength": "by measure",
+          "referents": [
+            "the prophets",
+            "the Spirit"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He had the Spirit in all fullness, without measure.",
+          "modality": "assertion",
+          "strength": "not by measure, as the prophets, but in all fulness",
+          "referents": [
+            "he",
+            "the Spirit",
+            "the prophets"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Everlasting life could be obtained only through faith in Him.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "Everlasting life",
+            "faith in Him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Everlasting life could be obtained through faith in Him.",
+          "modality": "assertion",
+          "strength": "might",
+          "referents": [
+            "Everlasting life",
+            "faith in Him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "No one who does not believe in the Son of God can share in salvation.",
+          "modality": "warning",
+          "strength": "all those",
+          "referents": [
+            "all those, who believe not in the Son of God",
+            "salvation"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "God's wrath rests forever on all who do not believe in the Son of God.",
+          "modality": "warning",
+          "strength": "for ever",
+          "referents": [
+            "the wrath of God",
+            "them"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -792,8 +998,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "c5343de90dc6a85b86d41e70707dc211eb9bdce6fa1616d073627f53c2da3e9c",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "aa9a983ae65642bde4c56d443324c1f1006766b14f87f842cd186c5b58cc73cb",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [
@@ -806,11 +1022,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T17:18:11.095Z"
   }

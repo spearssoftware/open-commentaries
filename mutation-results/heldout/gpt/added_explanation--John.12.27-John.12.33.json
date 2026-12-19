@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.12.27-John.12.33",
+  "verifier": "gpt",
+  "type": "added_explanation",
+  "packet_hash": "ed8a704c906e26a67066c10701e3bea0e4ebe4d11e413e5158abe5fd5c1f18db",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "“because his human nature truly shrank from it” adds a claim about Christ's human nature and makes it the reason he prayed to be saved from suffering."
+    }
+  ]
+}

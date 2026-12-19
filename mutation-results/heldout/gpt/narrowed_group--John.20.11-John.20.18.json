@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.20.11-John.20.18",
+  "verifier": "gpt",
+  "type": "narrowed_group",
+  "packet_hash": "5fe83aa4fa9cf228ec1043ac2dce1c0d066556613f51e76c1332e7075ef9cf39",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 20,
+      "detail": "“ministers who know the word of Christ” narrows the exhortation from everyone who knows the word of Christ to ministers who know it."
+    },
+    {
+      "type": "added",
+      "detail": "“ministers who know the word of Christ” introduces a ministerial qualification absent from the original exhortation."
+    }
+  ]
+}

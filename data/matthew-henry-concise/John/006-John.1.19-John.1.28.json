@@ -335,6 +335,211 @@
       "quote_spans": [
         "spirit and power of Elias"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "b59ca11dd3e4241deaad5324a3a4160fffcba60d8e7570e44ae198f26b8f2143",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "John denies that he is the Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "himself",
+            "the Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "People were now expecting and waiting for the Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He came in the spirit and power of Elijah.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the spirit and power of Elias"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He was not Elijah himself.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the person of Elias"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "John was not the Prophet Moses spoke of.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "that Prophet",
+            "Moses"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Moses said the Lord would raise up for them a Prophet like himself from among their own people.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Moses",
+            "the Lord",
+            "that Prophet",
+            "them",
+            "their brethren",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He was not the kind of prophet they expected.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "such a prophet",
+            "they"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "They expected a prophet who would rescue them from the Romans.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "a prophet",
+            "them",
+            "the Romans"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He described himself in a way that might stir them and awaken them to listen to him.",
+          "modality": "assertion",
+          "strength": "might",
+          "referents": [
+            "He",
+            "himself",
+            "them",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He baptized the people with water as a public declaration of repentance.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the people",
+            "water",
+            "a profession of repentance"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He also baptized them with water as an outward sign of spiritual blessings.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the people",
+            "water",
+            "an outward sign",
+            "the spiritual blessings"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The Messiah was to give them those spiritual blessings.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Messiah",
+            "them",
+            "the spiritual blessings"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The Messiah was there among them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Messiah",
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They did not recognize him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "him"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He was unworthy to perform even the humblest service for the Messiah.",
+          "modality": "assertion",
+          "strength": "the meanest",
+          "referents": [
+            "he",
+            "the Messiah",
+            "the meanest service"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -856,9 +1061,49 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "referent_changed",
+      "idea": 5,
+      "detail": "“like Moses” resolves Henry’s pronoun “like unto him” to a name.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "referent_changed",
+      "idea": 11,
+      "detail": "“for the Messiah” replaces Henry’s relative pronoun “to whom” with an explicit title.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "919a6054ba4109b2ea5a6615a254fd109856c709513ce0fab1e938f09b848212",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "referent_changed",
+          "idea": 5,
+          "detail": "“like Moses” resolves Henry’s pronoun “like unto him” to a name.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "referent_changed",
+          "idea": 11,
+          "detail": "“for the Messiah” replaces Henry’s relative pronoun “to whom” with an explicit title.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "c5e32d34a6c5400da034e7069c66b721b3078691b822ed6b446356b5157cb1a8",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -869,11 +1114,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T17:00:02.036Z"
   }

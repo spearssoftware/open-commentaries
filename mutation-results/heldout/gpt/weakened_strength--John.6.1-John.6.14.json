@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.6.1-John.6.14",
+  "verifier": "gpt",
+  "type": "weakened_strength",
+  "packet_hash": "b8043a4e46ad2311a31a26657f78102ef8bc2359eabd47ff78fcf7960289b181",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 6,
+      "detail": "“they knew something about Him” reduces Henry’s “they knew most of Him” to an unspecified degree of knowledge, losing the superlative."
+    }
+  ]
+}

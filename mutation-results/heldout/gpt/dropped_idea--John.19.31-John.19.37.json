@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.19.31-John.19.37",
+  "verifier": "gpt",
+  "type": "dropped_idea",
+  "packet_hash": "ba4253fd4fe2633babe84359245d6d80e590fdfe2cfab305d0e9cba95bc039f1",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 8,
+      "detail": "The modern sentence ends with “justification and sanctification.” It omits “blood for atonement, water for purification.”"
+    }
+  ]
+}

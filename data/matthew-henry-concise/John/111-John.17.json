@@ -101,6 +101,49 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "ce515c6f856c331a55721509f684a89e03d8a39cd8c2e5c236d778173bd7a8fe",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ prays for himself in verses 1–5.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "himself"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He prays for his disciples in verses 6–10.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His",
+            "his disciples"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His prayer is in verses 11–26.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His prayer"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -247,8 +290,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "229f1f3948ac33aa269d41bb3df53a72d20accb61459a6bc91d8a9008d4c5424",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "be47f55e3f696b8ee90ee7bf03d21bb47cb55edcf37fd703c68dc06fca59f326",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -259,11 +312,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:37:33.126Z"
   }

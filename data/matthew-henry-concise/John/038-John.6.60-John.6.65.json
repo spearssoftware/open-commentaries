@@ -283,6 +283,153 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "3a41c40ec705acf72d12c774f68c6d55060539fa1fd91cc0f38c0fc1facdd00a",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ's human nature had never before been in heaven.",
+          "modality": "assertion",
+          "strength": "not before",
+          "referents": [
+            "The human nature of Christ",
+            "heaven"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Because that wondrous Person was both God and man, it was true to say that he had come down from heaven.",
+          "modality": "assertion",
+          "strength": "wondrous",
+          "referents": [
+            "that wondrous Person",
+            "God and man",
+            "heaven"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Messiah's kingdom was not of this world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Messiah's kingdom",
+            "this world"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "They were to understand by faith what he had said about living spiritually on him and his fullness.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "he",
+            "him",
+            "his fulness"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Without the human soul, the flesh has no value.",
+          "modality": "assertion",
+          "strength": "no value",
+          "referents": [
+            "the soul of man",
+            "the flesh"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Likewise, without the life-giving Spirit of God, all forms of religion are dead and worthless.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the quickening Spirit of God",
+            "all forms of religion"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Only he who made this provision for our souls can teach us these things.",
+          "modality": "assertion",
+          "strength": "alone",
+          "referents": [
+            "He who made this provision for our souls",
+            "us",
+            "these things"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Only he who made this provision for our souls can draw us to Christ so that we may live by faith in him.",
+          "modality": "assertion",
+          "strength": "alone",
+          "referents": [
+            "He who made this provision for our souls",
+            "us",
+            "Christ",
+            "we",
+            "him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Let us turn to Christ.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Let us be thankful that this welcome has been declared.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "it"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Everyone who is willing to come to him will be welcomed.",
+          "modality": "promise",
+          "strength": "every one",
+          "referents": [
+            "every one who is willing to come unto him",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -625,8 +772,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "a848e759b716d6aeafbc9bd494f11116f5c8205f2ed1180b56573909ead8349b",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "8286d4a18a526bc1d37a56ef6f7c6b22e66b833b2e458b68a11f335540e82241",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -637,11 +794,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:23:24.096Z"
   }

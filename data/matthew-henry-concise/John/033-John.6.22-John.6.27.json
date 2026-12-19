@@ -202,6 +202,89 @@
       "quote_spans": [
         "Son of God with power"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "67bb1d425000f0376a35cc2feada9ab9a1eaa4e46ee398d734c9793be4b45a0c",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Jesus did not answer their question about how he came there.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "the inquiry",
+            "he"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Jesus blamed them for asking.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "their asking"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "We should seek salvation with the utmost earnestness, using the appointed means.",
+          "modality": "exhortation",
+          "strength": "utmost",
+          "referents": [
+            "salvation",
+            "appointed means"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We should seek salvation only as the gift of the Son of man.",
+          "modality": "exhortation",
+          "strength": "only",
+          "referents": [
+            "it",
+            "the gift of the Son of man"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The Father has sealed him, proving him to be God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Him",
+            "the Father",
+            "God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He declared with power that the Son of man was the Son of God.",
+          "modality": "assertion",
+          "strength": "with power",
+          "referents": [
+            "He",
+            "the Son of man",
+            "the Son of God"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -509,8 +592,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "d1f991717c07ee0b606b6b1f14976902c71c8f6e25564bfd08693622c7baf6d9",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "f454724a3046e830db65b1c9b017727bec4d5fb753ea0560cc9eeeeddfa5dd32",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -521,11 +614,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T20:46:42.717Z"
   }

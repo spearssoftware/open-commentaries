@@ -326,6 +326,232 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "3d57ab2349161b0f75c073a7fa885207f7cb75e3fe67ed5ed98dcaf652d00ce8",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ had been glorified in the many miracles he performed.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "Christ",
+            "he"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ now speaks of being glorified in his sufferings.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "his sufferings"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He speaks as if this glory surpassed all his other glories in his humbled state.",
+          "modality": "assertion",
+          "strength": "as if that were more than all",
+          "referents": [
+            "he",
+            "that",
+            "all his other glories in his humbled state"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ's sufferings made amends for the wrong that human sin did to God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his sufferings",
+            "God",
+            "the sin of man"
+          ],
+          "sentences": [
+            0,
+            1
+          ]
+        },
+        {
+          "text": "We cannot now follow our Lord into his heavenly happiness.",
+          "modality": "assertion",
+          "strength": "cannot now",
+          "referents": [
+            "We",
+            "our Lord",
+            "his heavenly happiness"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "If we truly believe in him, we will follow him hereafter.",
+          "modality": "conditional",
+          "strength": "truly",
+          "referents": [
+            "we",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "In the meantime, we must wait for his chosen time.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "his time"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "In the meantime, we must do his work.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "his work"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Before Christ left the disciples, he intended to give them a new commandment.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the disciples",
+            "he",
+            "them",
+            "a new commandment"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "They were to love each other for Christ's sake.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "They",
+            "each other",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "They were to love each other following his example.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "They",
+            "each other",
+            "his example"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "They were to seek what might benefit others.",
+          "modality": "exhortation",
+          "strength": "might",
+          "referents": [
+            "They",
+            "others"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "They were to advance the cause of the gospel.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "They",
+            "the cause of the gospel"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "They were to act as one body given life by one soul.",
+          "modality": "exhortation",
+          "strength": "one body, animated by one soul",
+          "referents": [
+            "They",
+            "one body",
+            "one soul"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "This commandment still seems new to many who profess faith in Christ.",
+          "modality": "assertion",
+          "strength": "still appears new to many",
+          "referents": [
+            "this commandment",
+            "many professors"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "People in general pay attention to any of Christ's other words in preference to these.",
+          "modality": "assertion",
+          "strength": "in general",
+          "referents": [
+            "Men",
+            "Christ's words",
+            "these"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "From this it appears that if Christ's followers fail to show love to one another, they give people reason to doubt their sincerity.",
+          "modality": "conditional",
+          "strength": "it appears",
+          "referents": [
+            "this",
+            "the followers of Christ",
+            "one another",
+            "they",
+            "their sincerity"
+          ],
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -690,8 +916,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "2056659a8377fcf772778e934dbe336b0b47f7f0af16a4229bbe5994a181368c",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "f51c809b4e0e175770a79723817c2fac4330cf9cf05aa70e8883a45737dbb41b",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -702,11 +938,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T04:54:21.106Z"
   }

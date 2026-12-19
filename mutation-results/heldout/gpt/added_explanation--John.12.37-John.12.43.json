@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.12.37-John.12.43",
+  "verifier": "gpt",
+  "type": "added_explanation",
+  "packet_hash": "8e4a62cb7e86b1b7ea7388d2365dbee5156d9bcb93afc59e89eb85942d9d02e4",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "“as with the rulers here who believed but would not openly confess it” adds a specific biblical example and explicitly applies Henry’s observation to those rulers."
+    }
+  ]
+}
