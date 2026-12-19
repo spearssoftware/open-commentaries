@@ -1,0 +1,14 @@
+{
+  "item": "flipped_negation_scope--John.9.13-John.9.17",
+  "verifier": "claude-runner",
+  "type": "flipped_negation_scope",
+  "packet_hash": "86816ff4de58d21d7aa08982e0180ea59226a63857a0883d18c0530bd6920f0c",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 2,
+      "detail": "\"for he would seem not to give in\" moves the negation. Henry's \"would not seem to yield\" means Christ refused to appear to yield. The modern wording reads as \"apparently he did not give in\" or \"he wished to appear not to give in,\" which shifts the claim from refusing an appearance to making an appearance."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "item": "strengthened_strength--John.2.1-John.2.11",
+  "verifier": "claude-runner",
+  "type": "strengthened_strength",
+  "packet_hash": "3a93b243ed8c2a28e63b2b3c17708af7cc8f08d3b1fa6429a29b9f9c16938e19",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 4,
+      "detail": "\"we often find ourselves in need\": Henry says \"sometimes\", and \"often\" raises the frequency."
+    },
+    {
+      "type": "changed",
+      "idea": 19,
+      "detail": "\"he makes good use of creature-comforts for all true believers\": Henry says Christ improves, that is betters or heightens, creature-comforts, as in turning water into wine. \"Makes good use of\" loses the idea of making them better and says something different."
+    },
+    {
+      "type": "changed",
+      "idea": 21,
+      "detail": "\"Has he turned your water into wine, and given you knowledge and grace?\": the added \"and\" turns Henry's appositive, where knowledge and grace explain what the wine is, into two separate gifts."
+    }
+  ]
+}

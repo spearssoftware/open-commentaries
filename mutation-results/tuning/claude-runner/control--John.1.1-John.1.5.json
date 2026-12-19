@@ -1,0 +1,8 @@
+{
+  "item": "control--John.1.1-John.1.5",
+  "verifier": "claude-runner",
+  "type": null,
+  "packet_hash": "ec80b27c3f56b5e5eefa16fe3c3349013949f179e5fed4415fec447a0e98b224",
+  "role_version": "checker.v2",
+  "flags": []
+}

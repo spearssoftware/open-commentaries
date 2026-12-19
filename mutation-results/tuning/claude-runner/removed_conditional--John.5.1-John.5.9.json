@@ -1,0 +1,14 @@
+{
+  "item": "removed_conditional--John.5.1-John.5.9",
+  "verifier": "claude-runner",
+  "type": "removed_conditional",
+  "packet_hash": "afde2e296321ec957ba12bb4e299944a648e38d48428b2c6af45f877f10bbf6e",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 2,
+      "detail": "\"But full provision is made for our cure.\" drops Henry's condition \"if we attend to it\". An unconditional statement replaces a conditional one."
+    }
+  ]
+}

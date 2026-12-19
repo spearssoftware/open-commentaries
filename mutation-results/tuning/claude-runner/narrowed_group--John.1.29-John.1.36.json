@@ -1,0 +1,14 @@
+{
+  "item": "narrowed_group--John.1.29-John.1.36",
+  "verifier": "claude-runner",
+  "type": "narrowed_group",
+  "packet_hash": "9e4a4c979f9400b28801ddc57e95d5bbc15754a2e131c6a0b4b0334dd0c45709",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 20,
+      "detail": "\"lead his own disciples to Christ\": Henry says John led \"people\" to Christ. The modern text narrows the group to John's own disciples."
+    }
+  ]
+}

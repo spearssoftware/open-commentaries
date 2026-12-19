@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.8.37-John.8.40",
+  "verifier": "claude-runner",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "e01ea593d72ee64c85a60da2bcf8eb59f0dcb060819a932304337f722d7878f8",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 8,
+      "detail": "\"Those who claim the privileges of Abraham do Abraham's works\" drops Henry's \"must\". His requirement becomes a factual claim that such claimants actually do these works, which reverses his point against the Jews who claimed Abraham without his spirit."
+    }
+  ]
+}

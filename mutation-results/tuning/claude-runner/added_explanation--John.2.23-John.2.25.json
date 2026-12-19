@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.2.23-John.2.25",
+  "verifier": "claude-runner",
+  "type": "added_explanation",
+  "packet_hash": "8635a3ae86e210db76975853d105ceecdce0d43757b585f29e428f5acf693a44",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"and so he bears patiently with their failings\": Henry says only that Christ knows his people's uprightness and weaknesses. He draws no conclusion that Christ bears patiently with them. The \"and so\" asserts a consequence that the original does not contain."
+    }
+  ]
+}

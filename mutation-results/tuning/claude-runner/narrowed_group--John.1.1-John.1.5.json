@@ -1,0 +1,14 @@
+{
+  "item": "narrowed_group--John.1.1-John.1.5",
+  "verifier": "claude-runner",
+  "type": "narrowed_group",
+  "packet_hash": "9b42e7bcf8b9b5bdc3fb4b32fab95a13063e28035929062158c28dfa85b8dc97",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 1,
+      "detail": "\"to reveal his Father's mind to his people\": Henry says \"to the world\". The modern text narrows the audience of the revelation from the world to Christ's people."
+    }
+  ]
+}

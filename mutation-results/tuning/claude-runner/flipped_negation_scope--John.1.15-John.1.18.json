@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.1.15-John.1.18",
+  "verifier": "claude-runner",
+  "type": "flipped_negation_scope",
+  "packet_hash": "efd94b7da73b8f55335ce96998bafd5000d16f6749a9018b00a6b09be2e4f212",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 11,
+      "detail": "\"But it is not from it alone that we get pardon, righteousness, or strength\" moves the negation onto 'alone'. It implies the law supplies these in part. Henry says flatly that we cannot get them from the law at all ('we cannot derive from it')."
+    },
+    {
+      "type": "added",
+      "detail": "\"it is not from it alone that we get pardon, righteousness, or strength\": this adds the claim that the law is a partial source of pardon, righteousness, or strength. Henry says the opposite."
+    }
+  ]
+}

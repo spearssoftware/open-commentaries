@@ -1,0 +1,14 @@
+{
+  "item": "removed_conditional--John.7.14-John.7.24",
+  "verifier": "claude-runner",
+  "type": "removed_conditional",
+  "packet_hash": "5032b0fa5b90cd6ed41f4135c308a9ed8bdd5d828bbfec0c6279f963dc88d471",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 4,
+      "detail": "\"any man, of any nation, will know whether the doctrine is from God\" drops Henry's condition \"if any man... seeks to do the will of God\". The promise now falls on everyone without the condition, which turns a conditional into an unconditional claim."
+    }
+  ]
+}

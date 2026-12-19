@@ -1,0 +1,23 @@
+{
+  "item": "removed_conditional--John.6.28-John.6.35",
+  "verifier": "claude-runner",
+  "type": "removed_conditional",
+  "packet_hash": "cf0f4aff2afbc7a7b9dec2aa9ab2075a54b2fc83c948d3748935e1290e638ccb",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 3,
+      "detail": "\"Through his grace we live a life of faith in the Son of God; holy dispositions follow\" drops Henry's condition (\"When by his grace we are enabled to live...\"). It now flatly asserts that we do live a life of faith, and it also drops the sense of being 'enabled'."
+    },
+    {
+      "type": "form_changed",
+      "idea": 4,
+      "detail": "\"acceptable services may be done\" now follows an unconditional statement rather than Henry's 'When... we are enabled' clause, so the conditional is lost."
+    },
+    {
+      "type": "added",
+      "detail": "\"Through his grace we live a life of faith in the Son of God\" asserts as a fact that we live this life. Henry gave it only as a condition ('When... we are enabled')."
+    }
+  ]
+}

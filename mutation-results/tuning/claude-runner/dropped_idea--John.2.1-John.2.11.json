@@ -1,0 +1,24 @@
+{
+  "item": "dropped_idea--John.2.1-John.2.11",
+  "verifier": "claude-runner",
+  "type": "dropped_idea",
+  "packet_hash": "2de31dedda4d5664d329a9c1a65a5b69b60559a0adb7be40310516c15550146b",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 8,
+      "detail": "The modern sentence stops at \"we must humbly lay our case before him.\" Henry's second duty, \"and then refer ourselves to him to do as he pleases,\" is dropped entirely."
+    },
+    {
+      "type": "changed",
+      "idea": 19,
+      "detail": "\"he makes good use of creature-comforts for all true believers\" says Christ himself uses ordinary comforts. In context (water made wine), Henry's \"improves\" means Christ raises or betters them and turns them to profit for believers. The sense of enhancing them is lost."
+    },
+    {
+      "type": "changed",
+      "idea": 21,
+      "detail": "\"turned your water into wine, and given you knowledge and grace\" adds \"and\". Henry wrote it in apposition, so the wine stands for the knowledge and grace. The modern text makes them two separate gifts."
+    }
+  ]
+}

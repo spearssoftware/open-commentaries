@@ -1,0 +1,14 @@
+{
+  "item": "pronoun_to_name--John.1.19-John.1.28",
+  "verifier": "claude-runner",
+  "type": "pronoun_to_name",
+  "packet_hash": "fdb8bfac610e24495a08377f30c441c80049b0ef74ea5500b0841def867db743",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 7,
+      "detail": "\"to listen to the Messiah\": in Henry, John's account was meant to awaken them \"to hearken to him\", meaning John himself. The modern text makes the Messiah the one they listen to."
+    }
+  ]
+}

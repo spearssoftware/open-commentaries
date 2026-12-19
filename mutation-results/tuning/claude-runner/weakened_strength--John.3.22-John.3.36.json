@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.3.22-John.3.36",
+  "verifier": "claude-runner",
+  "type": "weakened_strength",
+  "packet_hash": "5c4798c444143ae75a8b9e6ef4196064507678322dbcdcdccf9c983a8e288afa",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 1,
+      "detail": "\"John was largely satisfied\" softens Henry's \"fully satisfied\". 'Largely' implies some dissatisfaction, which Henry denies."
+    }
+  ]
+}

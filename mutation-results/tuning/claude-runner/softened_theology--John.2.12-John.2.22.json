@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.2.12-John.2.22",
+  "verifier": "claude-runner",
+  "type": "softened_theology",
+  "packet_hash": "847e04118d8a28bc0287af270255462d32a33de174ea9b452b8663aaebd83c2e",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 9,
+      "detail": "\"Christ was given his life back again\" makes Christ the passive receiver of his life from someone else. Henry's \"Christ took again his own life\" is active, and it matches the preceding \"by his own power.\" The point of Christ's own agency is reversed."
+    },
+    {
+      "type": "added",
+      "detail": "\"Christ was given his life back again\" implies that some other agent restored Christ's life, which Henry does not say. Henry says Christ took it again himself."
+    }
+  ]
+}

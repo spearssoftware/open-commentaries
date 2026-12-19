@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.1.15-John.1.18",
+  "verifier": "claude-runner",
+  "type": "softened_theology",
+  "packet_hash": "ace8b2796245319e7c8b080afae5e15fece6220f22dcf739cc1849867b751b9b",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 11,
+      "detail": "\"we cannot get pardon, righteousness, or strength from it alone\" adds \"alone\". Henry flatly denies that these come from the law at all. The modern text implies the law supplies them together with something else."
+    },
+    {
+      "type": "added",
+      "detail": "\"from it alone\" in the law sentence: the added \"alone\" asserts that the law is a partial source of pardon, righteousness, and strength, which Henry denies outright."
+    }
+  ]
+}

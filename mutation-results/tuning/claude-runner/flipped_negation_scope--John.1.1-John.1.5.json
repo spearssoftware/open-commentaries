@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.1.1-John.1.5",
+  "verifier": "claude-runner",
+  "type": "flipped_negation_scope",
+  "packet_hash": "efc76e84e02e4cb6cd8c7873f5e989def1d0042816313ad19afd0470592313ad",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 6,
+      "detail": "\"though not all of them as an instrument\" moves the negation onto 'all', so it now implies that some things were made by him as an instrument. Henry's \"and not as an instrument\" denies that he made anything as an instrument. The concessive \"though\" also adds a contrast Henry did not make."
+    },
+    {
+      "type": "added",
+      "detail": "\"though not all of them as an instrument\" implies that some created things were made by him acting as an instrument. Henry says no such thing."
+    }
+  ]
+}

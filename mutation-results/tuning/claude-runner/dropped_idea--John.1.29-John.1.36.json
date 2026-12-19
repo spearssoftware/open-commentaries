@@ -1,0 +1,18 @@
+{
+  "item": "dropped_idea--John.1.29-John.1.36",
+  "verifier": "claude-runner",
+  "type": "dropped_idea",
+  "packet_hash": "02baca0aa0bd9c7240870cf90d15eef92f5bb8f5e9a2054517ca06a1a03aa0e0",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 9,
+      "detail": "Henry's clause 'purchases pardon for all that repent and believe the gospel' has been dropped. The modern text has only 'He takes away the sin of the world.' before moving on to 'This encourages our faith'."
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "locked_terms: 'believe' and 'gospel' are absent because the whole clause 'purchases pardon for all that repent and believe the gospel' (idea 9) was dropped."
+    }
+  ]
+}

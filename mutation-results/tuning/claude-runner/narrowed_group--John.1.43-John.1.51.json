@@ -1,0 +1,14 @@
+{
+  "item": "narrowed_group--John.1.43-John.1.51",
+  "verifier": "claude-runner",
+  "type": "narrowed_group",
+  "packet_hash": "d1896623caf56cecbbfe6a25e4dd386220fdd6b181b01e54d21ce0c11985ed00",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 17,
+      "detail": "'found in all believers' narrows Henry's unqualified 'found in all' to believers only. This resolves a scope that Henry left open."
+    }
+  ]
+}

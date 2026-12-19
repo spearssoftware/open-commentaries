@@ -1,0 +1,18 @@
+{
+  "item": "strengthened_strength--John.2.12-John.2.22",
+  "verifier": "claude-runner",
+  "type": "strengthened_strength",
+  "packet_hash": "a1f5b40905c8ab7f3d9d23ff1ab1d3af963bb7aad47c1d23f6a29a127de19de0",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 12,
+      "detail": "\"Nothing helps more in understanding the Divine word than to observe...\" turns Henry's \"It helps much\" into a superlative claim that no other aid is greater. Henry said only that it helps a great deal."
+    },
+    {
+      "type": "added",
+      "detail": "\"Nothing helps more ... than\" adds a comparison Henry did not make: that observing the fulfilling of the Scriptures outranks every other aid to understanding the Divine word."
+    }
+  ]
+}

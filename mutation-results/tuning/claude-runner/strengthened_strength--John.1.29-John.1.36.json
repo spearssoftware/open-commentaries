@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.1.29-John.1.36",
+  "verifier": "claude-runner",
+  "type": "strengthened_strength",
+  "packet_hash": "13bd7fbdb2bc3380d40bedc14da5df604770796fe0255355db55cd878f33686f",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 7,
+      "detail": "\"God's glory requires him to pardon all who depend...\" turns Henry's 'It agrees with God's glory' (pardon is consistent with his glory) into an obligation laid on God by his glory."
+    }
+  ]
+}

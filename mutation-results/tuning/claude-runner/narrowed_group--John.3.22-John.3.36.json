@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.3.22-John.3.36",
+  "verifier": "claude-runner",
+  "type": "narrowed_group",
+  "packet_hash": "e5979415b2adfaa2749cd3e72043cb9d9e0c24a11552f2373062e4f3a5c27657",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 14,
+      "detail": "'all those who hear his words and do not believe in the Son of God' narrows Henry's group. Henry says simply 'all those, who believe not in the Son of God'; the hearing condition is not his."
+    },
+    {
+      "type": "added",
+      "detail": "'who hear his words and': Henry adds no condition of having heard Jesus' words; this narrows who is under the warning."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.1.43-John.1.51",
+  "verifier": "claude-runner",
+  "type": "weakened_strength",
+  "packet_hash": "0d1970829ca408f970a92a92d88208c037d66caa1fca8d6c19fb8ef1023d0825",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 8,
+      "detail": "\"One good way to remove false ideas about religion is to try it\": Henry says \"The best way\". The modern text makes trial one good option among others rather than the best one."
+    }
+  ]
+}

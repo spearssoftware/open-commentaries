@@ -1,0 +1,18 @@
+{
+  "item": "dropped_idea--John.1.6-John.1.14",
+  "verifier": "claude-runner",
+  "type": "dropped_idea",
+  "packet_hash": "3607581f6b315ff542686e5e3312b7f1e10b956982f4f01df72b2961144b2d24",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 11,
+      "detail": "Henry's sentence 'When he comes as a Judge, the world shall know him' is not in the modern text. It goes straight from 'Yet the world knew him not.' to 'Many say that they are Christ's own...'."
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "names_and_numbers: The modern text has no 'Judge' because it dropped Henry's whole sentence about Christ coming as Judge (idea 11)."
+    }
+  ]
+}

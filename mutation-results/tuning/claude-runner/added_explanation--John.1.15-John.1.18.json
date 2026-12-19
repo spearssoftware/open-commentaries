@@ -1,0 +1,18 @@
+{
+  "item": "added_explanation--John.1.15-John.1.18",
+  "verifier": "claude-runner",
+  "type": "added_explanation",
+  "packet_hash": "42fe4ab1d42387d1b6d397b75f7b7e8005656d1ba2715e857ee524d3ccecd299",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 10,
+      "detail": "\"we should make proper use of it, as a mirror that shows us our sin\": Henry leaves 'the proper use' unspecified. The added clause narrows it to one use, convicting of sin, which Henry does not state here."
+    },
+    {
+      "type": "added",
+      "detail": "\"as a mirror that shows us our sin\": an added explanation of what the proper use of the law is. Henry gives no such image or definition."
+    }
+  ]
+}
