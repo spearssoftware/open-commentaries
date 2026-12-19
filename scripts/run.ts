@@ -1,6 +1,6 @@
 // Runs the Claude roles through the isolated local runner: one step (`call`), the per-section
 // loop over a book (`run`), and the sample re-check (`recheck`). Usage: bun scripts/run.ts <command>
-// [args] [--data dir] [--runs dir] [--samples dir] [--no-commit]; see the justfile.
+// [args] [--data dir] [--runs dir] [--samples dir] [--repo dir] [--no-commit]; see the justfile.
 import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -47,7 +47,11 @@ interface Env {
   dataDir?: string;
   runsDir: string;
   samplesDir?: string;
+  /** The repository that git commands and the guard paths refer to. */
+  repo: string;
   commit: boolean;
+  /** The overrides this run was given, as the flags that repeat them. */
+  flags: string[];
   glossaries: Glossaries;
 }
 
@@ -118,17 +122,17 @@ async function callRole(env: Env, located: Located, which: StepRole): Promise<St
   }
 }
 
-function git(...args: string[]): { ok: boolean; out: string } {
-  const r = Bun.spawnSync(["git", "-C", ROOT, ...args]);
+function git(repo: string, ...args: string[]): { ok: boolean; out: string } {
+  const r = Bun.spawnSync(["git", "-C", repo, ...args]);
   return { ok: r.exitCode === 0, out: `${r.stdout.toString()}${r.stderr.toString()}`.trim() };
 }
 
 /** The reasons a committing run must not start, or null. */
-function refusal(): string | null {
-  const branch = git("branch", "--show-current").out;
+function refusal(repo: string): string | null {
+  const branch = git(repo, "branch", "--show-current").out;
   if (branch === "main" || branch === "master")
     return `refusing to run on ${branch}; switch to a feature branch first`;
-  const dirty = git("status", "--porcelain", "--", ".claude/agents", "glossary").out;
+  const dirty = git(repo, "status", "--porcelain", "--", ".claude/agents", "glossary").out;
   if (dirty)
     return `role files or glossaries have uncommitted changes; commit or revert them first:\n${dirty}`;
   return null;
@@ -138,17 +142,25 @@ function refusal(): string | null {
 function commitProgress(env: Env, subject: string, body = ""): void {
   if (!env.commit) return;
   const paths = ["data", "runs", "samples"];
-  if (!git("add", "--", ...paths).ok) throw new Error("git add failed");
-  if (git("diff", "--cached", "--quiet", "--", ...paths).ok) return;
+  if (!git(env.repo, "add", "--", ...paths).ok) throw new Error("git add failed");
+  if (git(env.repo, "diff", "--cached", "--quiet", "--", ...paths).ok) return;
   const dir = mkdtempSync(join(tmpdir(), "oc-commit-"));
   const file = join(dir, "message.txt");
   try {
     writeFileSync(file, `${subject}\n\n${body ? `${body}\n\n` : ""}${CO_AUTHOR}\n`);
-    const r = git("commit", "-q", "-F", file, "--", ...paths);
+    const r = git(env.repo, "commit", "-q", "-F", file, "--", ...paths);
     if (!r.ok) throw new Error(`git commit failed: ${r.out}`);
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
+}
+
+const shellWord = (word: string): string =>
+  /^[\w@%+=:,./-]+$/.test(word) ? word : `'${word.replaceAll("'", "'\\''")}'`;
+
+/** The `just` command that repeats this run, overrides included. */
+function resumeCommand(env: Env, command: string, ...args: string[]): string {
+  return ["just", command, ...args, ...env.flags].map(shellWord).join(" ");
 }
 
 const shortId = (s: SectionState): string => s.id.slice(s.id.indexOf(":") + 1);
@@ -212,7 +224,7 @@ async function runCommand(env: Env, book: string, chapterArg: string): Promise<n
   const count = (key: Outcome | "unchanged") => {
     counts[key] = (counts[key] ?? 0) + 1;
   };
-  const resume = `just run ${book} ${chapterArg}`;
+  const resume = resumeCommand(env, "run", book, chapterArg);
   for (const located of ordered) {
     try {
       const outcome = await runSection(env, located);
@@ -262,7 +274,7 @@ async function callCommand(env: Env, id: string, which: string): Promise<number>
     console.log(`${located.state.id}: ${result.message}`);
     return 0;
   } catch (error) {
-    return stop(env, error, located, `just call ${id} ${which}`);
+    return stop(env, error, located, resumeCommand(env, "call", id, which));
   }
 }
 
@@ -282,7 +294,7 @@ async function recheckCommand(
     throw new Error("percent must be 1–100 and seed an integer");
   // A resumed re-check reuses the sample it wrote: resampling would pick from a set the first
   // run already changed.
-  const samplesDir = env.samplesDir ?? join(ROOT, "samples");
+  const samplesDir = env.samplesDir ?? join(env.repo, "samples");
   const sampleFile = join(samplesDir, `${book}-${chapterArg}-${seed}.json`);
   const { picked, from } = existsSync(sampleFile)
     ? readSample(sampleFile)
@@ -302,7 +314,12 @@ async function recheckCommand(
       if (located.state.status !== "agent_verified") disagreements++;
       console.log(`  ${shortId(located.state)}: ${result.message}`);
     } catch (error) {
-      return stop(env, error, located, `just recheck ${book} ${chapterArg} ${percent} ${seed}`);
+      return stop(
+        env,
+        error,
+        located,
+        resumeCommand(env, "recheck", book, chapterArg, String(percent), String(seed)),
+      );
     }
   }
   commitProgress(
@@ -324,6 +341,7 @@ export async function main(argv: string[]): Promise<number> {
       data: { type: "string" },
       runs: { type: "string" },
       samples: { type: "string" },
+      repo: { type: "string" },
       "no-commit": { type: "boolean" },
     },
   });
@@ -334,10 +352,18 @@ export async function main(argv: string[]): Promise<number> {
       dataDir: values.data,
       runsDir: values.runs ?? RUNS_DIR,
       samplesDir: values.samples,
+      repo: values.repo ?? ROOT,
       commit: !values["no-commit"],
+      flags: [
+        ...(values.data ? ["--data", values.data] : []),
+        ...(values.runs ? ["--runs", values.runs] : []),
+        ...(values.samples ? ["--samples", values.samples] : []),
+        ...(values.repo ? ["--repo", values.repo] : []),
+        ...(values["no-commit"] ? ["--no-commit"] : []),
+      ],
       glossaries: glossariesOrDie(),
     };
-    const refused = env.commit ? refusal() : null;
+    const refused = env.commit ? refusal(env.repo) : null;
     if (refused) throw new Error(refused);
     switch (command) {
       case "call":

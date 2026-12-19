@@ -78,16 +78,16 @@ record id role file:
     bun scripts/pipeline.ts record "$1" "$2" "$3"
 
 # One role step through the isolated local runner: extractor, modernizer, checker, or recheck.
-call id role:
-    bun scripts/run.ts call "$1" "$2"
+call id role *flags:
+    bun scripts/run.ts call "$@"
 
 # Run every section in the chapters through the local runner until none needs a role; commits as it goes.
-run book chapters:
-    bun scripts/run.ts run "$1" "$2"
+run book chapters *flags:
+    bun scripts/run.ts run "$@"
 
 # Pick the re-check sample like `just sample`, then send each section to a fresh checker.
-recheck book chapters percent seed:
-    bun scripts/run.ts recheck "$1" "$2" "$3" "$4"
+recheck book chapters percent seed *flags:
+    bun scripts/run.ts recheck "$@"
 
 # Run the code checks on a section's latest modern text.
 checks id:

@@ -6,11 +6,16 @@ import { join } from "node:path";
 import { main } from "../scripts/run.ts";
 import { MODELS } from "../src/models/models.ts";
 import { invariantProblems } from "../src/pipeline/invariants.ts";
-import { checkerPacket, modernizerPacket, parseReply } from "../src/pipeline/packet.ts";
+import {
+  buildPacket,
+  checkerPacket,
+  modernizerPacket,
+  parseReply,
+} from "../src/pipeline/packet.ts";
 import { recordCheck, recordModernization } from "../src/pipeline/record.ts";
 import { loadRole } from "../src/pipeline/role-runner.ts";
 import { recordContext } from "../src/pipeline/run.ts";
-import { nextStep, settle } from "../src/pipeline/settle.ts";
+import { loadLimits, nextStep, settle } from "../src/pipeline/settle.ts";
 import { locate } from "../src/pipeline/store.ts";
 import type { SectionState } from "../src/types.ts";
 import { PACKET_HASH, type StubResponse } from "./stubs/common.ts";
@@ -35,6 +40,7 @@ afterAll(() => {
 });
 
 interface Dirs {
+  root: string;
   data: string;
   runs: string;
   samples: string;
@@ -45,6 +51,7 @@ function workspace(...states: SectionState[]): Dirs {
   const root = mkdtempSync(join(tmpdir(), "oc-run-test-"));
   roots.push(root);
   const dirs = {
+    root,
     data: join(root, "data"),
     runs: join(root, "runs"),
     samples: join(root, "samples"),
@@ -157,8 +164,8 @@ const usageLines = (d: Dirs) =>
     .map((l) => JSON.parse(l));
 const valid = (s: SectionState) => expect(invariantProblems(s)).toEqual([]);
 
-function gptFlagged(): SectionState {
-  const s = unstamped(verifiedSection());
+function gptFlagged(id?: string): SectionState {
+  const s = unstamped(verifiedSection(id));
   s.status = "gpt_flagged";
   s.gpt.push({
     milestone: 1,
@@ -289,7 +296,9 @@ describe("just run", () => {
     const first = await quiet(["run", "John", "1", ...flags(d)]);
     expect(first.code).toBe(2);
     expect(first.err).toContain("usage limit reached");
-    expect(first.err).toContain("just run John 1");
+    expect(first.err).toContain(
+      `just run John 1 --data ${d.data} --runs ${d.runs} --samples ${d.samples} --no-commit`,
+    );
     expect(read(d).extractions).toHaveLength(2);
     expect(usageLines(d).at(-1)?.outcome).toBe("cli_error");
 
@@ -342,6 +351,121 @@ describe("just run", () => {
     expect(code).toBe(0);
     expect(log).toContain("unchanged 1");
     expect(claudeCalls()).toHaveLength(0);
+  });
+});
+
+describe("just run and the manual path", () => {
+  const TIMESTAMP = /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(\.\d+)?Z$/;
+  const withoutTimestamps = (value: unknown): unknown => {
+    if (typeof value === "string") return TIMESTAMP.test(value) ? "<timestamp>" : value;
+    if (Array.isArray(value)) return value.map(withoutTimestamps);
+    if (value && typeof value === "object")
+      return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, withoutTimestamps(v)]));
+    return value;
+  };
+
+  test("a gpt_flagged section ends in the state the manual packet, record, settle path leaves", async () => {
+    const start = gptFlagged();
+    const d = workspace(start);
+    const manual = structuredClone(start);
+    const used = (role: "modernizer" | "checker") =>
+      recordContext(role, g, { roleVersion: loadRole(role).version, model: MODELS.claude });
+    const modernized = modernize(`${original()} `);
+    const checked = check();
+
+    scriptClaude([modernized, checked]);
+    expect((await quiet(["run", "John", "1", ...flags(d)])).code).toBe(0);
+
+    const replay = (role: "modernizer" | "checker", response: StubResponse) => ({
+      ...(response.output as object),
+      packet_hash: buildPacket(manual, role, g).hash,
+    });
+    recordModernization(manual, replay("modernizer", modernized), used("modernizer"));
+    recordCheck(manual, replay("checker", checked), used("checker"));
+    settle(manual, loadLimits(), new Date().toISOString());
+
+    expect(manual.status).toBe("agent_verified");
+    expect(withoutTimestamps(read(d))).toEqual(withoutTimestamps(manual));
+  });
+});
+
+describe("just run committing", () => {
+  const git = (repo: string, ...args: string[]): string => {
+    const r = Bun.spawnSync(["git", "-C", repo, ...args]);
+    if (r.exitCode !== 0) throw new Error(`git ${args.join(" ")}: ${r.stderr.toString()}`);
+    return r.stdout.toString().trim();
+  };
+
+  function repoWith(...states: SectionState[]): Dirs {
+    const d = workspace(...states);
+    git(d.root, "init", "-q", "-b", "main");
+    git(d.root, "config", "user.name", "Test");
+    git(d.root, "config", "user.email", "test@example.com");
+    git(d.root, "config", "commit.gpgsign", "false");
+    for (const dir of [".claude/agents", "glossary", "samples", "runs"]) {
+      mkdirSync(join(d.root, dir), { recursive: true });
+      writeFileSync(join(d.root, dir, "keep"), "");
+    }
+    git(d.root, "add", "-A");
+    git(d.root, "commit", "-q", "-m", "Start");
+    return d;
+  }
+
+  const committing = (d: Dirs) => [
+    "--data",
+    d.data,
+    "--runs",
+    d.runs,
+    "--samples",
+    d.samples,
+    "--repo",
+    d.root,
+  ];
+
+  test("refuses to run on main", async () => {
+    const d = repoWith(gptFlagged());
+    scriptClaude([]);
+    const { code, err } = await quiet(["run", "John", "1", ...committing(d)]);
+    expect(code).toBe(1);
+    expect(err).toContain("refusing to run on main");
+    expect(claudeCalls()).toHaveLength(0);
+  });
+
+  test.each([".claude/agents", "glossary"])(
+    "refuses when %s has uncommitted changes",
+    async (dir) => {
+      const d = repoWith(gptFlagged());
+      git(d.root, "switch", "-q", "-c", "feat/test");
+      writeFileSync(join(d.root, dir, "edited"), "x");
+      scriptClaude([]);
+      const { code, err } = await quiet(["run", "John", "1", ...committing(d)]);
+      expect(code).toBe(1);
+      expect(err).toContain("uncommitted changes");
+      expect(err).toContain(`${dir}/edited`);
+      expect(claudeCalls()).toHaveLength(0);
+    },
+  );
+
+  test("commits once per section outcome on a feature branch", async () => {
+    const other = "John.1.1-John.1.5";
+    const second = gptFlagged(other);
+    const d = repoWith(gptFlagged(), second);
+    git(d.root, "switch", "-q", "-c", "feat/test");
+    scriptClaude([
+      modernize(`${original()} `),
+      check(),
+      modernize(`${second.original_text} `),
+      check(),
+    ]);
+    const { code, err } = await quiet(["run", "John", "1", ...committing(d)]);
+    expect(code, err).toBe(0);
+    expect(git(d.root, "log", "--format=%s")).toBe(
+      [`Settle ${other}: agent_verified`, `Settle ${ID}: agent_verified`, "Start"].join("\n"),
+    );
+    expect(git(d.root, "log", "-1", "--format=%B")).toEndWith(
+      "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    );
+    expect(git(d.root, "status", "--porcelain")).toBe("");
   });
 });
 
