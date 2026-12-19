@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.4.27-John.4.42",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "b10a5861571d3c4e9455daf0a6ecf6b5da843824584d0ae2d90cd10b3032d3c8",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 12,
+      "detail": "\"those who want to know Christ meet him where he records his name\" drops Henry's \"must\". His statement of obligation becomes a plain description of what such people do."
+    }
+  ]
+}
