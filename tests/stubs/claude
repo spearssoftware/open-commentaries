@@ -28,11 +28,11 @@ const stdin = await readStdin();
 if (!stdin.trim()) violation("empty stdin");
 const r = nextResponse("claude", { args, stdin, system: value("--system-prompt"), model });
 
+if (r.writeFile) writeFileSync("leak.txt", "x");
 if (r.fail) {
   console.error(r.fail);
   process.exit(1);
 }
-if (r.writeFile) writeFileSync("leak.txt", "x");
 if (r.delayMs) await Bun.sleep(r.delayMs);
 const textMode = !args.includes("--json-schema");
 const emit = (e: object) => console.log(JSON.stringify(e));
@@ -40,9 +40,9 @@ emit({
   type: "system",
   subtype: "init",
   tools: r.initTools ?? (textMode ? [] : ["StructuredOutput"]),
-  mcp_servers: [],
-  slash_commands: [],
-  skills: [],
+  mcp_servers: r.initExtensions?.mcp_servers ?? [],
+  slash_commands: r.initExtensions?.slash_commands ?? [],
+  skills: r.initExtensions?.skills ?? [],
   model,
 });
 if (r.tool) {

@@ -144,6 +144,70 @@ describe("runClaude", () => {
   });
 });
 
+describe("isolation outranks every other failure", () => {
+  const writes = { writeFile: true };
+
+  test("malformed output after a write is an isolation error and is not retried", async () => {
+    script("claude", [{ ...writes, raw: "not json" }, { output: { answer: "never" } }]);
+    const error = await runClaude(call).catch((e: unknown) => e);
+    expect(error).toBeInstanceOf(IsolationError);
+    expect(String(error)).toContain("leak.txt");
+    expect(calls("claude")).toHaveLength(1);
+    expect(leftoverDirs()).toEqual([]);
+  });
+
+  test("a CLI error after a write is an isolation error", async () => {
+    script("claude", [{ ...writes, fail: "usage limit reached" }]);
+    const error = await runClaude(call).catch((e: unknown) => e);
+    expect(error).toBeInstanceOf(IsolationError);
+    expect(error).not.toBeInstanceOf(CliError);
+    expect(calls("claude")).toHaveLength(1);
+    expect(leftoverDirs()).toEqual([]);
+  });
+
+  test("a rejection by the accept hook after a write is an isolation error", async () => {
+    script("claude", [{ ...writes, output: { answer: "x" } }, { output: { answer: "never" } }]);
+    const error = await runClaude({
+      ...call,
+      accept: () => {
+        throw new Error("no");
+      },
+    }).catch((e: unknown) => e);
+    expect(error).toBeInstanceOf(IsolationError);
+    expect(calls("claude")).toHaveLength(1);
+  });
+
+  test("a timeout after a write is an isolation error", async () => {
+    const saved = process.env.OC_CALL_TIMEOUT_MS;
+    process.env.OC_CALL_TIMEOUT_MS = "500";
+    try {
+      script("claude", [{ ...writes, output: { answer: "late" }, delayMs: 5000 }]);
+      const error = await runClaude(call).catch((e: unknown) => e);
+      expect(error).toBeInstanceOf(IsolationError);
+      expect(leftoverDirs()).toEqual([]);
+    } finally {
+      if (saved === undefined) delete process.env.OC_CALL_TIMEOUT_MS;
+      else process.env.OC_CALL_TIMEOUT_MS = saved;
+    }
+  });
+});
+
+describe("extensions in the init event", () => {
+  const keys = ["mcp_servers", "slash_commands", "skills"] as const;
+
+  for (const mode of ["schema", "text"] as const) {
+    test.each(keys)(`a non-empty %s list fails the call in ${mode} mode`, async (key) => {
+      script("claude", [{ output: { answer: "x" }, initExtensions: { [key]: ["something"] } }]);
+      const error = await runClaude(mode === "text" ? { ...call, mode } : call).catch(
+        (e: unknown) => e,
+      );
+      expect(error).toBeInstanceOf(IsolationError);
+      expect(String(error)).toContain(key);
+      expect(calls("claude")).toHaveLength(1);
+    });
+  }
+});
+
 const textCall: ModelCall = { ...call, mode: "text" };
 
 describe("runClaude text mode", () => {

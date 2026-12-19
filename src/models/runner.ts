@@ -168,7 +168,10 @@ export function parseJsonLines(cli: string, stdout: string): Record<string, unkn
     });
 }
 
-/** Runs one attempt per fresh pair of directories, retrying only malformed output. */
+/**
+ * Runs one attempt per fresh pair of directories, retrying only malformed output. The working
+ * directory is checked after every attempt, failed or not, and a write there beats any other error.
+ */
 export async function runIsolated<T>(
   cli: string,
   bin: string,
@@ -185,20 +188,25 @@ export async function runIsolated<T>(
       io: mkdtempSync(join(root, "oc-io-")),
     };
     try {
-      const result = await attempt(dirs);
+      const outcome = await attempt(dirs).then(
+        (result) => ({ result }),
+        (error: unknown) => ({ error }),
+      );
       const leftovers = readdirSync(dirs.work);
       if (leftovers.length) {
         throw new IsolationError(`${cli} wrote to its working directory: ${leftovers.join(", ")}`);
       }
+      if ("error" in outcome) {
+        if (!(outcome.error instanceof MalformedOutputError)) throw outcome.error;
+        lastError = outcome.error;
+        continue;
+      }
       return {
-        ...result,
+        ...outcome.result,
         cliVersion: version,
         durationMs: Math.round(performance.now() - started),
         attempts: i + 1,
       };
-    } catch (error) {
-      if (!(error instanceof MalformedOutputError)) throw error;
-      lastError = error;
     } finally {
       rmSync(dirs.work, { recursive: true, force: true });
       rmSync(dirs.io, { recursive: true, force: true });

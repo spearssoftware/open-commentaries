@@ -14,9 +14,11 @@ export interface StubResponse {
   tool?: string;
   /** Tools to list in the init event (claude only). */
   initTools?: string[];
+  /** Non-empty lists for the init event's extension keys (claude only). */
+  initExtensions?: Partial<Record<"mcp_servers" | "slash_commands" | "skills", string[]>>;
   /** Sleep this long before replying, to simulate a hung CLI (claude only). */
   delayMs?: number;
-  /** Write a file into the working directory. */
+  /** Write a file into the working directory, before any failure or reply. */
   writeFile?: boolean;
 }
 
