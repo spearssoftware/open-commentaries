@@ -40,8 +40,10 @@ import {
   saveResult,
   score,
   testItems,
+  VERIFIERS,
   type Verifier,
 } from "../src/pipeline/mutation.ts";
+import { compareResults, comparisonLines, scoreWithRunner } from "../src/pipeline/mutation-run.ts";
 import { isBlocking, parseReply } from "../src/pipeline/packet.ts";
 import { readRole } from "../src/pipeline/roles.ts";
 import { glossariesOrDie } from "../src/pipeline/run.ts";
@@ -223,9 +225,13 @@ async function mutationTest() {
   const verifier = (
     args.includes("--verifier") ? args[args.indexOf("--verifier") + 1] : "claude"
   ) as Verifier;
-  if (verifier !== "claude" && verifier !== "gpt") fail("verifier must be claude or gpt");
+  if (!VERIFIERS.includes(verifier)) fail(`verifier must be ${VERIFIERS.join(", ")}`);
   const g = glossariesOrDie();
   const items = testItems(set, johnSections());
+  if (verifier === "claude-runner") {
+    const code = await scoreWithRunner(set, items, g);
+    if (code) process.exit(code);
+  }
   if (verifier === "gpt") {
     const done = new Set(readResults(set, "gpt").map((r) => r.item));
     for (const i of items.filter((x) => !done.has(x.item))) {
@@ -307,6 +313,21 @@ async function mutationTest() {
   );
 }
 
+function mutationCompare() {
+  const set = asSet(need(0, "set"));
+  const [a, b] = [need(1, "verifierA"), need(2, "verifierB")].map((v) =>
+    VERIFIERS.includes(v as Verifier)
+      ? (v as Verifier)
+      : fail(`verifier must be ${VERIFIERS.join(", ")}`),
+  ) as [Verifier, Verifier];
+  const c = compareResults(
+    testItems(set, johnSections()),
+    readResults(set, a),
+    readResults(set, b),
+  );
+  console.log(comparisonLines(set, a, b, c).join("\n"));
+}
+
 const COMMANDS: Record<string, () => void | Promise<void>> = {
   "milestone-ready": milestoneReady,
   "gpt-verify": gptVerify,
@@ -315,6 +336,7 @@ const COMMANDS: Record<string, () => void | Promise<void>> = {
   "mutation-packet": mutationPacket,
   "mutation-record": mutationRecord,
   "mutation-test": mutationTest,
+  "mutation-compare": mutationCompare,
 };
 
 const run = COMMANDS[command ?? ""] ?? fail(`commands: ${Object.keys(COMMANDS).join(", ")}`);

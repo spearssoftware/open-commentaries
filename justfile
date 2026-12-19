@@ -137,9 +137,13 @@ mutation-packet set item:
 mutation-record set item file:
     bun scripts/milestone.ts mutation-record "$1" "$2" "$3"
 
-# Score a checker on a mutation set; `--verifier gpt` (laptop only) runs GPT on unscored items first.
+# Score a checker on a mutation set; `--verifier claude-runner` runs the local role runner and `--verifier gpt` (laptop only) runs GPT on unscored items first.
 mutation-test set *flags:
     bun scripts/milestone.ts mutation-test "$@"
+
+# List items where two verifiers disagree on a mutation set, over items with identical checker packets.
+mutation-compare set a b:
+    bun scripts/milestone.ts mutation-compare "$1" "$2" "$3"
 
 # Browse ingested sections and triage the glossaries in a local page (http://127.0.0.1:4173).
 review-local book="John":
