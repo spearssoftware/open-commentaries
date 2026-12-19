@@ -1,6 +1,14 @@
 // End-to-end tests of scripts/run.ts against the stub `claude`, on temp copies of section state.
 import { afterAll, describe, expect, test } from "bun:test";
-import { chmodSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import {
+  chmodSync,
+  existsSync,
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { main, maxSteps } from "../scripts/run.ts";
@@ -380,7 +388,10 @@ describe("just run: stops and guards", () => {
     const { code, err } = await quiet(["run", "John", "1", ...flags(d)]);
     expect(code).toBe(2);
     expect(err).toContain(
-      "3 sections in a row failed: check the CLI and logs, then rerun to resume",
+      "3 sections in a row failed: check the CLI and logs, then rerun to resume:",
+    );
+    expect(err).toContain(
+      `  just run John 1 --data ${d.data} --runs ${d.runs} --samples ${d.samples} --no-commit`,
     );
     expect(claudeCalls()).toHaveLength(9);
     expect(read(d, OTHERS[2]).tags).not.toContain("pipeline_error");
@@ -879,6 +890,67 @@ describe("just recheck", () => {
     expect(code).toBe(0);
     expect(log).toContain("skipped, status is now gpt_flagged");
     expect(claudeCalls()).toHaveLength(0);
+  });
+
+  const FIRST = "John.1.1-John.1.5";
+  const sampleOf = (d: Dirs, sections: string[], results?: Record<string, string>): string => {
+    mkdirSync(d.samples, { recursive: true });
+    const file = join(d.samples, "John-1-5.json");
+    writeFileSync(
+      file,
+      JSON.stringify({
+        book: "John",
+        chapters: "1",
+        percent: 100,
+        seed: 5,
+        from: sections.length,
+        sections,
+        ...(results ? { results } : {}),
+      }),
+    );
+    return file;
+  };
+  const rechecks = (d: Dirs, id: string) => read(d, id).rounds.filter((r) => r.kind === "recheck");
+  const results = (file: string) => JSON.parse(readFileSync(file, "utf8")).results;
+
+  test("a resume skips only the ids recorded in results", async () => {
+    const d = workspace(unstamped(verifiedSection(FIRST)), unstamped(verifiedSection()));
+    const file = sampleOf(d, [FIRST, ID], { [FIRST]: "pass" });
+    scriptClaude([check()]);
+    const { code, log } = await quiet(["recheck", "John", "1", "100", "5", ...flags(d)]);
+    expect(code).toBe(0);
+    expect(claudeCalls()).toHaveLength(1);
+    expect(rechecks(d, FIRST)).toHaveLength(0);
+    expect(rechecks(d, ID)).toHaveLength(1);
+    expect(log).toContain("0 of 2 re-checked sections disagree");
+    expect(results(file)).toEqual({ [FIRST]: "pass", [ID]: "pass" });
+  });
+
+  test("a sample file with no results re-checks every section in it", async () => {
+    const d = workspace(unstamped(verifiedSection(FIRST)), unstamped(verifiedSection()));
+    const file = sampleOf(d, [FIRST, ID]);
+    scriptClaude([check(), check()]);
+    expect((await quiet(["recheck", "John", "1", "100", "5", ...flags(d)])).code).toBe(0);
+    expect(claudeCalls()).toHaveLength(2);
+    expect(results(file)).toEqual({ [FIRST]: "pass", [ID]: "pass" });
+  });
+
+  test("a malformed re-check is a pipeline error, not a disagreement, and a resume agrees", async () => {
+    const d = workspace(unstamped(verifiedSection()));
+    const file = sampleOf(d, [ID]);
+    scriptClaude([malformed, malformed, malformed]);
+    const first = await quiet(["recheck", "John", "1", "100", "5", ...flags(d)]);
+    expect(first.code).toBe(0);
+    expect(first.log).toContain("0 of 1 re-checked sections disagree");
+    expect(first.log).toContain("1 pipeline error");
+    expect(results(file)).toEqual({ [ID]: "pipeline_error" });
+    expect(existsSync(`${file}.tmp`)).toBe(false);
+
+    const again = await quiet(["recheck", "John", "1", "100", "5", ...flags(d)]);
+    expect(again.code).toBe(0);
+    expect(again.log).toContain("0 of 1 re-checked sections disagree");
+    expect(again.log).toContain("1 pipeline error");
+    expect(claudeCalls()).toHaveLength(3);
   });
 
   test("a failed re-check on a section that used all its checks is withheld", async () => {

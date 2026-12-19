@@ -1,7 +1,7 @@
 // Runs the Claude roles through the isolated local runner: one step (`call`), the per-section
 // loop over a book (`run`), and the sample re-check (`recheck`). Usage: bun scripts/run.ts <command>
 // [args] [--data dir] [--runs dir] [--samples dir] [--repo dir] [--no-commit]; see the justfile.
-import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
@@ -274,7 +274,7 @@ async function runCommand(env: Env, book: string, chapterArg: string): Promise<n
     }
     if (errorsInARow >= MAX_PIPELINE_ERRORS_IN_A_ROW) {
       console.error(
-        `${MAX_PIPELINE_ERRORS_IN_A_ROW} sections in a row failed: check the CLI and logs, then rerun to resume`,
+        `${MAX_PIPELINE_ERRORS_IN_A_ROW} sections in a row failed: check the CLI and logs, then rerun to resume:\n  ${resume}`,
       );
       return 2;
     }
@@ -337,14 +337,35 @@ async function callCommand(env: Env, id: string, which: string): Promise<number>
   }
 }
 
-function readSample(file: string): { picked: string[]; from: number; percent: number } {
-  const { sections, from, percent } = JSON.parse(readFileSync(file, "utf8")) as {
+/** What happened to one sampled section: a verdict, a pipeline error, or why it was skipped. */
+type RecheckResult = "pass" | "flags" | "pipeline_error" | `skipped: ${string}`;
+
+interface StoredSample {
+  picked: string[];
+  from: number;
+  percent: number;
+  results: Record<string, RecheckResult>;
+}
+
+function readSample(file: string): StoredSample {
+  const { sections, from, percent, results } = JSON.parse(readFileSync(file, "utf8")) as {
     sections: string[];
     from: number;
     percent: number;
+    results?: Record<string, RecheckResult>;
   };
-  return { picked: sections, from, percent };
+  return { picked: sections, from, percent, results: results ?? {} };
 }
+
+/** Records the outcomes in the sample file, replacing the file in one step. */
+function writeResults(file: string, results: Record<string, RecheckResult>): void {
+  const stored = JSON.parse(readFileSync(file, "utf8")) as Record<string, unknown>;
+  const temp = `${file}.tmp`;
+  writeFileSync(temp, `${JSON.stringify({ ...stored, results }, null, 2)}\n`);
+  renameSync(temp, file);
+}
+
+const plural = (n: number, noun: string): string => `${n} ${noun}${n === 1 ? "" : "s"}`;
 
 async function recheckCommand(
   env: Env,
@@ -364,29 +385,33 @@ async function recheckCommand(
         `${sampleFile} was drawn at ${stored} percent, not ${percent}; rerun with ${stored} or pick a new seed`,
       );
     }
-  } else {
-    env.touched.add(sampleFile);
   }
+  env.touched.add(sampleFile);
   const { picked, from } = resuming
     ? readSample(sampleFile)
     : sampleSections(book, chapterArg, percent, seed, env.dataDir, samplesDir);
+  const results = resuming ? readSample(sampleFile).results : {};
   console.log(`${picked.length} of ${from} agent_verified sections (seed ${seed}), re-checking:`);
-  let disagreements = 0;
   for (const id of picked) {
     const located = locate(id, env.dataDir);
-    const last = located.state.rounds.at(-1);
-    if (resuming && last?.kind === "recheck") {
-      if (last.check?.verdict !== "pass") disagreements++;
+    if (id in results) {
       console.log(`  ${shortId(located.state)}: already re-checked`);
       continue;
     }
     if (located.state.status !== "agent_verified") {
+      results[id] = `skipped: status is ${located.state.status}`;
+      writeResults(sampleFile, results);
       console.log(`  ${shortId(located.state)}: skipped, status is now ${located.state.status}`);
       continue;
     }
     try {
       const result = await callRole(env, located, "recheck");
-      if (located.state.status !== "agent_verified") disagreements++;
+      results[id] = result.pipelineError
+        ? "pipeline_error"
+        : located.state.status === "agent_verified"
+          ? "pass"
+          : "flags";
+      writeResults(sampleFile, results);
       console.log(`  ${shortId(located.state)}: ${result.message}`);
     } catch (error) {
       return stop(
@@ -397,13 +422,22 @@ async function recheckCommand(
       );
     }
   }
+  const outcomes = Object.values(results);
+  const disagreements = outcomes.filter((r) => r === "flags").length;
+  const errors = outcomes.filter((r) => r === "pipeline_error").length;
+  const skips = outcomes.filter((r) => r.startsWith("skipped")).length;
   commitProgress(
     env,
-    `Re-check ${book} ${chapterArg}: ${disagreements} of ${picked.length} disagree`,
+    `Re-check ${book} ${chapterArg}: ${disagreements} of ${picked.length} disagree${
+      errors ? `, ${plural(errors, "pipeline error")}` : ""
+    }${skips ? `, ${plural(skips, "skip")}` : ""}`,
   );
   console.log(
     `${disagreements} of ${picked.length} re-checked sections disagree${disagreements ? `; send them back with \`just run ${book} ${chapterArg}\`` : ""}`,
   );
+  if (errors)
+    console.log(`${plural(errors, "pipeline error")}: \`just run\` resets and reruns them`);
+  if (skips) console.log(`${plural(skips, "section")} skipped, no longer agent_verified`);
   return 0;
 }
 

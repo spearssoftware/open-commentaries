@@ -150,6 +150,20 @@ describe("runClaude", () => {
     expect(String(error)).toContain("Bash");
   });
 
+  test("the stub rejects a call without --include-hook-events", async () => {
+    script("claude", [{ output: { answer: "x" } }]);
+    await runClaude(call);
+    const args = (calls("claude")[0]?.args ?? []).filter((a) => a !== "--include-hook-events");
+    const empty = mkdtempSync(join(process.env.TMPDIR as string, "stub-cwd-"));
+    const r = Bun.spawnSync([join(STUBS, "claude"), ...args], {
+      cwd: empty,
+      env: { PATH: process.env.PATH, TMPDIR: process.env.TMPDIR },
+      stdin: new TextEncoder().encode("x"),
+    });
+    expect(r.exitCode).toBe(97);
+    expect(r.stderr.toString()).toContain("missing flag --include-hook-events");
+  });
+
   test("writing to the working directory fails the call", async () => {
     script("claude", [{ output: { answer: "x" }, writeFile: true }]);
     expect(await runClaude(call).catch((e: unknown) => e)).toBeInstanceOf(IsolationError);
@@ -298,6 +312,14 @@ describe("runClaude text mode", () => {
   test("an API error message is a CLI error", async () => {
     script("claude", [{ raw: "API Error: 529 overloaded" }]);
     expect(await runClaude(textCall).catch((e: unknown) => e)).toBeInstanceOf(CliError);
+  });
+
+  test("limit wording in prose around JSON is malformed output, not a CLI error", async () => {
+    const prose = { raw: 'Sorry, the model was overloaded. {"answer":"x"}' };
+    script("claude", [prose, prose, prose]);
+    const error = await runClaude(textCall).catch((e: unknown) => e);
+    expect(error).toBeInstanceOf(MalformedOutputError);
+    expect(error).not.toBeInstanceOf(CliError);
   });
 
   test("limit wording inside a valid reply is not a CLI error", async () => {
