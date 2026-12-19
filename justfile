@@ -57,6 +57,10 @@ glossary-approve:
 glossary-check:
     bun scripts/glossary-check.ts
 
+# Probe each role through the isolated local runner: no tools, no canary leak, no repo reads.
+probe-roles:
+    bun scripts/probe-roles.ts
+
 # Print a probe packet for each role; the driver sends each to its subagent before a run.
 probe-agents:
     bun scripts/pipeline.ts probe-agents
@@ -72,6 +76,18 @@ packet id role:
 # Validate a role's JSON reply against its schema and current packet, and write it into state.
 record id role file:
     bun scripts/pipeline.ts record "$1" "$2" "$3"
+
+# One role step through the isolated local runner: extractor, modernizer, checker, or recheck.
+call id role:
+    bun scripts/run.ts call "$1" "$2"
+
+# Run every section in the chapters through the local runner until none needs a role; commits as it goes.
+run book chapters:
+    bun scripts/run.ts run "$1" "$2"
+
+# Pick the re-check sample like `just sample`, then send each section to a fresh checker.
+recheck book chapters percent seed:
+    bun scripts/run.ts recheck "$1" "$2" "$3" "$4"
 
 # Run the code checks on a section's latest modern text.
 checks id:

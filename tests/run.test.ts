@@ -1,0 +1,446 @@
+// End-to-end tests of scripts/run.ts against the stub `claude`, on temp copies of section state.
+import { afterAll, describe, expect, test } from "bun:test";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { main } from "../scripts/run.ts";
+import { MODELS } from "../src/models/models.ts";
+import { invariantProblems } from "../src/pipeline/invariants.ts";
+import { checkerPacket, modernizerPacket, parseReply } from "../src/pipeline/packet.ts";
+import { recordCheck, recordModernization } from "../src/pipeline/record.ts";
+import { loadRole } from "../src/pipeline/role-runner.ts";
+import { recordContext } from "../src/pipeline/run.ts";
+import { nextStep, settle } from "../src/pipeline/settle.ts";
+import { locate } from "../src/pipeline/store.ts";
+import type { SectionState } from "../src/types.ts";
+import { PACKET_HASH, type StubResponse } from "./stubs/common.ts";
+import { claudeCalls, scriptClaude, useStubClaude } from "./stubs/harness.ts";
+import {
+  checkerReply,
+  ctx,
+  draft,
+  extracted,
+  g,
+  limits,
+  pristine,
+  verifiedSection,
+} from "./support.ts";
+
+useStubClaude();
+
+const ID = "John.1.6-John.1.14";
+const roots: string[] = [];
+afterAll(() => {
+  for (const root of roots) rmSync(root, { recursive: true, force: true });
+});
+
+interface Dirs {
+  data: string;
+  runs: string;
+  samples: string;
+}
+
+/** A commentary directory holding the given sections, plus empty runs and samples directories. */
+function workspace(...states: SectionState[]): Dirs {
+  const root = mkdtempSync(join(tmpdir(), "oc-run-test-"));
+  roots.push(root);
+  const dirs = {
+    data: join(root, "data"),
+    runs: join(root, "runs"),
+    samples: join(root, "samples"),
+  };
+  mkdirSync(join(dirs.data, "John"), { recursive: true });
+  states.forEach((s, i) => {
+    writeFileSync(
+      join(dirs.data, "John", `${String(i).padStart(3, "0")}.json`),
+      `${JSON.stringify(s, null, 2)}\n`,
+    );
+  });
+  return dirs;
+}
+
+/** Drops the versions and hash the support helpers stamp, so the runner sees a fresh state. */
+function unstamped(s: SectionState): SectionState {
+  s.provenance.role_versions = {};
+  s.provenance.glossary_hash = null;
+  return s;
+}
+
+const flags = (d: Dirs) => [
+  "--data",
+  d.data,
+  "--runs",
+  d.runs,
+  "--samples",
+  d.samples,
+  "--no-commit",
+];
+
+async function quiet(args: string[]): Promise<{ code: number; log: string; err: string }> {
+  const log: string[] = [];
+  const err: string[] = [];
+  const original = { log: console.log, error: console.error };
+  console.log = (...a: unknown[]) => void log.push(a.join(" "));
+  console.error = (...a: unknown[]) => void err.push(a.join(" "));
+  try {
+    return { code: await main(args), log: log.join("\n"), err: err.join("\n") };
+  } finally {
+    console.log = original.log;
+    console.error = original.error;
+  }
+}
+
+const idea = (text: string, sentences: number[]) => ({
+  text,
+  modality: "assertion",
+  strength: "none",
+  referents: [],
+  sentences,
+});
+
+const extract: StubResponse = {
+  output: {
+    packet_hash: PACKET_HASH,
+    ideas: [idea("John came to bear witness to Jesus.", [0]), idea("Men's minds are dark.", [1])],
+    quote_spans: [],
+  },
+};
+
+const modernize = (text: string): StubResponse => ({
+  output: {
+    packet_hash: PACKET_HASH,
+    modern_heading: "",
+    modern_text: text,
+    flag_notes: [],
+    typo_notes: "",
+    cannot_modernize: "",
+  },
+});
+
+const cannotModernize: StubResponse = {
+  output: {
+    packet_hash: PACKET_HASH,
+    modern_heading: "",
+    modern_text: "",
+    flag_notes: [],
+    typo_notes: "",
+    cannot_modernize: "The original is too corrupt to read.",
+  },
+};
+
+/** A checker reply that passes every idea, or changes the listed ones. */
+const check = (changed: number[] = []): StubResponse => ({
+  output: {
+    packet_hash: PACKET_HASH,
+    judgments: [1, 2].map((n) => ({
+      idea: n,
+      verdict: changed.includes(n) ? "changed" : "same",
+      detail: "",
+    })),
+    added: [],
+    disputed_rulings: [],
+    warning_rulings: [{ check: "drift_words", ruling: "accepted", detail: "fine" }],
+    voice: "",
+    dated_view: false,
+  },
+});
+
+const malformed: StubResponse = { raw: "this is not json" };
+
+const fresh = (): SectionState => pristine(locate(ID).state);
+const original = () => fresh().original_text;
+const read = (d: Dirs, id = ID): SectionState => locate(id, d.data).state;
+const usageLines = (d: Dirs) =>
+  readFileSync(join(d.runs, "John.jsonl"), "utf8")
+    .split("\n")
+    .filter(Boolean)
+    .map((l) => JSON.parse(l));
+const valid = (s: SectionState) => expect(invariantProblems(s)).toEqual([]);
+
+function gptFlagged(): SectionState {
+  const s = unstamped(verifiedSection());
+  s.status = "gpt_flagged";
+  s.gpt.push({
+    milestone: 1,
+    text_hash: s.text_hash ?? "",
+    model: "gpt-test",
+    verdict: "flags",
+    flags: [],
+    packet_hash: "p",
+    date: "2026-12-14T00:00:00Z",
+  });
+  s.external_flags.push({
+    type: "changed",
+    idea: 1,
+    detail: "GPT: witness",
+    origin: "gpt",
+    status: "open",
+  });
+  return s;
+}
+
+describe("just run", () => {
+  test("a section passes on the first round", async () => {
+    const d = workspace(fresh());
+    scriptClaude([extract, extract, modernize(original()), check()]);
+    const { code, log, err } = await quiet(["run", "John", "1", ...flags(d)]);
+    expect(code, err).toBe(0);
+    const s = read(d);
+    expect(s.status).toBe("agent_verified");
+    expect(nextStep(s)).toBe("await_gpt");
+    expect(claudeCalls()).toHaveLength(4);
+    expect(log).toContain("agent_verified 1");
+    const lines = usageLines(d);
+    expect(lines.map((l) => [l.role, l.outcome])).toEqual([
+      ["extractor", "ok"],
+      ["extractor", "ok"],
+      ["modernizer", "ok"],
+      ["checker", "ok"],
+    ]);
+    expect(lines[2].model).toBe(MODELS.claude);
+    expect(s.provenance.role_versions.modernizer).toBe(loadRole("modernizer").version);
+    valid(s);
+  });
+
+  test("a section passes after one revision", async () => {
+    const d = workspace(fresh());
+    scriptClaude([
+      extract,
+      extract,
+      modernize(original()),
+      check([1]),
+      modernize(`${original()} `),
+      check(),
+    ]);
+    expect((await quiet(["run", "John", "1", ...flags(d)])).code).toBe(0);
+    const s = read(d);
+    expect(s.status).toBe("agent_verified");
+    expect(s.rounds).toHaveLength(2);
+    expect(claudeCalls()).toHaveLength(6);
+    valid(s);
+  });
+
+  test("malformed output after retries is a pipeline error that the next run resets and runs", async () => {
+    const d = workspace(fresh());
+    scriptClaude([extract, extract, malformed, malformed, malformed]);
+    const first = await quiet(["run", "John", "1", ...flags(d)]);
+    expect(first.code).toBe(0);
+    expect(first.log).toContain("pipeline_error 1");
+    let s = read(d);
+    expect(s.status).toBe("withheld");
+    expect(s.tags).toContain("pipeline_error");
+    valid(s);
+    expect(usageLines(d).at(-1)?.outcome).toBe("malformed");
+
+    scriptClaude([
+      extract,
+      extract,
+      malformed,
+      malformed,
+      malformed,
+      modernize(original()),
+      check(),
+    ]);
+    expect((await quiet(["run", "John", "1", ...flags(d)])).code).toBe(0);
+    s = read(d);
+    expect(s.status).toBe("agent_verified");
+    expect(s.tags).not.toContain("pipeline_error");
+    expect(s.extractions).toHaveLength(2);
+    expect(claudeCalls()).toHaveLength(7);
+  });
+
+  test("a pipeline error before both extractions resets from extract", async () => {
+    const d = workspace(fresh());
+    scriptClaude([malformed, malformed, malformed]);
+    await quiet(["run", "John", "1", ...flags(d)]);
+    expect(read(d).extractions).toHaveLength(0);
+    scriptClaude([
+      malformed,
+      malformed,
+      malformed,
+      extract,
+      extract,
+      modernize(original()),
+      check(),
+    ]);
+    expect((await quiet(["run", "John", "1", ...flags(d)])).code).toBe(0);
+    expect(read(d).status).toBe("agent_verified");
+  });
+
+  test("cannot_modernize on a gpt_flagged section withholds it with a valid state", async () => {
+    const start = gptFlagged();
+    const d = workspace(start);
+    expect(start.modern_text).not.toBeNull();
+    scriptClaude([cannotModernize]);
+    const { code, log } = await quiet(["run", "John", "1", ...flags(d)]);
+    expect(code).toBe(0);
+    expect(log).toContain("cannot_modernize 1");
+    const s = read(d);
+    expect(s.status).toBe("withheld");
+    expect(s.withheld_reason).toBe("modernizer: The original is too corrupt to read.");
+    expect(s.modern_text).toBeNull();
+    expect(s.tags).not.toContain("pipeline_error");
+    valid(s);
+  });
+
+  test("a CLI error exits 2 and a resume repeats no recorded call", async () => {
+    const d = workspace(fresh());
+    scriptClaude([extract, extract, { fail: "usage limit reached" }]);
+    const first = await quiet(["run", "John", "1", ...flags(d)]);
+    expect(first.code).toBe(2);
+    expect(first.err).toContain("usage limit reached");
+    expect(first.err).toContain("just run John 1");
+    expect(read(d).extractions).toHaveLength(2);
+    expect(usageLines(d).at(-1)?.outcome).toBe("cli_error");
+
+    scriptClaude([
+      extract,
+      extract,
+      { fail: "usage limit reached" },
+      modernize(original()),
+      check(),
+    ]);
+    expect((await quiet(["run", "John", "1", ...flags(d)])).code).toBe(0);
+    expect(claudeCalls()).toHaveLength(5);
+    expect(read(d).status).toBe("agent_verified");
+  });
+
+  test("an isolation error exits 3 with no resume command", async () => {
+    const d = workspace(fresh());
+    scriptClaude([{ ...extract, tool: "Bash" }]);
+    const { code, err } = await quiet(["run", "John", "1", ...flags(d)]);
+    expect(code).toBe(3);
+    expect(err).toContain("isolation check failed: report to Kevin");
+    expect(err).not.toContain("just run");
+    expect(usageLines(d).at(-1)?.outcome).toBe("isolation_error");
+  });
+
+  test("a gpt_flagged section ends agent_verified with its outside flag still open", async () => {
+    const d = workspace(gptFlagged());
+    scriptClaude([modernize(`${original()} `), check()]);
+    expect((await quiet(["run", "John", "1", ...flags(d)])).code).toBe(0);
+    const s = read(d);
+    expect(s.status).toBe("agent_verified");
+    expect(s.external_flags[0]?.status).toBe("open");
+    expect(nextStep(s)).toBe("await_gpt");
+    expect(claudeCalls()).toHaveLength(2);
+    valid(s);
+  });
+
+  test("a section made by an older extractor is reset from extract and run again", async () => {
+    const d = workspace(verifiedSection());
+    scriptClaude([extract, extract, modernize(original()), check()]);
+    expect((await quiet(["run", "John", "1", ...flags(d)])).code).toBe(0);
+    expect(claudeCalls()).toHaveLength(4);
+    expect(read(d).provenance.role_versions.extractor).toBe(loadRole("extractor").version);
+  });
+
+  test("sections with nothing to do cost no calls", async () => {
+    const d = workspace(unstamped(verifiedSection()));
+    scriptClaude([]);
+    const { code, log } = await quiet(["run", "John", "1", ...flags(d)]);
+    expect(code).toBe(0);
+    expect(log).toContain("unchanged 1");
+    expect(claudeCalls()).toHaveLength(0);
+  });
+});
+
+describe("just call", () => {
+  test("leaves the state the manual packet, reply file, record path leaves", async () => {
+    const start = extracted();
+    const d = workspace(start);
+    const manual = structuredClone(start);
+    const used = (role: "modernizer" | "checker") =>
+      recordContext(role, g, { roleVersion: loadRole(role).version, model: MODELS.claude });
+    const dir = mkdtempSync(join(tmpdir(), "oc-reply-"));
+    roots.push(dir);
+
+    scriptClaude([modernize(original()), check()]);
+    const replyFile = (name: string, reply: unknown) => {
+      const file = join(dir, name);
+      writeFileSync(file, JSON.stringify(reply));
+      return parseReply(readFileSync(file, "utf8"));
+    };
+
+    expect((await quiet(["call", ID, "modernizer", ...flags(d)])).code).toBe(0);
+    const m = replyFile("m.json", {
+      ...(modernize(original()).output as object),
+      packet_hash: modernizerPacket(manual, g).hash,
+    });
+    recordModernization(manual, m, used("modernizer"));
+    expect(read(d)).toEqual(manual);
+
+    expect((await quiet(["call", ID, "checker", ...flags(d)])).code).toBe(0);
+    const c = replyFile("c.json", {
+      ...(check().output as object),
+      packet_hash: checkerPacket(manual, g).hash,
+    });
+    recordCheck(manual, c, used("checker"));
+    expect(read(d)).toEqual(manual);
+  });
+
+  test("malformed output after retries becomes a pipeline error", async () => {
+    const d = workspace(extracted());
+    scriptClaude([malformed, malformed, malformed]);
+    const { code, log } = await quiet(["call", ID, "modernizer", ...flags(d)]);
+    expect(code).toBe(0);
+    expect(log).toContain("pipeline error");
+    expect(read(d).tags).toContain("pipeline_error");
+  });
+
+  test("a recorder rejection counts toward the retries", async () => {
+    const d = workspace(extracted());
+    const emptyText = modernize("");
+    scriptClaude([emptyText, emptyText, modernize(original())]);
+    expect((await quiet(["call", ID, "modernizer", ...flags(d)])).code).toBe(0);
+    expect(read(d).rounds).toHaveLength(1);
+    expect(usageLines(d)[0]?.attempts).toBe(3);
+  });
+});
+
+describe("just recheck", () => {
+  function usedAllChecks(): SectionState {
+    const s = extracted();
+    for (let i = 0; i < 4; i++) {
+      draft(s);
+      recordCheck(s, checkerReply(s, [1]), ctx);
+    }
+    draft(s);
+    recordCheck(s, checkerReply(s), ctx);
+    settle(s, limits, ctx.now);
+    expect(s.status).toBe("agent_verified");
+    return unstamped(s);
+  }
+
+  test("a passing re-check leaves the section verified and writes the sample", async () => {
+    const d = workspace(unstamped(verifiedSection()));
+    scriptClaude([check()]);
+    const { code, log } = await quiet(["recheck", "John", "1", "100", "7", ...flags(d)]);
+    expect(code).toBe(0);
+    expect(log).toContain("0 of 1 re-checked sections disagree");
+    expect(read(d).status).toBe("agent_verified");
+    expect(read(d).rounds.at(-1)?.kind).toBe("recheck");
+    const sample = JSON.parse(readFileSync(join(d.samples, "John-1-7.json"), "utf8"));
+    expect(sample.sections).toEqual([read(d).id]);
+  });
+
+  test("a failed re-check on a section that used all its checks is withheld", async () => {
+    const d = workspace(usedAllChecks());
+    scriptClaude([check([1])]);
+    const re = await quiet(["recheck", "John", "1", "100", "7", ...flags(d)]);
+    expect(re.code).toBe(0);
+    expect(re.log).toContain("1 of 1 re-checked sections disagree");
+    expect(nextStep(read(d))).toBe("settle");
+
+    expect((await quiet(["run", "John", "1", ...flags(d)])).code).toBe(0);
+    const s = read(d);
+    expect(s.status).toBe("withheld");
+    expect(s.withheld_reason).toMatch(/round limit reached/);
+    expect(claudeCalls()).toHaveLength(1);
+    valid(s);
+  });
+});
+
+test("a missing command is an error", async () => {
+  expect((await quiet(["nope", "--no-commit"])).code).toBe(1);
+});
