@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.9.18-John.9.23",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "7ba3a01fd7eb115c10b9ecd8491c8a36d8993ddf637827681e02128b43a39a1a",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 9,
+      "detail": "\"unfailingly draw the right conclusions\": Henry says the simple-hearted \"readily\" draw proper inferences, which means easily or willingly. \"Unfailingly\" claims they never fail to, which is a stronger, absolute claim."
+    }
+  ]
+}
