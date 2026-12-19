@@ -11,6 +11,12 @@ export interface ModelCall {
   system: string;
   prompt: string;
   schema: JsonSchema;
+  /** `text` asks for the reply as plain JSON text with no tools at all; default is `schema`. */
+  mode?: "schema" | "text";
+  /** Reasoning effort passed to the CLI, e.g. `high`. */
+  effort?: string;
+  /** Runs on each validated output; a throw counts as malformed output and is retried. */
+  accept?: (output: unknown) => void;
 }
 
 export interface Usage {
@@ -31,6 +37,11 @@ export interface ModelResult<T = unknown> {
 /** The CLI itself failed (usage limit, auth, crash). Not retried. */
 export class CliError extends Error {
   override name = "CliError";
+}
+
+/** The CLI ran past its time limit and was killed. */
+export class TimeoutError extends CliError {
+  override name = "TimeoutError";
 }
 
 /** The CLI ran with tools, servers, or files it must not have. Never retried. */
@@ -62,9 +73,24 @@ interface Spawned {
   exitCode: number;
 }
 
+const DEFAULT_CALL_TIMEOUT_MS = 15 * 60 * 1000;
+
+/** Per-call timeout, overridable with OC_CALL_TIMEOUT_MS. */
+export function callTimeoutMs(): number {
+  const raw = process.env.OC_CALL_TIMEOUT_MS;
+  if (raw === undefined) return DEFAULT_CALL_TIMEOUT_MS;
+  const ms = Number(raw);
+  if (!Number.isFinite(ms) || ms <= 0) {
+    throw new CliError(
+      `OC_CALL_TIMEOUT_MS must be a positive number of milliseconds, got "${raw}"`,
+    );
+  }
+  return ms;
+}
+
 export async function spawnCli(
   argv: string[],
-  options: { stdin: string; cwd: string; env: Record<string, string> },
+  options: { stdin: string; cwd: string; env: Record<string, string>; timeoutMs?: number },
 ): Promise<Spawned> {
   const proc = Bun.spawn(argv, {
     cwd: options.cwd,
@@ -73,12 +99,23 @@ export async function spawnCli(
     stdout: "pipe",
     stderr: "pipe",
   });
-  const [stdout, stderr, exitCode] = await Promise.all([
-    new Response(proc.stdout).text(),
-    new Response(proc.stderr).text(),
-    proc.exited,
-  ]);
-  return { stdout, stderr, exitCode };
+  const timeoutMs = options.timeoutMs ?? callTimeoutMs();
+  let timedOut = false;
+  const timer = setTimeout(() => {
+    timedOut = true;
+    proc.kill("SIGKILL");
+  }, timeoutMs);
+  try {
+    const [stdout, stderr, exitCode] = await Promise.all([
+      new Response(proc.stdout).text(),
+      new Response(proc.stderr).text(),
+      proc.exited,
+    ]);
+    if (timedOut) throw new TimeoutError(`${argv[0]} timed out after ${timeoutMs} ms`);
+    return { stdout, stderr, exitCode };
+  } finally {
+    clearTimeout(timer);
+  }
 }
 
 const versions = new Map<string, string>();
@@ -105,6 +142,16 @@ export function checkOutput<T>(output: unknown, schema: JsonSchema): T {
   if (problems.length)
     throw new MalformedOutputError(`Output does not match the schema: ${problems.join("; ")}`);
   return output as T;
+}
+
+/** Runs the caller's acceptance check; its failure is malformed output, so it shares the retries. */
+export function acceptOutput(output: unknown, accept: ModelCall["accept"]): void {
+  if (!accept) return;
+  try {
+    accept(output);
+  } catch (error) {
+    throw new MalformedOutputError(error instanceof Error ? error.message : String(error));
+  }
 }
 
 /** Parses JSON-lines CLI output; a line that is not JSON means the CLI itself misbehaved. */

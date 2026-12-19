@@ -14,6 +14,8 @@ export interface StubResponse {
   tool?: string;
   /** Tools to list in the init event (claude only). */
   initTools?: string[];
+  /** Sleep this long before replying, to simulate a hung CLI (claude only). */
+  delayMs?: number;
   /** Write a file into the working directory. */
   writeFile?: boolean;
 }

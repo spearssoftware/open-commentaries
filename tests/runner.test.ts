@@ -12,12 +12,18 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { runClaude } from "../src/models/claude.ts";
 import { featuresToDisable, runCodex } from "../src/models/codex.ts";
+import { MODELS } from "../src/models/models.ts";
 import {
   CliError,
   IsolationError,
   MalformedOutputError,
   type ModelCall,
+  TimeoutError,
 } from "../src/models/runner.ts";
+import { probePacket } from "../src/pipeline/packet.ts";
+import { loadRole, roleSystemPrompt, runRole } from "../src/pipeline/role-runner.ts";
+import { AGENTS_DIR, OUTPUT_SCHEMAS, ROLE_FILES, ROLES } from "../src/pipeline/roles.ts";
+import { type CallRecord, logCall, outcomeOf } from "../src/pipeline/usage-log.ts";
 import type { StubResponse } from "./stubs/common.ts";
 
 const STUBS = join(import.meta.dir, "stubs");
@@ -135,6 +141,231 @@ describe("runClaude", () => {
     script("claude", [{ output: { answer: "x" }, writeFile: true }]);
     expect(await runClaude(call).catch((e: unknown) => e)).toBeInstanceOf(IsolationError);
     expect(leftoverDirs()).toEqual([]);
+  });
+});
+
+const textCall: ModelCall = { ...call, mode: "text" };
+
+describe("runClaude text mode", () => {
+  test("drops the schema flag, parses the result text, and passes effort", async () => {
+    script("claude", [{ raw: 'Here you go:\n```json\n{"answer":"ok"}\n```' }]);
+    const result = await runClaude({ ...textCall, effort: "high" });
+    expect(result.output).toEqual({ answer: "ok" });
+    const [c] = calls("claude");
+    expect(c?.args).not.toContain("--json-schema");
+    expect(c?.args.slice(c.args.indexOf("--effort"), c.args.indexOf("--effort") + 2)).toEqual([
+      "--effort",
+      "high",
+    ]);
+  });
+
+  test("schema mode keeps the schema flag and omits effort unless asked", async () => {
+    script("claude", [{ output: { answer: "ok" } }]);
+    await runClaude(call);
+    const [c] = calls("claude");
+    expect(c?.args).toContain("--json-schema");
+    expect(c?.args).not.toContain("--effort");
+  });
+
+  test("a reply that is not a schema-valid object is retried", async () => {
+    script("claude", [{ raw: "no braces" }, { raw: '{"wrong":1}' }, { output: { answer: "x" } }]);
+    const result = await runClaude(textCall);
+    expect(result.attempts).toBe(3);
+  });
+
+  test("any tool in the init event fails the call, StructuredOutput included", async () => {
+    script("claude", [{ output: { answer: "x" }, initTools: ["StructuredOutput"] }]);
+    const error = await runClaude(textCall).catch((e: unknown) => e);
+    expect(error).toBeInstanceOf(IsolationError);
+  });
+
+  test("any tool call fails the call", async () => {
+    script("claude", [{ output: { answer: "x" }, tool: "StructuredOutput" }]);
+    expect(await runClaude(textCall).catch((e: unknown) => e)).toBeInstanceOf(IsolationError);
+  });
+});
+
+describe("accept hook", () => {
+  test("rejections share the two-retry budget", async () => {
+    script("claude", [
+      { output: { answer: "bad" } },
+      { output: { answer: "bad" } },
+      { output: { answer: "good" } },
+    ]);
+    const seen: unknown[] = [];
+    const result = await runClaude({
+      ...textCall,
+      accept: (o) => {
+        seen.push(o);
+        if ((o as { answer: string }).answer === "bad") throw new Error("hash mismatch");
+      },
+    });
+    expect(result.attempts).toBe(3);
+    expect(seen).toHaveLength(3);
+  });
+
+  test("gives up with malformed output after three rejections", async () => {
+    script("claude", [
+      { output: { answer: "a" } },
+      { output: { answer: "b" } },
+      { output: { answer: "c" } },
+      { output: { answer: "never" } },
+    ]);
+    const error = await runClaude({
+      ...textCall,
+      accept: () => {
+        throw new Error("always no");
+      },
+    }).catch((e: unknown) => e);
+    expect(error).toBeInstanceOf(MalformedOutputError);
+    expect(String(error)).toContain("always no");
+    expect(calls("claude")).toHaveLength(3);
+  });
+
+  test("works in schema mode too", async () => {
+    script("claude", [{ output: { answer: "a" } }, { output: { answer: "b" } }]);
+    let n = 0;
+    const result = await runClaude({
+      ...call,
+      accept: () => {
+        if (n++ === 0) throw new Error("first no");
+      },
+    });
+    expect(result.attempts).toBe(2);
+  });
+});
+
+describe("timeout", () => {
+  const saved = process.env.OC_CALL_TIMEOUT_MS;
+  afterAll(() => {
+    if (saved === undefined) delete process.env.OC_CALL_TIMEOUT_MS;
+    else process.env.OC_CALL_TIMEOUT_MS = saved;
+  });
+
+  test("kills a hung CLI and raises a CliError", async () => {
+    process.env.OC_CALL_TIMEOUT_MS = "300";
+    script("claude", [{ output: { answer: "late" }, delayMs: 5000 }]);
+    const started = performance.now();
+    const error = await runClaude(textCall).catch((e: unknown) => e);
+    expect(error).toBeInstanceOf(TimeoutError);
+    expect(error).toBeInstanceOf(CliError);
+    expect(String(error)).toContain("300 ms");
+    expect(performance.now() - started).toBeLessThan(4000);
+    expect(calls("claude")).toHaveLength(1);
+    expect(leftoverDirs()).toEqual([]);
+  });
+
+  test("a bad override is rejected, not ignored", async () => {
+    process.env.OC_CALL_TIMEOUT_MS = "soon";
+    script("claude", [{ output: { answer: "x" } }]);
+    expect(await runClaude(textCall).catch((e: unknown) => e)).toBeInstanceOf(CliError);
+  });
+});
+
+const probeReply = (role: string) => ({
+  packet_hash: probePacket(role).hash,
+  tools: [],
+  file_line: "",
+  found: "",
+});
+
+describe("runRole", () => {
+  test("sends the role body without front matter and the packet verbatim", async () => {
+    const packet = probePacket("checker");
+    script("claude", [{ output: probeReply("checker") }]);
+    const result = await runRole("checker", packet, { schema: "probe" });
+    const [c] = calls("claude");
+    expect(c?.stdin).toBe(packet.text);
+    expect(c?.stdin.startsWith("packet_hash: ")).toBe(true);
+    const system = c?.system ?? "";
+    expect(system).toBe(roleSystemPrompt("checker"));
+    expect(system.startsWith("---")).toBe(false);
+    expect(system).not.toContain("version: ");
+    expect(system.startsWith("You check one modern-English")).toBe(true);
+    expect(c?.model).toBe(MODELS.claude);
+    expect(result.roleVersion).toBe(loadRole("checker").version);
+    expect(result.effort).toBe("high");
+    expect(c?.args).toContain("high");
+    expect(c?.args).not.toContain("--json-schema");
+  });
+
+  test.each(ROLES)("validates %s replies against that role's schema", async (role) => {
+    script("claude", [
+      { output: { packet_hash: "x" } },
+      { output: { packet_hash: "x" } },
+      { output: { packet_hash: "x" } },
+    ]);
+    const error = await runRole(role, probePacket(role)).catch((e: unknown) => e);
+    expect(error).toBeInstanceOf(MalformedOutputError);
+    expect(String(error)).toContain("does not match the schema");
+    expect(OUTPUT_SCHEMAS[role]).toBeDefined();
+  });
+
+  test("passes the accept hook through", async () => {
+    script("claude", [{ output: probeReply("mutator") }, { output: probeReply("mutator") }]);
+    let n = 0;
+    const result = await runRole("mutator", probePacket("mutator"), {
+      schema: "probe",
+      accept: () => {
+        if (n++ === 0) throw new Error("stale packet");
+      },
+    });
+    expect(result.attempts).toBe(2);
+  });
+
+  test("rejects a role file whose model family the runner does not use", async () => {
+    const dir = mkdtempSync(join(process.env.TMPDIR as string, "agents-"));
+    for (const role of ROLES) {
+      const file = `${ROLE_FILES[role]}.md`;
+      const text = readFileSync(join(AGENTS_DIR, file), "utf8").replace(
+        "model: opus",
+        "model: sonnet",
+      );
+      writeFileSync(join(dir, file), text);
+    }
+    script("claude", [{ output: probeReply("checker") }]);
+    const error = await runRole("checker", probePacket("checker"), { schema: "probe", dir }).catch(
+      (e: unknown) => e,
+    );
+    expect(String(error)).toContain('model family "sonnet"');
+    expect(calls("claude")).toHaveLength(0);
+  });
+
+  test("reads each role file once per process", () => {
+    expect(loadRole("extractor")).toBe(loadRole("extractor"));
+  });
+});
+
+describe("usage log", () => {
+  const record: CallRecord = {
+    ts: "2026-12-19T00:00:00.000Z",
+    role: "checker",
+    section: "matthew-henry-concise:John.1.1-John.1.5",
+    packet_hash: "abc",
+    model: "test-model",
+    effort: "high",
+    usage: { inputTokens: 10, outputTokens: 5, cachedInputTokens: 0 },
+    durationMs: 1234,
+    attempts: 2,
+    outcome: "ok",
+  };
+
+  test("appends one JSON line per call to runs/<book>.jsonl", () => {
+    const dir = join(process.env.TMPDIR as string, "runs");
+    logCall(record, dir);
+    logCall({ ...record, outcome: "timeout", usage: null, model: null, attempts: null }, dir);
+    const lines = readFileSync(join(dir, "John.jsonl"), "utf8").trim().split("\n");
+    expect(lines).toHaveLength(2);
+    expect(JSON.parse(lines[0] ?? "")).toEqual(record);
+    expect(JSON.parse(lines[1] ?? "").outcome).toBe("timeout");
+  });
+
+  test("maps errors to outcomes", () => {
+    expect(outcomeOf(new MalformedOutputError("x"))).toBe("malformed");
+    expect(outcomeOf(new CliError("x"))).toBe("cli_error");
+    expect(outcomeOf(new TimeoutError("x"))).toBe("timeout");
+    expect(outcomeOf(new IsolationError("x"))).toBe("isolation_error");
+    expect(() => outcomeOf(new Error("x"))).toThrow();
   });
 });
 

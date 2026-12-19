@@ -17,13 +17,18 @@ export function glossariesOrDie(): Glossaries {
 export const glossaryHash = (g: Glossaries): string =>
   sha256([g.locked, g.drift, g.strength].map(contentHash).join("\n"));
 
-export function recordContext(role: Role, g = glossariesOrDie()): RecordContext {
+/** `used` carries the role version and model ID a call actually ran with, when they are known. */
+export function recordContext(
+  role: Role,
+  g = glossariesOrDie(),
+  used: { roleVersion?: string; model?: string } = {},
+): RecordContext {
   const r = readRole(role);
   return {
     glossaries: g,
     glossaryHash: glossaryHash(g),
-    roleVersion: r.version,
-    model: r.model,
+    roleVersion: used.roleVersion ?? r.version,
+    model: used.model ?? r.model,
     now: new Date().toISOString(),
   };
 }

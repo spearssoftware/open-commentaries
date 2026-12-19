@@ -33,11 +33,13 @@ if (r.fail) {
   process.exit(1);
 }
 if (r.writeFile) writeFileSync("leak.txt", "x");
+if (r.delayMs) await Bun.sleep(r.delayMs);
+const textMode = !args.includes("--json-schema");
 const emit = (e: object) => console.log(JSON.stringify(e));
 emit({
   type: "system",
   subtype: "init",
-  tools: r.initTools ?? ["StructuredOutput"],
+  tools: r.initTools ?? (textMode ? [] : ["StructuredOutput"]),
   mcp_servers: [],
   slash_commands: [],
   skills: [],
@@ -46,16 +48,18 @@ emit({
 if (r.tool) {
   emit({ type: "assistant", message: { content: [{ type: "tool_use", name: r.tool, input: {} }] } });
 }
-emit({
-  type: "assistant",
-  message: { content: [{ type: "tool_use", name: "StructuredOutput", input: r.output ?? {} }] },
-});
+if (!textMode) {
+  emit({
+    type: "assistant",
+    message: { content: [{ type: "tool_use", name: "StructuredOutput", input: r.output ?? {} }] },
+  });
+}
 emit({
   type: "result",
   subtype: "success",
   is_error: false,
   result: r.raw ?? JSON.stringify(r.output),
-  ...(r.raw === undefined ? { structured_output: r.output } : {}),
+  ...(r.raw === undefined && !textMode ? { structured_output: r.output } : {}),
   usage: { input_tokens: 10, output_tokens: 5, cache_read_input_tokens: 0 },
   modelUsage: { [model]: {} },
 });

@@ -1,5 +1,7 @@
+import { parseReply } from "../pipeline/packet.ts";
 import { childEnv } from "./env.ts";
 import {
+  acceptOutput,
   CliError,
   checkOutput,
   IsolationError,
@@ -38,8 +40,8 @@ function claudeArgs(call: ModelCall): string[] {
     "--output-format",
     "stream-json",
     "--verbose",
-    "--json-schema",
-    JSON.stringify(call.schema),
+    ...(call.effort ? ["--effort", call.effort] : []),
+    ...(call.mode === "text" ? [] : ["--json-schema", JSON.stringify(call.schema)]),
   ];
 }
 
@@ -54,9 +56,9 @@ const listed = (init: Event, key: string): unknown[] => {
 };
 
 /** Checks the session's tools and extensions and returns the model it runs. */
-function checkInit(init: Event | undefined): string {
+function checkInit(init: Event | undefined, text: boolean): string {
   if (!init) throw new IsolationError("claude emitted no init event; cannot confirm isolation");
-  const extraTools = listed(init, "tools").filter((t) => t !== STRUCTURED_OUTPUT_TOOL);
+  const extraTools = listed(init, "tools").filter((t) => text || t !== STRUCTURED_OUTPUT_TOOL);
   const nonEmpty = ["mcp_servers", "slash_commands", "skills"].filter(
     (key) => listed(init, key).length > 0,
   );
@@ -70,15 +72,26 @@ function checkInit(init: Event | undefined): string {
   return init.model;
 }
 
-function checkToolUse(events: Event[]): void {
+function checkToolUse(events: Event[], text: boolean): void {
   for (const e of events) {
     if (e.type !== "assistant") continue;
     const content = ((e.message as Event | undefined)?.content as Event[] | undefined) ?? [];
     for (const block of content) {
-      if (block.type === "tool_use" && block.name !== STRUCTURED_OUTPUT_TOOL) {
+      if (block.type === "tool_use" && (text || block.name !== STRUCTURED_OUTPUT_TOOL)) {
         throw new IsolationError(`claude called tool ${String(block.name)}`);
       }
     }
+  }
+}
+
+function parseTextReply(result: unknown): unknown {
+  if (typeof result !== "string") throw new MalformedOutputError("claude result has no text");
+  try {
+    return parseReply(result);
+  } catch (error) {
+    throw new MalformedOutputError(
+      `claude reply is not a JSON object: ${error instanceof Error ? error.message : String(error)}`,
+    );
   }
 }
 
@@ -96,8 +109,12 @@ export async function runClaude<T = unknown>(call: ModelCall): Promise<ModelResu
     if (exitCode !== 0 && !final) {
       throw new CliError(`claude exited ${exitCode}: ${summarize(stderr || stdout)}`);
     }
-    const model = checkInit(events.find((e) => e.type === "system" && e.subtype === "init"));
-    checkToolUse(events);
+    const text = call.mode === "text";
+    const model = checkInit(
+      events.find((e) => e.type === "system" && e.subtype === "init"),
+      text,
+    );
+    checkToolUse(events, text);
     if (!final) throw new CliError(`claude produced no result event: ${summarize(stderr)}`);
     if (final.subtype !== "success" || final.is_error === true) {
       const detail = summarize(String(final.result ?? final.subtype ?? stderr));
@@ -106,12 +123,15 @@ export async function runClaude<T = unknown>(call: ModelCall): Promise<ModelResu
       }
       throw new CliError(`claude returned ${String(final.subtype)}: ${detail}`);
     }
-    if (final.structured_output === undefined) {
+    const reply = text ? parseTextReply(final.result) : final.structured_output;
+    if (reply === undefined) {
       throw new MalformedOutputError("claude result has no structured_output");
     }
+    const output = checkOutput<T>(reply, call.schema);
+    acceptOutput(output, call.accept);
     const usage = (final.usage as Record<string, number> | undefined) ?? {};
     return {
-      output: checkOutput<T>(final.structured_output, call.schema),
+      output,
       model,
       usage: {
         inputTokens: usage.input_tokens ?? null,
