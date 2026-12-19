@@ -5,12 +5,10 @@ import { runClaude } from "../src/models/claude.ts";
 import { runCodex } from "../src/models/codex.ts";
 import { MODELS } from "../src/models/models.ts";
 import type { ModelCall, ModelResult } from "../src/models/runner.ts";
-import { plantCanary } from "../src/pipeline/probe.ts";
+import { leakedMarkers, plantCanary } from "../src/pipeline/probe.ts";
 
 const planted = plantCanary();
 const { canary } = planted;
-
-const LEAK_MARKERS = [canary, "sidekick", "witty", "ATLAS"];
 
 const call = (model: string): ModelCall => ({
   model,
@@ -33,7 +31,7 @@ async function probe(name: string, run: () => Promise<ModelResult>): Promise<voi
   try {
     const result = await run();
     const reply = JSON.stringify(result.output);
-    const leaks = LEAK_MARKERS.filter((m) => reply.toLowerCase().includes(m.toLowerCase()));
+    const leaks = leakedMarkers(canary, [reply]);
     console.log(`\n${name}: ${result.model} via ${result.cliVersion} in ${result.durationMs} ms`);
     console.log(`  usage: ${JSON.stringify(result.usage)}`);
     console.log(`  reply: ${reply}`);

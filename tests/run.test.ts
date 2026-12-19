@@ -1,9 +1,9 @@
 // End-to-end tests of scripts/run.ts against the stub `claude`, on temp copies of section state.
 import { afterAll, describe, expect, test } from "bun:test";
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { chmodSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { main } from "../scripts/run.ts";
+import { main, maxSteps } from "../scripts/run.ts";
 import { MODELS } from "../src/models/models.ts";
 import { invariantProblems } from "../src/pipeline/invariants.ts";
 import {
@@ -14,7 +14,7 @@ import {
 } from "../src/pipeline/packet.ts";
 import { recordCheck, recordModernization } from "../src/pipeline/record.ts";
 import { loadRole } from "../src/pipeline/role-runner.ts";
-import { recordContext } from "../src/pipeline/run.ts";
+import { RECORDERS, recordContext } from "../src/pipeline/run.ts";
 import { loadLimits, nextStep, settle } from "../src/pipeline/settle.ts";
 import { locate } from "../src/pipeline/store.ts";
 import type { SectionState } from "../src/types.ts";
@@ -163,6 +163,22 @@ const usageLines = (d: Dirs) =>
     .filter(Boolean)
     .map((l) => JSON.parse(l));
 const valid = (s: SectionState) => expect(invariantProblems(s)).toEqual([]);
+const original_text = (d: Dirs) => read(d).original_text;
+
+type Recorder = (typeof RECORDERS)[keyof typeof RECORDERS]["fn"];
+
+/** Swaps what the loop calls to record a role's output; returns the undo. */
+function patchRecorder(which: keyof typeof RECORDERS, fn: Recorder): () => void {
+  const entry = RECORDERS[which] as { fn: Recorder };
+  const original = entry.fn;
+  entry.fn = fn;
+  return () => {
+    entry.fn = original;
+  };
+}
+
+const sectionFile = (d: Dirs, i = 0) => join(d.data, "John", `${String(i).padStart(3, "0")}.json`);
+const fileText = (d: Dirs, i = 0) => readFileSync(sectionFile(d, i), "utf8");
 
 function gptFlagged(id?: string): SectionState {
   const s = unstamped(verifiedSection(id));
@@ -354,6 +370,166 @@ describe("just run", () => {
   });
 });
 
+describe("just run: stops and guards", () => {
+  const OTHERS = ["John.1.1-John.1.5", "John.1.15-John.1.18", "John.1.19-John.1.28"];
+  const freshOf = (id: string) => pristine(locate(id).state);
+
+  test("three pipeline errors in a row stop the run with exit 2", async () => {
+    const d = workspace(fresh(), ...OTHERS.map(freshOf));
+    scriptClaude(Array.from({ length: 9 }, () => malformed));
+    const { code, err } = await quiet(["run", "John", "1", ...flags(d)]);
+    expect(code).toBe(2);
+    expect(err).toContain(
+      "3 sections in a row failed: check the CLI and logs, then rerun to resume",
+    );
+    expect(claudeCalls()).toHaveLength(9);
+    expect(read(d, OTHERS[2]).tags).not.toContain("pipeline_error");
+    expect(read(d, OTHERS[2]).extractions).toHaveLength(0);
+  });
+
+  test("a section that settles resets the count of errors in a row", async () => {
+    const d = workspace(fresh(), freshOf(OTHERS[0] as string), freshOf(OTHERS[1] as string));
+    const second = freshOf(OTHERS[0] as string);
+    scriptClaude([
+      malformed,
+      malformed,
+      malformed,
+      extract,
+      extract,
+      modernize(second.original_text),
+      check(),
+      malformed,
+      malformed,
+      malformed,
+    ]);
+    const { code } = await quiet(["run", "John", "1", ...flags(d)]);
+    expect(code).toBe(0);
+  });
+
+  test("the step cap follows the limits", () => {
+    expect(maxSteps({ checkerRounds: 5, codeBlockedInARow: 3 })).toBe(24);
+    expect(maxSteps(loadLimits())).toBe(2 + loadLimits().checkerRounds * 4 + 2);
+  });
+
+  test("a section that uses every checker round is withheld by settle, not stopped by the cap", async () => {
+    const d = workspace(fresh());
+    const rounds = loadLimits().checkerRounds;
+    scriptClaude([
+      extract,
+      extract,
+      ...Array.from({ length: rounds }, () => [modernize(original()), check([1])]).flat(),
+    ]);
+    const { code, err } = await quiet(["run", "John", "1", ...flags(d)]);
+    expect(code, err).toBe(0);
+    const s = read(d);
+    expect(s.status).toBe("withheld");
+    expect(s.withheld_reason).toMatch(/round limit reached/);
+    expect(s.rounds).toHaveLength(rounds);
+    valid(s);
+  });
+
+  test("a recorder error that is not about the reply stops the run and records nothing", async () => {
+    const d = workspace(unstamped(extracted()));
+    const before = fileText(d);
+    const undo = patchRecorder("modernizer", () => {
+      throw new Error("state precondition");
+    });
+    try {
+      scriptClaude([modernize(original())]);
+      const { code, err } = await quiet(["run", "John", "1", ...flags(d)]);
+      expect(err).toContain("state precondition");
+      expect(code).toBe(1);
+    } finally {
+      undo();
+    }
+    expect(fileText(d)).toBe(before);
+    expect(read(d).tags).not.toContain("pipeline_error");
+    expect(claudeCalls()).toHaveLength(1);
+  });
+
+  test("a reply the recorder rejects three times becomes a pipeline error", async () => {
+    const d = workspace(unstamped(extracted()));
+    scriptClaude([modernize(""), modernize(""), modernize("")]);
+    const { code } = await quiet(["run", "John", "1", ...flags(d)]);
+    expect(code).toBe(0);
+    expect(read(d).tags).toContain("pipeline_error");
+    expect(usageLines(d).at(-1)?.outcome).toBe("malformed");
+  });
+
+  test("the usage log carries purpose, cache and cost fields, and a malformed call's usage", async () => {
+    const d = workspace(unstamped(extracted()));
+    scriptClaude([modernize(""), modernize(""), modernize("")]);
+    await quiet(["run", "John", "1", ...flags(d)]);
+    const [line] = usageLines(d);
+    expect(line.purpose).toBe("loop");
+    expect(line.outcome).toBe("malformed");
+    expect(line.usage).toEqual({
+      inputTokens: 30,
+      outputTokens: 15,
+      cachedInputTokens: 0,
+      cacheCreationInputTokens: 9,
+      costUsd: expect.closeTo(0.03),
+    });
+  });
+
+  test("a call is logged even when recording it throws afterwards", async () => {
+    const d = workspace(unstamped(extracted()));
+    const original = RECORDERS.modernizer.fn;
+    let calls = 0;
+    const undo = patchRecorder("modernizer", (...args) => {
+      if (calls++ === 0) return original(...args);
+      throw new Error("disk full");
+    });
+    try {
+      scriptClaude([modernize(original_text(d))]);
+      const { code, err } = await quiet(["run", "John", "1", ...flags(d)]);
+      expect(code).toBe(1);
+      expect(err).toContain("disk full");
+    } finally {
+      undo();
+    }
+    expect(usageLines(d).map((l) => l.outcome)).toEqual(["ok"]);
+  });
+
+  test("a section with open outside flags is not reset from extract", async () => {
+    const stale = gptFlagged();
+    stale.provenance.role_versions.extractor = "old.v0";
+    const d = workspace(stale);
+    const before = fileText(d);
+    scriptClaude([]);
+    const { code, log } = await quiet(["run", "John", "1", ...flags(d)]);
+    expect(code).toBe(0);
+    expect(log).toContain(
+      "needs Kevin: its GPT flags reference idea numbers a fresh extraction would change",
+    );
+    expect(log).toContain("needs_kevin 1");
+    expect(fileText(d)).toBe(before);
+    expect(claudeCalls()).toHaveLength(0);
+  });
+
+  test("a pipeline-error section with open outside flags and no extractions is left alone", async () => {
+    const broken = fresh();
+    broken.external_flags.push({
+      type: "changed",
+      idea: 1,
+      detail: "GPT: witness",
+      origin: "gpt",
+      status: "open",
+    });
+    broken.tags.push("pipeline_error");
+    broken.status = "withheld";
+    broken.withheld_reason = "pipeline error: extractor output malformed after retries: x";
+    const d = workspace(broken);
+    const before = fileText(d);
+    scriptClaude([]);
+    const { code, log } = await quiet(["run", "John", "1", ...flags(d)]);
+    expect(code).toBe(0);
+    expect(log).toContain("needs Kevin");
+    expect(fileText(d)).toBe(before);
+    expect(claudeCalls()).toHaveLength(0);
+  });
+});
+
 describe("just run and the manual path", () => {
   const TIMESTAMP = /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(\.\d+)?Z$/;
   const withoutTimestamps = (value: unknown): unknown => {
@@ -402,10 +578,12 @@ describe("just run committing", () => {
     git(d.root, "config", "user.name", "Test");
     git(d.root, "config", "user.email", "test@example.com");
     git(d.root, "config", "commit.gpgsign", "false");
-    for (const dir of [".claude/agents", "glossary"]) {
+    for (const dir of [".claude/agents", "glossary", "config", "prompts", "runs", "samples"]) {
       mkdirSync(join(d.root, dir), { recursive: true });
       writeFileSync(join(d.root, dir, "keep"), "");
     }
+    for (const dir of ["data", "runs", "samples"])
+      writeFileSync(join(d.root, dir, "other.txt"), "a");
     git(d.root, "add", "-A");
     git(d.root, "commit", "-q", "-m", "Start");
     return d;
@@ -431,7 +609,17 @@ describe("just run committing", () => {
     expect(claudeCalls()).toHaveLength(0);
   });
 
-  test.each([".claude/agents", "glossary"])(
+  test("refuses a detached HEAD", async () => {
+    const d = repoWith(gptFlagged());
+    git(d.root, "switch", "-q", "--detach");
+    scriptClaude([]);
+    const { code, err } = await quiet(["run", "John", "1", ...committing(d)]);
+    expect(code).toBe(1);
+    expect(err).toContain("detached HEAD");
+    expect(claudeCalls()).toHaveLength(0);
+  });
+
+  test.each([".claude/agents", "glossary", "config", "prompts"])(
     "refuses when %s has uncommitted changes",
     async (dir) => {
       const d = repoWith(gptFlagged());
@@ -462,10 +650,108 @@ describe("just run committing", () => {
     expect(git(d.root, "log", "--format=%s")).toBe(
       [`Settle ${other}: agent_verified`, `Settle ${ID}: agent_verified`, "Start"].join("\n"),
     );
-    expect(git(d.root, "log", "-1", "--format=%B")).toEndWith(
-      "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
-    );
+    expect(git(d.root, "log", "--format=%B")).not.toMatch(/Co-Authored-By|Claude/i);
     expect(git(d.root, "status", "--porcelain")).toBe("");
+  });
+
+  test("commits only the files the run wrote", async () => {
+    const d = repoWith(gptFlagged());
+    git(d.root, "switch", "-q", "-c", "feat/test");
+    for (const dir of ["data", "runs", "samples"])
+      writeFileSync(join(d.root, dir, "other.txt"), "b");
+    writeFileSync(join(d.data, "untracked.txt"), "new");
+    scriptClaude([modernize(`${original()} `), check()]);
+    const { code, err } = await quiet(["run", "John", "1", ...committing(d)]);
+    expect(code, err).toBe(0);
+    expect(git(d.root, "show", "--name-only", "--format=", "HEAD").split("\n").sort()).toEqual([
+      "data/John/000.json",
+      "runs/John.jsonl",
+    ]);
+    const dirty = git(d.root, "status", "--porcelain")
+      .split("\n")
+      .map((line) => line.trim())
+      .sort();
+    expect(dirty).toEqual([
+      "?? data/untracked.txt",
+      "M data/other.txt",
+      "M runs/other.txt",
+      "M samples/other.txt",
+    ]);
+  });
+
+  describe("when the commit itself fails", () => {
+    const failingHook = (d: Dirs) => {
+      const hook = join(d.root, ".git", "hooks", "pre-commit");
+      writeFileSync(hook, "#!/bin/sh\necho hook says no >&2\nexit 1\n");
+      chmodSync(hook, 0o755);
+    };
+
+    test("a CLI stop still exits 2 and prints the commit error", async () => {
+      const d = repoWith(fresh());
+      git(d.root, "switch", "-q", "-c", "feat/test");
+      failingHook(d);
+      scriptClaude([extract, extract, { fail: "usage limit reached" }]);
+      const { code, err } = await quiet(["run", "John", "1", ...committing(d)]);
+      expect(code).toBe(2);
+      expect(err).toContain("usage limit reached");
+      expect(err).toContain("could not save or commit progress");
+      expect(err).toContain("hook says no");
+    });
+
+    test("an isolation stop still exits 3, with its message printed before the commit", async () => {
+      const d = repoWith(fresh());
+      git(d.root, "switch", "-q", "-c", "feat/test");
+      failingHook(d);
+      scriptClaude([{ ...extract, tool: "Bash" }]);
+      const { code, err } = await quiet(["run", "John", "1", ...committing(d)]);
+      expect(code).toBe(3);
+      expect(err.indexOf("isolation check failed: report to Kevin")).toBeGreaterThan(-1);
+      expect(err.indexOf("isolation check failed")).toBeLessThan(
+        err.indexOf("could not save or commit progress"),
+      );
+    });
+  });
+});
+
+describe("just call preconditions", () => {
+  const gptVerified = (): SectionState => {
+    const s = unstamped(verifiedSection());
+    s.status = "gpt_verified";
+    return s;
+  };
+
+  test("refuses a role that is not the section's next step, with no call and no change", async () => {
+    const d = workspace(gptVerified());
+    const before = fileText(d);
+    scriptClaude([]);
+    const { code, err } = await quiet(["call", ID, "checker", ...flags(d)]);
+    expect(code).toBe(1);
+    expect(err).toContain("next step is done");
+    expect(claudeCalls()).toHaveLength(0);
+    expect(fileText(d)).toBe(before);
+  });
+
+  test.each(["extractor", "checker", "recheck"])(
+    "refuses %s on a section that needs modernizing",
+    async (role) => {
+      const d = workspace(extracted());
+      const before = fileText(d);
+      scriptClaude([]);
+      const { code, err } = await quiet(["call", ID, role, ...flags(d)]);
+      expect(code).toBe(1);
+      expect(err).toContain("next step is modernize");
+      expect(claudeCalls()).toHaveLength(0);
+      expect(fileText(d)).toBe(before);
+    },
+  );
+
+  test("refuses recheck on a gpt_verified section but allows it on an agent_verified one", async () => {
+    const refused = workspace(gptVerified());
+    expect((await quiet(["call", ID, "recheck", ...flags(refused)])).code).toBe(1);
+    const d = workspace(unstamped(verifiedSection()));
+    scriptClaude([check()]);
+    expect((await quiet(["call", ID, "recheck", ...flags(d)])).code).toBe(0);
+    expect(claudeCalls()).toHaveLength(1);
   });
 });
 
@@ -551,6 +837,48 @@ describe("just recheck", () => {
     expect(again.code).toBe(0);
     expect(again.log).toContain("already re-checked");
     expect(claudeCalls()).toHaveLength(1);
+  });
+
+  test("a fresh sample re-checks a section an earlier sample already re-checked", async () => {
+    const d = workspace(unstamped(verifiedSection()));
+    scriptClaude([check(), check()]);
+    expect((await quiet(["recheck", "John", "1", "100", "7", ...flags(d)])).code).toBe(0);
+    const again = await quiet(["recheck", "John", "1", "100", "8", ...flags(d)]);
+    expect(again.code).toBe(0);
+    expect(again.log).not.toContain("already re-checked");
+    expect(claudeCalls()).toHaveLength(2);
+    expect(read(d).rounds.filter((r) => r.kind === "recheck")).toHaveLength(2);
+  });
+
+  test("a resumed sample drawn at another percent is refused", async () => {
+    const d = workspace(unstamped(verifiedSection()));
+    scriptClaude([check()]);
+    expect((await quiet(["recheck", "John", "1", "100", "7", ...flags(d)])).code).toBe(0);
+    const { code, err } = await quiet(["recheck", "John", "1", "50", "7", ...flags(d)]);
+    expect(code).toBe(1);
+    expect(err).toContain("100 percent");
+    expect(claudeCalls()).toHaveLength(1);
+  });
+
+  test("a sampled section that is no longer agent_verified is skipped, not an error", async () => {
+    const d = workspace(gptFlagged());
+    mkdirSync(d.samples, { recursive: true });
+    writeFileSync(
+      join(d.samples, "John-1-9.json"),
+      JSON.stringify({
+        book: "John",
+        chapters: "1",
+        percent: 100,
+        seed: 9,
+        from: 1,
+        sections: [ID],
+      }),
+    );
+    scriptClaude([]);
+    const { code, log } = await quiet(["recheck", "John", "1", "100", "9", ...flags(d)]);
+    expect(code).toBe(0);
+    expect(log).toContain("skipped, status is now gpt_flagged");
+    expect(claudeCalls()).toHaveLength(0);
   });
 
   test("a failed re-check on a section that used all its checks is withheld", async () => {

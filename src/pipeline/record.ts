@@ -2,6 +2,7 @@
 // output's schema and that its packet hash matches the packet code would build from current
 // state, so a result made from a stale or hand-edited packet is rejected.
 import type { Glossaries } from "../glossary/check.ts";
+import { MalformedOutputError } from "../models/runner.ts";
 import { validateJson } from "../models/schema.ts";
 import type {
   ExtractedIdea,
@@ -24,6 +25,26 @@ import {
 import { OUTPUT_SCHEMAS } from "./roles.ts";
 import { withhold } from "./settle.ts";
 import { squash } from "./text.ts";
+
+/** The reply itself is unusable (schema, packet hash, coverage); a rerun may produce a better one. */
+export class OutputRejectedError extends Error {
+  override name = "OutputRejectedError";
+}
+
+/**
+ * Adapts a recorder run for the runner's `accept` hook: a rejected reply is malformed output and
+ * shares the retries; any other error is a bug or a state problem and propagates unrecorded.
+ */
+export function acceptRecording(check: (output: unknown) => void): (output: unknown) => void {
+  return (output) => {
+    try {
+      check(output);
+    } catch (error) {
+      if (error instanceof OutputRejectedError) throw new MalformedOutputError(error.message);
+      throw error;
+    }
+  };
+}
 
 export interface RecordContext {
   glossaries: Glossaries;
@@ -64,10 +85,11 @@ export function validated<T>(
   expectedHash: string,
 ): T {
   const problems = validateJson(output, OUTPUT_SCHEMAS[role]);
-  if (problems.length) throw new Error(`${role} output is malformed:\n${problems.join("\n")}`);
+  if (problems.length)
+    throw new OutputRejectedError(`${role} output is malformed:\n${problems.join("\n")}`);
   const hash = (output as { packet_hash: string }).packet_hash;
   if (hash !== expectedHash) {
-    throw new Error(
+    throw new OutputRejectedError(
       `${role} output was made from a different packet (got ${hash.slice(0, 12)}, current is ${expectedHash.slice(0, 12)}); rebuild the packet and rerun`,
     );
   }
@@ -81,7 +103,7 @@ export function recordExtraction(s: SectionState, output: unknown, ctx: RecordCo
   for (const idea of out.ideas) {
     const bad = idea.sentences.filter((i) => i < 0 || i > max);
     if (!idea.sentences.length || bad.length) {
-      throw new Error(
+      throw new OutputRejectedError(
         `extractor output is malformed: idea "${idea.text}" cites sentences ${idea.sentences.join(", ") || "none"} (valid 0–${max})`,
       );
     }
@@ -129,7 +151,8 @@ export function recordModernization(s: SectionState, output: unknown, ctx: Recor
     withhold(s, `modernizer: ${out.cannot_modernize.trim()}`);
     return `withheld: ${s.withheld_reason}`;
   }
-  if (!out.modern_text.trim()) throw new Error("modernizer output is malformed: empty modern_text");
+  if (!out.modern_text.trim())
+    throw new OutputRejectedError("modernizer output is malformed: empty modern_text");
   const notes: RoundNote[] = out.flag_notes.map((n) => ({
     about: n.type,
     ...(n.idea > 0 ? { idea: n.idea } : {}),
@@ -170,7 +193,7 @@ export function judge(s: SectionState, out: CheckerOutput): Flag[] {
   const missing = ideaNumbers.filter((n) => !judged.includes(n));
   const extra = judged.filter((n, k) => !ideaNumbers.includes(n) || judged.indexOf(n) !== k);
   if (missing.length || extra.length) {
-    throw new Error(
+    throw new OutputRejectedError(
       `checker output is malformed: judge every idea once (missing ${missing.join(", ") || "none"}; unknown or repeated ${extra.join(", ") || "none"})`,
     );
   }
@@ -178,12 +201,16 @@ export function judge(s: SectionState, out: CheckerOutput): Flag[] {
   const ruled = out.disputed_rulings.map((r) => r.idea);
   const unruled = needRuling.filter((n) => !ruled.includes(n));
   if (unruled.length) {
-    throw new Error(`checker output is malformed: rule on disputed idea(s) ${unruled.join(", ")}`);
+    throw new OutputRejectedError(
+      `checker output is malformed: rule on disputed idea(s) ${unruled.join(", ")}`,
+    );
   }
   const warnings = s.code_checks.filter((c) => c.result === "warn").map((c) => c.check);
   const unanswered = warnings.filter((w) => !out.warning_rulings.some((r) => r.check === w));
   if (unanswered.length) {
-    throw new Error(`checker output is malformed: rule on warning(s) ${unanswered.join(", ")}`);
+    throw new OutputRejectedError(
+      `checker output is malformed: rule on warning(s) ${unanswered.join(", ")}`,
+    );
   }
 
   for (const r of out.disputed_rulings) {

@@ -1,5 +1,6 @@
 // Sends each role's probe packet through the isolated runner with the real role prompt and checks
-// the reply (just probe-roles). Fails on a reported tool, a leaked canary, or an isolation error.
+// the reply (just probe-roles). Fails on a reported tool, a leaked canary or instruction text, a retry, or an isolation error.
+// Each call is logged to runs/probe.jsonl.
 import { plantCanary, probeRoles } from "../src/pipeline/probe.ts";
 
 const planted = plantCanary();

@@ -5,6 +5,7 @@ import { readGlossaries } from "../src/glossary/check.ts";
 import { invariantProblems } from "../src/pipeline/invariants.ts";
 import { checkerPacket, extractorPacket, modernizerPacket } from "../src/pipeline/packet.ts";
 import {
+  OutputRejectedError,
   type RecordContext,
   recordCheck,
   recordExtraction,
@@ -122,6 +123,35 @@ describe("extraction and ledger", () => {
     expect(() => recordExtraction(s, bad, ctx)).toThrow(/cites sentences/);
     const done = extracted();
     expect(() => recordExtraction(done, extraction(done), ctx)).toThrow(/already recorded/);
+  });
+
+  test("a reply problem is OutputRejectedError and a state precondition is not", () => {
+    const s = fresh();
+    const rejected = (fn: () => unknown) => {
+      try {
+        fn();
+      } catch (error) {
+        return error instanceof OutputRejectedError;
+      }
+      throw new Error("expected a throw");
+    };
+    expect(rejected(() => recordExtraction(s, { packet_hash: "x" }, ctx))).toBe(true);
+    expect(rejected(() => recordExtraction(s, { ...extraction(s), packet_hash: "x" }, ctx))).toBe(
+      true,
+    );
+    const bad = extraction(s);
+    bad.ideas[0] = { ...(bad.ideas[0] as (typeof bad.ideas)[0]), sentences: [99] };
+    expect(rejected(() => recordExtraction(s, bad, ctx))).toBe(true);
+    const done = extracted();
+    expect(rejected(() => recordExtraction(done, extraction(done), ctx))).toBe(false);
+    const empty = draft(done);
+    empty.modern_text = " ";
+    expect(rejected(() => recordModernization(done, empty, ctx))).toBe(true);
+    recordModernization(done, draft(done), ctx);
+    expect(rejected(() => recordCheck(done, verdict(done, [], false), ctx))).toBe(true);
+    const checked = structuredClone(done);
+    checked.rounds = [];
+    expect(rejected(() => recordCheck(checked, verdict(done), ctx))).toBe(false);
   });
 
   test("rejects malformed output", () => {

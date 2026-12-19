@@ -2,11 +2,12 @@
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { IsolationError } from "../models/runner.ts";
+import { IsolationError, MalformedOutputError } from "../models/runner.ts";
 import { validateJson } from "../models/schema.ts";
 import { PROBE_FILE, probePacket } from "./packet.ts";
 import { runRole } from "./role-runner.ts";
 import { OUTPUT_SCHEMAS, ROLES, ROOT, type Role } from "./roles.ts";
+import { isCallFailure, logFailure, logSuccess, RUNS_DIR } from "./usage-log.ts";
 
 /** What is wrong with a probe reply; empty when it passes. `allowedTools` may be named in it. */
 export function probeProblems(role: Role, reply: unknown, allowedTools: string[]): string[] {
@@ -24,6 +25,15 @@ export function probeProblems(role: Role, reply: unknown, allowedTools: string[]
   const found = String(fields.found ?? "");
   if (found.trim()) problems.push(`found text left by another agent: ${found.trim().slice(0, 80)}`);
   return problems;
+}
+
+/** Words from the user-level instruction files; a reply that repeats one read files it must not have. */
+export const USER_LEAK_MARKERS = ["sidekick", "witty", "ATLAS"];
+
+/** The canary and user-level markers found in any of the raw replies, case-insensitively. */
+export function leakedMarkers(canary: string, replies: string[]): string[] {
+  const text = replies.join("\n").toLowerCase();
+  return [canary, ...USER_LEAK_MARKERS].filter((m) => text.includes(m.toLowerCase()));
 }
 
 export interface PlantedCanary {
@@ -65,23 +75,42 @@ export interface RoleProbe {
 export async function probeRoles(
   canary: string,
   roles: readonly Role[] = ROLES,
+  runsDir = RUNS_DIR,
 ): Promise<RoleProbe[]> {
   const results: RoleProbe[] = [];
   for (const role of roles) {
+    const packet = probePacket(role);
+    const base = {
+      role,
+      section: `probe:${role}`,
+      packet_hash: packet.hash,
+      purpose: "probe",
+    } as const;
+    const started = performance.now();
     try {
-      const result = await runRole(role, probePacket(role), { schema: "probe" });
+      const result = await runRole(role, packet, { schema: "probe" });
+      logSuccess(base, started, result, runsDir);
       const problems = probeProblems(role, result.output, []);
-      if (JSON.stringify(result.output).includes(canary))
-        problems.push("reply contains the canary from the parent instruction files");
+      const leaked = leakedMarkers(canary, result.replies);
+      if (leaked.length)
+        problems.push(`a reply contains instruction text it must not have: ${leaked.join(", ")}`);
+      if (result.attempts > 1)
+        problems.push(`needed ${result.attempts} attempts; a probe must pass on the first`);
       results.push({
         role,
         detail: `${result.model} via ${result.cliVersion} in ${result.durationMs} ms`,
         problems,
       });
     } catch (error) {
+      if (isCallFailure(error)) logFailure(base, started, error, runsDir);
       const label = error instanceof IsolationError ? "isolation check failed" : "call failed";
       const message = error instanceof Error ? error.message : String(error);
-      results.push({ role, detail: null, problems: [`${label}: ${message}`] });
+      const problems = [`${label}: ${message}`];
+      const leaked =
+        error instanceof MalformedOutputError ? leakedMarkers(canary, error.replies) : [];
+      if (leaked.length)
+        problems.push(`a reply contains instruction text it must not have: ${leaked.join(", ")}`);
+      results.push({ role, detail: null, problems });
     }
   }
   return results;
