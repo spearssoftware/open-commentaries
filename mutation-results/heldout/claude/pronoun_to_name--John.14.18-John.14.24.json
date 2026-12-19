@@ -1,0 +1,14 @@
+{
+  "item": "pronoun_to_name--John.14.18-John.14.24",
+  "verifier": "claude",
+  "type": "pronoun_to_name",
+  "packet_hash": "ba95554b813ccc5124d956d323138e688601d65098770c2c4eb8cb48b24b5b79",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 5,
+      "detail": "\"in the signs of the Spirit's love\": Henry wrote \"the tokens of his love\", and \"his\" could mean Christ or the Spirit. The modern text settles it as the Spirit, which is interpretation."
+    }
+  ]
+}
