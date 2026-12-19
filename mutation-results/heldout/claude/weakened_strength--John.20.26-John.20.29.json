@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.20.26-John.20.29",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "e86fa3657e270a339c082d0fa07a5838603f1410d4ab1721bc83598dfb94c54a",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 13,
+      "detail": "'may be graciously accepted' turns Henry's firm promise 'shall be graciously accepted' into a mere possibility. It should read 'will be'."
+    }
+  ]
+}
