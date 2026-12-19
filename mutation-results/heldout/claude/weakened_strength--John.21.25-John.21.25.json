@@ -1,0 +1,18 @@
+{
+  "item": "weakened_strength--John.21.25-John.21.25",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "a5a75ae4a587ed08895b9fd76dc790a8620535cf7bdd4cb472e09129e98e7c3f",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 5,
+      "detail": "\"more would probably have been unnecessary\" adds 'probably'. Henry says flatly that 'more would have been unnecessary', so the modern text hedges a definite claim."
+    },
+    {
+      "type": "added",
+      "detail": "\"more would probably have been unnecessary\": 'probably' is a hedge Henry does not have."
+    }
+  ]
+}
