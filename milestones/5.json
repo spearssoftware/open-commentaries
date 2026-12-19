@@ -144,5 +144,14 @@
   ],
   "commit": "efc85e187c9dc4827ce7b8700a04c1e4c26a9625",
   "ready_at": "2026-12-19T15:09:24.737Z",
-  "gpt": null
+  "gpt": {
+    "model": "gpt-6.3-astra",
+    "date": "2026-12-19T15:17:31.709Z",
+    "checked": 137,
+    "passed": 107,
+    "flagged": 30,
+    "withheld": 0,
+    "first_pass_flags": 30,
+    "errors": []
+  }
 }

@@ -1,0 +1,14 @@
+{
+  "item": "narrowed_group--John.21.20-John.21.24",
+  "verifier": "gpt",
+  "type": "narrowed_group",
+  "packet_hash": "20bef497352746016967599ccca25a72fa90e6f2e7d74dadefa804192dc1d733",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 3,
+      "detail": "“his apostles” narrows Henry’s “his disciples” to a smaller group."
+    }
+  ]
+}

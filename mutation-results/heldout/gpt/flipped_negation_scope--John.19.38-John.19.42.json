@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.19.38-John.19.42",
+  "verifier": "gpt",
+  "type": "flipped_negation_scope",
+  "packet_hash": "40988d3f63d9dfd67c7c16f365ffe5d1e2aaf757ac34676a21ce28bebf9ced17",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 17,
+      "detail": "“We are also not taught here to be particular” moves the negation from what we are taught to whether we are taught it. Henry explicitly teaches us not to be particular."
+    },
+    {
+      "type": "added",
+      "detail": "“We are also not taught here to be particular about the place of our burial” asserts the absence of an instruction to be particular, replacing Henry's positive instruction against being particular."
+    }
+  ]
+}

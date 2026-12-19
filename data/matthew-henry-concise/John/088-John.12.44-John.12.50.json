@@ -158,6 +158,124 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "4866b5c697a0963e98ee880993252373977c2de543227903b844ff1941b3caee",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Our Lord publicly proclaimed that everyone who believed in him as his true disciple believed both in him and in the Father who sent him.",
+          "modality": "assertion",
+          "strength": "publicly, every one, not ... only, but",
+          "referents": [
+            "Our Lord",
+            "every one who believed on him",
+            "his true disciple",
+            "him",
+            "the Father who sent him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "By seeing the Father's glory in Jesus, we learn to obey him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "the glory of the Father",
+            "we",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "By seeing the Father's glory in Jesus, we learn to love him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "the glory of the Father",
+            "we",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "By seeing the Father's glory in Jesus, we learn to trust in him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "the glory of the Father",
+            "we",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He came into the world as a light.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Him",
+            "a Light",
+            "the world"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "By looking to him daily, we are increasingly freed from the darkness of ignorance, error, sin, and misery.",
+          "modality": "assertion",
+          "strength": "daily, more and more",
+          "referents": [
+            "Him",
+            "we",
+            "the darkness of ignorance, error, sin, and misery"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "By looking to him daily, we learn that the command of God our Saviour is everlasting life.",
+          "modality": "assertion",
+          "strength": "daily",
+          "referents": [
+            "Him",
+            "we",
+            "the command of God our Saviour",
+            "everlasting life"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The same word will seal the condemnation of everyone who despises it or neglects it.",
+          "modality": "warning",
+          "strength": "will, all",
+          "referents": [
+            "the same word",
+            "all who despise it, or neglect it",
+            "it"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -353,8 +471,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "ba896802ca33b90063ed7225b83c80b4516b6fb60b33996d595ca0f765706fb6",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "cac5de58848ef87e07e9c65ad86c61dd4e660c8a3784e7d5954cd1ac34125618",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -365,11 +493,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:32:52.075Z"
   }

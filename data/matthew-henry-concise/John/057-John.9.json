@@ -201,6 +201,98 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "66c7e46926c0b5a6b7f55e59417a29e4022aa9fc059da2a727dfabaa5bd0616e",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ gives sight to someone born blind.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "one born blind"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The blind man gives his account.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the blind man",
+            "The account"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The Pharisees question the man who had been blind.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Pharisees",
+            "the man that had been blind"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They ask about him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "They cast him out.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ speaks to the man who had been blind.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the man that had been blind"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He rebukes the Pharisees.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the Pharisees"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -496,8 +588,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "4ee56e1620c138c3a38d4c27cc16ccfea218531e44343c6c40f9d65002488094",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "6cfbc786ae2c19108a65de43355b514e205362a2a3a01d52f25d9008808ad76c",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -508,11 +610,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T20:41:39.185Z"
   }

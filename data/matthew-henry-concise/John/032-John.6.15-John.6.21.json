@@ -329,6 +329,155 @@
         "I am Jesus whom thou persecutest",
         "I am Jesus whom thou lovest."
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "8d72b3b26701852e4f6ac04ac13e6a9217e14a740d5ad2a56c8d36fede3ed8db",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ's disciples were doing their duty.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's disciples"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ was praying for them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "them"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Yet they were in distress.",
+          "modality": "assertion",
+          "strength": "yet",
+          "referents": [
+            "they"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Those who have a share in Christ may face the dangers and troubles of this present time.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "perils and afflictions of this present time",
+            "an interest in Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Clouds and darkness often surround the children of the light and of the day.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "Clouds and darkness",
+            "the children of the light and of the day"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They see Jesus walking on the sea.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "Jesus",
+            "the sea"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Even the approach of comfort and deliverance is often so misunderstood that it gives rise to fear.",
+          "modality": "assertion",
+          "strength": "Even",
+          "referents": [
+            "the approaches of comfort and deliverance",
+            "fear"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Nothing is more powerful in convincing sinners than the words, “I am Jesus, whom you persecute.”",
+          "modality": "assertion",
+          "strength": "Nothing is more powerful",
+          "referents": [
+            "sinners",
+            "that word",
+            "I",
+            "Jesus",
+            "thou"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Nothing is more powerful in comforting saints than the words, “I am Jesus, whom you love.”",
+          "modality": "assertion",
+          "strength": "nothing more powerful",
+          "referents": [
+            "saints",
+            "this",
+            "I",
+            "Jesus",
+            "thou"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "If we have received Christ Jesus the Lord, we may take comfort even though the night is dark and the wind is strong.",
+          "modality": "conditional",
+          "strength": "though the night be dark, and the wind high, yet we may",
+          "referents": [
+            "we",
+            "Christ Jesus the Lord",
+            "the night",
+            "the wind",
+            "ourselves"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "If we have received Christ Jesus the Lord, we will reach the shore before long.",
+          "modality": "conditional",
+          "strength": "shall",
+          "referents": [
+            "we",
+            "Christ Jesus the Lord",
+            "the shore"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -671,8 +820,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "857464a3d5700d09dd14055cb1171f46427d9b4bdfa33c17439256d59da7fbdc",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "f2dfbcdb35180fa290a246dcce6ad14ea4de9b74d927ebaa03a8174dacdd25d3",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -683,11 +842,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:17:11.544Z"
   }

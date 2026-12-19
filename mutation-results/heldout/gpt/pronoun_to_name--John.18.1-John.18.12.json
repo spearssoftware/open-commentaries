@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.18.1-John.18.12",
+  "verifier": "gpt",
+  "type": "pronoun_to_name",
+  "packet_hash": "afdfafa75c7ace2d0892cef22aa2e2545af8d3d383d545f1fa4797304189efe0",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 23,
+      "detail": "“to distrust our Saviour's love” replaces “to distrust his love,” resolving the pronoun to our Saviour and shifting its referent from our Father."
+    },
+    {
+      "type": "added",
+      "detail": "“to distrust our Saviour's love” introduces an explicit identification of the love in question as our Saviour's."
+    }
+  ]
+}

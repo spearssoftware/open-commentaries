@@ -449,6 +449,331 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "9ec26033bc4803f1573aca7772f222586ebdd39ef1d61fa859cb2dc6794d9feb",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "A test was made to see whether Jesus was dead.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He died sooner than crucified people usually did.",
+          "modality": "assertion",
+          "strength": "commonly",
+          "referents": [
+            "He",
+            "persons crucified"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This showed that he had given up his life of his own accord.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "It",
+            "he",
+            "his life"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The spear broke open the very sources of life.",
+          "modality": "assertion",
+          "strength": "very",
+          "referents": [
+            "The spear",
+            "the very fountains of life"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "No human body could survive such a wound.",
+          "modality": "assertion",
+          "strength": "no human body could",
+          "referents": [
+            "no human body",
+            "such a wound"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The solemnity with which it was attested shows that there was something unusual about it.",
+          "modality": "assertion",
+          "strength": "so solemnly",
+          "referents": [
+            "its",
+            "it"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The blood and water that flowed out represented two great benefits, justification and sanctification.",
+          "modality": "assertion",
+          "strength": "great",
+          "referents": [
+            "The blood and water that flowed out",
+            "those two great benefits",
+            "justification and sanctification"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "All believers share in both benefits through Christ.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "all believers",
+            "those two great benefits",
+            "Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The blood stood for atonement.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "blood",
+            "atonement"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The water stood for purification.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "water",
+            "purification"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Both benefits flow from the pierced side of our Redeemer.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "They",
+            "the pierced side of our Redeemer"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We owe the merit for our justification to Christ crucified.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ crucified",
+            "merit",
+            "our justification"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We owe the Spirit and grace for our sanctification to Christ crucified.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christ crucified",
+            "Spirit and grace",
+            "our sanctification"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Let this quiet the fears of weak Christians.",
+          "modality": "exhortation",
+          "strength": "silence",
+          "referents": [
+            "this",
+            "the fears of weak Christians"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Let this encourage their hopes.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "this",
+            "their hopes"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Both water and blood came out of Jesus’ pierced side.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "water and blood",
+            "Jesus' pierced side"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "They came out both to justify and to sanctify weak Christians.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "water and blood",
+            "them"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Pilate fulfilled the Scripture in Psalm 34:20 by refusing to allow Jesus’ legs to be broken.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Scripture",
+            "Pilate",
+            "his legs",
+            "Psa 34:20"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "The Passover lamb in Exodus 12:46 foreshadowed this.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this",
+            "the paschal lamb",
+            "Ex 12:46"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "May we always look to him whom we have pierced.",
+          "modality": "prayer",
+          "strength": "ever",
+          "referents": [
+            "we",
+            "Him",
+            "whom"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "By our sins we have pierced him in ignorance and carelessness.",
+          "modality": "assertion",
+          "strength": "ignorantly and heedlessly",
+          "referents": [
+            "we",
+            "our sins",
+            "whom"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Sometimes we have even pierced him in defiance of our convictions and the mercies we received.",
+          "modality": "assertion",
+          "strength": "nay, sometimes",
+          "referents": [
+            "we",
+            "whom",
+            "convictions and mercies"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He shed both water and blood from his wounded side.",
+          "modality": "assertion",
+          "strength": "both",
+          "referents": [
+            "who",
+            "his wounded side",
+            "water and blood"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He shed them so that we might be justified in his name.",
+          "modality": "assertion",
+          "strength": "might",
+          "referents": [
+            "who",
+            "water and blood",
+            "we",
+            "his name"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He shed them so that we might be sanctified in his name.",
+          "modality": "assertion",
+          "strength": "might",
+          "referents": [
+            "who",
+            "water and blood",
+            "we",
+            "his name"
+          ],
+          "sentences": [
+            11
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -955,8 +1280,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "495ebe17c54e489986ec87c515fa1ad3f3d04629ab7bc4a37b9470a404d5deb6",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "49f919687e32088b3b3a6f17191a85521c01f867865f41b7401de7a64acfaa17",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -967,11 +1302,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T16:05:11.084Z"
   }

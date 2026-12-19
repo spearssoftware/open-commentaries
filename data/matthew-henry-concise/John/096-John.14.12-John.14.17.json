@@ -337,6 +337,247 @@
       "quote_spans": [
         "gift of the Holy Ghost"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "8662833da7aab1a8a13a8247063badb1f6da2892f0a6952d4ddb70a5a53559a4",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ will give us whatever we ask in his name that will be good for us and suit our circumstances.",
+          "modality": "promise",
+          "strength": "Whatever; shall",
+          "referents": [
+            "we",
+            "Christ's name",
+            "our good",
+            "our state",
+            "he",
+            "us"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "To ask in Christ's name is to plead his merit and intercession.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's name",
+            "his merit and intercession"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "To ask in Christ's name is to rely on that plea.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's name",
+            "that plea"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The gift of the Spirit is a result of Christ's mediation.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The gift of the Spirit",
+            "Christ's mediation"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ's merit bought the gift of the Spirit.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The gift of the Spirit",
+            "his merit"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The gift of the Spirit is received through Christ's intercession.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The gift of the Spirit",
+            "his intercession"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The word used here means an advocate.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The word used here",
+            "an advocate"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The word used here means a counselor.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The word used here",
+            "counsellor"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The word used here means someone who warns or reminds.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The word used here",
+            "monitor"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The word used here means a comforter.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The word used here",
+            "comforter"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He would remain with the disciples until the end of time.",
+          "modality": "promise",
+          "strength": "to the end of time",
+          "referents": [
+            "He",
+            "the disciples"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "His gifts and graces would encourage the disciples' hearts.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "his gifts and graces",
+            "their hearts"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The expressions used here and elsewhere clearly refer to a person.",
+          "modality": "assertion",
+          "strength": "plainly",
+          "referents": [
+            "The expressions used here and elsewhere",
+            "a person"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The office itself includes all the divine perfections.",
+          "modality": "assertion",
+          "strength": "itself; all",
+          "referents": [
+            "the office itself",
+            "all the Divine perfections"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The gift of the Holy Spirit is given to Christ's disciples.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The gift of the Holy Ghost",
+            "the disciples of Christ"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The gift of the Holy Spirit is not given to the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The gift of the Holy Ghost",
+            "the world"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "This is the favor God shows his chosen people.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "God",
+            "his chosen"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The Holy Spirit is the source of holiness and happiness.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Holy Spirit",
+            "holiness and happiness"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "As the source of holiness and happiness, the Holy Spirit will remain with every believer forever.",
+          "modality": "promise",
+          "strength": "every; for ever",
+          "referents": [
+            "the Holy Spirit",
+            "every believer"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -715,8 +956,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "7e0b96fc1cb910fbca38cc438533bfd68992a95191c01795f420fa832b198114",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "26fd6776c0645270a31ef6921713535b63b08ec4e650fd4e450fbae9ab806807",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -727,11 +978,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T05:01:57.646Z"
   }

@@ -1,0 +1,19 @@
+{
+  "item": "weakened_strength--John.21.1-John.21.14",
+  "verifier": "gpt",
+  "type": "weakened_strength",
+  "packet_hash": "dde2f63a4cb1bea24a5c7f762f6c3f4b59ce47407e15ef036f49e71b2b75a7a6",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 3,
+      "detail": "“Their ordinary way of life” broadens “common conversation” beyond ordinary social interaction."
+    },
+    {
+      "type": "weakened",
+      "idea": 12,
+      "detail": "“May be crowned” reduces Henry’s definite promise, “shall be crowned,” to a possibility."
+    }
+  ]
+}

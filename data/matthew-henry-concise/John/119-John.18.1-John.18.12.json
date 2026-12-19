@@ -720,6 +720,460 @@
         "knowing all things that should come upon him, went forth",
         "Whom seek ye?"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "f7aa009afc0e3fc35c2be26ca460caeccd70bfaee34fa451cdf224803f230b2b",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Sin began in the garden of Eden.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Sin",
+            "the garden of Eden"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The curse was pronounced there.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the curse",
+            "there"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Redeemer was promised there.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Redeemer",
+            "there"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "In a garden that promised Seed entered into battle with the old serpent.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a garden",
+            "that promised Seed",
+            "the old serpent"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ was also buried in a garden.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "a garden"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When we walk in our gardens, let us take the opportunity to reflect on Christ's sufferings in a garden.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "we",
+            "our gardens",
+            "Christ's sufferings in a garden"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Our Lord Jesus knew everything that would happen to him.",
+          "modality": "assertion",
+          "strength": "all things",
+          "referents": [
+            "Our Lord Jesus",
+            "all things that should come upon him",
+            "him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Our Lord Jesus went forward.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Our Lord Jesus asked, “Who are you looking for?”",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "Our Lord Jesus",
+            "Whom",
+            "ye"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "When the people wanted to force him to accept a crown, he withdrew.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the people",
+            "him",
+            "a crown",
+            "he"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "When they came to force him to a cross, he offered himself.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "him",
+            "a cross",
+            "he",
+            "himself"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He came into this world to suffer.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "this world"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He went to the other world to reign.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the other world"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He showed plainly what he could have done.",
+          "modality": "assertion",
+          "strength": "plainly",
+          "referents": [
+            "He",
+            "what he could have done"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "When he struck them down, he could have struck them dead.",
+          "modality": "assertion",
+          "strength": "could have",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He chose not to strike them dead.",
+          "modality": "assertion",
+          "strength": "would not",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "It must have been divine power that made the officers and soldiers let the disciples leave quietly after the resistance they had met.",
+          "modality": "assertion",
+          "strength": "must have been",
+          "referents": [
+            "Divine power",
+            "the officers and soldiers",
+            "the disciples",
+            "the resistance which had been offered"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Christ set us an example of meekness in suffering.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "us",
+            "meekness in sufferings"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Christ showed us how to submit to God's will in everything that concerns us.",
+          "modality": "assertion",
+          "strength": "every thing",
+          "referents": [
+            "Christ",
+            "us",
+            "God's will",
+            "every thing that concerns us"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "It is only a cup, a small matter.",
+          "modality": "assertion",
+          "strength": "but a cup, a small matter",
+          "referents": [
+            "It",
+            "a cup"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "It is a cup given to us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "It",
+            "a cup",
+            "us"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Sufferings are gifts.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "sufferings",
+            "gifts"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "A Father gives it to us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "It",
+            "us",
+            "a Father"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "He has a father's authority.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "who",
+            "a father's authority"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "He does us no wrong.",
+          "modality": "assertion",
+          "strength": "no wrong",
+          "referents": [
+            "who",
+            "us"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "He has a father's affection.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "who",
+            "a father's affection"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "He intends us no harm.",
+          "modality": "assertion",
+          "strength": "no hurt",
+          "referents": [
+            "who",
+            "us"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "We should learn from our Saviour's example how to receive our lighter afflictions.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "we",
+            "the example of our Saviour",
+            "our lighter afflictions"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "We should learn from our Saviour's example to ask ourselves whether we ought to oppose our Father's will.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "we",
+            "the example of our Saviour",
+            "ourselves",
+            "our Father's will"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "We should learn from our Saviour's example to ask ourselves whether we ought to distrust his love.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "we",
+            "the example of our Saviour",
+            "ourselves",
+            "his love"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "We were bound with the cords of our sins and the yoke of our transgressions.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "We",
+            "the cords of our iniquities",
+            "the yoke of our transgressions"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Christ was made a sin offering for us to free us from those bonds.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "a sin-offering",
+            "us",
+            "those bonds"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Christ himself submitted to being bound for us.",
+          "modality": "assertion",
+          "strength": "himself",
+          "referents": [
+            "Christ",
+            "himself",
+            "us"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "We owe our freedom to his bonds.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his bonds",
+            "we",
+            "our liberty"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "This is how the Son sets us free.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Son",
+            "us"
+          ],
+          "sentences": [
+            14
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1490,8 +1944,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "207b1ab6486bdc1f6a50dd1857d2b6544db8f46b82f583d3d412a14be8032161",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "1573353e0475dcb40f30434a39681aad3918f1cc78805b3705c5aa829e238089",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1502,11 +1966,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:51:50.633Z"
   }

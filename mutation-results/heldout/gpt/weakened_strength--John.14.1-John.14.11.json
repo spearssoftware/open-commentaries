@@ -1,0 +1,18 @@
+{
+  "item": "weakened_strength--John.14.1-John.14.11",
+  "verifier": "gpt",
+  "type": "weakened_strength",
+  "packet_hash": "e6386e4c820221459efca4a7aeb2736ee7cd311713948b56f06a3625c1373383",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 5,
+      "detail": "“as much as others” replaces “more than others,” removing the greater obligation Henry places on Christ's disciples."
+    },
+    {
+      "type": "added",
+      "detail": "“as much as others” introduces equality of obligation between Christ's disciples and others, where Henry gives the disciples a greater obligation."
+    }
+  ]
+}

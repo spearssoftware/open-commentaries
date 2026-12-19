@@ -1,0 +1,18 @@
+{
+  "item": "strengthened_strength--John.19.19-John.19.30",
+  "verifier": "gpt",
+  "type": "strengthened_strength",
+  "packet_hash": "0802e7d93daf99fe6de92a761d15f40d3e5d94fab3df875a4730f96e263f9c0e",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 8,
+      "detail": "“He always raises up another for us” changes Henry’s “Sometimes” into an unconditional assurance that God provides another comfort whenever he removes one."
+    },
+    {
+      "type": "added",
+      "detail": "“he always raises up another for us where we did not look for it” adds a universal guarantee where Henry describes something that happens only sometimes."
+    }
+  ]
+}

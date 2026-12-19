@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.4.43-John.4.54",
+  "verifier": "gpt",
+  "type": "softened_theology",
+  "packet_hash": "659d90baeae34ccbcbe136bf2b1cc6559d07eb4ec870ff657922a807e583b4e1",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 9,
+      "detail": "“Christ's saying so assures us that it is alive” replaces Christ's act of making the soul alive with an assurance that it is alive."
+    },
+    {
+      "type": "added",
+      "detail": "“Christ's saying so assures us that it is alive” introduces the idea that Christ's declaration gives us assurance of the soul's life."
+    }
+  ]
+}

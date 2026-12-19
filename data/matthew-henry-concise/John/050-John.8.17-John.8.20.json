@@ -295,6 +295,131 @@
         "time appointed of the Father",
         "My times are in thy hand"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "49af15e7542d57acff72578dba76682cb057aeabc65482861c23204d462ded0f",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "If we knew Christ better, we would know the Father better.",
+          "modality": "conditional",
+          "strength": "better, better",
+          "referents": [
+            "we",
+            "Christ",
+            "the Father"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Those who refuse to learn from Christ become foolish in their thinking about God.",
+          "modality": "assertion",
+          "strength": "will not",
+          "referents": [
+            "Those",
+            "God",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Those who do not know his glory and grace do not know the Father who sent him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Those",
+            "his glory and grace",
+            "the Father",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The time when we leave this world depends on God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The time of our departure out of the world",
+            "God"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Our enemies cannot make us leave this world any sooner than the time the Father has appointed.",
+          "modality": "assertion",
+          "strength": "cannot hasten it any sooner",
+          "referents": [
+            "Our enemies",
+            "it",
+            "the time appointed of the Father"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Our friends cannot delay our departure from this world any longer than the time the Father has appointed.",
+          "modality": "assertion",
+          "strength": "nor can our friends delay it any longer",
+          "referents": [
+            "our friends",
+            "it",
+            "the time appointed of the Father"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Every true believer can look up and say with pleasure, “My times are in your hand.”",
+          "modality": "assertion",
+          "strength": "Every true believer",
+          "referents": [
+            "Every true believer",
+            "My times",
+            "thy hand"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Every true believer can say with pleasure, “My times are better in your hand than in my own.”",
+          "modality": "assertion",
+          "strength": "Every true believer, better",
+          "referents": [
+            "Every true believer",
+            "My times",
+            "thy hand",
+            "my own"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "There is a time for all God's purposes.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "God's purposes",
+            "a time"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -603,8 +728,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "403c263e50393b0ccf080f3865bfffbfc99f53ee70983dfbf021de4798dbceb3",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "f2e604b5af2f707029907af41f1b0c1990dc82837568f1fefd10fc9974349cbc",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -615,11 +750,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:32:48.494Z"
   }

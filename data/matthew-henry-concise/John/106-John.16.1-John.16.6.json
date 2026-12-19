@@ -352,6 +352,216 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "63ac1d9814829c6645391115ce5b2dd74f63af250657e2b00264fcfc283aebd3",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Our Lord Jesus warned his disciples of trouble so that the terror would not take them by surprise.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord Jesus",
+            "his disciples",
+            "trouble",
+            "the terror",
+            "them"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "People who are real enemies of God's service may pretend to be zealous for it.",
+          "modality": "assertion",
+          "strength": "It is possible",
+          "referents": [
+            "those who are real enemies to God's service",
+            "it"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This pretense does not lessen the persecutors' sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "the sin of the persecutors"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Putting God's name to wicked deeds will never change what they are.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "villanies",
+            "the name of God",
+            "them"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Jesus looked to the fulfillment of Scripture in his sufferings.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "his sufferings",
+            "the fulfilling of Scripture"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "His followers should likewise look to the fulfillment of Scripture in their sufferings.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "his followers",
+            "theirs",
+            "the fulfilling of Scripture"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He did not tell them sooner because he was with them to teach, guide, and comfort them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "them",
+            "he"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "They had no need then for this promise of the Holy Spirit's presence.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "this promise of the Holy Spirit's presence"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Asking where troubles come from will silence us.",
+          "modality": "assertion",
+          "strength": "will",
+          "referents": [
+            "us",
+            "troubles"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Asking where troubles lead will satisfy us.",
+          "modality": "assertion",
+          "strength": "will",
+          "referents": [
+            "us",
+            "they"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We know that troubles work for good.",
+          "modality": "assertion",
+          "strength": "we know",
+          "referents": [
+            "we",
+            "they"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "It is a common fault and folly of melancholy Christians to look only at the dark side of the cloud.",
+          "modality": "assertion",
+          "strength": "common",
+          "referents": [
+            "melancholy Christians",
+            "the dark side of the cloud"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "It is a common fault and folly of melancholy Christians to refuse to listen to the voice of joy and gladness.",
+          "modality": "assertion",
+          "strength": "common",
+          "referents": [
+            "melancholy Christians",
+            "the voice of joy and gladness"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Too much affection for this present life filled the disciples' hearts with sorrow.",
+          "modality": "assertion",
+          "strength": "too great",
+          "referents": [
+            "the disciples' hearts",
+            "sorrow",
+            "this present life"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Nothing hinders our joy in God more than love of the world and the worldly sorrow that comes from it.",
+          "modality": "assertion",
+          "strength": "Nothing more",
+          "referents": [
+            "our joy in God",
+            "the love of the world",
+            "the sorrow of the world",
+            "it"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Worldly sorrow comes from love of the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the sorrow of the world",
+            "it"
+          ],
+          "sentences": [
+            9
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -806,9 +1016,63 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "form_changed",
+      "idea": 8,
+      "detail": "“where troubles come from” converts Henry’s direct question into an indirect question.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "form_changed",
+      "idea": 9,
+      "detail": "“where they are going” converts Henry’s direct question into an indirect question.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "changed",
+      "idea": 13,
+      "detail": "“too great a desire for this present life” replaces excessive affection or attachment with excessive desire. These are distinct dispositions.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "09aec3e6e91a5614a27788328a6cdf615471aca68150694c1072b77f90fe66ca",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "form_changed",
+          "idea": 8,
+          "detail": "“where troubles come from” converts Henry’s direct question into an indirect question.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "form_changed",
+          "idea": 9,
+          "detail": "“where they are going” converts Henry’s direct question into an indirect question.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "changed",
+          "idea": 13,
+          "detail": "“too great a desire for this present life” replaces excessive affection or attachment with excessive desire. These are distinct dispositions.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "6679b25a812a78170af8e23fa58d1bf1a93facea9d6e8154852eb4f3032e6537",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -819,11 +1083,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:31:35.630Z"
   }

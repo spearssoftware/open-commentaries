@@ -527,6 +527,429 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "63e0eb04e3284dec0ec39ee81cc23704cf38f319998af5e2fcfd0b5cc13b4533",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ cured many people who had become blind through disease or accident.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "Christ",
+            "many who were blind by disease or accident"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Here Christ cured someone who was born blind.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "one born blind"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "In this way Christ showed his power to help in the most desperate cases.",
+          "modality": "assertion",
+          "strength": "most desperate",
+          "referents": [
+            "he",
+            "his power",
+            "the most desperate cases"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He also showed how his grace works on the souls of sinners.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the work of his grace",
+            "the souls of sinners"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The work of his grace gives sight to those who are blind by nature.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "which",
+            "those blind by nature"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This poor man could not see Christ.",
+          "modality": "assertion",
+          "strength": "could not",
+          "referents": [
+            "This poor man",
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ saw him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "If we know or understand anything of Christ, it is because he knew us first.",
+          "modality": "conditional",
+          "strength": "anything",
+          "referents": [
+            "we",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ says that uncommon calamities should not always be regarded as special punishments for sin.",
+          "modality": "assertion",
+          "strength": "not always",
+          "referents": [
+            "Christ",
+            "uncommon calamities",
+            "they",
+            "special punishments of sin"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ says that uncommon calamities are sometimes for God's glory.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "Christ",
+            "they",
+            "the glory of God"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ says that uncommon calamities sometimes serve to make God's works known.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "Christ",
+            "they",
+            "his works"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Our life is our day.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our life",
+            "our day"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We should do the day's work during our day.",
+          "modality": "exhortation",
+          "strength": "it concerns us",
+          "referents": [
+            "our day",
+            "us",
+            "the work of the day"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We must keep busy.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We must not waste the daylight.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "day-time"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "It will be time to rest when our day is over.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our day"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Our day is only a day.",
+          "modality": "assertion",
+          "strength": "but a day",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The approach of death should spur us to make the most of every opportunity to do good.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "The approach of death",
+            "us",
+            "all our opportunities of doing and getting good"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The approach of death should spur us to make the most of every opportunity to receive good.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "The approach of death",
+            "us",
+            "all our opportunities of doing and getting good"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Whatever good we have the opportunity to do, we should do quickly.",
+          "modality": "exhortation",
+          "strength": "should do quickly",
+          "referents": [
+            "What good we have an opportunity to do",
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Anyone who always waits to do a good work until there is no possible objection will leave many good works forever undone.",
+          "modality": "warning",
+          "strength": "never",
+          "referents": [
+            "he that will never do a good work till there is nothing to be objected against",
+            "many a good work"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Christ showed the greatness of his power by making a blind man see.",
+          "modality": "assertion",
+          "strength": "magnified",
+          "referents": [
+            "Christ",
+            "his power",
+            "a blind man"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "He did this by doing something one would think more likely to blind a person who could see.",
+          "modality": "assertion",
+          "strength": "one would think more likely",
+          "referents": [
+            "Christ",
+            "that which one would think more likely to make a seeing man blind",
+            "one",
+            "a seeing man"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Human reason cannot judge the Lord's methods.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "Human reason",
+            "the Lord's methods"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He uses means and instruments that people despise.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "means and instruments",
+            "men"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Those who want Christ to heal them must submit to his rule.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those that would be healed by Christ",
+            "him"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He came back from the pool full of wonder.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the pool"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Others marveled at him when he came back from the pool.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the pool"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "He came back able to see.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "This illustrates the benefits of taking part in the ordinances Christ appointed.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "the benefits",
+            "ordinances of Christ's appointment"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Souls go weak and come away strengthened.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "souls"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Souls go doubting and come away satisfied.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "souls"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Souls go mourning and come away rejoicing.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "souls"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Souls go blind and come away seeing.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "souls"
+          ],
+          "sentences": [
+            14
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1272,9 +1695,35 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "changed",
+      "idea": 11,
+      "detail": "“There will be time to rest” expresses the availability of time for rest, whereas Henry’s “it will be time to rest” identifies when rest becomes appropriate.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "aac58067fdeb211fbfe767c50c1b1314dea00f021440f1ce2eaad116cde750d6",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "changed",
+          "idea": 11,
+          "detail": "“There will be time to rest” expresses the availability of time for rest, whereas Henry’s “it will be time to rest” identifies when rest becomes appropriate.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "dc1ecec7bcb18412911cdbe1c089ebeb1da905ad61bd7bc656b370b7224be75e",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1285,11 +1734,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:50:17.532Z"
   }

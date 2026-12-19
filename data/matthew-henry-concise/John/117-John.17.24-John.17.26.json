@@ -217,6 +217,163 @@
       "quote_spans": [
         "might be filled with all the fulness of God"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "c0c5c65cc6d94d014875164ee40ef3099079b93b331f49d6df7886e4159ff840",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ was one with the Father.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the Father"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ claimed on behalf of all who had been given to him and would in due time believe in him that they should be brought to heaven.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ",
+            "all that had been given to him, and should in due time believe on him",
+            "they",
+            "heaven"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ also claimed that in heaven the whole company of the redeemed might see his glory as their beloved Friend and Brother.",
+          "modality": "assertion",
+          "strength": "the whole company",
+          "referents": [
+            "Christ",
+            "the whole company of the redeemed",
+            "his glory",
+            "their beloved Friend and Brother"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ claimed that they might find happiness in seeing his glory.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the whole company of the redeemed",
+            "his glory"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He had made the name or character of God known through his teaching and his Spirit.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the name or character of God",
+            "his doctrine",
+            "his Spirit"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He would make the name or character of God known further through his teaching and his Spirit.",
+          "modality": "assertion",
+          "strength": "further",
+          "referents": [
+            "He",
+            "the name or character of God",
+            "his doctrine",
+            "his Spirit"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His purpose was that, being one with him, they too might have the Father's love for him remain with them.",
+          "modality": "assertion",
+          "strength": "also",
+          "referents": [
+            "He",
+            "him",
+            "the love of the Father to him",
+            "them"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "They were joined to Him by one Spirit.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "Him",
+            "one Spirit"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Through this union they might be filled with all the fullness of God.",
+          "modality": "assertion",
+          "strength": "might be filled with all the fulness",
+          "referents": [
+            "they",
+            "Him",
+            "one Spirit",
+            "all the fulness of God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Through this union they might enjoy a state of blessedness.",
+          "modality": "assertion",
+          "strength": "might",
+          "referents": [
+            "they",
+            "Him",
+            "one Spirit",
+            "a blessedness"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "In our present state we cannot form any accurate idea of that blessedness.",
+          "modality": "assertion",
+          "strength": "no right idea",
+          "referents": [
+            "we",
+            "a blessedness",
+            "our present state"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -456,8 +613,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "c6b41a73bad4a0dc37d2b06cb74c242e826b9ba484f34023c57126c3601e8ede",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "31871f01ececcb5252eb462311962a041c2562e47775d542e4304481416706f4",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -468,11 +635,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:47:57.804Z"
   }

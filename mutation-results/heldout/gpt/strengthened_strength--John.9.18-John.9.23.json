@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.9.18-John.9.23",
+  "verifier": "gpt",
+  "type": "strengthened_strength",
+  "packet_hash": "1b69a0a826fcff5e76a1d474e06b9950f6ae66436ea641efe9ab6fd1f51ecae2",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 9,
+      "detail": "“Unfailingly draw the right conclusions” asserts that they never fail to do so. Henry’s “readily” describes the ease or willingness with which they draw proper inferences."
+    }
+  ]
+}

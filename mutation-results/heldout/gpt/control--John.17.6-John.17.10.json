@@ -1,0 +1,18 @@
+{
+  "item": "control--John.17.6-John.17.10",
+  "verifier": "gpt",
+  "type": null,
+  "packet_hash": "dd4e88d144dfa0a768edb56a44c4b20aaf82cd5f6fe6a96b797609cb4f05ec62",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 5,
+      "detail": "“those in his charge” explicitly identifies “his charge” as the people entrusted to him, resolving the original wording's possible reference to his entrusted responsibility."
+    },
+    {
+      "type": "added",
+      "detail": "“those in his charge” specifies that the people entrusted to him are what he will hand over, an interpretation of Henry's “his charge.”"
+    }
+  ]
+}

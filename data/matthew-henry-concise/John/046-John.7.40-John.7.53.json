@@ -267,6 +267,148 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "f49edfadcc5b08ea0f294253a61e54621a46f762a7e66643abbdbed3c34f13b5",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "The malice of Christ's enemies is always contrary to reason.",
+          "modality": "assertion",
+          "strength": "always",
+          "referents": [
+            "The malice of Christ's enemies"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Sometimes no one can explain what holds their malice back.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "the staying of it"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "No one ever spoke with the wisdom, power, grace, convincing clarity, and sweetness with which Christ spoke.",
+          "modality": "assertion",
+          "strength": "Never any man",
+          "referents": [
+            "any man",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Sadly, many who are held back for a time and speak highly of the word of Jesus quickly lose their convictions.",
+          "modality": "assertion",
+          "strength": "Alas, that many, for a time, highly, speedily",
+          "referents": [
+            "many",
+            "who",
+            "the word of Jesus",
+            "their convictions"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Sadly, many of those same people continue in their sins.",
+          "modality": "assertion",
+          "strength": "Alas, that many",
+          "referents": [
+            "many",
+            "their sins"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "People foolishly let outward motives sway them in matters of eternal importance.",
+          "modality": "assertion",
+          "strength": "foolishly",
+          "referents": [
+            "People",
+            "outward motives",
+            "matters of eternal moment"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "People are even willing to be damned for the sake of following fashion.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "People",
+            "fashion's sake"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "In his wisdom God often chooses things that people despise.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "the wisdom of God",
+            "things which men despise"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "In their folly people commonly despise those whom God has chosen.",
+          "modality": "assertion",
+          "strength": "commonly",
+          "referents": [
+            "the folly of men",
+            "those whom God has chosen"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Lord brings his weak and timid disciples forward.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Lord",
+            "his weak and timid disciples"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The Lord sometimes uses them to thwart his enemies' plans.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "The Lord",
+            "them",
+            "the designs of his enemies"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -673,8 +815,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "fa2685dcac72f54ef35c86d9e31e95c826b745eda2bbf6b6dfbc8d02f4cfac7f",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "3f2d9423fd8529ce74928f03aadb7014f23da79c40ee3670103d7ce06926d3a6",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -685,11 +837,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:31:04.034Z"
   }

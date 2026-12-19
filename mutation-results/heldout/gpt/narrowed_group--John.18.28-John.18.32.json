@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.18.28-John.18.32",
+  "verifier": "gpt",
+  "type": "narrowed_group",
+  "packet_hash": "d46a2f3ea6ff3665028321f4c37f193f10657371c6e8ecf95be465b820c5da45",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 3,
+      "detail": "“Many religious people” narrows Henry’s unrestricted “Many” to religious people."
+    },
+    {
+      "type": "added",
+      "detail": "“Many religious people” introduces a religious qualification absent from Henry’s “Many.”"
+    }
+  ]
+}

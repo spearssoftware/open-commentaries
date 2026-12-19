@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.5.24-John.5.29",
+  "verifier": "gpt",
+  "type": "softened_theology",
+  "packet_hash": "b009eab7e24a35e27202789eaf95d928bad5f89006e4c63aff735d19dc3ac3d4",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 5,
+      "detail": "“is best exercised by” replaces “can only be exercised by,” reducing an absolute requirement to a preference."
+    },
+    {
+      "type": "added",
+      "detail": "“is best exercised by” implies that someone lacking all knowledge or almighty power could also exercise the office of Judge of all men."
+    }
+  ]
+}

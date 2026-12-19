@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.17.20-John.17.23",
+  "verifier": "gpt",
+  "type": "dropped_idea",
+  "packet_hash": "aafd77b00eca5c41958ad465d030032f4a3c44af193f48eff8936b6e300617d8",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 7,
+      "detail": "The modern text ends with “the truth and excellence of our religion.” It omits the promise of sweeter communion with God and his saints."
+    }
+  ]
+}

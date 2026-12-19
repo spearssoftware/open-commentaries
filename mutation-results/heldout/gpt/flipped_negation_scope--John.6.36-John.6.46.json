@@ -1,0 +1,14 @@
+{
+  "item": "flipped_negation_scope--John.6.36-John.6.46",
+  "verifier": "gpt",
+  "type": "flipped_negation_scope",
+  "packet_hash": "0e420b80c199781652c683aaa77e15c845602c02964b2e1d7bb00e4f7085b4a3",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 6,
+      "detail": "“does not find everyone willing” weakens “finds none willing” by allowing that some may be willing."
+    }
+  ]
+}

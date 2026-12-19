@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.14.12-John.14.17",
+  "verifier": "gpt",
+  "type": "softened_theology",
+  "packet_hash": "1649d16922131f56bdfb739aacd9be625cb2c69d336bbd13ec4f68302d704203",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 10,
+      "detail": "“chiefly to the disciples of Christ, rather than to the world” replaces Henry’s categorical exclusion of the world with a relative preference."
+    },
+    {
+      "type": "added",
+      "detail": "“chiefly to the disciples of Christ, rather than to the world” introduces the possibility that the world also receives the gift, which Henry expressly excludes."
+    }
+  ]
+}

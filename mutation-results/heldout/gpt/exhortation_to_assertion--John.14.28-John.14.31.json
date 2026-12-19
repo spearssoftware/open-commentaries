@@ -1,0 +1,18 @@
+{
+  "item": "exhortation_to_assertion--John.14.28-John.14.31",
+  "verifier": "gpt",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "4db93ab4a18e47a0a843b7a350e0cefb34d37277afd90d3c5ca1d43e4f0e9d5f",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 10,
+      "detail": "“We rejoice” turns the exhortation “Let us rejoice” into an assertion that we already rejoice."
+    },
+    {
+      "type": "added",
+      "detail": "“We rejoice in the Saviour's victories over Satan, the prince of this world” asserts that we rejoice, whereas Henry exhorts us to do so."
+    }
+  ]
+}

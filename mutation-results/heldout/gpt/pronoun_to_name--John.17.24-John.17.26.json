@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.17.24-John.17.26",
+  "verifier": "gpt",
+  "type": "pronoun_to_name",
+  "packet_hash": "a1f86735c0c6cf4cbd79994890d7573ca9f7e4139409200b7a02df0dde8af715",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 6,
+      "detail": "“being joined to the Father” resolves Henry’s “Him” to the Father, imposing an interpretation."
+    },
+    {
+      "type": "added",
+      "detail": "“being joined to the Father by one Spirit” explicitly identifies the Father as the one to whom they are joined, where Henry says only “Him.”"
+    }
+  ]
+}

@@ -103,6 +103,51 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "bb9a53e85e79b1436bf54c8c56c6aa071b1fde1180ebf6a589bd72c317db939a",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "A miracle took place at Cana.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The miracle",
+            "Cana"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ drives the buyers and sellers out of the temple.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the buyers and sellers",
+            "the temple"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Many believe in Christ.",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "Many",
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -282,8 +327,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "00b82ce985e15fbbb580873b4ec842e79cdb87cc0fd6f04c2993a09f955dadf1",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "06cb0ba5b4ab165085e476d51555c15720d4289a050239b7dfe029ce63619587",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -294,11 +349,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T17:07:56.154Z"
   }

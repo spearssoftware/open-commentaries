@@ -418,6 +418,229 @@
         "walk humbly with our God",
         "without Christ we can do nothing"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "4a42af7f72be6d47971915ad41ff37f2daa10132f4b46232c0ceadce46f16322",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Peter overlooked what Christ had said about brotherly love.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Peter",
+            "Christ",
+            "brotherly love"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Peter spoke about what Christ had kept them from knowing.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Peter",
+            "Christ",
+            "them"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "It is common to be more eager to know about secret things than about revealed things.",
+          "modality": "assertion",
+          "strength": "common, more eager",
+          "referents": [
+            "secret things",
+            "things revealed"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Secret things belong to God alone.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "secret things",
+            "God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Revealed things belong to us and our children.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "things revealed",
+            "us",
+            "our children"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "It is common to want our curiosity satisfied more than we want our consciences guided.",
+          "modality": "assertion",
+          "strength": "common, more desirous",
+          "referents": [
+            "our curiosity",
+            "our consciences"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "It is common to want to know what is done in heaven more than we want to know what we may do to get there.",
+          "modality": "assertion",
+          "strength": "common, more desirous",
+          "referents": [
+            "what is done in heaven",
+            "we",
+            "what we may do to get thither"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "How quickly we drop discussion of what is clear and spiritually helpful!",
+          "modality": "assertion",
+          "strength": "How soon",
+          "referents": [
+            "discourse as to what is plain and edifying"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Meanwhile, a dispute about something uncertain goes on into endless arguments over words.",
+          "modality": "assertion",
+          "strength": "endless",
+          "referents": [
+            "a doubtful dispute",
+            "strife of words"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "We tend to take offense when told that we cannot do this or that.",
+          "modality": "assertion",
+          "strength": "apt",
+          "referents": [
+            "We",
+            "we",
+            "this and the other"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Without Christ we cannot do anything.",
+          "modality": "assertion",
+          "strength": "nothing",
+          "referents": [
+            "Christ",
+            "we"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ knows us better than we know ourselves.",
+          "modality": "assertion",
+          "strength": "better",
+          "referents": [
+            "Christ",
+            "us",
+            "we",
+            "ourselves"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ has many ways of showing those he loves what they are really like.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "Christ",
+            "those",
+            "themselves",
+            "he"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He will keep them from pride.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "he",
+            "pride",
+            "them"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "May we strive to preserve the unity of the Spirit in the bond of peace.",
+          "modality": "prayer",
+          "strength": "endeavour",
+          "referents": [
+            "we",
+            "the unity of the Spirit",
+            "the bond of peace"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "May we strive to love one another fervently with a pure heart.",
+          "modality": "prayer",
+          "strength": "endeavour, fervently",
+          "referents": [
+            "we",
+            "one another",
+            "a pure heart"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "May we strive to walk humbly with our God.",
+          "modality": "prayer",
+          "strength": "endeavour",
+          "referents": [
+            "we",
+            "our God"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -843,8 +1066,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "9728cc6491a59c68342b0badc7865908ce7fb156dc1f4743f4f2d3e75af1ceca",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "7f1da633d9259e9602104f9d0c85b5536d03d5cfc6095907d8dd201d20f3ed8b",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -855,11 +1088,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T04:54:21.811Z"
   }

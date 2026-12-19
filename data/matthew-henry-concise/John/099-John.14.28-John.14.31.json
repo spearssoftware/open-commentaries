@@ -305,6 +305,190 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "a1297abdb89ea9b24aace25fc6fbe609a94c680d56be22a11d0a942697fcfd2b",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ leads his disciples to expect something beyond what they thought was their greatest happiness.",
+          "modality": "assertion",
+          "strength": "beyond what they thought was their greatest happiness",
+          "referents": [
+            "Christ",
+            "his disciples",
+            "they"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "His time was now short.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His time"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "For that reason, he spoke to them at length.",
+          "modality": "assertion",
+          "strength": "largely",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When we become sick and are dying, we may be unable to talk much to those around us.",
+          "modality": "conditional",
+          "strength": "may not be capable of talking much",
+          "referents": [
+            "we",
+            "those about us"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Let us give whatever good advice we have to give while we are healthy.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "such good counsel as we have to give"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Notice that Christ foresaw a coming conflict with men and also with the powers of darkness.",
+          "modality": "exhortation",
+          "strength": "not only with men, but with the powers of darkness",
+          "referents": [
+            "Christ",
+            "an approaching conflict",
+            "men",
+            "the powers of darkness"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Satan has something in us that he can use to trouble us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Satan",
+            "something in us",
+            "us"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The reason is that we have all sinned.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "When he tried to trouble Christ, he found nothing sinful in Christ to help him.",
+          "modality": "assertion",
+          "strength": "nothing sinful",
+          "referents": [
+            "he",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The best evidence of our love for the Father is that we do as he has commanded us.",
+          "modality": "assertion",
+          "strength": "best",
+          "referents": [
+            "our love",
+            "the Father",
+            "our doing as he has commanded us",
+            "he",
+            "us"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Let us rejoice in the Saviour’s victories over Satan.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "the Saviour's victories",
+            "Satan"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Satan is the prince of this world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Satan",
+            "the prince of this world"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Let us follow his example of love.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "his love"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Let us follow his example of obedience.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "his",
+            "obedience"
+          ],
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -649,8 +833,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "452071ead49c9b2715b63b275c8ab3aeb1ca4ae80e97a138f664fceacfac8d73",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "8c5e29c0089a0f761eb2fc279f5c73462055da009eeb94e44f416c04af612e0f",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -661,11 +855,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T05:06:56.489Z"
   }

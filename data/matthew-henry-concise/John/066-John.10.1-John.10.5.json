@@ -348,6 +348,204 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "2bb0c93c33a09fbfa200123500baef79177051fa15f5f739939927b6757855da",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "This is a parable or comparison drawn from Eastern customs of caring for sheep.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a parable or similitude",
+            "the customs of the East",
+            "sheep"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Human beings are creatures who depend on their Creator.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Men",
+            "their Creator"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "As creatures who depend on their Creator, human beings are called the sheep of his pasture.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Men",
+            "their Creator",
+            "the sheep of his pasture"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The church of God in the world is like a sheepfold.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The church of God in the world",
+            "a sheep-fold"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The church is exposed to deceivers and persecutors.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The church of God in the world",
+            "deceivers and persecutors"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The great Shepherd of the sheep knows everyone who belongs to him.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "The great Shepherd of the sheep",
+            "all that are his"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He guards them by his providence.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The great Shepherd of the sheep",
+            "them",
+            "his providence"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He guides them by his Spirit and his word.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The great Shepherd of the sheep",
+            "them",
+            "his Spirit and word"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Eastern shepherds walked ahead of their sheep.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Eastern shepherds",
+            "their sheep"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He goes ahead of them, as Eastern shepherds did, to put them on the path of his footsteps.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The great Shepherd of the sheep",
+            "them",
+            "the Eastern shepherds",
+            "his steps"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Ministers must serve the sheep in their spiritual concerns.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Ministers",
+            "the sheep",
+            "their spiritual concerns"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Spirit of Christ will set an open door before them.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "The Spirit of Christ",
+            "them",
+            "an open door"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Christ's sheep will pay attention to their Shepherd.",
+          "modality": "assertion",
+          "strength": "will",
+          "referents": [
+            "The sheep of Christ",
+            "their Shepherd"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Christ's sheep will be cautious around strangers and keep their distance from them.",
+          "modality": "assertion",
+          "strength": "will",
+          "referents": [
+            "The sheep of Christ",
+            "strangers"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Strangers would draw them away from faith in him to imagined notions about him.",
+          "modality": "assertion",
+          "strength": "would",
+          "referents": [
+            "strangers",
+            "them",
+            "faith in him",
+            "fancies about him"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -809,8 +1007,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "c287b25f4585540b7933d00729ca1f25e9d68fe72a672580f21e8ab2daf4ac12",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "5936f3e3641d0f8044d3e7943366d959d64f3d96eaf4e601eefc5573380afed7",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -821,11 +1029,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T23:58:02.476Z"
   }

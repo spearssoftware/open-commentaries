@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.11.54-John.11.57",
+  "verifier": "gpt",
+  "type": "softened_theology",
+  "packet_hash": "5ac57deb4a61ef1baafb8defc5badddfa96f7b6b49b0c726069a459eed3e0890",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 4,
+      "detail": "“can rarely change” replaces the absolute impossibility expressed by “No devices of man can alter” with a claim of infrequency."
+    },
+    {
+      "type": "added",
+      "detail": "“The schemes of man can rarely change the purposes of God” introduces the possibility that human schemes can occasionally change God's purposes."
+    }
+  ]
+}

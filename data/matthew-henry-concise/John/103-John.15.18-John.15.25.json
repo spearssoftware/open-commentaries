@@ -184,6 +184,94 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "5799db0a78d1d3bdda2c2b2f326af88101e95003a849d37349dec9c0b310daea",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Many people give very little thought to how opposing the teaching of Christ as our Prophet, Priest, and King proves that they are ignorant of the one living and true God.",
+          "modality": "assertion",
+          "strength": "How little",
+          "referents": [
+            "many persons",
+            "the doctrine of Christ as our Prophet, Priest, and King",
+            "they",
+            "the one living and true God"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They profess to worship the very God of whom they prove themselves ignorant.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "the one living and true God",
+            "whom"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ's disciples will live and die by the name into which they were baptized.",
+          "modality": "assertion",
+          "strength": "will",
+          "referents": [
+            "Christ's disciples",
+            "The name into which Christ's disciples were baptized",
+            "they"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Even those who suffer most have this comfort if they suffer for the sake of Christ's name.",
+          "modality": "conditional",
+          "strength": "the greatest",
+          "referents": [
+            "the greatest sufferers",
+            "they",
+            "Christ's name's sake"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The world's ignorance is the true cause of its hatred for the disciples of Jesus.",
+          "modality": "assertion",
+          "strength": "the true cause",
+          "referents": [
+            "The world's ignorance",
+            "its hatred",
+            "the disciples of Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The more clearly and fully Christ's grace and truth are revealed, the greater our sin if we fail to love him and believe in him.",
+          "modality": "conditional",
+          "strength": "The clearer and fuller",
+          "referents": [
+            "the discoveries of the grace and truth of Christ",
+            "our sin",
+            "we",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -489,8 +577,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "2ec8c593a705a4576394032e570d27f83ef1aba61f5fe2c6fc2c4b0eb24aa572",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "732bf4e7e50cacb25cbd50c503dd06f3a01dec03e8bbc9a6033c66d6b0c7218d",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -501,11 +599,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T05:10:06.099Z"
   }

@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.18.33-John.18.40",
+  "verifier": "gpt",
+  "type": "dropped_idea",
+  "packet_hash": "bc2a2140779a54c81cf821da15e8e32ab3478faee9803030fb914e6ca3601616",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 25,
+      "detail": "The sentence ends with “persevere in their search for truth.” It omits the alternative that those asking the question lack sufficient humility to receive the truth."
+    }
+  ]
+}

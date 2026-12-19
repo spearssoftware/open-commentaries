@@ -1,0 +1,19 @@
+{
+  "item": "dropped_idea--John.11.1-John.11.6",
+  "verifier": "gpt",
+  "type": "dropped_idea",
+  "packet_hash": "578510a69ab453cf938997820f9792a60e0452d4911caf6ac2933e48e1a56bfe",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 3,
+      "detail": "“Bodily illnesses correct the corruption of God's people.” The additional claim that they test the graces of God's people is omitted."
+    },
+    {
+      "type": "weakened",
+      "idea": 6,
+      "detail": "“It is right for us” expresses propriety more weakly than the obligation conveyed by “it behoves us.”"
+    }
+  ]
+}

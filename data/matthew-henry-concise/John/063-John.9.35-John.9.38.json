@@ -201,6 +201,104 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "79e336cb99a05d76200abc8905110d7d9f57c634c60cc3e9689844021e525347",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ acknowledges those who acknowledge him, his truth, and his ways.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "those",
+            "him",
+            "his truth and ways"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Special notice is taken of those who suffer for Christ's cause and for the testimony of a good conscience.",
+          "modality": "assertion",
+          "strength": "particular",
+          "referents": [
+            "such",
+            "the cause of Christ",
+            "the testimony of a good conscience"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Our Lord Jesus graciously reveals himself to the man.",
+          "modality": "assertion",
+          "strength": "graciously",
+          "referents": [
+            "Our Lord Jesus",
+            "himself",
+            "the man"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He was now made to realize what an indescribable mercy it was to be cured of his blindness so that he might see the Son of God.",
+          "modality": "assertion",
+          "strength": "unspeakable",
+          "referents": [
+            "he",
+            "his blindness",
+            "the Son of God"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "God alone is to be worshipped.",
+          "modality": "assertion",
+          "strength": "None but",
+          "referents": [
+            "God"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "By worshipping Jesus, he therefore acknowledged him as God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "he",
+            "him",
+            "God"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "All who believe in him will worship him.",
+          "modality": "assertion",
+          "strength": "All",
+          "referents": [
+            "All who believe in him",
+            "him"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -444,8 +542,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "c6c0dcde71a215336420d2c2f1700e36535391882400b51b6a50b5b517e345d2",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "74ef560b950c8b9cce935dd56dfff8afd087cf4299acb1674e0d23219b080710",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -456,11 +564,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T20:52:09.529Z"
   }

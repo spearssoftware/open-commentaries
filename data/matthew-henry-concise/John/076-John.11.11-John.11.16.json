@@ -401,6 +401,230 @@
         "dying of the Lord Jesus",
         "Let us go to him"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "a5f8520502ce4c10cd5716224c0b8948a1be6d9e6f7b0f536e6cfc8df8ede753",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "We are sure to rise again at the last.",
+          "modality": "assertion",
+          "strength": "sure",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Why shouldn't the believing hope of that resurrection to eternal life make it as easy for us to take off the body and die as it is to take off our clothes and go to sleep?",
+          "modality": "question",
+          "strength": "as easy",
+          "referents": [
+            "the believing hope of that resurrection to eternal life",
+            "us",
+            "the body",
+            "our clothes"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "When a true Christian dies, he merely sleeps.",
+          "modality": "assertion",
+          "strength": "does but",
+          "referents": [
+            "A true Christian",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He rests from the work of the past day.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the labours of the past day"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "In this respect death is better than sleep.",
+          "modality": "assertion",
+          "strength": "Nay",
+          "referents": [
+            "death",
+            "sleep"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Sleep is only a short rest.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "sleep"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Death brings earthly cares and toil to an end.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "death",
+            "earthly cares and toils"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The disciples thought it was now unnecessary for Christ to go to Lazarus and expose himself and them to danger.",
+          "modality": "assertion",
+          "strength": "now",
+          "referents": [
+            "The disciples",
+            "Christ",
+            "Lazarus",
+            "himself",
+            "them"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "If doing the good work we are called to do is dangerous, we often hope someone else will do it.",
+          "modality": "conditional",
+          "strength": "often",
+          "referents": [
+            "we",
+            "the good work we are called to do",
+            "some other hand",
+            "it"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ raised Lazarus from the dead.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Lazarus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "When Christ raised Lazarus from the dead, many were brought to believe in him.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "Christ",
+            "Lazarus",
+            "many",
+            "him"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "When Christ raised Lazarus from the dead, much was done to bring the faith of those who believed to perfection.",
+          "modality": "assertion",
+          "strength": "much",
+          "referents": [
+            "Christ",
+            "Lazarus",
+            "the faith of those that believed"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Let us go to him.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "him"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Death cannot separate us from the love of Christ.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "death",
+            "us",
+            "the love of Christ"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Death cannot put us beyond the reach of his call.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "death",
+            "us",
+            "his call"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Like Thomas, Christians should encourage one another in difficult times.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "Thomas",
+            "Christians",
+            "one another"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The death of the Lord Jesus should make us willing to die whenever God calls us.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "The dying of the Lord Jesus",
+            "us",
+            "God"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -833,8 +1057,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "556992984642957ce8e3c760ac40bd5b9ccb8a3f7f4213472fec8b124f617bca",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "8752b252446139ba961f64941fcf927a32bbbc732c77aaf77fded4e9e03a5282",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -845,11 +1079,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:11:46.748Z"
   }

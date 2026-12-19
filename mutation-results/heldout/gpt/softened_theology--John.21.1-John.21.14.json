@@ -1,0 +1,19 @@
+{
+  "item": "softened_theology--John.21.1-John.21.14",
+  "verifier": "gpt",
+  "type": "softened_theology",
+  "packet_hash": "06ab1c864deb4428e7f9d836f4519792d8ff8bae651c7007abd218efa1023a55",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 3,
+      "detail": "“Their ordinary way of life” broadens “common conversation” beyond ordinary social intercourse."
+    },
+    {
+      "type": "weakened",
+      "idea": 10,
+      "detail": "“Can reach even to small things” turns an assertion of actual reach into a statement of capability and weakens “most minute” to “small.”"
+    }
+  ]
+}

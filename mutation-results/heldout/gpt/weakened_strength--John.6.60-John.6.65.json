@@ -1,0 +1,19 @@
+{
+  "item": "weakened_strength--John.6.60-John.6.65",
+  "verifier": "gpt",
+  "type": "weakened_strength",
+  "packet_hash": "36b9a95ea63f61f2af9d49549b54c1bf038e46ce829e726bed9d73c8f7cd4011",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 7,
+      "detail": "“is best able to teach us these things” replaces exclusive ability with comparative superiority, allowing that others may also teach us."
+    },
+    {
+      "type": "weakened",
+      "idea": 8,
+      "detail": "“is best able to teach us these things and draw us to Christ” weakens the claim that he alone can draw us to Christ."
+    }
+  ]
+}

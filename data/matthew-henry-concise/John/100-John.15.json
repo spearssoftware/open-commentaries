@@ -121,6 +121,58 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "a55cc756a8e7e63501799a0a6c7189a445bd297e9e7651ab960fec9eeea31bb4",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ is the true Vine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the true Vine"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He loves his disciples.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His",
+            "his disciples"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Something is foretold.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The Comforter is promised.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "The Comforter"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -314,8 +366,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "127c84f4282ab2f0c3053cd4bd75f2c16db8eecfda71b92dd405ebc25442ecb0",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "3b56c2350c674c7e6d7a320e8cbb8beb45dc8fd59a9ce1c916cdaf263773c69f",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -326,11 +388,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T05:06:57.278Z"
   }

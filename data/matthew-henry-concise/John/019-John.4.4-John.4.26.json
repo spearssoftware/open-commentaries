@@ -1346,6 +1346,839 @@
         "sat thus on the well",
         "made himself a curse for us"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "05a74896605bb4f5d6faf701a8dabe46fc7d1d84d7fe2ebd8ada72eccef387d9",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "There was great hatred between the Samaritans and the Jews.",
+          "modality": "assertion",
+          "strength": "great",
+          "referents": [
+            "the Samaritans",
+            "the Jews"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ's route from Judea to Galilee went through Samaria.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's road",
+            "Judea",
+            "Galilee",
+            "Samaria"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We should enter places of temptation only when we absolutely must.",
+          "modality": "exhortation",
+          "strength": "should not ... but when we needs must",
+          "referents": [
+            "We",
+            "places of temptation"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "When we must enter such places, we must not stay in them.",
+          "modality": "exhortation",
+          "strength": "must not",
+          "referents": [
+            "we",
+            "them"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "When we must enter such places, we must hurry through them.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "them"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Here we see our Lord Jesus experiencing the usual tiredness of travellers.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "We",
+            "our Lord Jesus",
+            "the common fatigue of travellers"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "This shows us that he was truly human.",
+          "modality": "assertion",
+          "strength": "truly",
+          "referents": [
+            "we",
+            "he"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Toil came into the world with sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Toil",
+            "sin"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Christ made himself a curse for us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "himself",
+            "us"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Because toil came with sin and Christ had made himself a curse for us, he submitted to toil.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "himself",
+            "us",
+            "it"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He was a poor man.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "He made all his journeys on foot.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "he",
+            "all his journeys"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Because he was tired, he sat down on the well.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the well"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He had no couch to rest on.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "he",
+            "no couch"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He sat the way people sit when they are tired from travelling.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "people wearied with travelling"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Surely we ought to be willing to be like the Son of God in things like these.",
+          "modality": "exhortation",
+          "strength": "Surely ... ought readily",
+          "referents": [
+            "we",
+            "the Son of God",
+            "such things as these"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Christ asked a woman for water.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "a woman",
+            "water"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "He did not show the anger his own nation felt toward the Samaritans.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "his own nation",
+            "the Samaritans"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "His failure to show that anger surprised her.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "She",
+            "he",
+            "the anger of his own nation against the Samaritans"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "People are surprised by moderate men on every side.",
+          "modality": "assertion",
+          "strength": "all sides",
+          "referents": [
+            "Moderate men of all sides"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Christ used the occasion to teach her about divine things.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "her",
+            "Divine things"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "He converted this woman by showing her how ignorant and sinful she was and how she needed a Saviour.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "this woman",
+            "her ignorance and sinfulness",
+            "her need of a Saviour"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "This living water means the Spirit.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this living water",
+            "the Spirit"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "The Old Testament had promised the blessing of the Messiah through this comparison.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this comparison",
+            "the blessing of the Messiah",
+            "the Old Testament"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "The Spirit's graces and comforts satisfy the thirsty soul that knows its own nature and need.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The graces of the Spirit",
+            "his comforts",
+            "the thirsting soul",
+            "its own nature and necessity"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "She took literally what Jesus said figuratively.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "she"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Christ shows that the water from Jacob's well satisfied thirst for a very short time.",
+          "modality": "assertion",
+          "strength": "very short",
+          "referents": [
+            "Christ",
+            "the water of Jacob's well"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "Whatever waters of comfort we drink, we will be thirsty again.",
+          "modality": "assertion",
+          "strength": "whatever ... shall",
+          "referents": [
+            "whatever waters of comfort",
+            "we"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "Whoever shares in the Spirit of grace and the comforts of the gospel will never lack what will abundantly satisfy his soul.",
+          "modality": "promise",
+          "strength": "whoever ... shall never ... abundantly",
+          "referents": [
+            "whoever",
+            "the Spirit of grace",
+            "the comforts of the gospel",
+            "his soul"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "Worldly hearts aim no higher than worldly goals.",
+          "modality": "assertion",
+          "strength": "no higher than",
+          "referents": [
+            "Carnal hearts",
+            "carnal ends"
+          ],
+          "sentences": [
+            21
+          ]
+        },
+        {
+          "text": "She asked him to give her the water.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "me",
+            "she"
+          ],
+          "sentences": [
+            22
+          ]
+        },
+        {
+          "text": "Christ offered her everlasting life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "everlasting life",
+            "Christ"
+          ],
+          "sentences": [
+            22
+          ]
+        },
+        {
+          "text": "She did not ask for the water in order to have everlasting life.",
+          "modality": "assertion",
+          "strength": "not that",
+          "referents": [
+            "she",
+            "I",
+            "everlasting life"
+          ],
+          "sentences": [
+            22
+          ]
+        },
+        {
+          "text": "She asked for the water so that she would no longer have to come here to draw water.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "she",
+            "I",
+            "hither"
+          ],
+          "sentences": [
+            22
+          ]
+        },
+        {
+          "text": "The worldly mind is very clever at brushing aside convictions.",
+          "modality": "assertion",
+          "strength": "very ingenious",
+          "referents": [
+            "The carnal mind",
+            "convictions"
+          ],
+          "sentences": [
+            23
+          ]
+        },
+        {
+          "text": "The worldly mind is very clever at keeping convictions from taking hold.",
+          "modality": "assertion",
+          "strength": "very ingenious",
+          "referents": [
+            "The carnal mind",
+            "them"
+          ],
+          "sentences": [
+            23
+          ]
+        },
+        {
+          "text": "How directly our Lord Jesus brings the conviction home to her conscience!",
+          "modality": "assertion",
+          "strength": "how closely",
+          "referents": [
+            "our Lord Jesus",
+            "the conviction",
+            "her conscience"
+          ],
+          "sentences": [
+            24
+          ]
+        },
+        {
+          "text": "He severely rebuked her for the way she was living.",
+          "modality": "assertion",
+          "strength": "severely",
+          "referents": [
+            "He",
+            "her present state of life"
+          ],
+          "sentences": [
+            25
+          ]
+        },
+        {
+          "text": "The woman acknowledged that Christ was a prophet.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The woman",
+            "Christ",
+            "a prophet"
+          ],
+          "sentences": [
+            26
+          ]
+        },
+        {
+          "text": "The power of his word to search the heart and convince the conscience of secret things proves divine authority.",
+          "modality": "assertion",
+          "strength": "a proof",
+          "referents": [
+            "The power of his word",
+            "the heart",
+            "the conscience",
+            "secret things",
+            "Divine authority"
+          ],
+          "sentences": [
+            27
+          ]
+        },
+        {
+          "text": "The things we are arguing about are passing away.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the things we are striving about",
+            "we"
+          ],
+          "sentences": [
+            28
+          ]
+        },
+        {
+          "text": "Thinking about how those things are passing away should cool our disputes.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "our contests",
+            "the things we are striving about"
+          ],
+          "sentences": [
+            28
+          ]
+        },
+        {
+          "text": "The object of worship will remain the same, God as a Father.",
+          "modality": "assertion",
+          "strength": "will continue still the same",
+          "referents": [
+            "The object of worship",
+            "God",
+            "a Father"
+          ],
+          "sentences": [
+            29
+          ]
+        },
+        {
+          "text": "All disagreements about the place of worship will come to an end.",
+          "modality": "assertion",
+          "strength": "shall ... all",
+          "referents": [
+            "all differences about the place of worship"
+          ],
+          "sentences": [
+            29
+          ]
+        },
+        {
+          "text": "Reason teaches us to consider propriety and convenience in choosing places of worship.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Reason",
+            "us",
+            "decency and convenience",
+            "the places of our worship"
+          ],
+          "sentences": [
+            30
+          ]
+        },
+        {
+          "text": "Religion gives no place preference over another for holiness or acceptance with God.",
+          "modality": "assertion",
+          "strength": "no preference",
+          "referents": [
+            "religion",
+            "one place",
+            "another",
+            "holiness and approval with God"
+          ],
+          "sentences": [
+            30
+          ]
+        },
+        {
+          "text": "The Jews were certainly right.",
+          "modality": "assertion",
+          "strength": "certainly",
+          "referents": [
+            "The Jews"
+          ],
+          "sentences": [
+            31
+          ]
+        },
+        {
+          "text": "Those who have gained some knowledge of God through the Scriptures know whom they worship.",
+          "modality": "assertion",
+          "strength": "some",
+          "referents": [
+            "Those who by the Scriptures have obtained some knowledge of God",
+            "the Scriptures",
+            "God",
+            "they"
+          ],
+          "sentences": [
+            32
+          ]
+        },
+        {
+          "text": "The word of salvation came from the Jews.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The word of salvation",
+            "the Jews"
+          ],
+          "sentences": [
+            33
+          ]
+        },
+        {
+          "text": "It reached other nations through them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "It",
+            "other nations",
+            "them"
+          ],
+          "sentences": [
+            34
+          ]
+        },
+        {
+          "text": "Christ rightly preferred Jewish worship to Samaritan worship.",
+          "modality": "assertion",
+          "strength": "justly",
+          "referents": [
+            "Christ",
+            "the Jewish worship",
+            "the Samaritan"
+          ],
+          "sentences": [
+            35
+          ]
+        },
+        {
+          "text": "Yet here he says that Jewish worship would soon be abolished.",
+          "modality": "assertion",
+          "strength": "soon",
+          "referents": [
+            "he",
+            "the former"
+          ],
+          "sentences": [
+            35
+          ]
+        },
+        {
+          "text": "God was about to be revealed as the Father of all believers in every nation.",
+          "modality": "assertion",
+          "strength": "about to ... all ... every",
+          "referents": [
+            "God",
+            "the Father of all believers in every nation"
+          ],
+          "sentences": [
+            36
+          ]
+        },
+        {
+          "text": "The human spirit or soul, under the influence of the Holy Spirit, must worship God.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "The spirit or the soul of man",
+            "the Holy Spirit",
+            "God"
+          ],
+          "sentences": [
+            37
+          ]
+        },
+        {
+          "text": "The human spirit or soul, under the influence of the Holy Spirit, must have communion with God.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "The spirit or the soul of man",
+            "the Holy Spirit",
+            "him"
+          ],
+          "sentences": [
+            37
+          ]
+        },
+        {
+          "text": "Spiritual affections expressed in fervent prayers, pleas and thanksgivings make up the worship of an upright heart.",
+          "modality": "assertion",
+          "strength": "fervent",
+          "referents": [
+            "Spiritual affections",
+            "fervent prayers, supplications, and thanksgivings",
+            "the worship of an upright heart"
+          ],
+          "sentences": [
+            38
+          ]
+        },
+        {
+          "text": "God delights in the worship of an upright heart.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "the worship of an upright heart"
+          ],
+          "sentences": [
+            38
+          ]
+        },
+        {
+          "text": "God is glorified in the worship of an upright heart.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "God",
+            "the worship of an upright heart"
+          ],
+          "sentences": [
+            38
+          ]
+        },
+        {
+          "text": "The woman was inclined to leave the matter unsettled until the Messiah came.",
+          "modality": "assertion",
+          "strength": "was disposed",
+          "referents": [
+            "The woman",
+            "the matter",
+            "the coming of the Messiah"
+          ],
+          "sentences": [
+            39
+          ]
+        },
+        {
+          "text": "Christ told her that he, the one speaking to her, was the Messiah.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "her",
+            "I that speak to thee",
+            "He"
+          ],
+          "sentences": [
+            40
+          ]
+        },
+        {
+          "text": "She was a foreigner.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "She",
+            "an alien"
+          ],
+          "sentences": [
+            41
+          ]
+        },
+        {
+          "text": "She was a hostile Samaritan.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "She",
+            "a hostile Samaritan"
+          ],
+          "sentences": [
+            41
+          ]
+        },
+        {
+          "text": "People thought that merely speaking to her disgraced our Lord Jesus.",
+          "modality": "assertion",
+          "strength": "merely ... was thought",
+          "referents": [
+            "her",
+            "our Lord Jesus"
+          ],
+          "sentences": [
+            41
+          ]
+        },
+        {
+          "text": "Yet our Lord revealed himself to this woman more fully than he had yet revealed himself to any of his disciples.",
+          "modality": "assertion",
+          "strength": "more fully than as yet ... any",
+          "referents": [
+            "this woman",
+            "our Lord",
+            "himself",
+            "he",
+            "any of his disciples"
+          ],
+          "sentences": [
+            42
+          ]
+        },
+        {
+          "text": "If we humble ourselves before him and believe in him as the Christ, the Saviour of the world, no past sins can prevent him from accepting us.",
+          "modality": "conditional",
+          "strength": "No past sins can",
+          "referents": [
+            "No past sins",
+            "our acceptance with him",
+            "we",
+            "ourselves",
+            "him",
+            "the Christ",
+            "the Saviour of the world"
+          ],
+          "sentences": [
+            43
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -2642,9 +3475,77 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "form_changed",
+      "idea": 26,
+      "detail": "“not so that she may have everlasting life” changes Henry's first-person “not that I may have everlasting life” into third-person commentary.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "strengthened",
+      "idea": 33,
+      "detail": "“will always remain the same” makes the duration explicitly unlimited where Henry says “will continue still the same.”",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "referent_changed",
+      "idea": 41,
+      "detail": "“he speaks of the Jewish worship” explicitly resolves Henry's “the former” to the Jewish worship.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "changed",
+      "idea": 44,
+      "detail": "“Spiritual desires” narrows “Spiritual affections” to desires, excluding other spiritual feelings and dispositions.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "052ca60beb27b2f125b36878fec9c0f28bb15de197987f0c1e7d3c5e68b74904",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "form_changed",
+          "idea": 26,
+          "detail": "“not so that she may have everlasting life” changes Henry's first-person “not that I may have everlasting life” into third-person commentary.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "strengthened",
+          "idea": 33,
+          "detail": "“will always remain the same” makes the duration explicitly unlimited where Henry says “will continue still the same.”",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "referent_changed",
+          "idea": 41,
+          "detail": "“he speaks of the Jewish worship” explicitly resolves Henry's “the former” to the Jewish worship.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "changed",
+          "idea": 44,
+          "detail": "“Spiritual desires” narrows “Spiritual affections” to desires, excluding other spiritual feelings and dispositions.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "d52a08cc1193e27915d30725e68368ff995fc3566246fdf3149b6b15a3fc6a0e",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [
@@ -2657,11 +3558,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:02:18.992Z"
   }

@@ -1,0 +1,24 @@
+{
+  "item": "strengthened_strength--John.12.1-John.12.11",
+  "verifier": "gpt",
+  "type": "strengthened_strength",
+  "packet_hash": "656189d7226cb82190f31cb55c62d508540d41b852473de1a6592af86156cc07",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 7,
+      "detail": "“Our best desires” narrows “our best affections” to desires, losing the broader sense of love and devotion."
+    },
+    {
+      "type": "strengthened",
+      "idea": 18,
+      "detail": "“Always makes wicked men so angry” turns Henry’s “often” into an exceptionless claim."
+    },
+    {
+      "type": "form_changed",
+      "idea": 19,
+      "detail": "“Since God has poured on him the oil of gladness above his fellows” turns Henry’s rhetorical question into an asserted premise."
+    }
+  ]
+}

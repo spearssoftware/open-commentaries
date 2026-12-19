@@ -442,6 +442,273 @@
         "pray without ceasing",
         "wise unto salvation"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "99fb9da68d7539f70711fcdbe5fd3be570cb82513e6226dfb6823ea8f4518014",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Our words make our thoughts known to others.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "our words",
+            "our minds",
+            "others"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Son of God was sent to reveal his Father's mind to the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Son of God",
+            "his Father's mind",
+            "the world"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The clearest reason why the Son of God is called the Word seems to be that he reveals his Father's mind as our words reveal ours.",
+          "modality": "assertion",
+          "strength": "plainest, seems to be",
+          "referents": [
+            "the Son of God",
+            "the Word",
+            "our words",
+            "our minds",
+            "his Father's mind"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "What the evangelist says about Christ proves that he is God.",
+          "modality": "assertion",
+          "strength": "proves",
+          "referents": [
+            "the evangelist",
+            "Christ",
+            "he",
+            "God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The evangelist asserts that Christ existed in the beginning.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "His existence",
+            "the beginning"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The evangelist asserts that Christ existed together with the Father. The Word was with God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "His coexistence",
+            "the Father",
+            "The Word",
+            "God"
+          ],
+          "sentences": [
+            2,
+            3
+          ]
+        },
+        {
+          "text": "He made all things.",
+          "modality": "assertion",
+          "strength": "All",
+          "referents": [
+            "All things",
+            "him"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He did not act as an instrument in making all things.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him",
+            "an instrument",
+            "All things"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Nothing that was made, from the highest angel to the lowliest worm, was made without him.",
+          "modality": "assertion",
+          "strength": "not any thing, from the highest angel to the meanest worm",
+          "referents": [
+            "him",
+            "any thing made that was made",
+            "the highest angel",
+            "the meanest worm"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "This shows how well qualified he was for the work of redeeming and saving us.",
+          "modality": "assertion",
+          "strength": "how well qualified",
+          "referents": [
+            "This",
+            "he",
+            "the work of our redemption and salvation"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The light of reason comes from him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The light of reason",
+            "him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The light of reason depends on him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The light of reason",
+            "him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The life of the senses comes from him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the life of sense",
+            "him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The life of the senses depends on him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the life of sense",
+            "him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "This eternal Word, this true Light, shines.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This eternal Word",
+            "this true Light"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "The darkness does not understand it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the darkness",
+            "it"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Let us pray without ceasing.",
+          "modality": "exhortation",
+          "strength": "without ceasing",
+          "referents": [
+            "us"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Let us pray that our eyes may be opened to see this Light.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "us",
+            "our eyes",
+            "this Light"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Let us pray that we may walk in it.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "us",
+            "we",
+            "it"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Let us pray that in this way we may be made wise for salvation through faith in Jesus Christ.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "us",
+            "we",
+            "salvation",
+            "faith in Jesus Christ"
+          ],
+          "sentences": [
+            9
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -849,8 +1116,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "5dd2126af54ea39fbfc8480617811cb6e0b8b055a6ebfc7037c6a82469ad4c04",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "9ab7c04e5e76449e721418cb5baf7595a806353d1da408086849e19381a07a10",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -861,11 +1138,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T16:51:01.634Z"
   }

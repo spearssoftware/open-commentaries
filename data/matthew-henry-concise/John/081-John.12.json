@@ -199,6 +199,97 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "c47796840363bb1e6aa2eb0dbc548fdd441fdc775605419290a08d86e4d85be9",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Mary anoints Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Mary"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He enters Jerusalem.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "Jerusalem"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Greeks ask to see Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Greeks",
+            "Jesus"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "A voice from heaven testifies to Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "A voice from heaven",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He speaks with the people.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His",
+            "the people"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Jews do not believe.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Jews"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Christ addresses them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "them"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -488,8 +579,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "64b651af8148fa6a13bf74b53ce52f73655a788ed6dca82faf83b4a7275a7a49",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "215c5f7cb6d51efb30a0927820b9b2e1c08ca9e549ceb1fbbc8daeb79a856a41",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -500,11 +601,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:21:59.608Z"
   }

@@ -275,6 +275,178 @@
         "over all, God blessed for evermore",
         "by searching find out to perfection"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "972910ed5e652be7b633cb503c2f4ef692fadc7a805fb69aa1e0d4be947bd77e",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ's works of power and mercy proclaim that he is over all.",
+          "modality": "assertion",
+          "strength": "over all",
+          "referents": [
+            "Christ's works of power and mercy",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ's works of power and mercy proclaim that he is God, blessed forever.",
+          "modality": "assertion",
+          "strength": "for evermore",
+          "referents": [
+            "Christ's works of power and mercy",
+            "him",
+            "God"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The purpose is that all may know and believe that he is in the Father.",
+          "modality": "assertion",
+          "strength": "all may",
+          "referents": [
+            "all",
+            "He",
+            "the Father"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The purpose is that all may know and believe that the Father is in him.",
+          "modality": "assertion",
+          "strength": "all may",
+          "referents": [
+            "all",
+            "the Father",
+            "Him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Father makes holy everyone he sends.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Whom the Father sends",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The holy God will reward only those he makes holy.",
+          "modality": "assertion",
+          "strength": "will",
+          "referents": [
+            "The holy God",
+            "such as he makes holy"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Therefore, the holy God will employ only those he makes holy.",
+          "modality": "assertion",
+          "strength": "will",
+          "referents": [
+            "The holy God",
+            "such as he makes holy"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The Father was in the Son.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Father",
+            "the Son"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Because the Father was in the Son, he performed his miracles by divine power.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Father",
+            "the Son",
+            "he",
+            "his miracles",
+            "Divine power"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The Son was in the Father.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Son",
+            "the Father"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The Son was so much in the Father that he knew the whole of the Father's mind.",
+          "modality": "assertion",
+          "strength": "so",
+          "referents": [
+            "the Son",
+            "the Father",
+            "he",
+            "the whole of His mind"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We cannot fully understand this by searching.",
+          "modality": "assertion",
+          "strength": "cannot",
+          "referents": [
+            "This",
+            "we"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "We may know and believe these declarations of Christ.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "we",
+            "these declarations of Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -579,8 +751,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "611eb1d8ae5ab030dd555b09a353747cc25ff340e205747f7fd3479d5585c047",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "9d5742820271669ee287ae1ce20f0811802e8c8204d4faf6569580be79608f5c",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -591,11 +773,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:06:11.869Z"
   }

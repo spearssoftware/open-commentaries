@@ -1,0 +1,19 @@
+{
+  "item": "dropped_idea--John.15.26-John.15.27",
+  "verifier": "gpt",
+  "type": "dropped_idea",
+  "packet_hash": "8b4a80426bce421437753cabe15fc1d446c65b945543cfbab983877bbb135ce6",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 3,
+      "detail": "“Believers would bear testimony” omits their being taught and encouraged by his influences."
+    },
+    {
+      "type": "referent_changed",
+      "idea": 4,
+      "detail": "“Believers would bear testimony” broadens the subject by dropping Henry’s qualification “taught and encouraged by his influences.”"
+    }
+  ]
+}

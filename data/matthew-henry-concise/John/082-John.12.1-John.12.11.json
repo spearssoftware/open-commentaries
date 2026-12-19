@@ -475,6 +475,266 @@
         "troubled with much serving",
         "the oil of gladness above his fellows"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "1c6b27aec28990347deaaa24d664678787fcaf4dcdf2e036b523b71b2d3161fd",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ had previously reproved Martha for being troubled by having so much serving to do.",
+          "modality": "assertion",
+          "strength": "much",
+          "referents": [
+            "Christ",
+            "Martha"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "She did not stop serving.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "she"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Some people, when criticized for going too far in one direction, peevishly go too far in another.",
+          "modality": "assertion",
+          "strength": "some, too far, peevishly, too far",
+          "referents": [
+            "some",
+            "who"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "She continued to serve, but stayed within hearing of Christ's gracious words.",
+          "modality": "assertion",
+          "strength": "still",
+          "referents": [
+            "she",
+            "Christ's gracious words"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Mary gave Christ a sign of her love.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Mary",
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ had given her and her family genuine signs of his love.",
+          "modality": "assertion",
+          "strength": "real",
+          "referents": [
+            "who",
+            "his love",
+            "her",
+            "her family"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "God's Anointed should be our Anointed.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "God's Anointed",
+            "our Anointed"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Has God poured the oil of gladness on him more abundantly than on his companions?",
+          "modality": "question",
+          "strength": "above his fellows",
+          "referents": [
+            "God",
+            "him",
+            "the oil of gladness",
+            "his fellows"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Let us pour on him the ointment of our best affections.",
+          "modality": "exhortation",
+          "strength": "best",
+          "referents": [
+            "us",
+            "him",
+            "the ointment of our best affections"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "In Judas, a plausible excuse disguises a foul sin.",
+          "modality": "assertion",
+          "strength": "foul",
+          "referents": [
+            "Judas",
+            "a foul sin",
+            "a plausible pretence"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We must not assume that people who serve in a way different from ours do nothing acceptable.",
+          "modality": "exhortation",
+          "strength": "must not",
+          "referents": [
+            "We",
+            "those",
+            "who",
+            "our way"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "When the love of money rules the heart, it is theft in the heart.",
+          "modality": "assertion",
+          "strength": "reigning",
+          "referents": [
+            "The reigning love of money",
+            "heart-theft"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The grace of Christ interprets godly words and actions kindly.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The grace of Christ",
+            "pious words and actions"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "The grace of Christ makes the best of what is wrong.",
+          "modality": "assertion",
+          "strength": "the best",
+          "referents": [
+            "The grace of Christ",
+            "what is amiss"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "The grace of Christ makes the most of what is good.",
+          "modality": "assertion",
+          "strength": "the most",
+          "referents": [
+            "The grace of Christ",
+            "what is good"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We should make use of opportunities.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Opportunities"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "We should take up the opportunities likely to last the shortest time first and pursue them most vigorously.",
+          "modality": "exhortation",
+          "strength": "first and most vigorously, likely to be the shortest",
+          "referents": [
+            "those",
+            "which"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Plotting to prevent the miracle from having any further effect by putting Lazarus to death shows such wickedness, malice, and folly that only the human heart's desperate hostility toward God can explain it.",
+          "modality": "assertion",
+          "strength": "such, cannot be explained, except by, desperate",
+          "referents": [
+            "the further effect of the miracle",
+            "Lazarus",
+            "such wickedness, malice, and folly",
+            "the desperate enmity of the human heart against God"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "They decided that the man whom the Lord had raised to life should die.",
+          "modality": "assertion",
+          "strength": "resolved",
+          "referents": [
+            "They",
+            "the man",
+            "whom",
+            "the Lord"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "The success of the gospel often makes wicked men so angry that they speak and act as though they hoped to win a victory over the Almighty himself.",
+          "modality": "assertion",
+          "strength": "often, so angry, as if they hoped, himself",
+          "referents": [
+            "The success of the gospel",
+            "wicked men",
+            "they",
+            "the Almighty himself"
+          ],
+          "sentences": [
+            12
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -806,6 +1066,25 @@
         "extractor_2"
       ],
       "disputed": false
+    },
+    {
+      "text": "Has God poured the oil of gladness on him more abundantly than on his companions?",
+      "modality": "question",
+      "strength": "above his fellows",
+      "referents": [
+        "God",
+        "him",
+        "the oil of gladness",
+        "his fellows"
+      ],
+      "sentences": [
+        4
+      ],
+      "n": 19,
+      "found_by": [
+        "gpt"
+      ],
+      "disputed": false
     }
   ],
   "modern_heading": null,
@@ -1087,9 +1366,49 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "changed",
+      "idea": 7,
+      "detail": "“our best desires” narrows “our best affections” to desires, losing the broader sense of love and feeling.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "form_changed",
+      "idea": 19,
+      "detail": "“Since God has poured on him the oil of gladness above his fellows” converts Henry's interrogative opening into an asserted premise. The ledger also overlooks this distinction.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "ef558ba2e792d163bb0f978d6a86814b0087bf5f1ece39237e7939ca9660b7ea",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "changed",
+          "idea": 7,
+          "detail": "“our best desires” narrows “our best affections” to desires, losing the broader sense of love and feeling.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "form_changed",
+          "idea": 19,
+          "detail": "“Since God has poured on him the oil of gladness above his fellows” converts Henry's interrogative opening into an asserted premise. The ledger also overlooks this distinction.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "0b51a766b56e1ddf7aee8307d5fd93d0213bc05fd7782f317213d004ffcff607",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1100,11 +1419,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:22:52.177Z"
   }

@@ -301,6 +301,176 @@
       "quote_spans": [
         "lifted up"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "d78cfd7bb7cec9c9c79b5c474605cc44b34cefebfd46ad46befc408e91c5874b",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "It was unjust to put to death someone who had done so much good.",
+          "modality": "assertion",
+          "strength": "so much",
+          "referents": [
+            "one",
+            "who"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "For that reason, the Jews wanted to spare themselves the disgrace.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Jews",
+            "themselves"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Many fear the scandal of doing wrong more than they fear the sin itself.",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "Many",
+            "the scandal of an ill thing",
+            "the sin of it"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ had said that he would be handed over to the Gentiles.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "he",
+            "the Gentiles"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ had said that they would put him to death.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "they",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "What happened here fulfilled that saying.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "that saying"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He had said that he would be crucified, lifted up.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "he"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "If the Jews had judged him according to their law, he would have been stoned.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "the Jews",
+            "him",
+            "their law",
+            "he"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Jews never used crucifixion.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "crucifying",
+            "the Jews"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "What kind of death we will die has been determined.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "us",
+            "what death we shall die"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "What kind of death we will die has not been revealed to us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "us",
+            "what death we shall die"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Knowing that our death has been determined should free us from anxiety about it.",
+          "modality": "assertion",
+          "strength": "should",
+          "referents": [
+            "this",
+            "us",
+            "that matter"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Lord, you have appointed what death we will die, when we will die, and how.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "Lord",
+            "what, when, and how",
+            "thou"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -747,8 +917,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "659f08f355806f3c17305c5afcfdeb7025b6b24d3f76d78991417cd70c404fcf",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "0d17e0b8721146a95a01ef51bb704af5f57f24156c99f28328e671661e7df654",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [
@@ -761,11 +941,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:54:20.445Z"
   }

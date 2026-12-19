@@ -632,6 +632,411 @@
         "the Hope and Consolation of Israel",
         "things in heaven and things on earth"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "bf56518f22a10c0ba846f27969de212f312403911d9dcfae56196b871dc51b2c",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "See that true Christianity consists in following Jesus.",
+          "modality": "exhortation",
+          "strength": "true",
+          "referents": [
+            "true Christianity",
+            "Jesus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Following Jesus means devoting ourselves to him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "ourselves",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Following Jesus means walking in his steps.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "his"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Notice the objection Nathanael made.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the objection",
+            "Nathanael"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "All who want to benefit from the word of God must beware of prejudice against places or groups of people.",
+          "modality": "warning",
+          "strength": "All, must",
+          "referents": [
+            "All who desire to profit by the word of God",
+            "prejudices",
+            "places",
+            "denominations of men"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They should examine things for themselves.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "They",
+            "themselves"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "They will sometimes find good where they expected none.",
+          "modality": "assertion",
+          "strength": "will sometimes",
+          "referents": [
+            "they",
+            "good"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The unreasonable prejudices many people form keep them from the ways of religion.",
+          "modality": "assertion",
+          "strength": "Many",
+          "referents": [
+            "Many people",
+            "the ways of religion",
+            "the unreasonable prejudices they conceive"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The best way to get rid of false ideas about religion is to try it for oneself.",
+          "modality": "assertion",
+          "strength": "best",
+          "referents": [
+            "false notions of religion",
+            "it"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "There was no deceit in Nathanael.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "Nathanael",
+            "guile"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "His profession of faith was not hypocritical.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His profession"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He did not pretend to be what he was not.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "a dissembler"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He was not dishonest.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He was a man of sound character.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "a sound character"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He was a genuinely upright man.",
+          "modality": "assertion",
+          "strength": "really",
+          "referents": [
+            "he",
+            "a really upright, godly man"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He was a godly man.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "a really upright, godly man"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Christ knows what people really are.",
+          "modality": "assertion",
+          "strength": "indeed",
+          "referents": [
+            "Christ",
+            "men"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Does he know us?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "He",
+            "us"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Let us desire to know him.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "him"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Let us strive and pray to be true Israelites, with no deceit in us.",
+          "modality": "exhortation",
+          "strength": "indeed, no",
+          "referents": [
+            "us",
+            "Israelites indeed",
+            "whom",
+            "guile"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Let us strive and pray to be genuine Christians whom Christ himself approves.",
+          "modality": "exhortation",
+          "strength": "truly, himself",
+          "referents": [
+            "us",
+            "Christians",
+            "Christ himself"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Everyone has some weaknesses, imperfections, and sins.",
+          "modality": "assertion",
+          "strength": "Some, all",
+          "referents": [
+            "Some things weak, imperfect, and sinful",
+            "all"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Hypocrisy is no part of a believer’s character.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "hypocrisy",
+            "a believer's character"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Jesus saw what happened when Nathanael was under the fig tree.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "what passed",
+            "Nathanael",
+            "the fig-tree"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "He was probably praying fervently at the time.",
+          "modality": "assertion",
+          "strength": "Probably, fervent",
+          "referents": [
+            "he",
+            "fervent prayer"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "He was probably seeking guidance about the Hope and Consolation of Israel.",
+          "modality": "assertion",
+          "strength": "Probably",
+          "referents": [
+            "he",
+            "the Hope and Consolation of Israel"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "No human eye saw him there.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "no human eye",
+            "him"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "This showed him that our Lord knew the secrets of his heart.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "him",
+            "our Lord",
+            "the secrets of his heart"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Through Christ we have fellowship with the holy angels.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "we",
+            "the holy angels"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Through Christ we benefit from the holy angels.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "we",
+            "the holy angels"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Through Christ the things in heaven and the things on earth are reconciled to each other.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "things in heaven",
+            "things on earth"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Through Christ the things in heaven and the things on earth are united.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "things in heaven",
+            "things on earth"
+          ],
+          "sentences": [
+            17
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1087,6 +1492,23 @@
         "extractor_2"
       ],
       "disputed": false
+    },
+    {
+      "text": "See that true Christianity consists in following Jesus.",
+      "modality": "exhortation",
+      "strength": "true",
+      "referents": [
+        "true Christianity",
+        "Jesus"
+      ],
+      "sentences": [
+        0
+      ],
+      "n": 25,
+      "found_by": [
+        "gpt"
+      ],
+      "disputed": false
     }
   ],
   "modern_heading": null,
@@ -1283,8 +1705,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "54aa585eb04f9cd5ae892bbb8fbff15d1ad49c9b94962405ff32a0aa48f950d9",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "b70e49f6ab8a8e7e94aee206ec18047d6d6a30466e5b28e0cf4907dc6b1ebd28",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1295,11 +1727,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T17:04:24.435Z"
   }

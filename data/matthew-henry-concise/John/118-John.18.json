@@ -103,6 +103,51 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "4dca1341882db45361e772e9c008d6a61b2c564c4f6e02934e56399a81bb1c7f",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ is arrested in the garden (verses 1–12).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the garden"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ appears before Annas and Caiaphas (verses 13–27).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Annas",
+            "Caiaphas"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ appears before Pilate (verses 28–40).",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Pilate"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -255,8 +300,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "7770045fe64833f10962e22859644196eb62f71f33f16447b932652d822c4098",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "00735599be727f632e3351ab28ca256e3c7dd35ccdd052a1d48496bc8511f92f",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -267,11 +322,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:50:07.613Z"
   }

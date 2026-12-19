@@ -319,6 +319,187 @@
       "quote_spans": [
         "written that ye might believe that Jesus is the Christ, the Son of God; and that believing ye might have life through his name"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "a4c2f9e72780aa4d2ccf6b0ca05f448e068b1c53026888cec238a03d83ffcf5d",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Only a small part of what Jesus did had been written down.",
+          "modality": "assertion",
+          "strength": "Only a small part",
+          "referents": [
+            "the actions of Jesus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Let us praise God for everything in the Scriptures.",
+          "modality": "exhortation",
+          "strength": "all",
+          "referents": [
+            "us",
+            "God",
+            "all that is in the Scriptures"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Let us be thankful that so much is in so little space.",
+          "modality": "exhortation",
+          "strength": "so much in so small a space",
+          "referents": [
+            "us",
+            "the Scriptures"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Enough is recorded to guide our faith.",
+          "modality": "assertion",
+          "strength": "Enough",
+          "referents": [
+            "Enough",
+            "our faith"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Enough is recorded to govern how we live.",
+          "modality": "assertion",
+          "strength": "Enough",
+          "referents": [
+            "Enough",
+            "our practice"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Recording more would have been unnecessary.",
+          "modality": "conditional",
+          "strength": "would have been",
+          "referents": [
+            "more"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Much of what is written is overlooked.",
+          "modality": "assertion",
+          "strength": "Much",
+          "referents": [
+            "what is written"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Much of what is written is forgotten.",
+          "modality": "assertion",
+          "strength": "much",
+          "referents": [
+            "what is written"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Much of what is written is made the subject of doubtful disputes.",
+          "modality": "assertion",
+          "strength": "much",
+          "referents": [
+            "what is written",
+            "doubtful disputes"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We may look forward to the joy we will receive in heaven from knowing more fully all that Jesus did and said.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "We",
+            "the joy we shall receive in heaven",
+            "all Jesus did and said"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "We may also look forward to the joy we will receive in heaven from knowing more fully how his providence and grace guided his dealings with each of us.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "We",
+            "the joy we shall receive in heaven",
+            "the conduct of his providence and grace",
+            "his dealings with each of us"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "May this be our happiness.",
+          "modality": "prayer",
+          "strength": "May",
+          "referents": [
+            "this",
+            "our happiness"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "These things are written so that you may believe that Jesus is the Christ, the Son of God.",
+          "modality": "assertion",
+          "strength": "might",
+          "referents": [
+            "These",
+            "ye",
+            "Jesus",
+            "the Christ",
+            "the Son of God"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "These things are written so that by believing you may have life through his name.",
+          "modality": "assertion",
+          "strength": "might",
+          "referents": [
+            "These",
+            "ye",
+            "life",
+            "his name"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -795,8 +976,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "5a4af929ee8ecdc5b2addd2e2137bfb8b71933233d99ce55b9591e51e50e796b",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "9ef647dd72744a91fa176c1db87a01b8d915c57a367a997f6e6a3a0382d5daa3",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -807,11 +998,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T16:26:29.630Z"
   }

@@ -201,6 +201,110 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "25cfcf906e2e5abe494474fe1f7e3b09c39194f23380af2b44bf9cc1b7a73592",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ is divine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He has a divine nature.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His",
+            "Divine and human nature"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He has a human nature.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His",
+            "Divine and human nature"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "John the Baptist testifies to Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John the Baptist",
+            "Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "John testifies publicly about Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "Christ"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "John gives other testimonies about Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Andrew and another disciple follow Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Andrew",
+            "another disciple",
+            "Jesus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Philip and Nathanael are called.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Philip",
+            "Nathanael"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -437,8 +541,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "1ff204e2f201ce8f98a78e488d8087136cc014c5d0592ce32b5098d64f1c3623",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "f9ee8abd25748c9d2794861b0c9fc366ee7f7e8eb0b7f07fee8f015d37bdf8bb",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -449,11 +563,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T16:46:30.784Z"
   }

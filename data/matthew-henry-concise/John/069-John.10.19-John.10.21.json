@@ -151,6 +151,84 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "6a1741647b42e57f43eb16e8f2ce906af9459c33c05bb8b9fa0437e8b4573d65",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Satan ruins many by making them lose their liking for the word and ordinances.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "Satan",
+            "many",
+            "them",
+            "the word and ordinances"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Men would not let anyone ridicule them into giving up the food they need.",
+          "modality": "assertion",
+          "strength": "would not",
+          "referents": [
+            "Men",
+            "their necessary food"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Yet men let themselves be ridiculed into giving up what they need far more.",
+          "modality": "assertion",
+          "strength": "far more necessary",
+          "referents": [
+            "Men",
+            "themselves",
+            "what is far more necessary"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "If our zeal and earnestness in Christ’s cause, especially in the blessed work of bringing his sheep into his fold, cause people to call us bad names, let us pay no attention to it.",
+          "modality": "exhortation",
+          "strength": "especially",
+          "referents": [
+            "our zeal and earnestness",
+            "the cause of Christ",
+            "the blessed work of bringing his sheep into his fold",
+            "us",
+            "evil names",
+            "it"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "If our zeal and earnestness in Christ’s cause bring us such insults, let us remember that our Master was insulted in the same way before us.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "our zeal and earnestness",
+            "the cause of Christ",
+            "us",
+            "evil names",
+            "our Master"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -352,9 +430,35 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "strengthened",
+      "idea": 1,
+      "detail": "“turning them against” implies opposition, whereas “putting them out of conceit with” means making them lose their liking for the word and ordinances.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "e5dc9cc509467ac02607a4090d7d82701c21c696f64601f5a1da4d921b2d107e",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "strengthened",
+          "idea": 1,
+          "detail": "“turning them against” implies opposition, whereas “putting them out of conceit with” means making them lose their liking for the word and ordinances.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "845c21a281a8d40d3c73ec9aa4e5918de87b62f4c6032c27140af4486d5ba200",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -365,11 +469,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:03:22.133Z"
   }

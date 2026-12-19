@@ -105,6 +105,54 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "a3cc0538740fed5a97fe1aad068dac6c7ee2ce59ce45f6481c390f27ee4fd198",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "All the evangelists record Christ's triumphant ride to Jerusalem.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ",
+            "Jerusalem",
+            "all the evangelists"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "When disciples first become acquainted with the things of God, they do not understand many excellent things in both God's word and his providence.",
+          "modality": "assertion",
+          "strength": "Many excellent",
+          "referents": [
+            "disciples",
+            "the word and providence of God",
+            "the things of God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "A right understanding of the spiritual nature of Christ's kingdom prevents us from misapplying the Scriptures that speak of it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "spiritual nature of Christ's kingdom",
+            "our",
+            "the Scriptures",
+            "it"
+          ],
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -268,8 +316,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "27681d89b8a0eea83b5c2448d29719c72b4fbed4b7f143a69a8dd056c9ad58b0",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "81741ee3ba8f0b07d319f5cbda191c0cab7b3c77a2e3d031615f9b676f4e5627",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -280,11 +338,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:26:47.187Z"
   }

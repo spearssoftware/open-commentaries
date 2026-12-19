@@ -328,6 +328,177 @@
         "according to the course of this world",
         "because there is no light"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "eb01c3b556869fa56a8d946415046bb87007268e93796fc34e7fd5f8f3e173eb",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ never brings his people into any danger without going with them into it.",
+          "modality": "assertion",
+          "strength": "never",
+          "referents": [
+            "Christ",
+            "his people",
+            "any danger",
+            "he",
+            "them",
+            "it"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "We tend to think we are zealous for the Lord when in fact we are zealous only for our wealth, reputation, comfort, and safety.",
+          "modality": "assertion",
+          "strength": "apt to",
+          "referents": [
+            "We",
+            "ourselves",
+            "the Lord",
+            "we",
+            "our wealth, credit, ease, and safety"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We therefore need to examine our principles.",
+          "modality": "exhortation",
+          "strength": "need",
+          "referents": [
+            "we",
+            "our principles"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Our day will be extended until our work is done and our testimony is finished.",
+          "modality": "promise",
+          "strength": "shall",
+          "referents": [
+            "our day",
+            "our work",
+            "our testimony"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "A man has comfort and satisfaction while he follows the path of his duty.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "A man",
+            "comfort and satisfaction",
+            "the way of his duty"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The word of God lays out the path of a man's duty.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the way of his duty",
+            "the word of God"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The providence of God determines the path of a man's duty.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the way of his duty",
+            "the providence of God"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Wherever Christ went, he walked in the daylight.",
+          "modality": "assertion",
+          "strength": "wherever",
+          "referents": [
+            "Christ",
+            "he",
+            "the day"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If we follow his steps, we too will walk in the daylight.",
+          "modality": "conditional",
+          "strength": "shall",
+          "referents": [
+            "we",
+            "his steps",
+            "the day"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If a man follows his own heart and the ways of this world, giving more weight to his own fleshly reasoning than to the will and glory of God, he falls into temptations and traps.",
+          "modality": "conditional",
+          "strength": "more than",
+          "referents": [
+            "a man",
+            "the way of his heart",
+            "the course of this world",
+            "he",
+            "his own carnal reasonings",
+            "the will and glory of God",
+            "temptations and snares"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He stumbles because there is no light in him.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "He",
+            "light",
+            "him"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The light within us does for our moral actions what the light around us does for our physical actions.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "light in us",
+            "our moral actions",
+            "light about us",
+            "our natural actions"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -757,8 +928,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "1e2049118e382bbccafc67a1f2abce3b1653d58d80b2e3b46f6f29f4b5255fd4",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "b838c2357ab60d4bb3421d914d1d37602572157561c089ea44ec9bf45516f925",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -769,11 +950,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:11:45.995Z"
   }

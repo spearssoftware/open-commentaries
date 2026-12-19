@@ -488,6 +488,306 @@
       "quote_spans": [
         "Now are we sure."
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "43261a977d545e51e9f0467aef3d3a63739e2e43fdbc71a547e7ad6ec288c923",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Here Christ plainly declares that he came from the Father.",
+          "modality": "assertion",
+          "strength": "plain",
+          "referents": [
+            "Christ",
+            "the Father"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Here Christ plainly declares that he is returning to the Father.",
+          "modality": "assertion",
+          "strength": "plain",
+          "referents": [
+            "his",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "When the Redeemer came, he was God revealed in the flesh.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Redeemer",
+            "his",
+            "God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When the Redeemer departed, he was received up into glory.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Redeemer",
+            "his"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Through this saying the disciples grew in knowledge.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this saying",
+            "the disciples"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Through this saying the disciples also grew in faith, saying, “Now we are sure.”",
+          "modality": "assertion",
+          "strength": "Now are we sure",
+          "referents": [
+            "this saying",
+            "the disciples",
+            "we"
+          ],
+          "sentences": [
+            2,
+            3
+          ]
+        },
+        {
+          "text": "Sadly, they did not know their own weakness.",
+          "modality": "assertion",
+          "strength": "Alas!",
+          "referents": [
+            "they",
+            "their own weakness"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The divine nature did not abandon the human nature.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Divine nature",
+            "the human nature"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The divine nature supported the human nature.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Divine nature",
+            "it"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The divine nature brought comfort to Christ's sufferings.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Divine nature",
+            "Christ's sufferings"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The divine nature gave value to Christ's sufferings.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Divine nature",
+            "Christ's sufferings"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "As long as we have God's favorable presence, we are happy even if the whole world abandons us.",
+          "modality": "conditional",
+          "strength": "though all the world forsake us",
+          "referents": [
+            "we",
+            "God's favourable presence",
+            "all the world",
+            "us"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "As long as we have God's favorable presence, we ought to be at ease even if the whole world abandons us.",
+          "modality": "exhortation",
+          "strength": "ought to",
+          "referents": [
+            "we",
+            "God's favourable presence",
+            "all the world",
+            "us"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Peace in Christ is the only true peace.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "Peace in Christ",
+            "true peace"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Believers have this peace in him alone.",
+          "modality": "assertion",
+          "strength": "alone",
+          "referents": [
+            "him",
+            "believers",
+            "it"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Through him we have peace with God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him",
+            "we",
+            "God"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "As a result, in him we have peace in our own minds.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "him",
+            "we",
+            "our own minds"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Christ has overcome the world before us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the world",
+            "us"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "We ought to take courage because Christ has overcome the world before us.",
+          "modality": "exhortation",
+          "strength": "ought to",
+          "referents": [
+            "We",
+            "Christ",
+            "the world",
+            "us"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "While we think we stand, let us take care that we do not fall.",
+          "modality": "warning",
+          "strength": "take heed",
+          "referents": [
+            "we",
+            "us"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "We do not know how we would act if we were brought into temptation.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "We",
+            "we",
+            "temptation"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Let us keep watch without ceasing so that we may not be left to ourselves.",
+          "modality": "exhortation",
+          "strength": "without ceasing",
+          "referents": [
+            "us",
+            "we",
+            "ourselves"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Let us pray without ceasing so that we may not be left to ourselves.",
+          "modality": "exhortation",
+          "strength": "without ceasing",
+          "referents": [
+            "us",
+            "we",
+            "ourselves"
+          ],
+          "sentences": [
+            11
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1119,8 +1419,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "5a3ad0c5972fe20cb3768ed53767487a014234b1e0b54008f5d505e43b4bd630",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "d37fa3c33dbd725a3968c457b9708e8f5b501145ed71385322cb527dfa341d50",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1131,11 +1441,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:36:43.095Z"
   }

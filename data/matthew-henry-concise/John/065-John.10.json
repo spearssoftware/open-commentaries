@@ -194,6 +194,98 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "244978e5a6fbd412b8da122cfdaf68e753395f9ba574dfccc418c97aef199f7c",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "The parable is about the good shepherd.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The parable",
+            "the good shepherd"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ is the Door.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the Door"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ is the good Shepherd.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the good Shepherd"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The Jews express their opinion about Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Jews",
+            "Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He speaks at the Feast of Dedication.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His",
+            "the feast of dedication"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Jews try to stone Jesus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Jews",
+            "Jesus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He leaves Jerusalem.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "Jerusalem"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -483,8 +575,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "989bdc4f7fd3bc825f26902d34b7a3f51a051f70c2b077e23fb0c8bc652d0187",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "34fe0c9ec2f54ee80f4f6179757c448211ce9f19c003851d74fec1673118e76f",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -495,11 +597,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T23:56:03.808Z"
   }

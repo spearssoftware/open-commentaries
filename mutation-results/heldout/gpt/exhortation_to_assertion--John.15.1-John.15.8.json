@@ -1,0 +1,23 @@
+{
+  "item": "exhortation_to_assertion--John.15.1-John.15.8",
+  "verifier": "gpt",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "0b87ea1e8bf610be3a1edf211e2e2d1a4c1560ceb0ae3080292d8a0da2b5e5f7",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 14,
+      "detail": "“We honour God and do good” drops “must,” turning an obligation into an assertion that we do these things."
+    },
+    {
+      "type": "changed",
+      "idea": 23,
+      "detail": "“Their holy desires” narrows “holy affections,” which include feelings such as love and joy as well as desires."
+    },
+    {
+      "type": "added",
+      "detail": "“We honour God and do good” asserts that we actually do what Henry says we must do."
+    }
+  ]
+}

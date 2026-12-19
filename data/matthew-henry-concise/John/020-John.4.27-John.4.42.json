@@ -745,6 +745,429 @@
         "know that this is indeed the Christ",
         "we have heard him ourselves"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "70bc845290a7f6ce2cc92ec647f30b8f1a9f514d60b429a2ee976fd367e64bf4",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "The disciples were surprised that Christ spoke this way with a Samaritan.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The disciples",
+            "Christ",
+            "a Samaritan"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Yet they knew he had some good reason for doing so.",
+          "modality": "assertion",
+          "strength": "some",
+          "referents": [
+            "they",
+            "it"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "They knew he had some good purpose in doing so.",
+          "modality": "assertion",
+          "strength": "some",
+          "referents": [
+            "they",
+            "it"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "When particular difficulties arise in God's word and providence, it is good to assure ourselves that everything Jesus Christ says and does is right.",
+          "modality": "conditional",
+          "strength": "all",
+          "referents": [
+            "particular difficulties",
+            "the word and providence of God",
+            "ourselves",
+            "Jesus Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "One of the two things that affected the woman was the extent of his knowledge.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the woman",
+            "his knowledge"
+          ],
+          "sentences": [
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Christ knows every thought, word, and action of every human being.",
+          "modality": "assertion",
+          "strength": "all the thoughts, words, and actions, of all the children of men",
+          "referents": [
+            "Christ",
+            "all the thoughts, words, and actions",
+            "all the children of men"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The other thing that affected the woman was the power of his word.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the woman",
+            "his word"
+          ],
+          "sentences": [
+            3,
+            6
+          ]
+        },
+        {
+          "text": "He spoke to her powerfully about her secret sins.",
+          "modality": "assertion",
+          "strength": "with power",
+          "referents": [
+            "He",
+            "her secret sins"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "She singled out the part of Christ's speech that many would think she would have been most reluctant to repeat.",
+          "modality": "assertion",
+          "strength": "many would think",
+          "referents": [
+            "She",
+            "that part of Christ's discourse",
+            "many",
+            "she"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Conviction of sin leads us to know Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the knowledge of Christ",
+            "we",
+            "conviction of sin"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "The knowledge of Christ that comes through conviction of sin is most likely to be sound and saving.",
+          "modality": "assertion",
+          "strength": "most likely",
+          "referents": [
+            "the knowledge of Christ",
+            "we",
+            "conviction of sin"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "They came to him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "him"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Those who want to know Christ must meet him where he records his name.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "those who would know Christ",
+            "him",
+            "he",
+            "his name"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Our Master left us an example so that we may learn to do God's will as he did.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Master",
+            "us",
+            "we",
+            "the will of God",
+            "he"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "We should do God's will diligently, like people who make it their business.",
+          "modality": "exhortation",
+          "strength": "with diligence",
+          "referents": [
+            "we",
+            "the will of God",
+            "those that make a business of it"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "We should take delight and pleasure in doing God's will.",
+          "modality": "exhortation",
+          "strength": "with delight and pleasure",
+          "referents": [
+            "we",
+            "the will of God",
+            "it"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Christ compares his work to the work of harvesting.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his work",
+            "harvest-work"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "The harvest is appointed before it comes, and so was the gospel.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The harvest",
+            "it",
+            "the gospel"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "People look forward to the harvest before it comes, and so they did to the gospel.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The harvest",
+            "it",
+            "the gospel"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Harvest time is a busy time.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Harvest-time"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Everyone must be at work at harvest time.",
+          "modality": "exhortation",
+          "strength": "all must",
+          "referents": [
+            "all",
+            "Harvest-time"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Harvest time is short.",
+          "modality": "assertion",
+          "strength": "short",
+          "referents": [
+            "Harvest-time"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Harvest work must be done during harvest time or it cannot be done at all.",
+          "modality": "warning",
+          "strength": "must be done then, or not at all",
+          "referents": [
+            "harvest-work",
+            "Harvest-time"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Likewise, the gospel has its season, and once that season passes, it cannot be brought back.",
+          "modality": "conditional",
+          "strength": "if once past, cannot be recalled",
+          "referents": [
+            "the time of the gospel",
+            "a season"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "God sometimes uses very weak and unlikely means to begin and carry on a good work.",
+          "modality": "assertion",
+          "strength": "sometimes",
+          "referents": [
+            "God",
+            "very weak and unlikely instruments",
+            "a good work"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "By teaching one poor woman, our Saviour spread knowledge to an entire town.",
+          "modality": "assertion",
+          "strength": "one poor woman",
+          "referents": [
+            "Our Saviour",
+            "one poor woman",
+            "a whole town"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Those who take no offense at Christ are blessed.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "those who are not offended at Christ",
+            "Christ"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Those whom God teaches genuinely want to learn more.",
+          "modality": "assertion",
+          "strength": "truly",
+          "referents": [
+            "Those taught of God"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "If our love for Christ and his word overcomes prejudices, that makes our love much more praiseworthy.",
+          "modality": "conditional",
+          "strength": "much",
+          "referents": [
+            "our love to Christ and his word",
+            "it",
+            "prejudices"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "Their faith grew in what they believed. They believed he was the Saviour of the whole world, not of the Jews alone.",
+          "modality": "assertion",
+          "strength": "not only of the Jews but of the world",
+          "referents": [
+            "Their faith",
+            "they",
+            "him",
+            "the Saviour",
+            "the Jews",
+            "the world"
+          ],
+          "sentences": [
+            20,
+            21
+          ]
+        },
+        {
+          "text": "Their faith grew more certain. They said, “We know that this is indeed the Christ.”",
+          "modality": "assertion",
+          "strength": "we know that this is indeed the Christ",
+          "referents": [
+            "Their faith",
+            "we",
+            "this",
+            "the Christ"
+          ],
+          "sentences": [
+            20,
+            22
+          ]
+        },
+        {
+          "text": "Their faith grew in its foundation, for they said, “We have heard him ourselves.”",
+          "modality": "assertion",
+          "strength": "ourselves",
+          "referents": [
+            "Their faith",
+            "we",
+            "him",
+            "ourselves"
+          ],
+          "sentences": [
+            20,
+            23
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1534,8 +1957,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "7497d752c99581cfc09e1e973a265fe90d4e0773b290eb5d713e2999ddfbb29a",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "b2051aef673ab647c1f5d57cc0e59d177d9f568ade7502f9d7fe4c51c605e6d6",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1546,11 +1979,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T20:58:41.809Z"
   }

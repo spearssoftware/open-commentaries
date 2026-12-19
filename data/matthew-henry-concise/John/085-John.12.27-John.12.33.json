@@ -471,6 +471,352 @@
       "quote_spans": [
         "make his soul an offering"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "7cc2b2ab77d89b5e0596439e023006295939c0020a08bf2fcd9083eccd2a1348",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "The sin of our souls troubled Christ's soul when he undertook to redeem and save us and to make his soul an offering for our sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The sin of our souls",
+            "Christ's soul",
+            "he",
+            "us",
+            "his soul",
+            "our sin"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ was willing to suffer.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Yet Christ prayed to be saved from suffering.",
+          "modality": "prayer",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Praying to be spared trouble may well go together with bearing it patiently.",
+          "modality": "assertion",
+          "strength": "may well",
+          "referents": [
+            "Prayer against trouble",
+            "patience under it"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Praying to be spared trouble may well go together with submitting to God's will in it.",
+          "modality": "assertion",
+          "strength": "may well",
+          "referents": [
+            "Prayer against trouble",
+            "submission to the will of God in it"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Our Lord Jesus undertook to make amends for the injury to God's honor.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord Jesus",
+            "God's injured honour"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He did so by humbling himself.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "God's injured honour",
+            "himself"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "At his baptism, the Father's voice from heaven had declared him to be his beloved Son.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The voice of the Father from heaven",
+            "him",
+            "his beloved Son",
+            "his baptism"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "When he was transfigured, the Father's voice from heaven had declared him to be his beloved Son.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The voice of the Father from heaven",
+            "him",
+            "his beloved Son",
+            "he"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Father's voice from heaven was heard proclaiming that he had glorified his name.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The voice of the Father from heaven",
+            "He",
+            "his name"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Father's voice from heaven was heard proclaiming that he would glorify it.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "The voice of the Father from heaven",
+            "He",
+            "it"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ reconciled the world to God through the merit of his death.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the world",
+            "God",
+            "the merit of his death"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "In reconciling the world to God, Christ broke the power of death.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the world",
+            "God",
+            "the power of death"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "In reconciling the world to God, Christ cast out Satan as a destroyer.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the world",
+            "God",
+            "Satan as a destroyer"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Christ brought the world to God through the teaching of his cross.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the world",
+            "God",
+            "the doctrine of his cross"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "In bringing the world to God, Christ broke the power of sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the world",
+            "God",
+            "the power of sin"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "In bringing the world to God, Christ cast out Satan as a deceiver.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the world",
+            "God",
+            "Satan as a deceiver"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The soul that was far from Christ is brought to love him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The soul that was at a distance from Christ",
+            "him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The soul that was far from Christ is brought to trust him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The soul that was at a distance from Christ",
+            "him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Jesus was now going to heaven.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "heaven"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He would draw people's hearts to him there in heaven.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "men's hearts",
+            "him",
+            "thither"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Christ's death has the power to draw souls to him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the death of Christ",
+            "souls",
+            "him"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "We have heard from the gospel what exalts free grace.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "We",
+            "the gospel",
+            "that which exalts free grace"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "We have also heard from the gospel what commands us to do our duty.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "we",
+            "the gospel",
+            "that which enjoins duty"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "We must wholeheartedly embrace both teachings.",
+          "modality": "exhortation",
+          "strength": "must from the heart",
+          "referents": [
+            "we",
+            "both"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "We must not separate the two teachings.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "them"
+          ],
+          "sentences": [
+            10
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1000,8 +1346,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "7ea8e00eaa9cb85c23cca112d6a1725ac1465e5209754ea1b94bb98303582d67",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "da78129c380f7d754008217e5ea69ed5d3dbb78145663d9dc6806cebb39006ba",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1012,11 +1368,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:28:37.818Z"
   }

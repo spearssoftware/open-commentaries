@@ -1,0 +1,32 @@
+{
+  "item": "question_to_statement--John.21.15-John.21.19",
+  "verifier": "gpt",
+  "type": "question_to_statement",
+  "packet_hash": "6bfdfd1d7920925703508d706492cde5bfd3d3739b7bd956ae9eab259212c669",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 4,
+      "detail": "“more than others did” resolves the original’s ambiguous comparison by specifying that others loved Jesus."
+    },
+    {
+      "type": "weakened",
+      "idea": 10,
+      "detail": "“it is right for us to ask” weakens the obligation expressed by “it behoves us.” “Persevering prayer” also changes the original’s “preserving prayer.”"
+    },
+    {
+      "type": "form_changed",
+      "idea": 13,
+      "detail": "“for our chief purpose is this, to die to the Lord, at the word of the Lord” turns Henry’s rhetorical question into a declarative assertion."
+    },
+    {
+      "type": "added",
+      "detail": "“more than others did” specifies that the comparison concerns how much others loved Jesus, resolving a comparison Henry left implicit."
+    },
+    {
+      "type": "added",
+      "detail": "“persevering prayer” introduces persistence in prayer in place of the original’s “preserving prayer.”"
+    }
+  ]
+}

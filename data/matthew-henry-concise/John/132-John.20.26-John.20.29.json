@@ -395,6 +395,266 @@
         "first day of the week",
         "My Lord and my God."
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "1d4fe152642df6a0bd031eaa813fe685445a64b5b1edef562bd02d7f08bca4b9",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "It was ordained from the beginning that one day in seven should be observed religiously.",
+          "modality": "assertion",
+          "strength": "from the beginning",
+          "referents": [
+            "one day in seven"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ met his disciples in a religious assembly on the first day of the week more than once.",
+          "modality": "assertion",
+          "strength": "once and again",
+          "referents": [
+            "Christ",
+            "that day",
+            "his disciples",
+            "a religious assembly"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "These meetings indicated that in the Messiah’s kingdom the first day of the week should be the solemn day of worship.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the kingdom of the Messiah",
+            "the first day of the week",
+            "that solemn day",
+            "Christ",
+            "his disciples"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The religious observance of that day has been passed down to us through every age of the church.",
+          "modality": "assertion",
+          "strength": "every age of the church",
+          "referents": [
+            "The religious observance of that day",
+            "us",
+            "the church"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The Lord Jesus knows every unbelieving word we speak.",
+          "modality": "assertion",
+          "strength": "not an unbelieving word in our tongues, nor thought in our minds, but",
+          "referents": [
+            "an unbelieving word",
+            "our tongues",
+            "the Lord Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The Lord Jesus knows every unbelieving thought in our minds.",
+          "modality": "assertion",
+          "strength": "not an unbelieving word in our tongues, nor thought in our minds, but",
+          "referents": [
+            "thought",
+            "our minds",
+            "the Lord Jesus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He was willing to accommodate himself even to Thomas rather than leave him in his unbelief.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "he",
+            "himself",
+            "Thomas",
+            "him",
+            "his unbelief"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "We ought to bear with the weak in the same way.",
+          "modality": "exhortation",
+          "strength": "ought",
+          "referents": [
+            "We",
+            "the weak"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "This warning is addressed to everyone.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "This warning",
+            "all"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "If we lack faith, we are without Christ.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "Christless"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "If we lack faith, we are without grace.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "graceless"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "If we lack faith, we are without hope.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "hopeless"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "If we lack faith, we are without joy.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "joyless"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Thomas was ashamed of his unbelief.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Thomas",
+            "his unbelief"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Thomas cried out, “My Lord and my God.”",
+          "modality": "assertion",
+          "strength": "cried out",
+          "referents": [
+            "Thomas",
+            "My Lord",
+            "my God"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He spoke with affection, like someone taking hold of Christ with all his might.",
+          "modality": "assertion",
+          "strength": "with all his might",
+          "referents": [
+            "He",
+            "one",
+            "Christ",
+            "his"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "The Lord Jesus will graciously accept sound and sincere believers even though they are slow and weak.",
+          "modality": "promise",
+          "strength": "though slow and weak, shall be graciously accepted",
+          "referents": [
+            "Sound and sincere believers",
+            "the Lord Jesus"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Those who read and hear the gospel have a duty to believe.",
+          "modality": "exhortation",
+          "strength": "duty",
+          "referents": [
+            "those who read and hear the gospel"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Those who read and hear the gospel have a duty to embrace Christ’s teaching.",
+          "modality": "exhortation",
+          "strength": "duty",
+          "referents": [
+            "those who read and hear the gospel",
+            "the doctrine of Christ"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Those who read and hear the gospel have a duty to embrace the testimony about him.",
+          "modality": "exhortation",
+          "strength": "duty",
+          "referents": [
+            "those who read and hear the gospel",
+            "that record concerning him"
+          ],
+          "sentences": [
+            10
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -810,9 +1070,35 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "weakened",
+      "idea": 12,
+      "detail": "“He spoke with feeling” leaves the emotion unspecified, losing the particular affection Henry attributes to Thomas.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "459a4f235be4e7053e4839d1c343d05f4dda90c21d873c6052e84a6f008bb27a",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "weakened",
+          "idea": 12,
+          "detail": "“He spoke with feeling” leaves the emotion unspecified, losing the particular affection Henry attributes to Thomas.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "263486e3184a541a8b657d1ca9903f50da1c43e44ea3a29e5baacb2462ba7d26",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -823,11 +1109,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T16:21:00.705Z"
   }

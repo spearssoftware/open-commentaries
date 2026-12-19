@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.20.1-John.20.10",
+  "verifier": "gpt",
+  "type": "flipped_negation_scope",
+  "packet_hash": "72fb38697e743c4654a1dc58bdc87a71e2555db6614033ce4a823005c28b35de",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 1,
+      "detail": "“It would have been clear that his giving it was not accepted as satisfaction” moves the negation from the evidence of acceptance to acceptance itself. Henry says acceptance would not have been apparent, leaving its actual status open."
+    },
+    {
+      "type": "added",
+      "detail": "“It would have been clear that his giving it was not accepted as satisfaction” introduces the claim that failure to take his life back would have demonstrated rejection of his sacrifice."
+    }
+  ]
+}

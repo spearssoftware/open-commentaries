@@ -893,6 +893,640 @@
         "show things to come",
         "begun a good work"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "ec74380a2fd9dc7faef1508f8662bc56f9cf662af8fae6f49410641f2cc81755",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ had to go away for the Comforter to come.",
+          "modality": "assertion",
+          "strength": "necessary",
+          "referents": [
+            "Christ's departure",
+            "the Comforter's coming"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The sending of the Spirit was to be the result of Christ's death.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Sending the Spirit",
+            "Christ's death"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ's death was his going away.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's death",
+            "his going away"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He could be bodily present in only one place at a time.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "His bodily presence"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "His Spirit is everywhere, in every place at all times.",
+          "modality": "assertion",
+          "strength": "every where, in all places, at all times",
+          "referents": [
+            "his Spirit"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "His Spirit is present wherever two or three gather in his name.",
+          "modality": "assertion",
+          "strength": "wherever",
+          "referents": [
+            "his Spirit",
+            "two or three",
+            "his name"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Notice here that the Spirit's first task is to reprove, or convince.",
+          "modality": "exhortation",
+          "strength": "first",
+          "referents": [
+            "the office of the Spirit"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The work of convincing belongs to the Spirit.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Convincing work",
+            "the Spirit's work"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He alone can convince effectively.",
+          "modality": "assertion",
+          "strength": "effectually, and none but he",
+          "referents": [
+            "he",
+            "it"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The Holy Spirit's method is to convince first and then to comfort.",
+          "modality": "assertion",
+          "strength": "first to convince, and then to comfort",
+          "referents": [
+            "the Holy Spirit"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The Spirit will convince the world of sin, going beyond merely telling them about it.",
+          "modality": "promise",
+          "strength": "shall",
+          "referents": [
+            "The Spirit",
+            "the world",
+            "sin",
+            "them",
+            "it"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "The Spirit convinces people of the fact of sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Spirit",
+            "the fact of sin"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The Spirit convinces people of the wrongfulness of sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Spirit",
+            "the fault of sin"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The Spirit convinces people of the foolishness of sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Spirit",
+            "the folly of sin"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The Spirit convinces people of the filth of sin, by which we have become hateful to God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Spirit",
+            "the filth of sin",
+            "it",
+            "we",
+            "God"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The Spirit convinces people that corrupt nature is the source of sin.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Spirit",
+            "the fountain of sin",
+            "the corrupt nature"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Finally, the Spirit convinces people of the outcome of sin, that it ends in death.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Spirit",
+            "the fruit of sin",
+            "the end thereof",
+            "death"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The Holy Spirit proves that the whole world is guilty before God.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "The Holy Spirit",
+            "all the world",
+            "God"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He convinces the world of righteousness by convincing them that Jesus of Nazareth was Christ the righteous.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the world",
+            "righteousness",
+            "Jesus of Nazareth",
+            "Christ the righteous"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He also convinces the world of Christ's righteousness, given to us for justification and salvation.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the world",
+            "Christ's righteousness",
+            "us",
+            "justification and salvation"
+          ],
+          "sentences": [
+            9,
+            10
+          ]
+        },
+        {
+          "text": "He will show them where to obtain this righteousness.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "He",
+            "them",
+            "it"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He will show them how they may be accepted as righteous in God's sight.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "He",
+            "them",
+            "they",
+            "God's sight"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Christ's ascension proves that the ransom was accepted.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's ascension",
+            "the ransom"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Christ's ascension proves that the righteousness through which believers were to be justified was complete.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's ascension",
+            "the righteousness",
+            "believers"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He convinces the world of judgment because the prince of this world has been judged.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the world",
+            "judgment",
+            "the prince of this world"
+          ],
+          "sentences": [
+            9,
+            13
+          ]
+        },
+        {
+          "text": "The one whose power is to be broken caused all the trouble.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "his",
+            "who",
+            "all the mischief"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "All will be well when his power is broken.",
+          "modality": "conditional",
+          "strength": "All will be well",
+          "referents": [
+            "All",
+            "his power"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Christ subdues Satan.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Satan",
+            "Christ"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "This gives us confidence.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "this",
+            "us"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "We have this confidence because no other power can stand against him.",
+          "modality": "assertion",
+          "strength": "no other power",
+          "referents": [
+            "us",
+            "no other power",
+            "him"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "He also convinces the world of the day of judgment.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the world",
+            "the day of judgment"
+          ],
+          "sentences": [
+            9,
+            16
+          ]
+        },
+        {
+          "text": "The Spirit's coming would benefit the disciples more than words can express.",
+          "modality": "assertion",
+          "strength": "unspeakable",
+          "referents": [
+            "The coming of the Spirit",
+            "the disciples"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "The Holy Spirit is our guide.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Holy Spirit",
+            "our Guide"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "He shows us the way.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The Holy Spirit",
+            "us",
+            "the way"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "He also goes with us, continually helping and influencing us.",
+          "modality": "assertion",
+          "strength": "continued",
+          "referents": [
+            "The Holy Spirit",
+            "us",
+            "continued aids and influences"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "Being led into a truth goes beyond merely knowing it or having an idea of it in our heads.",
+          "modality": "assertion",
+          "strength": "more than barely",
+          "referents": [
+            "a truth",
+            "it",
+            "our heads"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "Being led into a truth also means tasting and enjoying it and feeling its power in our hearts.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "a truth",
+            "the relish, and savour, and power of it",
+            "our hearts"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "He will teach all truth.",
+          "modality": "promise",
+          "strength": "shall teach all truth",
+          "referents": [
+            "He",
+            "all truth"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "He will hold back nothing beneficial.",
+          "modality": "promise",
+          "strength": "nothing profitable",
+          "referents": [
+            "He",
+            "nothing profitable"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "He will show what is to come.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "he",
+            "things to come"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "All the Spirit's gifts and graces were meant to glorify Christ.",
+          "modality": "assertion",
+          "strength": "All",
+          "referents": [
+            "All the gifts and graces of the Spirit",
+            "Christ"
+          ],
+          "sentences": [
+            21
+          ]
+        },
+        {
+          "text": "All the apostles' preaching under the Spirit's influence was meant to glorify Christ.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "all the preaching",
+            "the apostles",
+            "the Spirit",
+            "Christ"
+          ],
+          "sentences": [
+            21
+          ]
+        },
+        {
+          "text": "All the apostles' writing under the Spirit's influence was meant to glorify Christ.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "all the writing of the apostles",
+            "the Spirit",
+            "Christ"
+          ],
+          "sentences": [
+            21
+          ]
+        },
+        {
+          "text": "All the tongues and miracles were meant to glorify Christ.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "all the tongues, and miracles",
+            "Christ"
+          ],
+          "sentences": [
+            21
+          ]
+        },
+        {
+          "text": "Everyone ought to ask whether the Holy Spirit has begun a good work in their heart.",
+          "modality": "exhortation",
+          "strength": "It behoves every one",
+          "referents": [
+            "every one",
+            "the Holy Spirit",
+            "a good work",
+            "his heart"
+          ],
+          "sentences": [
+            22
+          ]
+        },
+        {
+          "text": "Unless we clearly see our guilt and danger, we will never understand the value of Christ's salvation.",
+          "modality": "conditional",
+          "strength": "never shall",
+          "referents": [
+            "our guilt and danger",
+            "we",
+            "the value of Christ's salvation"
+          ],
+          "sentences": [
+            23
+          ]
+        },
+        {
+          "text": "When we are brought to know ourselves rightly, we begin to see the Redeemer's value.",
+          "modality": "conditional",
+          "strength": "begin",
+          "referents": [
+            "ourselves",
+            "we",
+            "the value of the Redeemer"
+          ],
+          "sentences": [
+            23
+          ]
+        },
+        {
+          "text": "If we prayed more for the Holy Spirit and depended more on him, we would have a fuller view of the Redeemer.",
+          "modality": "conditional",
+          "strength": "fuller",
+          "referents": [
+            "We",
+            "the Redeemer",
+            "the Holy Spirit"
+          ],
+          "sentences": [
+            24
+          ]
+        },
+        {
+          "text": "If we prayed more for the Holy Spirit and depended more on him, our affection for the Redeemer would be livelier.",
+          "modality": "conditional",
+          "strength": "more lively",
+          "referents": [
+            "We",
+            "him",
+            "the Holy Spirit"
+          ],
+          "sentences": [
+            24
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1797,9 +2431,49 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "weakened",
+      "idea": 29,
+      "detail": "“It is right for everyone to ask” expresses the propriety of asking but weakens the personal obligation conveyed by “It behoves every one.”",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "changed",
+      "idea": 32,
+      "detail": "“Livelier desires toward him” narrows “more lively affections to him” to desire, losing the broader emotional attachment Henry describes.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "84addfb234d88ce50b6965ec8857ca67735c8e692ad95b075663c14c06a8c4b8",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "weakened",
+          "idea": 29,
+          "detail": "“It is right for everyone to ask” expresses the propriety of asking but weakens the personal obligation conveyed by “It behoves every one.”",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "changed",
+          "idea": 32,
+          "detail": "“Livelier desires toward him” narrows “more lively affections to him” to desire, losing the broader emotional attachment Henry describes.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "eec812ebcc858df8b6b9b6cb69fe2b82e0e034795ce085294ebb97ca74f15ca0",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1810,11 +2484,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:31:36.441Z"
   }

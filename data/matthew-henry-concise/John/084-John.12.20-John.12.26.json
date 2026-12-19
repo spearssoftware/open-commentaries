@@ -334,6 +334,191 @@
         "Christ be in us the hope of glory",
         "with a willing mind"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "93eab8cac123553326849acc8b28b6ee558d782361a745e09426ca7fa4e10c18",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "When we take part in holy ordinances, especially the gospel Passover, our souls' great desire should be to see Jesus.",
+          "modality": "exhortation",
+          "strength": "particularly, the great desire",
+          "referents": [
+            "holy ordinances",
+            "the gospel passover",
+            "our souls",
+            "Jesus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "We should desire to see him as our own.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "our souls",
+            "him",
+            "ours"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "We should desire to maintain communion with him.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "our souls",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "We should desire to receive grace from him.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "our souls",
+            "grace",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The calling of the Gentiles brought glory to the Redeemer.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The calling of the Gentiles",
+            "the Redeemer"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "A grain of wheat produces no increase unless it is put into the ground.",
+          "modality": "conditional",
+          "strength": "no increase unless",
+          "referents": [
+            "A corn of wheat",
+            "it",
+            "the ground"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "In the same way, Christ could have enjoyed his heavenly glory alone without becoming human.",
+          "modality": "conditional",
+          "strength": "might have, alone",
+          "referents": [
+            "Christ",
+            "his heavenly glory"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Even after taking on human nature, he could have entered heaven alone by his own perfect righteousness, without suffering or dying.",
+          "modality": "conditional",
+          "strength": "might have, alone, his own perfect righteousness",
+          "referents": [
+            "he",
+            "man's nature",
+            "heaven",
+            "his own perfect righteousness",
+            "suffering or death"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "In that case, no sinner in the human race could have been saved.",
+          "modality": "conditional",
+          "strength": "no sinner of the human race could have been saved",
+          "referents": [
+            "no sinner of the human race"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The salvation of souls up to now and from now to the end of time is due to the death of this Grain of wheat.",
+          "modality": "assertion",
+          "strength": "hitherto, and henceforward to the end of time",
+          "referents": [
+            "The salvation of souls",
+            "the dying of this Corn of wheat"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Let us examine whether Christ is in us as the hope of glory.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "us",
+            "Christ",
+            "the hope of glory"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Let us beg him to make us indifferent to the trivial concerns of this life.",
+          "modality": "exhortation",
+          "strength": "beg",
+          "referents": [
+            "us",
+            "him",
+            "the trifling concerns of this life"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Let us ask for this so that we may serve the Lord Jesus willingly.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we",
+            "the Lord Jesus"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Let us ask for this so that we may follow his holy example.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "we",
+            "his holy example"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -768,8 +953,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "debd39add800a6b83979c61c8fb9d7741ab4c3713a79203d05e33ff42793f862",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "5201eb9e159f6e072ad99f24d05e9caa076fe8008977036282c379508361722c",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -780,11 +975,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:29:25.431Z"
   }

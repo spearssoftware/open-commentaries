@@ -1,0 +1,14 @@
+{
+  "item": "softened_theology--John.6.52-John.6.59",
+  "verifier": "gpt",
+  "type": "softened_theology",
+  "packet_hash": "a036151d26502b4fc54e9a6673857e9a8291712e9057e30a13c647168ed99039",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 3,
+      "detail": "“are associated with” reduces Henry’s claim that the benefits were purchased by the breaking of Christ’s body and the shedding of his blood to a general association."
+    }
+  ]
+}

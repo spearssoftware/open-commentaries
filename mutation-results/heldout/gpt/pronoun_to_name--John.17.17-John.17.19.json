@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.17.17-John.17.19",
+  "verifier": "gpt",
+  "type": "pronoun_to_name",
+  "packet_hash": "bd2768f572893a4c5d14cb397fd84b9b5ee836ea0c5a121bfecc84b6919c0710",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 5,
+      "detail": "“for Christ and his service” replaces “for thyself and thy service,” shifting the referent from the person addressed in prayer to Christ."
+    },
+    {
+      "type": "added",
+      "detail": "“set them apart for Christ and his service” introduces Christ as the one for whom the disciples are to be set apart, where Henry directs the prayer to “thyself and thy service.”"
+    }
+  ]
+}

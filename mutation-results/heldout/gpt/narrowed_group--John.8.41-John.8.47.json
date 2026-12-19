@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.8.41-John.8.47",
+  "verifier": "gpt",
+  "type": "narrowed_group",
+  "packet_hash": "104802078456508e398818500261169440600f5a1d77136dc0291278f1524a1d",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 7,
+      "detail": "“Lying teachers resemble and obey him” narrows Henry’s “liars” to teachers who lie."
+    },
+    {
+      "type": "added",
+      "detail": "“Lying teachers” introduces teachers as a specific group that Henry does not identify."
+    }
+  ]
+}

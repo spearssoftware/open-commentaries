@@ -617,6 +617,343 @@
         "I will come to you",
         "faith worketh by love"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "cf487995b1ff8bcd532b06158af8a129d590300c1d2186f20e23c561702706a3",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ promises to continue caring for his disciples.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his disciples"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "I will leave you.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "I",
+            "you"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "I will not leave you fatherless like orphans.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "I",
+            "you"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "I leave you the comfort of my promise to come to you.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "I",
+            "you",
+            "this comfort"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "I will come to you soon at my resurrection.",
+          "modality": "promise",
+          "strength": "speedily",
+          "referents": [
+            "I",
+            "you",
+            "my resurrection"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "I will come to you daily in my Spirit, in signs of his love and visits of his grace.",
+          "modality": "promise",
+          "strength": "daily",
+          "referents": [
+            "I",
+            "you",
+            "my Spirit",
+            "the tokens of his love",
+            "visits of his grace"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "I will certainly come at the end of time.",
+          "modality": "promise",
+          "strength": "certainly",
+          "referents": [
+            "I",
+            "the end of time"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Only those who see Christ through faith will see him forever.",
+          "modality": "assertion",
+          "strength": "only; for ever",
+          "referents": [
+            "Those",
+            "Christ",
+            "him"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The world will not see him again until his second coming.",
+          "modality": "assertion",
+          "strength": "no more till his second coming",
+          "referents": [
+            "the world",
+            "him",
+            "his second coming"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "His disciples have fellowship with him in his absence.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his disciples",
+            "him",
+            "his absence"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "These mysteries will be fully known in heaven.",
+          "modality": "assertion",
+          "strength": "fully",
+          "referents": [
+            "These mysteries",
+            "heaven"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "It is a further act of grace that they should know it.",
+          "modality": "assertion",
+          "strength": "further",
+          "referents": [
+            "they",
+            "it"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "It is a further act of grace that they should have the comfort of it.",
+          "modality": "assertion",
+          "strength": "further",
+          "referents": [
+            "they",
+            "the comfort of it"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Since we have Christ's commands, we must keep them.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "Christ's commands",
+            "them"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Since we have them in our minds, we must keep them in our hearts and in the way we live.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "them",
+            "our heads",
+            "our hearts and lives"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Obedience to Christ's laws is the surest evidence of our love for Christ.",
+          "modality": "assertion",
+          "strength": "surest",
+          "referents": [
+            "our love to Christ",
+            "obedience to the laws of Christ"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "All believers are given spiritual signs of Christ and his love.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "spiritual tokens of Christ and his love",
+            "all believers"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Where there is sincere love for Christ in the heart, there will be obedience.",
+          "modality": "conditional",
+          "strength": "sincere",
+          "referents": [
+            "sincere love to Christ",
+            "the heart",
+            "obedience"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Love will direct and compel us.",
+          "modality": "assertion",
+          "strength": "commanding, constraining",
+          "referents": [
+            "Love"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Where there is love, gratitude leads people to do their duty.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "love",
+            "duty",
+            "a principle of gratitude"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "God will love obedient believers.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "God",
+            "obedient believers"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "He will take pleasure in loving them.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "He will rest in his love for them.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "he",
+            "them"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "He will make his home with them.",
+          "modality": "promise",
+          "strength": "none",
+          "referents": [
+            "He",
+            "them",
+            "his home"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "These privileges belong only to those whose faith works through love and whose love for Jesus leads them to keep his commandments.",
+          "modality": "assertion",
+          "strength": "confined to",
+          "referents": [
+            "These privileges",
+            "those",
+            "faith",
+            "love to Jesus",
+            "them",
+            "his commandments"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Such people share in the Holy Spirit's grace that makes them new.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Such",
+            "the Holy Spirit's new-creating grace"
+          ],
+          "sentences": [
+            17
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1251,9 +1588,35 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "changed",
+      "idea": 20,
+      "detail": "“As in his home” changes Henry's “as his home.” Henry presents them as his home, while the modern wording compares his being with them to being in his home.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "7cac6627ebb99959df0069c6f68e7d1cc848a446a000134a767f5b331409be44",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "changed",
+          "idea": 20,
+          "detail": "“As in his home” changes Henry's “as his home.” Henry presents them as his home, while the modern wording compares his being with them to being in his home.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "023beccff5139d197681a88bb473034861be9d3ca1942ae0aff8f5c1cdb6b4c7",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1264,11 +1627,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T05:01:58.338Z"
   }

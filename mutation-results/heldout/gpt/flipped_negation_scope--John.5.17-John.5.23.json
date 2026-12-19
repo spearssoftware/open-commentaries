@@ -1,0 +1,14 @@
+{
+  "item": "flipped_negation_scope--John.5.17-John.5.23",
+  "verifier": "gpt",
+  "type": "flipped_negation_scope",
+  "packet_hash": "30d4cddc95e4d60dede77d4122fe9561af2a678907958c7176541f7bd6f48a07",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 8,
+      "detail": "“not every one who fails to honour the Son in this way ... honours the Father who sent him” moves the negation to “every one.” Henry says that none of those who fail to honour the Son in this way honour the Father. The modern wording leaves open the possibility that some do."
+    }
+  ]
+}

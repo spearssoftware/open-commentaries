@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.14.18-John.14.24",
+  "verifier": "gpt",
+  "type": "dropped_idea",
+  "packet_hash": "e18cb331dade02332bb6f81b723081b243f578ba01c511596cdafa0595a65dd6",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 18,
+      "detail": "The modern text ends the thought at \"Love will be a commanding, constraining principle.\" It omits the conditional claim that where love is, duty follows from gratitude."
+    }
+  ]
+}

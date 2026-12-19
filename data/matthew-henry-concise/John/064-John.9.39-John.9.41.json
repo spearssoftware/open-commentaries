@@ -279,6 +279,148 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "29fdaf4c5cd9612bd8ea4187413a2717c286dd6ce9d564a313bc582e5bbead2d",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ came into the world to give sight to those who were spiritually blind.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "those who were spiritually blind"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Christ also came so that those who see might be made blind.",
+          "modality": "assertion",
+          "strength": "might",
+          "referents": [
+            "Christ",
+            "those who see"
+          ],
+          "sentences": [
+            0,
+            1
+          ]
+        },
+        {
+          "text": "Those who think highly of their own wisdom might be shut up in ignorance.",
+          "modality": "assertion",
+          "strength": "high",
+          "referents": [
+            "those who have a high conceit of their own wisdom"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Those who did not know God through worldly wisdom thought the preaching of the cross was foolishness.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The preaching of the cross",
+            "such as by carnal wisdom knew not God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Nothing strengthens people's corrupt hearts against conviction by the word more than the high opinion others have of them.",
+          "modality": "assertion",
+          "strength": "Nothing ... more than",
+          "referents": [
+            "men's corrupt hearts",
+            "the convictions of the word",
+            "the high opinion which others have of them"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "It is as if everyone who won human applause were sure to gain God's acceptance.",
+          "modality": "assertion",
+          "strength": "as if all ... must",
+          "referents": [
+            "all that gained applause with men",
+            "God"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ silenced them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "them"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "The sin of those who are conceited and confident in themselves remains.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the sin of the self-conceited and self-confident"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They reject the gospel of grace.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "the gospel of grace"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Because they reject the gospel of grace, the guilt of their sin remains unforgiven.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "the gospel of grace",
+            "the guilt of their sin"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Because they reject the gospel of grace, the power of their sin remains unbroken.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "the gospel of grace",
+            "the power of their sin"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -614,8 +756,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "c71c9ed13217c163a58d6cedb21b3c796fba4a0edf592b3c21821e6dd85e588f",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "46ee2cf1c57c9d5f43d5c80cb072c11107bd5ab7d2769303217bb1141e336c6e",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -626,11 +778,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:57:04.469Z"
   }

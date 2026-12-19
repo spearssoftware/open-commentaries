@@ -292,6 +292,198 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "1b0518cf38ddfe380dc3efc27ced79c19af5443abf4dc8e3b5bedf4b9d7f5e67",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Satan urges people to excesses by which they kill themselves and others.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Satan",
+            "men",
+            "excesses",
+            "they",
+            "themselves",
+            "others"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "What Satan puts into the mind tends to ruin people's souls.",
+          "modality": "assertion",
+          "strength": "tends to",
+          "referents": [
+            "he",
+            "the mind",
+            "men's souls"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He is the great promoter of every kind of falsehood.",
+          "modality": "assertion",
+          "strength": "great, of every kind",
+          "referents": [
+            "He",
+            "falsehood of every kind"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He is a liar.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "In all his temptations he calls evil good and good evil.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "his temptations",
+            "his",
+            "evil",
+            "good"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "In all his temptations he promises freedom in sin.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "his temptations",
+            "his",
+            "freedom in sin"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He is the source of all lies.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "He",
+            "all lies"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Liars resemble him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "liars",
+            "whom"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Liars obey him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "liars",
+            "whom"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "All liars will share his fate forever.",
+          "modality": "warning",
+          "strength": "all, shall, for ever",
+          "referents": [
+            "all liars",
+            "whom",
+            "their portion"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The desires especially characteristic of the devil are spiritual wickedness, sinful desires of the mind, corrupt reasoning, pride and envy, anger and malice, hostility to good, and tempting others to do evil.",
+          "modality": "assertion",
+          "strength": "special",
+          "referents": [
+            "The special lusts of the devil",
+            "spiritual wickedness",
+            "the lusts of the mind",
+            "corrupt reasonings",
+            "pride and envy",
+            "wrath and malice",
+            "enmity to good",
+            "enticing others to evil"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Understand the truth here to mean God's revealed will concerning the salvation of people through Jesus Christ.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the truth",
+            "the revealed will of God",
+            "the salvation of men",
+            "Jesus Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "This was the truth Christ was preaching at the time.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the truth",
+            "Christ"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The Jews opposed this truth.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Jews",
+            "which"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -627,8 +819,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "1a1a29016febd955933896f0114795dbad1f233632ba4dafda6d05c6d5616cd8",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "dd997cb2f2c20d3eab4bb2eb1a2c36bb481d9f93a59390cf01d8f491f9644dc4",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [
@@ -641,11 +843,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:40:01.838Z"
   }

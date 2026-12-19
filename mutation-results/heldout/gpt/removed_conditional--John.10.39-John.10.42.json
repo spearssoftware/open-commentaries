@@ -1,0 +1,22 @@
+{
+  "item": "removed_conditional--John.10.39-John.10.42",
+  "verifier": "gpt",
+  "type": "removed_conditional",
+  "packet_hash": "d5cd157b8ab08cbe9931c0c6956d623249421198c79b368115bfe6d5319227ba",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 9,
+      "detail": "“We know Christ by faith in our hearts, and we find” replaces the conditional “When we know” with two unconditional assertions."
+    },
+    {
+      "type": "added",
+      "detail": "“We know Christ by faith in our hearts” asserts that we already meet the original condition."
+    },
+    {
+      "type": "added",
+      "detail": "“and we find that all the Scripture says of him is true” asserts the result unconditionally."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.10.1-John.10.5",
+  "verifier": "gpt",
+  "type": "pronoun_to_name",
+  "packet_hash": "32a6544fdd292e4377efdaf95b30cf3e5689766a9c3f0cae761891765b5e8823",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 10,
+      "detail": "“before the sheep” resolves Henry’s “before them” to the sheep, excluding the possible reference to ministers."
+    },
+    {
+      "type": "added",
+      "detail": "“before the sheep” explicitly identifies the sheep as the recipients of the open door, where Henry leaves the referent as “them.”"
+    }
+  ]
+}

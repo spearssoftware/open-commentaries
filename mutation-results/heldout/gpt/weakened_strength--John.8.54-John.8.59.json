@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.8.54-John.8.59",
+  "verifier": "gpt",
+  "type": "weakened_strength",
+  "packet_hash": "f862fd74494b37e9adb69e6af0caf49f64e7484be6d7d1dad1f8ff5d09b4d786",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 4,
+      "detail": "“Most who rightly know anything of Christ” replaces Henry’s universal “All” with a majority, allowing exceptions."
+    }
+  ]
+}

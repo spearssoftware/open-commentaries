@@ -266,6 +266,169 @@
       "quote_spans": [
         "works meet for repentance"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "9a22ead145994ecd6863909edf0f7b6f66ba66953f8e3281cd844b255da1f653",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Our Lord declared his authority as the Messiah.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "his authority",
+            "the Messiah"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Our Lord declared his character as the Messiah.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "his character",
+            "the Messiah"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The time had come for the dead to hear his voice as the Son of God and live.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The time",
+            "the dead",
+            "his voice",
+            "the Son of God"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Our Lord refers first to his raising those who were dead in sin to a new life by the power of the Spirit.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "his",
+            "those who were dead in sin",
+            "newness of life",
+            "the power of the Spirit"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Our Lord then refers to his raising the dead in their graves.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "his",
+            "the dead in their graves"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Only someone who has all knowledge and almighty power can serve as Judge of all people.",
+          "modality": "assertion",
+          "strength": "only, all, almighty",
+          "referents": [
+            "The office of Judge of all men",
+            "one who has all knowledge, and almighty power"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "May we believe His testimony.",
+          "modality": "prayer",
+          "strength": "May",
+          "referents": [
+            "we",
+            "His testimony"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If we believe His testimony, our faith and hope will be in God.",
+          "modality": "conditional",
+          "strength": "will",
+          "referents": [
+            "we",
+            "His testimony",
+            "our faith and hope",
+            "God"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If we believe His testimony, we will not be condemned.",
+          "modality": "conditional",
+          "strength": "shall not",
+          "referents": [
+            "we",
+            "His testimony",
+            "condemnation"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "May His voice reach the hearts of those dead in sin.",
+          "modality": "prayer",
+          "strength": "may",
+          "referents": [
+            "His voice",
+            "the hearts of those dead in sin"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "May they do deeds fitting for repentance.",
+          "modality": "prayer",
+          "strength": "may",
+          "referents": [
+            "they",
+            "works meet for repentance"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "May they prepare for the solemn day.",
+          "modality": "prayer",
+          "strength": "may",
+          "referents": [
+            "they",
+            "the solemn day"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -585,8 +748,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "ab23d6fce2663d084a4e62a0318b72640b6db006b17d11bed813268e9a324cb5",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "17d08db0a41ca60a0d08ba75208ab8307a37b4ecf81ec44ac8628d94abe6285b",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -597,11 +770,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:09:58.962Z"
   }

@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.9.1-John.9.7",
+  "verifier": "gpt",
+  "type": "flipped_negation_scope",
+  "packet_hash": "79cadfbc54125d8e746b705476adbabeb7a754ec98910d52157103f6e46a7fde",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 7,
+      "detail": "“never to be regarded as special punishments for sin” replaces “not always” with an absolute prohibition, excluding cases Henry leaves open."
+    },
+    {
+      "type": "added",
+      "detail": "“they are never to be regarded as special punishments for sin” introduces a categorical prohibition that Henry's “not always” does not establish."
+    }
+  ]
+}

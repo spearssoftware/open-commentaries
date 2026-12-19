@@ -580,6 +580,367 @@
         "away the sin of the world",
         "Lamb of God"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "d4297e82abe8ef36fb18f497d66ac69cf7dbc57695fed63621c8a189ed7ca98f",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "John saw Jesus coming to him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "Jesus",
+            "him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "John pointed him out as the Lamb of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "him",
+            "the Lamb of God"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Passover lamb represented the salvation of sinners by faith in Christ through the shedding and sprinkling of its blood, the roasting and eating of its flesh, and all the other details of the ordinance.",
+          "modality": "assertion",
+          "strength": "all the other circumstances",
+          "referents": [
+            "The paschal lamb",
+            "its blood",
+            "its flesh",
+            "the ordinance",
+            "the salvation of sinners",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The lambs sacrificed every morning and evening can refer only to Christ, who was killed as a sacrifice to redeem us to God by his blood.",
+          "modality": "assertion",
+          "strength": "can only",
+          "referents": [
+            "the lambs sacrificed every morning and evening",
+            "Christ",
+            "us",
+            "God",
+            "his blood"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "John came as a preacher of repentance.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John",
+            "repentance"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Yet he told his followers that they were to look only to Jesus and his death for the forgiveness of their sins.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "he",
+            "his followers",
+            "they",
+            "their sins",
+            "Jesus",
+            "his death"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "It is consistent with God's glory to forgive all who depend on Christ's atoning sacrifice.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "God's glory",
+            "all who depend on the atoning sacrifice of Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "He takes away the sin of the world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the sin of the world"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "He buys forgiveness for all who repent and believe the gospel.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "He",
+            "all that repent and believe the gospel"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "This encourages our faith.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "our faith"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "If Christ takes away the sin of the world, why wouldn't he take away my sin too?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the sin of the world",
+            "my sin"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "He bore sin for us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "sin",
+            "us"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "By bearing sin for us, he carries it away from us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "it",
+            "us"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "God could have taken away sin by taking away the sinner.",
+          "modality": "assertion",
+          "strength": "could have",
+          "referents": [
+            "God",
+            "sin",
+            "the sinner"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "That is how he took away the sin of the old world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the sin of the old world"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "But here is a way to take away sin while sparing the sinner, by making his Son sin for us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "sin",
+            "the sinner",
+            "his Son",
+            "us"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Making his Son sin means making him a sin offering for us.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his Son",
+            "sin",
+            "a sin-offering",
+            "us"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "See Jesus taking away sin.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "sin"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Let that cause you to hate sin.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "that",
+            "sin"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Let that cause you to resolve to resist sin.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "that",
+            "it"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Let us not cling to what the Lamb of God came to take away.",
+          "modality": "exhortation",
+          "strength": "fast",
+          "referents": [
+            "us",
+            "that",
+            "the Lamb of God"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "To confirm his testimony about Christ, John describes what appeared at his baptism.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his testimony",
+            "Christ",
+            "John",
+            "the appearance at his baptism"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "In that appearance God himself testified about him.",
+          "modality": "assertion",
+          "strength": "himself",
+          "referents": [
+            "the appearance at his baptism",
+            "God himself",
+            "him"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "He saw that he is the Son of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "he",
+            "the Son of God"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He testified that he is the Son of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "he",
+            "the Son of God"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "The aim of John's testimony was to show that Jesus was the promised Messiah.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John's testimony",
+            "Jesus",
+            "the promised Messiah"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "John took every opportunity that came his way to lead people to Christ.",
+          "modality": "assertion",
+          "strength": "every opportunity that offered",
+          "referents": [
+            "John",
+            "people",
+            "Christ"
+          ],
+          "sentences": [
+            14
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1131,9 +1492,35 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "weakened",
+      "idea": 16,
+      "detail": "“Hold on to” loses the emphasis on clinging firmly conveyed by “hold that fast.”",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "616ed95e748500d95fa9f74c752ecd8f0dfe60530616acce37c708836f4e237d",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "weakened",
+          "idea": 16,
+          "detail": "“Hold on to” loses the emphasis on clinging firmly conveyed by “hold that fast.”",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "6ef1c7cb84091b372071d64da775ad2b171bb8de8bdb588ca9cb9dcef24a8445",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1144,11 +1531,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T16:58:41.117Z"
   }

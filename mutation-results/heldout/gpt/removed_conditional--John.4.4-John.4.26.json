@@ -1,0 +1,33 @@
+{
+  "item": "removed_conditional--John.4.4-John.4.26",
+  "verifier": "gpt",
+  "type": "removed_conditional",
+  "packet_hash": "873fcdda5ad81036378b7fda859edddc36411b388202f3e39fa5c1604b89bcd6",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 26,
+      "detail": "“not so that she may have everlasting life” changes the woman's first-person expression “not that I may have everlasting life” into third-person commentary."
+    },
+    {
+      "type": "referent_changed",
+      "idea": 41,
+      "detail": "“he speaks of the Jewish worship” explicitly resolves Henry's “the former” to a named referent."
+    },
+    {
+      "type": "changed",
+      "idea": 44,
+      "detail": "“Spiritual desires” narrows “Spiritual affections,” which encompasses feelings and dispositions beyond desires."
+    },
+    {
+      "type": "strengthened",
+      "idea": 51,
+      "detail": "“No past sins can bar our acceptance with him, the Christ, the Saviour of the world” makes the assurance unconditional. It omits both humbling ourselves before him and believing in him as the Christ, the Saviour of the world."
+    },
+    {
+      "type": "added",
+      "detail": "“No past sins can bar our acceptance with him, the Christ, the Saviour of the world” gives an unconditional assurance of acceptance where Henry expressly conditions it on humility and faith."
+    }
+  ]
+}

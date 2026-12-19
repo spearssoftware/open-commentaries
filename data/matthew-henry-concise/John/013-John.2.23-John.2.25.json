@@ -302,6 +302,208 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "3ae70cda2f2d7d054b17fd52c90abb9c7f82a10080d6a33a794f6e0a4e193487",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Our Lord knew all people, their nature, dispositions, affections, and intentions.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Our Lord",
+            "all men",
+            "their nature, dispositions, affections, designs"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "We do not know anyone as our Lord did, not even ourselves.",
+          "modality": "assertion",
+          "strength": "not even",
+          "referents": [
+            "we",
+            "any man",
+            "ourselves"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He knows his crafty enemies.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "his crafty enemies"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He knows all their secret plans.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "He",
+            "their secret projects"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He knows his false friends.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "his false friends"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He knows their true character.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "their true characters"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He knows who truly belongs to him.",
+          "modality": "assertion",
+          "strength": "truly",
+          "referents": [
+            "He",
+            "who are truly his"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He knows their uprightness.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "their uprightness"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He knows their weaknesses.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "their weaknesses"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "We know what people do.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "We",
+            "what is done by men"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Christ knows what is in them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "what is in them"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He examines the heart.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the heart"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Beware of a dead faith.",
+          "modality": "warning",
+          "strength": "Beware",
+          "referents": [
+            "a dead faith"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Beware of a profession of faith that is merely a formality.",
+          "modality": "warning",
+          "strength": "Beware",
+          "referents": [
+            "a formal profession"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "People whose profession of faith is worldly and empty are not to be trusted.",
+          "modality": "warning",
+          "strength": "none",
+          "referents": [
+            "carnal, empty professors"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "However people may deceive others or themselves, they cannot deceive God, who searches the heart.",
+          "modality": "assertion",
+          "strength": "however",
+          "referents": [
+            "men",
+            "others",
+            "themselves",
+            "they",
+            "the heart-searching God"
+          ],
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -662,9 +864,35 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "changed",
+      "idea": 1,
+      "detail": "“Desires” narrows “affections,” which also includes feelings and emotional attachments.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "b112774e8f6f8c00433d2eec16baa6e4d512d4b27b67abc9e4835f6a094af4f7",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "changed",
+          "idea": 1,
+          "detail": "“Desires” narrows “affections,” which also includes feelings and emotional attachments.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "a7e92f117dee082a1df3c93adb90d535744f1392bd0d8daae3dafc4c7de82393",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -675,11 +903,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T17:13:08.081Z"
   }

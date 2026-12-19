@@ -1,0 +1,23 @@
+{
+  "item": "added_explanation--John.4.4-John.4.26",
+  "verifier": "gpt",
+  "type": "added_explanation",
+  "packet_hash": "1c19a6fc1df3e80dcee882cbef0b05401a71b720e313de1a636a9256d9892d09",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 41,
+      "detail": "“he speaks of the Jewish worship” explicitly resolves Henry’s “the former” to “the Jewish worship.”"
+    },
+    {
+      "type": "changed",
+      "idea": 44,
+      "detail": "“Spiritual desires” narrows “Spiritual affections” to desires, excluding other feelings and dispositions."
+    },
+    {
+      "type": "added",
+      "detail": "“because the world expects every party to keep its old grudges” adds a general claim about what the world expects and presents it as the reason moderate men are wondered at."
+    }
+  ]
+}

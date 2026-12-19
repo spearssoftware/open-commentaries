@@ -309,6 +309,200 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "907a600e5619dd4a71b53610251c6f3f8c12ea11f6dadeb8894c9d8011cba36a",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Those whom God loves as a Father may disregard the hatred of the whole world.",
+          "modality": "assertion",
+          "strength": "may; all",
+          "referents": [
+            "Those whom God loves as a Father",
+            "the hatred of all the world"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The Father loved Christ.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Father",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ was most worthy of that love.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "Christ",
+            "who"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ loved his disciples as the Father loved him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "his disciples",
+            "the Father",
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His disciples were unworthy of that love.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his disciples",
+            "who"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "All who love the Saviour should continue to love him.",
+          "modality": "exhortation",
+          "strength": "All; should",
+          "referents": [
+            "All that love the Saviour",
+            "their love to him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "They should take every opportunity to show their love for him.",
+          "modality": "exhortation",
+          "strength": "should; all occasions",
+          "referents": [
+            "All that love the Saviour",
+            "it"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The hypocrite's joy lasts only a moment.",
+          "modality": "assertion",
+          "strength": "but for a moment",
+          "referents": [
+            "The joy of the hypocrite"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "The joy of those who remain in Christ's love is a continual feast.",
+          "modality": "assertion",
+          "strength": "continual",
+          "referents": [
+            "the joy of those who abide in Christ's love"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "They are to show their love for him by keeping his commandments.",
+          "modality": "exhortation",
+          "strength": "are to",
+          "referents": [
+            "They",
+            "their love to him",
+            "his commandments"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "If the same power that first poured Christ's love into our hearts did not keep us in that love, we would remain in it only a short time.",
+          "modality": "conditional",
+          "strength": "not long",
+          "referents": [
+            "the same power that first shed abroad the love of Christ's in our hearts",
+            "us",
+            "that love",
+            "we",
+            "it"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Christ's love for us should guide us to love one another.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "Christ's love to us",
+            "us",
+            "each other"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "He speaks as though he is about to give many commands.",
+          "modality": "assertion",
+          "strength": "as about to; many",
+          "referents": [
+            "He",
+            "many things"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Yet the only command he names is to love one another.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "He",
+            "this"
+          ],
+          "sentences": [
+            6,
+            7
+          ]
+        },
+        {
+          "text": "This command includes many duties.",
+          "modality": "assertion",
+          "strength": "many",
+          "referents": [
+            "it",
+            "many duties"
+          ],
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -649,8 +843,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "3d4d0426fe1f12d659a456a1b7b6f2dfb97521f9bfedcc85b49d3de02c34baa2",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "4f88be80ee9248b1ee6e057ba779e535c6d66ce662f25898d2930239dd3a15de",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -661,11 +865,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T05:06:58.061Z"
   }

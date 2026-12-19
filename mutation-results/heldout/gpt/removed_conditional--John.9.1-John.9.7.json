@@ -1,0 +1,18 @@
+{
+  "item": "removed_conditional--John.9.1-John.9.7",
+  "verifier": "gpt",
+  "type": "removed_conditional",
+  "packet_hash": "a44f933ee341f258ae7ac99574767d70a272760c1a2c31ebba9cdda981ba39ae",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 6,
+      "detail": "“And we know and understand Christ because we were first known by him” turns the conditional into an assertion, changes “or” to “and,” and drops the qualification “anything of.”"
+    },
+    {
+      "type": "added",
+      "detail": "“We know and understand Christ” affirmatively claims that we both know and understand Christ. Henry makes any such knowledge or understanding conditional."
+    }
+  ]
+}

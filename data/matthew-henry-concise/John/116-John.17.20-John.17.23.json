@@ -220,6 +220,100 @@
       "quote_spans": [
         "keep the unity of the Spirit in the bond of peace"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "65bb05c4a71910372270e9b7d8e313d43698af57f4a3dc9bd996621c7a26f945",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Our Lord especially prayed that all believers might be like one body under one head, given life by one soul, through their union with Christ and with the Father in him, through the Holy Spirit dwelling in them.",
+          "modality": "prayer",
+          "strength": "especially",
+          "referents": [
+            "Our Lord",
+            "all believers",
+            "one body",
+            "one head",
+            "one soul",
+            "Christ",
+            "the Father",
+            "him",
+            "the Holy Spirit",
+            "them"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The more they argue about lesser things, the more they cast doubt on Christianity.",
+          "modality": "assertion",
+          "strength": "The more ... the more",
+          "referents": [
+            "they",
+            "lesser things",
+            "Christianity"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Let us strive to keep the unity of the Spirit in the bond of peace.",
+          "modality": "exhortation",
+          "strength": "endeavour",
+          "referents": [
+            "us",
+            "the unity of the Spirit",
+            "the bond of peace"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Let us pray that all believers may be more and more united in one mind and one judgment.",
+          "modality": "exhortation",
+          "strength": "more and more",
+          "referents": [
+            "us",
+            "all believers",
+            "one mind",
+            "one judgment"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "In this way we will convince the world of the truth and excellence of our religion.",
+          "modality": "assertion",
+          "strength": "shall",
+          "referents": [
+            "we",
+            "the world",
+            "the truth and excellence of our religion"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "In this way we will enjoy sweeter fellowship with God and his saints.",
+          "modality": "assertion",
+          "strength": "shall ... more sweet",
+          "referents": [
+            "we",
+            "God",
+            "his saints"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -488,8 +582,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "ff5ebcafed8fd8cbe2147f4d51cdc95e16fd3d09005866327c423c5255be97ac",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "f544f66d45a821190340ab57f3932ed0ddc11c0b36a92f23c4ddb12ae4684de8",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -500,11 +604,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T15:47:56.913Z"
   }

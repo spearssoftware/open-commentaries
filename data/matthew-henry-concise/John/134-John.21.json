@@ -126,6 +126,61 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "db0e0f60ac38a3abe176164cb9bbfdee94f471fd16a6c9d1497778dd7308ef57",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ appears to his disciples.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "his disciples"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He speaks with Peter.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His",
+            "Peter"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ makes a statement about John.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's",
+            "John"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The conclusion follows.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The conclusion"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -294,8 +349,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "9c7cfb22fc94c6ff618a224135562a44b26482e6af2f3ef9c1ecc5a12b914f33",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "d7384bdbf3640360155df789e5a4285dfddd75df21dd83a20959ab7defc80e2a",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -306,11 +371,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T16:26:28.739Z"
   }

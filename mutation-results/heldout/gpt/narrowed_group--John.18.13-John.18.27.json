@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.18.13-John.18.27",
+  "verifier": "gpt",
+  "type": "narrowed_group",
+  "packet_hash": "e5b1f74a5c215b8067398209b34bc1f9e307004fdfd3e8753c54db5227bf9457",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 10,
+      "detail": "“the disciples who heard him” narrows “those who heard him” to disciples."
+    },
+    {
+      "type": "added",
+      "detail": "“the disciples who heard him” identifies the hearers to whom he appeals as disciples, a qualification absent from the original."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "item": "pronoun_to_name--John.15.1-John.15.8",
+  "verifier": "gpt",
+  "type": "pronoun_to_name",
+  "packet_hash": "0a453d73293c57fc51682ae09cab25068e541c5d182c2eb2ec49837cefae4064",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 17,
+      "detail": "“Christ has promised these prunings” explicitly identifies the object of the promise where Henry's grammatically ambiguous “which” leaves it unresolved."
+    },
+    {
+      "type": "changed",
+      "idea": 23,
+      "detail": "“Their holy desires” narrows Henry's “holy affections,” which encompass feelings and inclinations beyond desires."
+    },
+    {
+      "type": "referent_changed",
+      "idea": 27,
+      "detail": "“Our joy in God” replaces Henry's “our joy in Him” with a named referent, although Christ is the immediately preceding named person."
+    },
+    {
+      "type": "added",
+      "detail": "“Christ has promised these prunings” supplies an explicit interpretation of the ambiguous object of Christ's promise."
+    },
+    {
+      "type": "added",
+      "detail": "“Our joy in God” explicitly identifies the referent of Henry's “Him.”"
+    }
+  ]
+}

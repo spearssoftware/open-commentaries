@@ -367,6 +367,221 @@
       "quote_spans": [
         "Thou knowest that I love thee"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "7fa3e06376d0282f4976db42f92d0f9d20ec8c55a3cbaee133435b4724563bfb",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Our Lord addressed Peter by his original name.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "Peter",
+            "his original name"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "It was as if Peter had lost the right to the name Peter by denying our Lord.",
+          "modality": "assertion",
+          "strength": "as if",
+          "referents": [
+            "he",
+            "that of Peter",
+            "his denying him"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Peter now answered, “You know that I love you.”",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "Thou",
+            "I",
+            "thee"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Peter made no claim to love Jesus more than others did.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "Jesus",
+            "others"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We must not be surprised when people question our sincerity if we ourselves have given them reason to doubt it.",
+          "modality": "exhortation",
+          "strength": "must not",
+          "referents": [
+            "We",
+            "our sincerity",
+            "we ourselves",
+            "it"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Every reminder of past sins, even sins already forgiven, brings back the sorrow of someone who truly repents.",
+          "modality": "assertion",
+          "strength": "Every",
+          "referents": [
+            "Every remembrance of past sins",
+            "even pardoned sins",
+            "the sorrow of a true penitent"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Peter was conscious of his own integrity.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Peter",
+            "integrity"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Peter solemnly appealed to Christ as one who knew everything, even the secrets of Peter’s heart.",
+          "modality": "assertion",
+          "strength": "solemnly, all things, even",
+          "referents": [
+            "Peter",
+            "Christ",
+            "all things",
+            "the secrets of his heart"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "It is good when our falls and mistakes make us more humble.",
+          "modality": "assertion",
+          "strength": "more",
+          "referents": [
+            "our falls and mistakes",
+            "us"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "It is good when our falls and mistakes make us more watchful.",
+          "modality": "assertion",
+          "strength": "more",
+          "referents": [
+            "our falls and mistakes",
+            "us"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "The sincerity of our love for God must be tested.",
+          "modality": "assertion",
+          "strength": "must",
+          "referents": [
+            "The sincerity of our love to God"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We ought to ask whether we can stand this test.",
+          "modality": "exhortation",
+          "strength": "it behoves us",
+          "referents": [
+            "us",
+            "we",
+            "this test"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "As we inquire, we ought to pray earnestly and persistently to God, who searches hearts, asking him to examine and test us.",
+          "modality": "exhortation",
+          "strength": "it behoves us, earnest, preserving",
+          "referents": [
+            "us",
+            "the heart-searching God"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "No one is qualified to feed Christ’s sheep and lambs unless they love the good Shepherd more than any earthly advantage or object.",
+          "modality": "conditional",
+          "strength": "No one can, more than any",
+          "referents": [
+            "No one",
+            "the sheep and lambs of Christ",
+            "the good Shepherd",
+            "any earthly advantage or object"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Whatever kind of death a good man dies, his great concern is to glorify God in it.",
+          "modality": "assertion",
+          "strength": "great, every, whatever",
+          "referents": [
+            "every good man",
+            "whatever death he dies",
+            "God",
+            "it"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "What is our chief purpose if not to die to the Lord at the Lord’s command?",
+          "modality": "question",
+          "strength": "chief",
+          "referents": [
+            "our chief end",
+            "the Lord",
+            "the word of the Lord"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -848,9 +1063,47 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "weakened",
+      "idea": 10,
+      "detail": "“It is right for us to ask” weakens the obligation expressed by “it behoves us.” The wording “to see whether we are able to stand this test” also makes our own duty to inquire less explicit. “Persevering prayer” changes the supplied original’s “preserving prayer.”",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "added",
+      "detail": "“Persevering prayer” introduces persistence in prayer where the supplied original says “preserving prayer.”",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "8723acd903a1a5b1eb9a90eff2ba564a72f74311437661847b399abc343e8422",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "weakened",
+          "idea": 10,
+          "detail": "“It is right for us to ask” weakens the obligation expressed by “it behoves us.” The wording “to see whether we are able to stand this test” also makes our own duty to inquire less explicit. “Persevering prayer” changes the supplied original’s “preserving prayer.”",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "added",
+          "detail": "“Persevering prayer” introduces persistence in prayer where the supplied original says “preserving prayer.”",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "d0ab5db879e538cb18d2559666be0cd076c13c3d45edf8b61bd2d773dccb9a1c",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -861,11 +1114,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T16:27:22.304Z"
   }

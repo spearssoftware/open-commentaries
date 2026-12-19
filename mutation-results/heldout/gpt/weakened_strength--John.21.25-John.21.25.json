@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.21.25-John.21.25",
+  "verifier": "gpt",
+  "type": "weakened_strength",
+  "packet_hash": "feedd2b72b6e266b8b56fc694b0ad7d08eea7a4fed68ebfa8dfe7b9a23ad706c",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 5,
+      "detail": "“More would probably have been unnecessary” introduces uncertainty where Henry states that more would have been unnecessary."
+    }
+  ]
+}

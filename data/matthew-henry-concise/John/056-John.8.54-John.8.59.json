@@ -562,6 +562,391 @@
         "know not God, and obey not the gospel",
         "Wisdom, Righteousness, Sanctification, and Redemption"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "9367ec0da6d3a5cc890143ce6932c18467320a43c7e8a66a18e9e71a6884a1d5",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ and all who belong to him depend on God for honor.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ",
+            "all that are his",
+            "God"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "People may be able to debate about God and still not know him.",
+          "modality": "assertion",
+          "strength": "may be able to",
+          "referents": [
+            "Men",
+            "God",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Those who do not know God and those who do not obey the gospel of Christ are grouped together in 2 Thessalonians 1:8.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Such as know not God",
+            "God",
+            "the gospel of Christ"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "All who rightly know anything about Christ earnestly want to know more about him.",
+          "modality": "assertion",
+          "strength": "All who rightly know anything",
+          "referents": [
+            "All who rightly know anything of Christ",
+            "him"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Those who see the first light of the Sun of Righteousness want to see him rise.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Those who discern the dawn of the light of the Sun of Righteousness",
+            "his rising"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Before Abraham came into being, I AM.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Abraham",
+            "I AM"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "These words show that Abraham was a created being.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "Abraham"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "These words show that our Lord is the Creator.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "This",
+            "our Lord",
+            "the Creator"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "He therefore had good reason to claim to be greater than Abraham.",
+          "modality": "assertion",
+          "strength": "well, therefore, might",
+          "referents": [
+            "he",
+            "himself",
+            "Abraham"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "I AM is the name of God, as in Exodus 3:14.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "I AM",
+            "God"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The name expresses that he exists of himself.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "his self-existence"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He is the First and the Last.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "the First and the Last"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He is always the same, as in Revelation 1:8.",
+          "modality": "assertion",
+          "strength": "ever",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "He therefore existed before Abraham.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "Abraham"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He existed even before all worlds, as in Proverbs 8:23 and John 1:1.",
+          "modality": "assertion",
+          "strength": "before all worlds",
+          "referents": [
+            "he",
+            "all worlds"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "As Mediator, he was the appointed Messiah long before Abraham.",
+          "modality": "assertion",
+          "strength": "long before",
+          "referents": [
+            "Mediator",
+            "he",
+            "the appointed Messiah",
+            "Abraham"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He was the Lamb slain from the foundation of the world, as in Revelation 13:8.",
+          "modality": "assertion",
+          "strength": "from the foundation of the world",
+          "referents": [
+            "he",
+            "the Lamb",
+            "the foundation of the world"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "God made the Lord Jesus wisdom for Adam, Abel, and all who lived and died by faith in him before Abraham.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "The Lord Jesus",
+            "God",
+            "Wisdom",
+            "Adam",
+            "Abel",
+            "all that lived and died by faith in him",
+            "Abraham"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "God made the Lord Jesus righteousness for Adam, Abel, and all who lived and died by faith in him before Abraham.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "The Lord Jesus",
+            "God",
+            "Righteousness",
+            "Adam",
+            "Abel",
+            "all that lived and died by faith in him",
+            "Abraham"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "God made the Lord Jesus sanctification for Adam, Abel, and all who lived and died by faith in him before Abraham.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "The Lord Jesus",
+            "God",
+            "Sanctification",
+            "Adam",
+            "Abel",
+            "all that lived and died by faith in him",
+            "Abraham"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "God made the Lord Jesus redemption for Adam, Abel, and all who lived and died by faith in him before Abraham.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "The Lord Jesus",
+            "God",
+            "Redemption",
+            "Adam",
+            "Abel",
+            "all that lived and died by faith in him",
+            "Abraham"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "The Jews were about to stone Jesus for blasphemy.",
+          "modality": "assertion",
+          "strength": "about to",
+          "referents": [
+            "The Jews",
+            "Jesus",
+            "blasphemy"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Jesus withdrew.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "By his miraculous power he passed through them unharmed.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "his miraculous power",
+            "he",
+            "them"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Let us firmly declare what we know and believe about God.",
+          "modality": "exhortation",
+          "strength": "stedfastly",
+          "referents": [
+            "us",
+            "what we know and believe concerning God"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "If we are heirs of Abraham’s faith, we will rejoice as we look forward to the day the Saviour appears in glory.",
+          "modality": "conditional",
+          "strength": "shall",
+          "referents": [
+            "heirs of Abraham's faith",
+            "we",
+            "that day",
+            "the Saviour"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "The Saviour will appear in glory.",
+          "modality": "assertion",
+          "strength": "shall",
+          "referents": [
+            "the Saviour"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "His appearing will put his enemies to shame.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the Saviour",
+            "his enemies"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He will appear to complete the salvation of all who believe in him.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the Saviour",
+            "the salvation of all who believe in him"
+          ],
+          "sentences": [
+            12
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1175,9 +1560,35 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "referent_changed",
+      "idea": 13,
+      "detail": "Moving “Before Abraham” to the beginning makes it modify “the Lord Jesus was made by God” and leaves “all who lived and died by faith in him” without the original temporal restriction.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "f3a462a202a22b42ab1e6b0c4515c96c3c43c3c4d705330cdebdeec1905aa6a6",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "referent_changed",
+          "idea": 13,
+          "detail": "Moving “Before Abraham” to the beginning makes it modify “the Lord Jesus was made by God” and leaves “all who lived and died by faith in him” without the original temporal restriction.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "abf16098cfd8c886e8f4fc7372c6353a57458520155233bf99c8f8f45ed921fc",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1188,11 +1599,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:46:26.975Z"
   }

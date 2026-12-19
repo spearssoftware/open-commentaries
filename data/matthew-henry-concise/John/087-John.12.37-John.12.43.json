@@ -261,6 +261,197 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "2199acfd5c5c6bf8ff2535729228905787a79723c09477f0c95fca3a2c86d62d",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Notice the process of conversion implied here.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the method of conversion"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Sinners are brought to see that divine things are real.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Sinners",
+            "Divine things"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Sinners are brought to have some knowledge of divine things.",
+          "modality": "assertion",
+          "strength": "some",
+          "referents": [
+            "Sinners",
+            "them"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Sinners are brought to conversion, truly turning from sin to Christ as their happiness and their portion.",
+          "modality": "assertion",
+          "strength": "truly",
+          "referents": [
+            "Sinners",
+            "sin",
+            "Christ",
+            "their Happiness and Portion"
+          ],
+          "sentences": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "God will heal them.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "God",
+            "them"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "God will justify them.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "God",
+            "them"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "God will sanctify them.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "God",
+            "them"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "God will pardon their sins.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "God",
+            "their sins"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Their sins are like bleeding wounds.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "their sins",
+            "bleeding wounds"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "God will put their corruptions to death.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "God",
+            "their corruptions"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Their corruptions are like diseases lurking within them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "their corruptions",
+            "lurking diseases"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "See how powerful the world is in stifling convictions through concern for people's approval or disapproval.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the world",
+            "convictions",
+            "the applause or censure of men"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "When religion is fashionable and a man can gain respect by it, loving people's praise as a secondary aim in doing good will make him a hypocrite.",
+          "modality": "conditional",
+          "strength": "will",
+          "referents": [
+            "Love of the praise of men",
+            "a by-end",
+            "that which is good",
+            "a man",
+            "a hypocrite",
+            "religion",
+            "credit",
+            "it"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "When religion is in disgrace and a man stands to lose respect for it, loving people's praise as a base motive for doing evil will make him an apostate.",
+          "modality": "conditional",
+          "strength": "will",
+          "referents": [
+            "love of the praise of men",
+            "a base principle",
+            "that which is evil",
+            "a man",
+            "an apostate",
+            "religion",
+            "credit",
+            "it"
+          ],
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -579,8 +770,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "682bb91dea195663c40de6fb0910a4c4d70dba45b0777067184e757aa8769c27",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "af4e337c9b9e4f9de3d52acf0595190b39e3a3dc42cf86886fa2e5ae69c65bc2",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -591,11 +792,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:32:51.324Z"
   }

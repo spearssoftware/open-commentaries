@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.4.1-John.4.3",
+  "verifier": "gpt",
+  "type": "softened_theology",
+  "packet_hash": "7fb8fedff0dac4f14b460657679e75a7d1235b0c89578025fb49efacabf56f32",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 4,
+      "detail": "“does not depend chiefly on the hand” allows some dependence on the administrator, whereas Henry excludes any dependence."
+    },
+    {
+      "type": "added",
+      "detail": "“chiefly” introduces the possibility that the benefit of sacraments depends partly on the administrator."
+    }
+  ]
+}

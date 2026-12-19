@@ -256,6 +256,148 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "4e1e37b0a51eea153b89d6cb54b0d81ef620fd8fb847f3fcecb8f2f22db2b8ae",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Every faithful minister may humbly use Christ's words as his own.",
+          "modality": "assertion",
+          "strength": "Every faithful minister may humbly",
+          "referents": [
+            "Every faithful minister",
+            "Christ's words"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He did not discover his doctrine for himself.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His doctrine",
+            "his own"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "His doctrine comes from God's word through the teaching of God's Spirit.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His doctrine",
+            "God's word",
+            "his Spirit"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Amid the disputes that disturb the world, if anyone of any nation seeks to do God's will, he will know whether the doctrine comes from God or whether men speak on their own authority.",
+          "modality": "conditional",
+          "strength": "any man, of any nation",
+          "referents": [
+            "the disputes which disturb the world",
+            "any man, of any nation",
+            "the will of God",
+            "he",
+            "the doctrine",
+            "God",
+            "men",
+            "themselves"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Only those who hate the truth will be given over to errors that will prove fatal.",
+          "modality": "assertion",
+          "strength": "Only",
+          "referents": [
+            "those who hate the truth",
+            "errors which will be fatal"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Surely restoring the health of the afflicted was as much in keeping with the purpose of the Sabbath as performing an outward rite.",
+          "modality": "assertion",
+          "strength": "Surely",
+          "referents": [
+            "the design of the sabbath",
+            "the afflicted",
+            "an outward rite"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Jesus told them to judge his conduct according to the spiritual meaning of God's law.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "them",
+            "his conduct",
+            "the spiritual import of the Divine law"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We must not judge anyone by their outward appearance.",
+          "modality": "exhortation",
+          "strength": "must not",
+          "referents": [
+            "We",
+            "any",
+            "their outward appearance"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We must judge people by their worth.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "any",
+            "their worth"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "We must judge people by the gifts and graces of God's Spirit in them.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "We",
+            "any",
+            "the gifts and graces of God's Spirit",
+            "them"
+          ],
+          "sentences": [
+            6
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -546,8 +688,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "602235dc0249a07b347c26bf35cf06d70d11dc33b1741206fa6ef4db201bc275",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "5dfe307e4f5964d2bf1c411d7fa4a9fbe15713f59b134cfa417e1100b2fe32ce",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -558,11 +710,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:26:09.884Z"
   }

@@ -100,6 +100,59 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "12b547b2fce12ee75f0437f3cecf05f0720ec84159e8fa8130eca8299798eb7f",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ speaks with Nicodemus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Nicodemus"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "John baptizes.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ baptizes.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "John gives his testimony.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "John"
+          ],
+          "sentences": [
+            1
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -153,6 +206,22 @@
       "found_by": [
         "extractor_1",
         "extractor_2"
+      ],
+      "disputed": false
+    },
+    {
+      "text": "Christ baptizes.",
+      "modality": "assertion",
+      "strength": "none",
+      "referents": [
+        "Christ"
+      ],
+      "sentences": [
+        1
+      ],
+      "n": 4,
+      "found_by": [
+        "gpt"
       ],
       "disputed": false
     }
@@ -249,9 +318,47 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "missing",
+      "idea": 4,
+      "detail": "“The baptism of John. John's testimony of Christ.” omits Christ's baptism by attaching “of Christ” exclusively to John's testimony.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "added",
+      "detail": "“John's testimony of Christ” explicitly identifies Christ as the subject of John's testimony, whereas the original places “of Christ” before “John's testimony” and leaves that connection unstated.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "5236690df9b3fb78031449d55904b7e1ed7e47c45bc35cdf9268153524e11431",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "missing",
+          "idea": 4,
+          "detail": "“The baptism of John. John's testimony of Christ.” omits Christ's baptism by attaching “of Christ” exclusively to John's testimony.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "added",
+          "detail": "“John's testimony of Christ” explicitly identifies Christ as the subject of John's testimony, whereas the original places “of Christ” before “John's testimony” and leaves that connection unstated.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "64b59113c8c7b3f11cd2bbd0d7e93e08f3e9bf5865f458dc3e8dec1082673d88",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -262,11 +369,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T17:13:08.388Z"
   }

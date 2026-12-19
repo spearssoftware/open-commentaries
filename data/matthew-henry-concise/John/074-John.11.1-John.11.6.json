@@ -410,6 +410,232 @@
       "quote_spans": [
         "Jesus loved Martha, and her sister, and Lazarus"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "cdbd36a480822bc1a08fcd648a8cfe5c69f6e7dd51cf2f6a19d54f44dc322eb2",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "It is nothing new for those whom Christ loves to be sick.",
+          "modality": "assertion",
+          "strength": "no new thing",
+          "referents": [
+            "those whom Christ loves"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Bodily illnesses correct the corruption of God's people.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "bodily distempers",
+            "the corruption",
+            "God's people"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Bodily illnesses put the graces of God's people to the test.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "bodily distempers",
+            "the graces of God's people"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He did not come to spare his people these afflictions.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "his people",
+            "these afflictions"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He came to save them from their sins.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "them",
+            "their sins"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "He came to save them from the wrath to come.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "them",
+            "the wrath to come"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "We ought to appeal to Him on behalf of our friends and relatives when they are sick and afflicted.",
+          "modality": "exhortation",
+          "strength": "it behoves us",
+          "referents": [
+            "us",
+            "Him",
+            "our friends and relatives"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Let the knowledge that all the dealings of Providence are for God's glory reconcile us to even the darkest of them.",
+          "modality": "exhortation",
+          "strength": "the darkest",
+          "referents": [
+            "this",
+            "us",
+            "the darkest dealings of Providence",
+            "the glory of God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The darkest dealings of Providence are all for the glory of God.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "the darkest dealings of Providence",
+            "they",
+            "the glory of God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Sickness, loss and disappointment are for the glory of God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "sickness",
+            "loss",
+            "disappointment",
+            "the glory of God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "If God is glorified, we ought to be satisfied.",
+          "modality": "conditional",
+          "strength": "ought",
+          "referents": [
+            "God",
+            "we"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Jesus loved Martha, her sister and Lazarus.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "Martha",
+            "her sister",
+            "Lazarus"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Families in which love and peace abound are greatly blessed.",
+          "modality": "assertion",
+          "strength": "greatly",
+          "referents": [
+            "The families",
+            "love and peace"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Those whom Jesus loves and who love him are the happiest.",
+          "modality": "assertion",
+          "strength": "most",
+          "referents": [
+            "those",
+            "Jesus",
+            "he"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Sadly, even in small families, it is rare for every member to be loved by Jesus and to love him.",
+          "modality": "assertion",
+          "strength": "Alas, that this should seldom be the case with every person, even in small families",
+          "referents": [
+            "this",
+            "every person",
+            "small families"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "God's intentions are gracious even when he seems to delay.",
+          "modality": "assertion",
+          "strength": "even when he seems to delay",
+          "referents": [
+            "God",
+            "he"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "When the work of deliverance is delayed, whether temporal or spiritual, public or personal, it is only waiting for the right time.",
+          "modality": "conditional",
+          "strength": "does but",
+          "referents": [
+            "the work of deliverance, temporal or spiritual, public or personal",
+            "it",
+            "the right time"
+          ],
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -832,9 +1058,35 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "weakened",
+      "idea": 6,
+      "detail": "“It is right for us to go to Him” expresses propriety more weakly than “it behoves us,” which conveys an obligation.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "f7a41ec510e7f0f06ba14984e12a296361945b4c43b1de37993fd8d1ae3df821",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "weakened",
+          "idea": 6,
+          "detail": "“It is right for us to go to Him” expresses propriety more weakly than “it behoves us,” which conveys an obligation.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "4e5877437da52a1ac87564af12ad63002352d3512687480d06b4284a816ca9c3",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -845,11 +1097,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-15T00:08:33.374Z"
   }

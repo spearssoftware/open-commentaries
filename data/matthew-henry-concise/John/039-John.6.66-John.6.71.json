@@ -449,6 +449,303 @@
       "quote_spans": [
         "Son of the living God"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "ce2e6366b59885f9f716f638406b7477ca5d96a0e98f13f626193e0eb0828f71",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "When we let ourselves think harshly of Jesus' words and works, we enter into temptation.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "we",
+            "our minds",
+            "the words and works of Jesus",
+            "temptation"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "If the Lord in his mercy does not prevent it, that temptation will end in our drawing back.",
+          "modality": "warning",
+          "strength": "will",
+          "referents": [
+            "which",
+            "the Lord",
+            "drawing back"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The corrupt and wicked human heart often takes offense at what gives the greatest comfort.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "The corrupt and wicked heart of man",
+            "that",
+            "which",
+            "the greatest comfort"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "In his preceding discourse, our Lord had promised eternal life to his followers.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Our Lord",
+            "the foregoing discourse",
+            "eternal life",
+            "his followers"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The disciples fixed their attention on that plain saying.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the disciples",
+            "that plain saying"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The disciples resolved to stay close to him.",
+          "modality": "assertion",
+          "strength": "resolved",
+          "referents": [
+            "the disciples",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Others fixed their attention on hard sayings.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "others",
+            "hard sayings"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Those others left him.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "others",
+            "him"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ's teaching is the word of eternal life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's doctrine",
+            "the word of eternal life"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Therefore we must live and die by it.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "it"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "If we forsake Christ, we give up the mercies that are ours.",
+          "modality": "conditional",
+          "strength": "our own",
+          "referents": [
+            "we",
+            "Christ",
+            "our own mercies"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "They believed that this Jesus was the Messiah promised to their forefathers.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "this Jesus",
+            "the Messiah",
+            "their fathers"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "They believed that this Jesus was the Son of the living God.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "this Jesus",
+            "the Son of the living God"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "When we are tempted to backslide or turn away, it is good to remember first principles.",
+          "modality": "conditional",
+          "strength": "it is good",
+          "referents": [
+            "we",
+            "first principles"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "When we are tempted to backslide or turn away, it is good to hold to those principles.",
+          "modality": "conditional",
+          "strength": "it is good",
+          "referents": [
+            "we",
+            "them"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Let us always remember our Lord's searching question.",
+          "modality": "exhortation",
+          "strength": "ever",
+          "referents": [
+            "us",
+            "our Lord's searching question"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Shall we go away and forsake our Redeemer?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "we",
+            "our Redeemer"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "To whom can we go?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "whom",
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "He alone can give salvation through the forgiveness of sins.",
+          "modality": "assertion",
+          "strength": "alone",
+          "referents": [
+            "He",
+            "salvation",
+            "the forgiveness of sins"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "This alone brings confidence, comfort, and joy.",
+          "modality": "assertion",
+          "strength": "alone",
+          "referents": [
+            "this",
+            "confidence, comfort, and joy"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "This alone commands fear and despair to flee.",
+          "modality": "assertion",
+          "strength": "alone",
+          "referents": [
+            "this",
+            "fear and despondency"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "It secures the only lasting happiness in this world.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "It",
+            "the only solid happiness",
+            "this world"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "It opens a way to the happiness of the next world.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "It",
+            "the happiness of the next"
+          ],
+          "sentences": [
+            11
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -951,9 +1248,61 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "changed",
+      "idea": 2,
+      "detail": "“Unless the Lord in mercy goes before” replaces the Lord's preventing the outcome with his going before, which does not necessarily mean averting it.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "strengthened",
+      "idea": 16,
+      "detail": "“Makes fear and despondency flee away” asserts that they are caused to flee, whereas Henry's “bids” expresses a command to flee.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "added",
+      "detail": "“Unless the Lord in mercy goes before” introduces the idea of the Lord going before as the condition for avoiding the outcome.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "6bc275d57518f088d18278f010cfe4e3c50914bf5d4d1c60113043af18fb39f8",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "changed",
+          "idea": 2,
+          "detail": "“Unless the Lord in mercy goes before” replaces the Lord's preventing the outcome with his going before, which does not necessarily mean averting it.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "strengthened",
+          "idea": 16,
+          "detail": "“Makes fear and despondency flee away” asserts that they are caused to flee, whereas Henry's “bids” expresses a command to flee.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "added",
+          "detail": "“Unless the Lord in mercy goes before” introduces the idea of the Lord going before as the condition for avoiding the outcome.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "160441aa79677b94190dedd87f9614021b9f53883daf8f0c604975d7cebe367b",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -964,11 +1313,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:23:24.519Z"
   }

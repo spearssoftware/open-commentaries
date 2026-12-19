@@ -322,6 +322,140 @@
         "ever learning, never come to the knowledge of the truth",
         "come to the knowledge of the truth"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "46be325e5d7c528c12240e9efece8c6c44905dd745f6b368b73ec61a615bc359",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "The Pharisees hoped in vain to disprove this remarkable miracle.",
+          "modality": "assertion",
+          "strength": "vainly",
+          "referents": [
+            "The Pharisees",
+            "this notable miracle"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "They expected a Messiah.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "They",
+            "a Messiah"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "They could not bear the thought that this Jesus might be the Messiah.",
+          "modality": "assertion",
+          "strength": "could not bear",
+          "referents": [
+            "They",
+            "this Jesus",
+            "he"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "One reason was that all his commands went against their traditions.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "his precepts",
+            "their traditions"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Another reason was that they expected a Messiah who would come in outward pomp and splendor.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "they",
+            "a Messiah",
+            "outward pomp and splendour"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Fear of people sets a trap.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The fear of man",
+            "a snare"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Fear of people often makes people deny and disown Christ and his truths and ways.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "The fear of man",
+            "people",
+            "Christ",
+            "his truths and ways"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Fear of people often makes people act against their consciences.",
+          "modality": "assertion",
+          "strength": "often",
+          "referents": [
+            "The fear of man",
+            "people",
+            "their consciences"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Simple-hearted people who are uneducated and poor readily draw the right conclusions from the evidence of the light of the gospel.",
+          "modality": "assertion",
+          "strength": "readily",
+          "referents": [
+            "The unlearned and poor",
+            "who",
+            "the evidences of the light of the gospel"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Those whose desires lead them in another direction never come to know the truth, even though they are always learning.",
+          "modality": "assertion",
+          "strength": "though ever learning, never",
+          "referents": [
+            "those whose desires are another way",
+            "the knowledge of the truth"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -739,8 +873,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "ead58eeea346a7fec3a83e65e58db3fa2f2ba5179c18f4bd5f1b0474a2a02490",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "3a4ac25a0fcd47f00620004cadb54969bd8ee51dc82c2bad42d31f1015e8efbb",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -751,11 +895,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:53:20.206Z"
   }

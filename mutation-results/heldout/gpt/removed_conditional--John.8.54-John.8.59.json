@@ -1,0 +1,18 @@
+{
+  "item": "removed_conditional--John.8.54-John.8.59",
+  "verifier": "gpt",
+  "type": "removed_conditional",
+  "packet_hash": "fe48ddebeb7e5fd5453c0df9fa62c04e1b19267eae08e82ef20ed2bc57dede3d",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 17,
+      "detail": "“And as heirs of Abraham's faith, we will rejoice” replaces “if heirs” with an assumption that we are heirs, making the prediction unconditional."
+    },
+    {
+      "type": "added",
+      "detail": "“And as heirs of Abraham's faith” assumes that we are heirs of Abraham's faith."
+    }
+  ]
+}

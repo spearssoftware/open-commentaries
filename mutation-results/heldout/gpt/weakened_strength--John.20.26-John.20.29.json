@@ -1,0 +1,19 @@
+{
+  "item": "weakened_strength--John.20.26-John.20.29",
+  "verifier": "gpt",
+  "type": "weakened_strength",
+  "packet_hash": "7e3ef9d353eb3cc5aedaa9751392d66668c25ad192beeb7b0ef049b2873d0e0a",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 12,
+      "detail": "“With feeling” conveys emotion generally but loses the specific affection Henry attributes to Thomas."
+    },
+    {
+      "type": "weakened",
+      "idea": 13,
+      "detail": "“May be graciously accepted” reduces Henry’s definite promise, “shall be graciously accepted,” to a possibility."
+    }
+  ]
+}

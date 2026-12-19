@@ -1,0 +1,19 @@
+{
+  "item": "removed_conditional--John.5.10-John.5.16",
+  "verifier": "gpt",
+  "type": "removed_conditional",
+  "packet_hash": "57daa69342e42b1833a759c113f59a2033456218c601586b628ca05a63d60e6a",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 1,
+      "detail": "The sentence ends at “when the terror and restraint are over,” dropping the exception “unless Divine grace dries up the fountain.”"
+    },
+    {
+      "type": "missing",
+      "idea": 2,
+      "detail": "“Are in danger of returning to sin” omits the condition concerning Divine grace. The ledger also overstates Henry’s warning as a certainty of returning to sin."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.10.22-John.10.30",
+  "verifier": "gpt",
+  "type": "weakened_strength",
+  "packet_hash": "3589a4ea3e96d1465bbd1e8dde476638776e28a60dc129e154548f3119f0c217",
+  "role_version": "gpt-verify.v1",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 11,
+      "detail": "“which suggests” weakens Henry’s categorical “which proves” to a tentative inference."
+    }
+  ]
+}

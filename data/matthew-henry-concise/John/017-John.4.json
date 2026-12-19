@@ -126,6 +126,62 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "033651b3e545bd17b7c9228e18762d59bacef78be7b3872060678a3de8e311cc",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "Christ left for Galilee.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "Galilee"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "He spoke with the Samaritan woman.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His",
+            "the Samaritan woman"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ's conversation with the woman of Samaria had effects.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's conversation",
+            "the woman of Samaria"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "Christ heals the nobleman's son.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the nobleman's son"
+          ],
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -342,9 +398,35 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "changed",
+      "idea": 3,
+      "detail": "“Christ's dealings with the woman of Samaria” broadens the specific conversation to interactions generally.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "f34f2da93578ab2353f943c0923bd4c38e02267f34e18080d9c218dbb59b01b7",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "changed",
+          "idea": 3,
+          "detail": "“Christ's dealings with the woman of Samaria” broadens the specific conversation to interactions generally.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "9861732971bf7bb4b3e2e0254342b58681197d8ce50779bd3a4bd1801a637a5e",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -355,11 +437,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T20:39:13.928Z"
   }

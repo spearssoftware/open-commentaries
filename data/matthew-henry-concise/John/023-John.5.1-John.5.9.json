@@ -546,6 +546,338 @@
         "Turn and live",
         "Make ye a new heart"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "97580183b73aec2bfec1d8a89f1b747dde1258990db1d54345ef307ee1eb8ecd",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "By nature we are all spiritually helpless, blind, lame, and withered.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "We",
+            "spiritual things"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Full provision has been made for our cure if we pay attention to it.",
+          "modality": "conditional",
+          "strength": "full",
+          "referents": [
+            "our cure",
+            "we",
+            "it"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "An angel went down and stirred up the water.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "An angel",
+            "the water"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "The water cured the disease, whatever it was.",
+          "modality": "assertion",
+          "strength": "what disease soever",
+          "referents": [
+            "this water",
+            "it"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Only the first person to step in benefited.",
+          "modality": "assertion",
+          "strength": "only",
+          "referents": [
+            "he that first stepped in"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "This teaches us to take care not to let an opportunity slip away that may never return.",
+          "modality": "exhortation",
+          "strength": "may never",
+          "referents": [
+            "This",
+            "us",
+            "we",
+            "a season"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The man had been unable to use his limbs for thirty-eight years.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The man",
+            "his limbs"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Should we, who perhaps for many years have hardly known a day of sickness, complain about one weary night when many others, better than we are, have hardly known a day of good health?",
+          "modality": "question",
+          "strength": "perhaps for many years have scarcely",
+          "referents": [
+            "we",
+            "one wearisome night",
+            "many others, better than we"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ singled out this one man from all the others.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "this one",
+            "the rest"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Those who have suffered a long time may take comfort in knowing that God keeps track of how long they have suffered.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "Those long in affliction",
+            "themselves",
+            "God"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Notice that this man speaks of the unkindness of those around him without making any irritable remarks.",
+          "modality": "exhortation",
+          "strength": "without any",
+          "referents": [
+            "this man",
+            "the unkindness of those about him"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "We should be thankful.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "We should also be patient.",
+          "modality": "exhortation",
+          "strength": "should",
+          "referents": [
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Our Lord Jesus cures him even though he neither asked for a cure nor thought of one.",
+          "modality": "assertion",
+          "strength": "though he neither asked nor thought of it",
+          "referents": [
+            "Our Lord Jesus",
+            "him",
+            "he",
+            "it"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Get up.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the impotent man"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Walk.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "the impotent man"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Turn and live.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "God",
+            "us"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Make yourselves a new heart.",
+          "modality": "exhortation",
+          "strength": "none",
+          "referents": [
+            "ye",
+            "a new heart"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "God's command no more assumes that we have the power to obey without God's distinguishing grace than Christ's command assumed that the helpless man had the power to obey on his own.",
+          "modality": "assertion",
+          "strength": "no more",
+          "referents": [
+            "God's command",
+            "us",
+            "the grace of God, his distinguishing grace",
+            "this command",
+            "the impotent man"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "It was by Christ's power that the man got up and walked.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it",
+            "the power of Christ"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Christ must have all the glory.",
+          "modality": "exhortation",
+          "strength": "must have all",
+          "referents": [
+            "he",
+            "all the glory"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "What a joyful surprise it was for the poor cripple to find himself suddenly so comfortable, so strong, and so able to help himself!",
+          "modality": "assertion",
+          "strength": "What a joyful surprise",
+          "referents": [
+            "the poor cripple",
+            "himself"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Our getting up and walking is the proof of spiritual healing.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "spiritual cure",
+            "our rising and walking"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "If Christ has healed our spiritual diseases, let us go wherever he sends us.",
+          "modality": "conditional",
+          "strength": "wherever",
+          "referents": [
+            "Christ",
+            "our spiritual diseases",
+            "us",
+            "he"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "If Christ has healed our spiritual diseases, let us take up whatever he lays on us.",
+          "modality": "conditional",
+          "strength": "whatever",
+          "referents": [
+            "Christ",
+            "our spiritual diseases",
+            "us",
+            "he"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "If Christ has healed our spiritual diseases, let us walk before him.",
+          "modality": "conditional",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "our spiritual diseases",
+            "us",
+            "him"
+          ],
+          "sentences": [
+            14
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -933,6 +1265,23 @@
         "extractor_2"
       ],
       "disputed": false
+    },
+    {
+      "text": "Notice that this man speaks of the unkindness of those around him without making any irritable remarks.",
+      "modality": "exhortation",
+      "strength": "without any",
+      "referents": [
+        "this man",
+        "the unkindness of those about him"
+      ],
+      "sentences": [
+        7
+      ],
+      "n": 21,
+      "found_by": [
+        "gpt"
+      ],
+      "disputed": false
     }
   ],
   "modern_heading": null,
@@ -1122,8 +1471,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "0de930526335bfec90be436296fb85b34582c7aa28d8d59534e7349990600153",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "f0d11200c33aff907febebb45924ad8d01cdbdaa6a64c5caccc63ddb5bf6215c",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [
@@ -1136,11 +1495,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:07:08.589Z"
   }

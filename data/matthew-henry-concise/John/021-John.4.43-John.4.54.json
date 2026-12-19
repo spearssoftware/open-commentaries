@@ -510,6 +510,300 @@
         }
       ],
       "quote_spans": []
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "348d3bd7195bb5c4af1b266294316f726039451849fc839e4f28734f5b1487c7",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "The father was a nobleman.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The father",
+            "a nobleman"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Yet the son was sick.",
+          "modality": "assertion",
+          "strength": "yet",
+          "referents": [
+            "the son"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Honors and titles offer no protection against sickness or death.",
+          "modality": "assertion",
+          "strength": "no security",
+          "referents": [
+            "Honours and titles",
+            "sickness and death"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Even the greatest men must go to God themselves.",
+          "modality": "assertion",
+          "strength": "greatest",
+          "referents": [
+            "The greatest men",
+            "themselves",
+            "God"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The greatest men must become beggars.",
+          "modality": "assertion",
+          "strength": "must",
+          "referents": [
+            "The greatest men",
+            "beggars"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "The nobleman kept making his request until he succeeded.",
+          "modality": "assertion",
+          "strength": "did not stop from his request till he prevailed",
+          "referents": [
+            "The nobleman",
+            "his request",
+            "he"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "At first he showed how weak his faith in Christ's power was.",
+          "modality": "assertion",
+          "strength": "at first",
+          "referents": [
+            "he",
+            "his faith",
+            "the power of Christ"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "It is hard to convince ourselves that neither distance in time nor distance in space hinders the knowledge, mercy, or power of our Lord Jesus.",
+          "modality": "assertion",
+          "strength": "hard",
+          "referents": [
+            "ourselves",
+            "distance of time and place",
+            "the knowledge, mercy, and power of our Lord Jesus"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Christ gave a reassuring answer.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "an answer of peace"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "Christ's saying that the soul lives brings it to life.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's saying",
+            "the soul",
+            "it"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "The father went on his way.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The father",
+            "his way"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "His going on his way showed that his faith was sincere.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "which",
+            "his faith"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "Because he was satisfied, he did not hurry home that night.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "that night"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "He returned like someone whose mind was at ease.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "he",
+            "one easy in his own mind"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "His servants met him with the news that the child had recovered.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His servants",
+            "him",
+            "the child's recovery"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "Good news will come to those who put their hope in God's word.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "Good news",
+            "those that hope in God's word"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Diligently comparing what Jesus does with what he says will strengthen our faith.",
+          "modality": "assertion",
+          "strength": "Diligent",
+          "referents": [
+            "the works of Jesus",
+            "his word",
+            "our faith"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Bringing the cure to the family brought salvation to it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the cure",
+            "the family",
+            "salvation",
+            "it"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "Experiencing the power of a single word from Christ may firmly establish Christ's authority in the soul.",
+          "modality": "assertion",
+          "strength": "one word",
+          "referents": [
+            "an experience of the power of one word of Christ",
+            "the authority of Christ",
+            "the soul"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "The whole family believed too.",
+          "modality": "assertion",
+          "strength": "whole",
+          "referents": [
+            "The whole family"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "The miracle made Jesus dear to them.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The miracle",
+            "Jesus",
+            "them"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Knowledge of Christ still spreads through families.",
+          "modality": "assertion",
+          "strength": "still",
+          "referents": [
+            "The knowledge of Christ",
+            "families"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "People find health and salvation for their souls.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "men",
+            "health and salvation",
+            "their souls"
+          ],
+          "sentences": [
+            17
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1052,8 +1346,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "7ed9ede9346916554bf5bb5fee94c5ae2a04e95a270dd2b573bcd6b634f404e5",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "be61b288e5f72b86a8f118d52623b29d05656f2cf3ce51c16d8d42c2975e7c58",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1064,11 +1368,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T21:05:18.606Z"
   }

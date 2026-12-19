@@ -360,6 +360,190 @@
         "three days I will raise it up",
         "risen from the dead, his disciples remembered"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "c6f2cf707deb75b1f8fc905de6fbe306667955af82145aa9b60f4c1fe0be9d54",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "The first public work we find Christ doing was driving the traders out of the temple.",
+          "modality": "assertion",
+          "strength": "first",
+          "referents": [
+            "we",
+            "Christ",
+            "the traders",
+            "the temple"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "The greedy priests and rulers encouraged the traders to turn the temple courts into a marketplace.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "the covetous priests and rulers",
+            "the traders",
+            "its courts"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Those whose minds are full of worries about worldly business while taking part in religious exercises now turn God's house into a place of trade.",
+          "modality": "assertion",
+          "strength": "filled",
+          "referents": [
+            "Those",
+            "whose minds",
+            "worldly business",
+            "religious exercises",
+            "God's house"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Those who perform religious duties for love of profit now turn God's house into a place of trade.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Those",
+            "who",
+            "Divine offices",
+            "gain",
+            "God's house"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "After cleansing the temple in this way, Christ gave those who demanded a sign one to prove his authority to cleanse it.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "the temple",
+            "a sign",
+            "those who demanded it",
+            "his authority"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "He foretells that he will die through the malice of the Jews.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "his death",
+            "the Jews' malice"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "By saying, “Destroy this temple,” he means, “I will allow you to destroy it.”",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "ye",
+            "this temple",
+            "I",
+            "you",
+            "it"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "He foretells that he will rise again by his own power.",
+          "modality": "assertion",
+          "strength": "his own power",
+          "referents": [
+            "He",
+            "his resurrection",
+            "his own power"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "In three days I will raise it up.",
+          "modality": "promise",
+          "strength": "In three days",
+          "referents": [
+            "I",
+            "it"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "Christ took back his own life.",
+          "modality": "assertion",
+          "strength": "his own",
+          "referents": [
+            "Christ",
+            "his own life"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "People are mistaken when they take literally what Scripture says figuratively.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Men",
+            "the Scripture"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "When Jesus had risen from the dead, his disciples remembered that he had said this.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Jesus",
+            "his disciples",
+            "he",
+            "this"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Observing how the Scriptures are fulfilled helps us greatly in understanding God's word.",
+          "modality": "assertion",
+          "strength": "much",
+          "referents": [
+            "the Divine word",
+            "the fulfilling of the Scriptures"
+          ],
+          "sentences": [
+            8
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -757,8 +941,18 @@
     }
   ],
   "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "7ee7876267ffde935f2c5f2f1390a8797134b4d92fea37f1731a60ffd29cf3c1",
+      "model": "gpt-6.3-astra",
+      "verdict": "pass",
+      "flags": [],
+      "packet_hash": "cae00aef23d12bdb93bc19184161c5cbf0ab3118088b7f298789007e492e5dd1",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [
@@ -771,11 +965,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T17:10:23.665Z"
   }

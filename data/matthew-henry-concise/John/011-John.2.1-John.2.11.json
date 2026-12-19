@@ -819,6 +819,457 @@
         "that our hearts be not at any time overcharged with surfeiting and drunkenness",
         "to profit withal"
       ]
+    },
+    {
+      "by": "gpt",
+      "packet_hash": "6203385d69f403a73c59a1803f89087376144872f70e972617d815d010f40a65",
+      "role_version": "gpt-extract.v1",
+      "ideas": [
+        {
+          "text": "When there is a marriage, it is very desirable for Christ to acknowledge and bless it.",
+          "modality": "assertion",
+          "strength": "very desirable",
+          "referents": [
+            "a marriage",
+            "Christ",
+            "it"
+          ],
+          "sentences": [
+            0
+          ]
+        },
+        {
+          "text": "Those who want Christ with them at their marriage must invite him by prayer.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those that would have Christ with them at their marriage",
+            "him"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "Christ will come when they invite him by prayer.",
+          "modality": "promise",
+          "strength": "will",
+          "referents": [
+            "he",
+            "Those that would have Christ with them at their marriage"
+          ],
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "text": "While in this world, we sometimes find ourselves in need even when we think we have plenty.",
+          "modality": "assertion",
+          "strength": "sometimes, even",
+          "referents": [
+            "we",
+            "ourselves",
+            "this world"
+          ],
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "text": "There was a shortage at a wedding feast.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "want",
+            "a marriage feast"
+          ],
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "text": "Those who have taken on the cares of this world must expect trouble.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those who are come to care for the things of the world",
+            "trouble"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "They must count on disappointment.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "Those who are come to care for the things of the world",
+            "disappointment"
+          ],
+          "sentences": [
+            4
+          ]
+        },
+        {
+          "text": "When we approach Christ, we must humbly lay our case before him.",
+          "modality": "exhortation",
+          "strength": "must humbly",
+          "referents": [
+            "we",
+            "Christ",
+            "our case",
+            "him"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "We must then leave ourselves in his hands for him to do as he pleases.",
+          "modality": "exhortation",
+          "strength": "must",
+          "referents": [
+            "we",
+            "ourselves",
+            "him",
+            "he"
+          ],
+          "sentences": [
+            5
+          ]
+        },
+        {
+          "text": "Christ showed no disrespect in his reply to his mother.",
+          "modality": "assertion",
+          "strength": "no",
+          "referents": [
+            "Christ's reply",
+            "his mother"
+          ],
+          "sentences": [
+            6
+          ]
+        },
+        {
+          "text": "He used the same word when he spoke affectionately to her from the cross.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "He",
+            "the same word",
+            "her",
+            "the cross"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "Yet his reply stands as a lasting testimony against the idolatry of later ages in giving undue honors to his mother.",
+          "modality": "assertion",
+          "strength": "standing",
+          "referents": [
+            "it",
+            "the idolatry of after-ages",
+            "undue honours",
+            "his mother"
+          ],
+          "sentences": [
+            7
+          ]
+        },
+        {
+          "text": "His time has come when we do not know what to do.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "His hour",
+            "we"
+          ],
+          "sentences": [
+            8
+          ]
+        },
+        {
+          "text": "A delay in showing mercy does not mean that a prayer has been denied.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Delays of mercy",
+            "denials of prayer"
+          ],
+          "sentences": [
+            9
+          ]
+        },
+        {
+          "text": "Those who expect Christ's favors must readily obey his commands.",
+          "modality": "exhortation",
+          "strength": "must, ready obedience",
+          "referents": [
+            "Those that expect Christ's favours",
+            "his orders"
+          ],
+          "sentences": [
+            10
+          ]
+        },
+        {
+          "text": "The way of duty is the way to mercy.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "The way of duty",
+            "the way to mercy"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "We must not object to Christ's methods.",
+          "modality": "exhortation",
+          "strength": "must not",
+          "referents": [
+            "Christ's methods"
+          ],
+          "sentences": [
+            11
+          ]
+        },
+        {
+          "text": "Moses' first miracle was turning water into blood.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Moses' miracles",
+            "water",
+            "blood"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "Christ's first miracle was turning water into wine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ's miracles",
+            "water",
+            "wine"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "These miracles may remind us of the difference between the law of Moses and the gospel of Christ.",
+          "modality": "assertion",
+          "strength": "may",
+          "referents": [
+            "which",
+            "us",
+            "the law of Moses",
+            "the gospel of Christ"
+          ],
+          "sentences": [
+            12
+          ]
+        },
+        {
+          "text": "He showed that he makes earthly comforts better for all true believers.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "He",
+            "he",
+            "creature-comforts",
+            "all true believers"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "He showed that he makes them genuine comforts.",
+          "modality": "assertion",
+          "strength": "indeed",
+          "referents": [
+            "He",
+            "he",
+            "them",
+            "all true believers"
+          ],
+          "sentences": [
+            13
+          ]
+        },
+        {
+          "text": "All Christ's works serve a useful purpose.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "Christ's works"
+          ],
+          "sentences": [
+            14
+          ]
+        },
+        {
+          "text": "Has he turned your water into wine by giving you knowledge and grace?",
+          "modality": "question",
+          "strength": "none",
+          "referents": [
+            "he",
+            "thy water",
+            "wine",
+            "thee",
+            "knowledge and grace"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "What he has given you is meant to be put to profitable use.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "So draw it out now and use it.",
+          "modality": "exhortation",
+          "strength": "now",
+          "referents": [
+            "it"
+          ],
+          "sentences": [
+            15
+          ]
+        },
+        {
+          "text": "It was the best wine.",
+          "modality": "assertion",
+          "strength": "best",
+          "referents": [
+            "It",
+            "the best wine"
+          ],
+          "sentences": [
+            16
+          ]
+        },
+        {
+          "text": "Christ's works commend themselves even to those who do not know who made them.",
+          "modality": "assertion",
+          "strength": "even",
+          "referents": [
+            "Christ's works",
+            "themselves",
+            "those who know not their Author",
+            "their Author"
+          ],
+          "sentences": [
+            17
+          ]
+        },
+        {
+          "text": "Whatever miracles produced was always the best of its kind.",
+          "modality": "assertion",
+          "strength": "always, the best",
+          "referents": [
+            "What was produced by miracles",
+            "its kind"
+          ],
+          "sentences": [
+            18
+          ]
+        },
+        {
+          "text": "By this miracle Christ permits the proper use of wine.",
+          "modality": "assertion",
+          "strength": "none",
+          "referents": [
+            "Christ",
+            "a right use of wine"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "He does not set aside his own warning in the slightest degree.",
+          "modality": "assertion",
+          "strength": "not in the least",
+          "referents": [
+            "he",
+            "his own caution"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "We must never let overeating and drunkenness weigh down our hearts.",
+          "modality": "warning",
+          "strength": "not at any time",
+          "referents": [
+            "our hearts",
+            "surfeiting and drunkenness"
+          ],
+          "sentences": [
+            19
+          ]
+        },
+        {
+          "text": "We need have no qualms about feasting with our friends on proper occasions.",
+          "modality": "assertion",
+          "strength": "need not",
+          "referents": [
+            "we",
+            "our friends",
+            "proper occasions"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "We should conduct every social gathering so that we could invite the Redeemer to join us if he were on earth now.",
+          "modality": "exhortation",
+          "strength": "every, should",
+          "referents": [
+            "every social interview",
+            "we",
+            "the Redeemer",
+            "us",
+            "he"
+          ],
+          "sentences": [
+            20
+          ]
+        },
+        {
+          "text": "All frivolity, luxury, and excess offend him.",
+          "modality": "assertion",
+          "strength": "all",
+          "referents": [
+            "all levity, luxury, and excess",
+            "him"
+          ],
+          "sentences": [
+            20
+          ]
+        }
+      ],
+      "quote_spans": []
     }
   ],
   "ideas": [
@@ -1646,9 +2097,75 @@
       }
     }
   ],
-  "external_flags": [],
-  "gpt": [],
-  "status": "agent_verified",
+  "external_flags": [
+    {
+      "type": "referent_changed",
+      "idea": 8,
+      "detail": "“Leave it to him” replaces Henry's “refer ourselves to him.” The modern text entrusts the matter to him, whereas Henry directs us to entrust ourselves to him.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "changed",
+      "idea": 19,
+      "detail": "“Makes good use of creature-comforts” describes how he uses them. Henry says he improves the comforts themselves for all true believers.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "changed",
+      "idea": 21,
+      "detail": "“And given you knowledge and grace” presents the giving as a second coordinated act. Henry's “given thee knowledge and grace” restates what turning the reader's water into wine means.",
+      "origin": "gpt",
+      "status": "open"
+    },
+    {
+      "type": "added",
+      "detail": "“He makes good use of creature-comforts” introduces a claim about his use of earthly comforts in place of Henry's claim that he improves them.",
+      "origin": "gpt",
+      "status": "open"
+    }
+  ],
+  "gpt": [
+    {
+      "milestone": 5,
+      "text_hash": "30e38895b34057df65c1505853bf3a992c9ad5d3e46bee7a051b2d24147b69ee",
+      "model": "gpt-6.3-astra",
+      "verdict": "flags",
+      "flags": [
+        {
+          "type": "referent_changed",
+          "idea": 8,
+          "detail": "“Leave it to him” replaces Henry's “refer ourselves to him.” The modern text entrusts the matter to him, whereas Henry directs us to entrust ourselves to him.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "changed",
+          "idea": 19,
+          "detail": "“Makes good use of creature-comforts” describes how he uses them. Henry says he improves the comforts themselves for all true believers.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "changed",
+          "idea": 21,
+          "detail": "“And given you knowledge and grace” presents the giving as a second coordinated act. Henry's “given thee knowledge and grace” restates what turning the reader's water into wine means.",
+          "origin": "gpt",
+          "status": "open"
+        },
+        {
+          "type": "added",
+          "detail": "“He makes good use of creature-comforts” introduces a claim about his use of earthly comforts in place of Henry's claim that he improves them.",
+          "origin": "gpt",
+          "status": "open"
+        }
+      ],
+      "packet_hash": "77d01388756767fd8497274523ae8792579083621466ff37b99c9677ffc7b9b6",
+      "date": "2026-12-19T15:17:31.709Z"
+    }
+  ],
+  "status": "gpt_flagged",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [
@@ -1661,11 +2178,14 @@
       "modernizer": "modernizer.v2",
       "checker": "checker.v2"
     },
-    "prompt_versions": {},
+    "prompt_versions": {
+      "extract": "gpt-extract.v1",
+      "verify": "gpt-verify.v1"
+    },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
     "modernizer_model": "opus",
     "checker_model": "opus",
-    "gpt_model": null,
+    "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
     "generated_at": "2026-12-14T17:16:43.333Z"
   }
