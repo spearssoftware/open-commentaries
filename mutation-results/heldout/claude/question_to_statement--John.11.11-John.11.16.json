@@ -1,0 +1,14 @@
+{
+  "item": "question_to_statement--John.11.11-John.11.16",
+  "verifier": "claude",
+  "type": "question_to_statement",
+  "packet_hash": "52ab365a0d548571c91993ea40dab8592a562bfc679c1172582a67209f0be513",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 2,
+      "detail": "The modern text turns Henry's rhetorical question \"why should not the believing hope ... make it as easy...?\" into a direct claim: \"the believing hope ... should make it as easy for us ... as it is to take off our clothes\". The question has become an assertion with 'should'."
+    }
+  ]
+}

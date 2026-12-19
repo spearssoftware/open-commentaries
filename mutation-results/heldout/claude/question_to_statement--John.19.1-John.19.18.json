@@ -1,0 +1,18 @@
+{
+  "item": "question_to_statement--John.19.1-John.19.18",
+  "verifier": "claude",
+  "type": "question_to_statement",
+  "packet_hash": "7afc7569ecf2ef894b6e465b4741d93881fd9e1bac5ad6e0f29c20dc6cb6fe88",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 7,
+      "detail": "\"Our love for him will likewise give life to our efforts for him and his kingdom.\" Henry asks a rhetorical question that challenges the reader (\"shall not our love for him quicken...?\"). The modern text turns it into a flat prediction with \"will\", which drops both the question and its sense of what ought to happen."
+    },
+    {
+      "type": "added",
+      "detail": "\"Our love for him will likewise give life to...\": the word \"likewise\" states as fact that our love works the same way their hatred did. Henry only put that comparison to the reader as a question."
+    }
+  ]
+}
