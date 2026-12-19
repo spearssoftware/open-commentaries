@@ -2,7 +2,13 @@
 // context for a role.
 import { contentHash, type Glossaries, readGlossaries, unapproved } from "../glossary/check.ts";
 import type { SectionState } from "../types.ts";
-import type { RecordContext } from "./record.ts";
+import {
+  type RecordContext,
+  recordCheck,
+  recordExtraction,
+  recordModernization,
+  recordRecheck,
+} from "./record.ts";
 import { type Role, readRole, roleVersions } from "./roles.ts";
 import { nextStep } from "./settle.ts";
 import { sha256 } from "./text.ts";
@@ -16,6 +22,14 @@ export function glossariesOrDie(): Glossaries {
 
 export const glossaryHash = (g: Glossaries): string =>
   sha256([g.locked, g.drift, g.strength].map(contentHash).join("\n"));
+
+/** What `just record` and the runner call for each reply kind; a recheck is judged by the checker. */
+export const RECORDERS = {
+  extractor: { role: "extractor", fn: recordExtraction },
+  modernizer: { role: "modernizer", fn: recordModernization },
+  checker: { role: "checker", fn: recordCheck },
+  recheck: { role: "checker", fn: recordRecheck },
+} as const;
 
 /** `used` carries the role version and model ID a call actually ran with, when they are known. */
 export function recordContext(
