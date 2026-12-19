@@ -16,6 +16,7 @@ requireFlags(args, [
   "--disable-slash-commands",
   "--no-session-persistence",
   "--verbose",
+  "--include-hook-events",
   ["--tools", ""],
   ["--setting-sources", ""],
   ["--permission-mode", "dontAsk"],

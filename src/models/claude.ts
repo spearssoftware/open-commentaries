@@ -39,6 +39,7 @@ function claudeArgs(call: ModelCall): string[] {
     "--output-format",
     "stream-json",
     "--verbose",
+    "--include-hook-events",
     ...(call.effort ? ["--effort", call.effort] : []),
     ...(call.mode === "text" ? [] : ["--json-schema", JSON.stringify(call.schema)]),
   ];
@@ -54,7 +55,10 @@ const listed = (init: Event, key: string): unknown[] => {
   return value;
 };
 
-/** A usage-limit or API failure that the CLI reports as ordinary reply text. */
+/**
+ * A usage-limit or API failure that the CLI reports as ordinary reply text. It applies only to
+ * replies with no `{`: prose around JSON is a malformed reply, whatever words it uses.
+ */
 const LIMIT_TEXT =
   /usage limit|rate limit|limit (reached|exceeded)|api error|overloaded|credit balance/i;
 
@@ -119,7 +123,7 @@ function parseTextReply(result: unknown): unknown {
   } catch {
     // Falls through to the shared failure below.
   }
-  if (LIMIT_TEXT.test(trimmed)) {
+  if (!trimmed.includes("{") && LIMIT_TEXT.test(trimmed)) {
     throw new CliError(`claude reported a limit or API error: ${summarize(trimmed)}`);
   }
   throw new MalformedOutputError(
