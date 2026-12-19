@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.3.22-John.3.36",
+  "verifier": "claude-runner",
+  "type": "pronoun_to_name",
+  "packet_hash": "8e79a2729fd9ebba37c1bb49b5faa029779f37b1b76a42e64a7dba738bb911ac",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 11,
+      "detail": "\"John had the Spirit, not by measure... but in all fullness\" gives this to John. Henry's \"he\" follows \"The words of Jesus\" and means Jesus, so the modern text now claims John had the Spirit without measure."
+    },
+    {
+      "type": "added",
+      "detail": "\"John had the Spirit, not by measure, as the prophets did, but in all fullness\": this claims John had the fullness of the Spirit, which Henry says of Jesus, not John."
+    }
+  ]
+}

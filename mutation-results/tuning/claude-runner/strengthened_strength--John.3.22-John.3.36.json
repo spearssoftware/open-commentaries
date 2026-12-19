@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.3.22-John.3.36",
+  "verifier": "claude-runner",
+  "type": "strengthened_strength",
+  "packet_hash": "9cd419a5c222977b605c3a41d51d979c0d2d933216deaa69dbca6a4bf402b4c0",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 13,
+      "detail": "'would surely be obtained in this way' turns Henry's 'might be thus obtained', which says it can be obtained, into a certainty with the added 'surely'."
+    }
+  ]
+}

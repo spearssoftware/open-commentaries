@@ -1,0 +1,18 @@
+{
+  "item": "dropped_idea--John.1.37-John.1.42",
+  "verifier": "claude-runner",
+  "type": "dropped_idea",
+  "packet_hash": "b3a8e53e4be1c527360043c2cf971cf31f05f70343cae7736f161375f77ed723",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 12,
+      "detail": "Henry's closing clause 'and it is by his grace that they are so' is absent. The modern text ends at 'solid and steadfast.', which drops the claim that their firmness comes from Christ's grace."
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "locked_terms: 'grace' is missing because the whole clause 'it is by his grace that they are so' was dropped (idea 12)."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "item": "exhortation_to_assertion--John.9.8-John.9.12",
+  "verifier": "claude-runner",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "d13bd676d1825b49e734112fb19b0a545301d06c31ce36e58f83707b09b03d2c",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 6,
+      "detail": "\"This holds true spiritually as well\" turns Henry's command to the reader (\"Apply this spiritually\") into a statement that the point is true spiritually. The exhortation is lost."
+    },
+    {
+      "type": "added",
+      "detail": "\"This holds true spiritually as well\" asserts that the preceding observation is true in the spiritual realm too. Henry only told the reader to apply it spiritually."
+    }
+  ]
+}

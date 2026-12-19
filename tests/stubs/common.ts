@@ -14,7 +14,17 @@ export interface StubResponse {
   tool?: string;
   /** Tools to list in the init event (claude only). */
   initTools?: string[];
-  /** Write a file into the working directory. */
+  /** Non-empty lists for the init event's extension keys (claude only). */
+  initExtensions?: Partial<Record<"mcp_servers" | "slash_commands" | "skills", string[]>>;
+  /** Emit a system event with this subtype after init, e.g. `hook_started` (claude only). */
+  systemEvent?: string;
+  /** A plugins list for the init event (claude only). */
+  initPlugins?: unknown[];
+  /** The content block type for `tool`, default `tool_use` (claude only). */
+  toolBlockType?: string;
+  /** Sleep this long before replying, to simulate a hung CLI (claude only). */
+  delayMs?: number;
+  /** Write a file into the working directory, before any failure or reply. */
   writeFile?: boolean;
 }
 
@@ -72,7 +82,16 @@ export function nextResponse(cli: string, record: Record<string, unknown>): Stub
   const response = script[calls];
   if (!response)
     violation(`${cli} called ${calls + 1} times but only ${script.length} responses are scripted`);
-  return response;
+  return withPacketHash(response, record.stdin);
+}
+
+export const PACKET_HASH = "$PACKET_HASH";
+
+/** Replaces the `$PACKET_HASH` placeholder with the hash on the packet's first stdin line. */
+function withPacketHash(response: StubResponse, stdin: unknown): StubResponse {
+  const hash = typeof stdin === "string" ? stdin.match(/^packet_hash: (\S+)/)?.[1] : undefined;
+  if (!hash) return response;
+  return JSON.parse(JSON.stringify(response).replaceAll(PACKET_HASH, hash)) as StubResponse;
 }
 
 export async function readStdin(): Promise<string> {

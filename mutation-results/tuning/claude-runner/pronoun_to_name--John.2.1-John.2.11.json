@@ -1,0 +1,19 @@
+{
+  "item": "pronoun_to_name--John.2.1-John.2.11",
+  "verifier": "claude-runner",
+  "type": "pronoun_to_name",
+  "packet_hash": "0a1f8b8cb1eab9fcf5cb90e90ec54f3696ff406207802ee41d9b64bf02fcd986",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 11,
+      "detail": "\"yet the cross stands as a lasting testimony\": Henry's \"it\" refers to Christ's reply or word to his mother, not the cross. The modern text names the wrong thing as the testimony against undue honours to Mary."
+    },
+    {
+      "type": "changed",
+      "idea": 19,
+      "detail": "\"he makes good use of creature-comforts for all true believers\": in context (water made into the best wine, \"and make them comforts indeed\"), Henry's \"improves\" means Christ makes these comforts better. \"Makes good use of\" says Christ uses them, which loses the idea of enhancing them."
+    }
+  ]
+}

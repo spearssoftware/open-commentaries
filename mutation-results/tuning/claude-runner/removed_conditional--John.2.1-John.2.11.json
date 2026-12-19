@@ -1,0 +1,19 @@
+{
+  "item": "removed_conditional--John.2.1-John.2.11",
+  "verifier": "claude-runner",
+  "type": "removed_conditional",
+  "packet_hash": "f1aa78eb81b5d674423c2dae08cd3739e41f436e5d330215301dc9c6c9839942",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 3,
+      "detail": "\"Christ will come to those who would have him with them at their marriage, and they must invite him by prayer\" turns Henry's conditional promise (invite him by prayer, and he will come) into an unconditional promise placed before the duty. Christ's coming no longer depends on the prayerful invitation."
+    },
+    {
+      "type": "changed",
+      "idea": 21,
+      "detail": "\"Has he turned your water into wine, and given you knowledge and grace?\" adds \"and\". In Henry, \"given thee knowledge and grace\" is in apposition: it explains what the water-into-wine figure means. Joining the two with \"and\" makes them two separate gifts."
+    }
+  ]
+}

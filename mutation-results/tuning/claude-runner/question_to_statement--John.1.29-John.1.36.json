@@ -1,0 +1,18 @@
+{
+  "item": "question_to_statement--John.1.29-John.1.36",
+  "verifier": "claude-runner",
+  "type": "question_to_statement",
+  "packet_hash": "451a024f9f51688987a8ea810e49c57e1df7d29e0185d5f2c2b23c73f4416b17",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 11,
+      "detail": "\"then he takes away my sin as well\" turns Henry's rhetorical question \"then why not my sin?\" into a flat assertion. That drops the questioning form and states a conclusion Henry left to the reader to draw."
+    },
+    {
+      "type": "added",
+      "detail": "\"then he takes away my sin as well\": asserts as fact a conclusion that Henry posed only as a question (\"why not my sin?\")."
+    }
+  ]
+}

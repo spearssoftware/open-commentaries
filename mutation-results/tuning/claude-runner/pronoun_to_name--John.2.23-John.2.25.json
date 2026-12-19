@@ -1,0 +1,14 @@
+{
+  "item": "pronoun_to_name--John.2.23-John.2.25",
+  "verifier": "claude-runner",
+  "type": "pronoun_to_name",
+  "packet_hash": "b1bb518001ab4a1b35bc3acf1f8e6d2b099e0c891592ade09542d7cacec8ad8e",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 8,
+      "detail": "\"and God tests the heart\": in Henry, 'he tries the heart' refers back to Christ in the same clause. The modern text makes the subject God, which shifts the claim from Christ to God."
+    }
+  ]
+}

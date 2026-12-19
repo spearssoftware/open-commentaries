@@ -1,0 +1,14 @@
+{
+  "item": "softened_theology--John.1.6-John.1.14",
+  "verifier": "claude-runner",
+  "type": "softened_theology",
+  "packet_hash": "d5b08b94decaa34d76562c403df5f90ecf9dedb00a807ea03ec00e7487a0079e",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 5,
+      "detail": "\"those who are not enlightened by him remain in darkness\": Henry says they \"perish in darkness.\" \"Remain\" drops the destruction and softens the warning into a statement of continued state."
+    }
+  ]
+}

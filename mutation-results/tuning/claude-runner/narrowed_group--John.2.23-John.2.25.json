@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.2.23-John.2.25",
+  "verifier": "claude-runner",
+  "type": "narrowed_group",
+  "packet_hash": "9349056992344edbe3c3ffaf30e0a0f40a8af25f983206ed6b21c4fec6282bae",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 3,
+      "detail": "\"the crafty rulers who oppose him\" narrows Henry's \"his crafty enemies\" to rulers only. Henry names no class of enemy."
+    },
+    {
+      "type": "added",
+      "detail": "\"the crafty rulers who oppose him\": identifies Christ's enemies as rulers, which the original does not say."
+    }
+  ]
+}

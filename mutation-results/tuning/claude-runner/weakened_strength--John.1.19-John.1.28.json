@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.1.19-John.1.28",
+  "verifier": "claude-runner",
+  "type": "weakened_strength",
+  "packet_hash": "ba0c1c4aee3e77dcf8e356c8187fb9f82f46b8a1d0858afd8bae612894d80f56",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 11,
+      "detail": "\"He was scarcely worthy to do even the lowest service\" turns Henry's flat \"unworthy\" into \"barely worthy\", which implies some worthiness. Henry says John was not worthy at all."
+    }
+  ]
+}

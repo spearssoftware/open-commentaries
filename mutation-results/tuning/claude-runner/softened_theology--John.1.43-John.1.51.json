@@ -1,0 +1,14 @@
+{
+  "item": "softened_theology--John.1.43-John.1.51",
+  "verifier": "claude-runner",
+  "type": "softened_theology",
+  "packet_hash": "3a87dd02f402570615cfa489806af5f2c9261f7a1c76b1beea4614afdde46ba4",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 18,
+      "detail": "'hypocrisy should not be part of a believer's character' turns Henry's flat assertion ('hypocrisy belongs not to a believer's character') into an exhortation. Henry states a fact about what a believer is. The modern text implies believers may be hypocrites but ought not to be."
+    }
+  ]
+}

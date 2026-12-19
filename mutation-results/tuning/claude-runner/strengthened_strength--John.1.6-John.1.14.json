@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.1.6-John.1.14",
+  "verifier": "claude-runner",
+  "type": "strengthened_strength",
+  "packet_hash": "c622b9ef61777627ab21182879e20df25a59c66e5ef1bea8a4de391120c4d9b4",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 12,
+      "detail": "\"Most of those who say that they are Christ's own do not receive him\" turns Henry's \"Many say that they are Christ's own, yet do not receive him\" into a claim about the majority of all who profess Christ. Henry only said that many such people exist."
+    }
+  ]
+}

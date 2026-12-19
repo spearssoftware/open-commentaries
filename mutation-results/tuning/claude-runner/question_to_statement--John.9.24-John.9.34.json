@@ -1,0 +1,18 @@
+{
+  "item": "question_to_statement--John.9.24-John.9.34",
+  "verifier": "claude-runner",
+  "type": "question_to_statement",
+  "packet_hash": "d41f5e26292bf71053f761bb8bca331313f324820d5b1c470d8df6c6999732b0",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 11,
+      "detail": "\"It comes down to what we do.\" turns Henry's open question \"What do we?\" into a statement. It also claims that the test of being of God reduces to our actions, which Henry put only as a searching question."
+    },
+    {
+      "type": "added",
+      "detail": "\"It comes down to what we do.\" asserts that whether we are of God is settled by our deeds. Henry only asked \"What do we?\" and did not state this conclusion."
+    }
+  ]
+}

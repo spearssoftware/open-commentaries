@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.1.1-John.1.5",
+  "verifier": "claude-runner",
+  "type": "softened_theology",
+  "packet_hash": "e6ccc090351fecc1274f51dfb469391e94e8e718bf7c5912894bcecf3df48cf9",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 6,
+      "detail": "\"and not merely as an instrument\" implies he did act as an instrument, only not merely so. Henry flatly denies that he made all things as an instrument at all. Adding 'merely' changes the scope of the negation."
+    },
+    {
+      "type": "added",
+      "detail": "\"not merely as an instrument\": 'merely' adds the claim that the Son was in part an instrument of creation, which Henry denies."
+    }
+  ]
+}

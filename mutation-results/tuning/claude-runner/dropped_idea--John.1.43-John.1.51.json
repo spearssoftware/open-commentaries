@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.1.43-John.1.51",
+  "verifier": "claude-runner",
+  "type": "dropped_idea",
+  "packet_hash": "c23368ac576c963fc61cd1c2a166d2ae99e9b08f07de16f40d25a3b766f2a71d",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 6,
+      "detail": "Henry's second clause, 'and they will sometimes find good where they looked for none', is gone. The modern sentence stops at 'They should examine for themselves.'"
+    }
+  ]
+}

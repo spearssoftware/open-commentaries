@@ -1,0 +1,19 @@
+{
+  "item": "strengthened_strength--John.1.37-John.1.42",
+  "verifier": "claude-runner",
+  "type": "strengthened_strength",
+  "packet_hash": "236b80ac1535647608f46e70277ef94de4adb031e3faa5b526d4c3564cd9d283",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 9,
+      "detail": "\"We must work for the spiritual welfare\": Henry wrote \"ought\", which is a moral recommendation. \"Must\" turns it into a stronger obligation."
+    },
+    {
+      "type": "strengthened",
+      "idea": 10,
+      "detail": "\"We must ... try to bring them to Him\": the clause is governed by \"must\" instead of Henry's \"ought\", which raises its force."
+    }
+  ]
+}

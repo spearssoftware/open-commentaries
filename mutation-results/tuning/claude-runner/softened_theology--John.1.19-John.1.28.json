@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.1.19-John.1.28",
+  "verifier": "claude-runner",
+  "type": "softened_theology",
+  "packet_hash": "8e600b15b44d7b68b75792911e501382b3d61a7eaf6b035917274469826bd761",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 11,
+      "detail": "\"He felt hardly worthy to do even the lowest service\": Henry says flatly that \"he was unworthy\". \"Hardly worthy\" means barely worthy rather than unworthy, and \"felt\" turns a statement of fact into John's own feeling."
+    },
+    {
+      "type": "added",
+      "detail": "\"He felt hardly worthy\": the word \"felt\" adds a claim about John's inner sense of himself. Henry states John's unworthiness as a fact."
+    }
+  ]
+}

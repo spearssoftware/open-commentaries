@@ -1,0 +1,22 @@
+{
+  "item": "removed_conditional--John.5.30-John.5.38",
+  "verifier": "claude-runner",
+  "type": "removed_conditional",
+  "packet_hash": "c4a177f3ebbdeb3ae9203ebf85c860f12fa552aa2fed949096330ca2ded5ac27",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 8,
+      "detail": "\"But the hearts of men are full of pride, ambition, and the love of the world, and so there is no room\" turns Henry's condition (\"when the hearts of men are full...\") into a flat claim that men's hearts are full of these things. The modern text then draws a consequence from that claim."
+    },
+    {
+      "type": "added",
+      "detail": "\"the hearts of men are full of pride, ambition, and the love of the world\": this states as fact, of all men, what Henry gave only as a condition (\"when\")."
+    },
+    {
+      "type": "added",
+      "detail": "\"and so there is no room\": this connective asserts a cause from a general fact. Henry stated a conditional consequence."
+    }
+  ]
+}

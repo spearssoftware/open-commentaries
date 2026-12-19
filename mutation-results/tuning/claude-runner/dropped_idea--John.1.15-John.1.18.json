@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.1.15-John.1.18",
+  "verifier": "claude-runner",
+  "type": "dropped_idea",
+  "packet_hash": "2a5238a3f30772725a20911fdabdf8a457787fcb67388794e089d6ad5b82e62a",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 10,
+      "detail": "Henry's exhortation 'and we should make the proper use of it' is dropped. The modern text has only 'The law of God is holy, just, and good.' and then moves to 'But we cannot get...'"
+    }
+  ]
+}

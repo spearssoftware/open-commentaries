@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.1.29-John.1.36",
+  "verifier": "claude-runner",
+  "type": "flipped_negation_scope",
+  "packet_hash": "f78bce27d22e214c184d413f30113df89d3ce0c530bed0a17d5acae5178327ab",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 16,
+      "detail": "\"Let us hold on only to what the Lamb of God did not come to take away\" moves the negation. Henry forbids holding on to what the Lamb came to take away, which is sin. The modern sentence instead tells us to hold on to everything else and to nothing but that, which is a different and broader exhortation."
+    },
+    {
+      "type": "added",
+      "detail": "\"Let us hold on only to what the Lamb of God did not come to take away\": this adds a positive exhortation to hold on to whatever the Lamb did not come to remove, and it restricts what we may hold to that alone. Henry only forbids holding on to sin."
+    }
+  ]
+}

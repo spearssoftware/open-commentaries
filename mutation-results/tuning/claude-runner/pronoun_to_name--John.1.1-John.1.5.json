@@ -1,0 +1,19 @@
+{
+  "item": "pronoun_to_name--John.1.1-John.1.5",
+  "verifier": "claude-runner",
+  "type": "pronoun_to_name",
+  "packet_hash": "1b885474a65294cac2d657daefaca544ab128af0d64e6414dd88a20fa94b9818",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 3,
+      "detail": "\"Christ asserts his existence in the beginning\": in Henry the 'He' who asserts is the evangelist, following 'What the evangelist says of Christ'. The modern text makes Christ the one asserting his own existence."
+    },
+    {
+      "type": "referent_changed",
+      "idea": 4,
+      "detail": "\"and his coexistence with the Father\" is governed by the same subject, \"Christ asserts\". Henry has the evangelist asserting it, not Christ."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.1.43-John.1.51",
+  "verifier": "claude-runner",
+  "type": "added_explanation",
+  "packet_hash": "aa1f571ac4f037c816e87a5dd24a0b8eb1554f477f95e1d2537b12a3cc38b795",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"for experience convinces where argument cannot\": the original gives no reason why trial is the best way to remove false notions of religion. This clause adds an explanation, and contrasts experience with argument, which Henry does not do."
+    }
+  ]
+}

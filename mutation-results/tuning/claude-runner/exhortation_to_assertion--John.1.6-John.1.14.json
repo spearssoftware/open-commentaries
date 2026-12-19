@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.1.6-John.1.14",
+  "verifier": "claude-runner",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "535e29c5599d3fe7e70389541612ae721a1d68cc61d32032188a5242bc6ab94c",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 17,
+      "detail": "\"Yet the beams of his Divine glory darted through this veil of flesh\" turns Henry's call to the reader (\"But observe the beams...\") into a plain statement. The exhortation \"observe\" is gone."
+    }
+  ]
+}

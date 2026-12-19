@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.3.22-John.3.36",
+  "verifier": "claude-runner",
+  "type": "softened_theology",
+  "packet_hash": "40deb193ed8e8b93b2b4d73ab06a50245bf3395f0ad1baa4550cc4bfc10614a8",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 14,
+      "detail": "\"are in grave danger of missing salvation\" turns Henry's absolute \"cannot partake of salvation\" into a risk. Henry stated an impossibility, not a danger."
+    },
+    {
+      "type": "added",
+      "detail": "\"are in grave danger of missing salvation\": the idea of danger or risk is not in Henry, who says unbelievers cannot partake of salvation."
+    }
+  ]
+}

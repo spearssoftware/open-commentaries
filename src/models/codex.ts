@@ -149,6 +149,8 @@ export async function runCodex<T = unknown>(call: ModelCall): Promise<ModelResul
         inputTokens: usage.input_tokens ?? null,
         outputTokens: usage.output_tokens ?? null,
         cachedInputTokens: usage.cached_input_tokens ?? null,
+        cacheCreationInputTokens: null,
+        costUsd: null,
       },
     };
   });

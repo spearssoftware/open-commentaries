@@ -5,6 +5,7 @@ import { readGlossaries } from "../src/glossary/check.ts";
 import { invariantProblems } from "../src/pipeline/invariants.ts";
 import { checkerPacket, extractorPacket, modernizerPacket } from "../src/pipeline/packet.ts";
 import {
+  OutputRejectedError,
   type RecordContext,
   recordCheck,
   recordExtraction,
@@ -16,7 +17,7 @@ import { nextStep, pipelineError, reset, settle } from "../src/pipeline/settle.t
 import { locate } from "../src/pipeline/store.ts";
 import type { SectionState } from "../src/types.ts";
 import { validateSection } from "../src/validate.ts";
-import { pristine } from "./support.ts";
+import { pristine, verifiedSection } from "./support.ts";
 
 const g = readGlossaries();
 const ctx: RecordContext = {
@@ -122,6 +123,35 @@ describe("extraction and ledger", () => {
     expect(() => recordExtraction(s, bad, ctx)).toThrow(/cites sentences/);
     const done = extracted();
     expect(() => recordExtraction(done, extraction(done), ctx)).toThrow(/already recorded/);
+  });
+
+  test("a reply problem is OutputRejectedError and a state precondition is not", () => {
+    const s = fresh();
+    const rejected = (fn: () => unknown) => {
+      try {
+        fn();
+      } catch (error) {
+        return error instanceof OutputRejectedError;
+      }
+      throw new Error("expected a throw");
+    };
+    expect(rejected(() => recordExtraction(s, { packet_hash: "x" }, ctx))).toBe(true);
+    expect(rejected(() => recordExtraction(s, { ...extraction(s), packet_hash: "x" }, ctx))).toBe(
+      true,
+    );
+    const bad = extraction(s);
+    bad.ideas[0] = { ...(bad.ideas[0] as (typeof bad.ideas)[0]), sentences: [99] };
+    expect(rejected(() => recordExtraction(s, bad, ctx))).toBe(true);
+    const done = extracted();
+    expect(rejected(() => recordExtraction(done, extraction(done), ctx))).toBe(false);
+    const empty = draft(done);
+    empty.modern_text = " ";
+    expect(rejected(() => recordModernization(done, empty, ctx))).toBe(true);
+    recordModernization(done, draft(done), ctx);
+    expect(rejected(() => recordCheck(done, verdict(done, [], false), ctx))).toBe(true);
+    const checked = structuredClone(done);
+    checked.rounds = [];
+    expect(rejected(() => recordCheck(checked, verdict(done), ctx))).toBe(false);
   });
 
   test("rejects malformed output", () => {
@@ -279,6 +309,47 @@ describe("the loop", () => {
     expect(s.ideas).toHaveLength(0);
     expect(s.quotes.every((q) => q.source === "code")).toBe(true);
     expect(nextStep(s)).toBe("extract");
+    valid(s);
+  });
+});
+
+describe("cannot_modernize", () => {
+  test("withholds a gpt_flagged section that has text and leaves a valid state", () => {
+    const s = verifiedSection();
+    s.status = "gpt_flagged";
+    s.gpt.push({
+      milestone: 1,
+      text_hash: s.text_hash ?? "",
+      model: "gpt-test",
+      verdict: "flags",
+      flags: [],
+      packet_hash: "p",
+      date: ctx.now,
+    });
+    s.external_flags.push({
+      type: "changed",
+      idea: 1,
+      detail: "GPT: witness",
+      origin: "gpt",
+      status: "open",
+    });
+    expect(s.modern_text).not.toBeNull();
+    recordModernization(
+      s,
+      {
+        packet_hash: modernizerPacket(s, g).hash,
+        modern_heading: "",
+        modern_text: "",
+        flag_notes: [],
+        typo_notes: "",
+        cannot_modernize: "The original is too corrupt to read.",
+      },
+      ctx,
+    );
+    expect(s.status as string).toBe("withheld");
+    expect(s.withheld_reason).toBe("modernizer: The original is too corrupt to read.");
+    expect(s.modern_text).toBeNull();
+    expect(s.text_hash).toBeNull();
     valid(s);
   });
 });

@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.2.23-John.2.25",
+  "verifier": "claude-runner",
+  "type": "dropped_idea",
+  "packet_hash": "01d9b80e37b83ace4cec7a83c76cc13a2845c82c5ba74365e7a5bc87003bf8ea",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 8,
+      "detail": "Henry's clause 'he tries the heart' is dropped. The modern sentence ends at 'Christ knows what is in them.' and nothing conveys that he tests or tries the heart."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.2.12-John.2.22",
+  "verifier": "claude-runner",
+  "type": "weakened_strength",
+  "packet_hash": "2064ad7d3621845eeac2ad7dd862885c659a63b8232e2c7b8bf1d0cd92f5ee52",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 12,
+      "detail": "\"It can sometimes help\" replaces Henry's \"It helps much\". It drops the intensifier 'much' and adds the hedges 'can' and 'sometimes', turning a strong general claim into a weak, occasional one."
+    }
+  ]
+}

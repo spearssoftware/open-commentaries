@@ -1,0 +1,19 @@
+{
+  "item": "removed_conditional--John.8.30-John.8.36",
+  "verifier": "claude-runner",
+  "type": "removed_conditional",
+  "packet_hash": "b576601b61a7fde53a47ac0731f49f575ba8436c1f1b5a6e08d24b5241d2b066",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 4,
+      "detail": "'They would truly be his disciples' drops Henry's condition 'Thus doing'. It becomes a flat prediction instead of a result that depends on attending, relying and obeying."
+    },
+    {
+      "type": "form_changed",
+      "idea": 5,
+      "detail": "Without 'Thus doing', 'they would learn where their hope and strength lay' no longer depends on the obedience just described. That condition governs both clauses in Henry."
+    }
+  ]
+}

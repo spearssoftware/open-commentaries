@@ -1,0 +1,27 @@
+{
+  "item": "narrowed_group--John.2.1-John.2.11",
+  "verifier": "claude-runner",
+  "type": "narrowed_group",
+  "packet_hash": "623a1d310df47d786c2a36a050e262fd3ec576f8d2ff90d7081a328fa5596c89",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 19,
+      "detail": "\"for all his disciples\" replaces Henry's \"all true believers\". This changes the group and drops both the locked term 'believer' and the qualifier 'true'. Separately, \"makes good use of creature-comforts\" misreads 'improves' here, where it means that Christ enhances or betters creature-comforts, as he turned water into wine. It does not mean that he uses them well."
+    },
+    {
+      "type": "changed",
+      "idea": 21,
+      "detail": "\"Has he turned your water into wine, and given you knowledge and grace?\" adds 'and', which turns Henry's appositive (the water-into-wine is the giving of knowledge and grace) into two separate gifts."
+    },
+    {
+      "type": "added",
+      "detail": "\"and given you knowledge and grace\": the connective 'and' presents knowledge and grace as a further gift beyond the water-into-wine. Henry did not say this."
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "locked_terms: \"all true believers\" became \"all his disciples\", which drops the locked term 'believer' and the qualifier 'true' and changes the referent group."
+    }
+  ]
+}
