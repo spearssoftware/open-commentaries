@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.8.1-John.8.11",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "3cadb9a4520a4dd6d4e6f2b36253ea0d8cd4ff2ac4b9ade1383814005b90b021",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 13,
+      "detail": "'but we do not leave our own work to take on ourselves what we are not called to do' turns Henry's exhortation 'we should not leave our own work' into a statement of fact about what we do."
+    }
+  ]
+}

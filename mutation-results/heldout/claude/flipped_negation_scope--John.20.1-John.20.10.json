@@ -1,0 +1,14 @@
+{
+  "item": "flipped_negation_scope--John.20.1-John.20.10",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "8c3dd5888754ae38bd4f92ad7d88a5fab7109a1b107054bca0bf27d47f3612a7",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 1,
+      "detail": "\"it would have been clear that his giving it was not accepted as satisfaction\" moves the negation. Henry says it 'would not have appeared' that the ransom was accepted, meaning acceptance would not have been shown. The modern text says non-acceptance would have been shown, which is a different and stronger claim."
+    }
+  ]
+}

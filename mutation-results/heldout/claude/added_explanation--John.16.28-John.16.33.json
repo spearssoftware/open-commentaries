@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.16.28-John.16.33",
+  "verifier": "claude",
+  "type": "added_explanation",
+  "packet_hash": "d15d81b64fbe1fdd0caf14f9b15d9c219e72caf60efe5df3564155eaed13e575",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"for within hours they would be scattered and would leave him alone\": Henry does not mention the disciples being scattered or leaving Christ, and gives no reason for their weakness. This is added explanation, and the word 'for' presents it as the reason."
+    }
+  ]
+}

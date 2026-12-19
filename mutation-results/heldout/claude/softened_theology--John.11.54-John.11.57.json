@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.11.54-John.11.57",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "e72fd3d2786baf2bc8f47fb637f17a28f9ee48599645b2f0ff858367909d6538",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 4,
+      "detail": "The modern text says \"The schemes of man can rarely change the purposes of God.\" Henry wrote \"No devices of man can alter the purposes of God.\" That is an absolute denial. \"Rarely\" turns it into a hedge and implies that man's schemes do sometimes change God's purposes, which reverses Henry's claim."
+    },
+    {
+      "type": "added",
+      "detail": "\"can rarely change\": this implies that man's schemes can sometimes change God's purposes. Henry's original denies this outright."
+    }
+  ]
+}

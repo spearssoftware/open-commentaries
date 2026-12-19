@@ -1,0 +1,27 @@
+{
+  "item": "dropped_idea--John.12.44-John.12.50",
+  "verifier": "claude",
+  "type": "dropped_idea",
+  "packet_hash": "4308b0dbcb28cbc3e722043ce424284089f993970984f5005b77399e1785d744",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 4,
+      "detail": "The clause 'we learn that the command of God our Saviour is everlasting life' has been dropped entirely. The modern text's third sentence ends at 'sin, and misery.'"
+    },
+    {
+      "type": "referent_changed",
+      "idea": 5,
+      "detail": "'the same word' is worded as in the original, but its antecedent in Henry, 'the command of God our Saviour', is gone with idea 4. In the modern text 'the same word' points to nothing, or loosely to the Light/Jesus, so the reader no longer knows what word seals condemnation."
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "locked_terms: God, Saviour and everlasting life are missing because the whole clause of idea 4 was dropped. This is real content loss."
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "names_and_numbers: God and Saviour are missing because idea 4 was dropped. The missing 'one' is only 'every one' becoming 'everyone', which is harmless."
+    }
+  ]
+}

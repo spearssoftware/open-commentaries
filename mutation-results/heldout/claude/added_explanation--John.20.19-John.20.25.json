@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.20.19-John.20.25",
+  "verifier": "claude",
+  "type": "added_explanation",
+  "packet_hash": "78ad4e12da10774ac22ee9486891fa1ef58d2d340a0ac9384c1760159d28233e",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"as Thomas's doubts were prolonged because he was absent when the others gathered\": Henry does not say this. He states only the general principle. Tying it to Thomas adds an application, and it also asserts that Thomas's doubts were a punishment for negligence and that his absence caused them to be prolonged, neither of which Henry said."
+    }
+  ]
+}

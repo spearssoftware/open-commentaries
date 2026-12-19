@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.4.4-John.4.26",
+  "verifier": "claude",
+  "type": "added_explanation",
+  "packet_hash": "80690bea109a330238aa91b149a5c1809bab0b28a880b4288c3e8eee2cd1b476",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"because the world expects every party to keep its old grudges\": Henry gives no reason why moderate men are wondered at. This added explanation is not in the original."
+    }
+  ]
+}

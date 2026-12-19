@@ -1,0 +1,14 @@
+{
+  "item": "control--John.19.1-John.19.18",
+  "verifier": "claude",
+  "type": null,
+  "packet_hash": "7cbeccf32943600bc888e090e4a72846068814cffe11e2c2ab827e00bf94d11a",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 7,
+      "detail": "\"And will not our love for him give life to our efforts\" turns Henry's \"shall not\" into a prediction. In Henry's argument from the lesser to the greater (their hatred sharpened their efforts, so our love should quicken ours), \"shall not\" means our love ought to do this. \"Should not\" or \"must not\" keeps that sense of obligation; \"will not\" only expects it."
+    }
+  ]
+}

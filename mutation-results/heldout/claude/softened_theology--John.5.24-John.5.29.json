@@ -1,0 +1,14 @@
+{
+  "item": "softened_theology--John.5.24-John.5.29",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "112866a6aa750eba7f79b58a7a9ac268bee3ae5c8bb7b05e4a9414d6681b9f53",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 5,
+      "detail": "\"is best exercised by one who has all knowledge and almighty power\": Henry says the office \"can only be exercised\" by such a one. The modern text turns an exclusive claim (no one else can hold it) into a statement of who is best suited."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "item": "flipped_negation_scope--John.5.17-John.5.23",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "f7d3494a89961e39e677d3d1dc501188586e8aa7ff6dc6c486e9b7130c2292db",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 8,
+      "detail": "'And not every one who fails to honour the Son in this way ... honours the Father' moves the negation onto the quantifier. Henry says that no one who fails to honour the Son honours the Father (\"every one who does not ... does not honour\"). 'Not every one' only denies that all such people honour the Father, which leaves room for some of them to honour Him. Henry's universal warning becomes a partial claim."
+    }
+  ]
+}

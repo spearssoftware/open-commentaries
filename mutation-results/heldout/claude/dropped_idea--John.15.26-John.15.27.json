@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.15.26-John.15.27",
+  "verifier": "claude",
+  "type": "dropped_idea",
+  "packet_hash": "5cc05f7b5b1bb9bc07136814944bd6c07251b102ab0f7a3be81c4b1fe88577df",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 3,
+      "detail": "Henry's 'taught and encouraged by his influences' is dropped entirely. The modern text never says believers are taught and encouraged by the Spirit's influences."
+    }
+  ]
+}

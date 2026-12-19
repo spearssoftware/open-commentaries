@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.12.1-John.12.11",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "0067c82080aa5716aeece83cd64a84d1e0a4952299c49991a0a162eb2b42ccc2",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 18,
+      "detail": "\"The success of the gospel always makes wicked men so angry\": Henry wrote \"often\". \"Always\" turns his hedged generalization into a universal claim."
+    }
+  ]
+}

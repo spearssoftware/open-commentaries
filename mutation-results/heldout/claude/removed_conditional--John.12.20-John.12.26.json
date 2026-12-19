@@ -1,0 +1,14 @@
+{
+  "item": "removed_conditional--John.12.20-John.12.26",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "258fb456ed71718e841c7338c3cd07882149210d4a975ce3d029822db6373668",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 7,
+      "detail": "Henry wrote \"but then no sinner of the human race could have been saved\", and the modern text drops \"then\": \"but no sinner of the human race could have been saved\". Without \"then\" the condition (if he had entered heaven alone without dying) is gone, so the clause can read as a flat claim that no sinner could have been saved."
+    }
+  ]
+}

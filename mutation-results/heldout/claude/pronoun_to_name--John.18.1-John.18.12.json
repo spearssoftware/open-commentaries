@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.18.1-John.18.12",
+  "verifier": "claude",
+  "type": "pronoun_to_name",
+  "packet_hash": "2b659ba77c132add6881e48d4d9f32dca64ca50a85df2e5c8641754b28246109",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 23,
+      "detail": "\"or to distrust our Saviour's love\": in Henry, 'his love' means our Father's love, following 'our Father's will'. The modern text makes it the Saviour's love, which changes whose love we are told not to distrust."
+    },
+    {
+      "type": "added",
+      "detail": "\"distrust our Saviour's love\": this adds the claim that the love in question is the Saviour's. Henry was speaking of the Father's love."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.19.19-John.19.30",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "768840a4ea186788b50d5dae37d2c366eed996758a24f08ecdc21ea48251b450",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 18,
+      "detail": "\"the work of man's redemption and salvation is now made possible\": Henry says the work 'is now completed'. 'Made possible' turns a finished work into a mere possibility, which is a different theological claim."
+    },
+    {
+      "type": "added",
+      "detail": "\"is now made possible\": the idea that redemption and salvation were only made possible, not completed, is not in Henry."
+    }
+  ]
+}

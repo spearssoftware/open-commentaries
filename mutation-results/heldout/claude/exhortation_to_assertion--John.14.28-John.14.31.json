@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.14.28-John.14.31",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "bd11c26e70c63bff1f889adab032537d10baf800f9eb41cdf0e101ff2cfcfeee",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 10,
+      "detail": "'We rejoice in the Saviour's victories over Satan' makes Henry's exhortation ('Let us rejoice') into a statement of fact."
+    }
+  ]
+}

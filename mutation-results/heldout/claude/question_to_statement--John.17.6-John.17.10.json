@@ -1,0 +1,18 @@
+{
+  "item": "question_to_statement--John.17.6-John.17.10",
+  "verifier": "claude",
+  "type": "question_to_statement",
+  "packet_hash": "686c9405fe9c6a88b2ef04ad60a9a67a66370518bc96593f4078582bb0a904c5",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 15,
+      "detail": "\"You will keep them safe.\" turns Henry's question in the plea, \"Wilt thou not secure them?\", into a flat statement that the Father will keep them safe."
+    },
+    {
+      "type": "added",
+      "detail": "\"You will keep them safe.\" states as fact that the Father will keep them safe. Henry asks this only as a question in the plea (\"Wilt thou not secure them?\")."
+    }
+  ]
+}

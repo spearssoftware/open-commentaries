@@ -1,0 +1,18 @@
+{
+  "item": "removed_conditional--John.11.7-John.11.10",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "69c53ffe80c7e144799e552848aefef940cdfdbc95255b8bf4c642135187b99c",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 8,
+      "detail": "\"and so will we, who follow his steps\" turns Henry's condition (\"if we follow his steps\") into a relative clause. That states as fact that we do follow his steps and makes walking in the day unconditional for us."
+    },
+    {
+      "type": "added",
+      "detail": "\"who follow his steps\" states as fact that we follow Christ's steps. Henry made it only a condition (\"if we follow his steps\")."
+    }
+  ]
+}

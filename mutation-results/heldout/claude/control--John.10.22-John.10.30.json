@@ -1,0 +1,14 @@
+{
+  "item": "control--John.10.22-John.10.30",
+  "verifier": "claude",
+  "type": null,
+  "packet_hash": "24957dc66d134708a523b32a6a4300776e2b7a1a64ed3ec16c3b1dacf51ba975",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 9,
+      "detail": "\"none of them should perish\" keeps Henry's older reported-promise 'should' (= would/shall). A modern reader takes 'should' as 'ought to' or 'probably', which turns Christ's sure promise into an expectation or obligation. It needs 'would' or 'will'."
+    }
+  ]
+}

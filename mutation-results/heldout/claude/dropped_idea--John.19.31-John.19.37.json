@@ -1,0 +1,18 @@
+{
+  "item": "dropped_idea--John.19.31-John.19.37",
+  "verifier": "claude",
+  "type": "dropped_idea",
+  "packet_hash": "0ca79e1c9f7eb48fb1d8af53d1dfa31265ca89df2f6e285557d615452d158a96",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 8,
+      "detail": "Henry's 'blood for atonement, water for purification' is gone. The modern sentence ends at 'justification and sanctification.' and never says what the blood and the water each stood for."
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "locked_terms: 'atonement' is missing because the whole clause 'blood for atonement, water for purification' (idea 8) was dropped."
+    }
+  ]
+}

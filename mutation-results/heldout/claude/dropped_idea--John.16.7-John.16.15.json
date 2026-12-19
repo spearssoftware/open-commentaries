@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.16.7-John.16.15",
+  "verifier": "claude",
+  "type": "dropped_idea",
+  "packet_hash": "1cdc973dc55d7df7a743656f3a93d95d384eaf8ded09a7b04864162b513606d2",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 7,
+      "detail": "The modern text says only 'and he can do it effectively' and drops Henry's 'and none but he'. The claim that only the Spirit can do convincing work is lost."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.12.37-John.12.43",
+  "verifier": "claude",
+  "type": "added_explanation",
+  "packet_hash": "56b4c4fe70069a753a908884ce5a7fced167566704d24cbb4b59a4ea65959834",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "'as with the rulers here who believed but would not openly confess it': Henry's text does not say this. It ties his general point to the rulers in the passage, an example and explanation that the original lacks."
+    }
+  ]
+}

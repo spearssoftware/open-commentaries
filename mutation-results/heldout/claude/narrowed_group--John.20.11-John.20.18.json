@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.20.11-John.20.18",
+  "verifier": "claude",
+  "type": "narrowed_group",
+  "packet_hash": "2b3767b1d75388ee81377a320e87a456a13e08a8df4a7e8def95f5d5e94a52cc",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 20,
+      "detail": "\"let ministers who know the word of Christ\" narrows Henry's \"those who know the word of Christ\" (anyone who knows it) to ministers only."
+    },
+    {
+      "type": "added",
+      "detail": "\"ministers\" in \"let ministers who know the word of Christ\": Henry does not limit the duty to ministers."
+    }
+  ]
+}

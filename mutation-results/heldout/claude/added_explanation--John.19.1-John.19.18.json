@@ -1,0 +1,18 @@
+{
+  "item": "added_explanation--John.19.1-John.19.18",
+  "verifier": "claude",
+  "type": "added_explanation",
+  "packet_hash": "bbaf97a220445ba81b5409cf296fc16fd447950344b5d0c02bf0279f9c00ac27",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 7,
+      "detail": "\"And will not our love for him give life to...\" changes Henry's rhetorical \"shall not\", which carries obligation (what our love ought to do, set against their hatred), into a plain prediction. The sense of duty is lost. \"should not\" or \"ought not\" would keep it."
+    },
+    {
+      "type": "added",
+      "detail": "\"just as the goat that bore the people's sins was sent away outside the camp\": Henry makes no scapegoat comparison. This is an added typological explanation of \"He was led forth for us, that we might escape.\""
+    }
+  ]
+}

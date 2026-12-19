@@ -1,0 +1,14 @@
+{
+  "item": "flipped_negation_scope--John.19.38-John.19.42",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "b5f31180286af579e0d69bbc0d619fa17f11380c41000686b3d5d09ba90704a1",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 17,
+      "detail": "\"We are also not taught here to be particular about the place of our burial\" moves the negation. Henry says we are taught NOT to be particular, which is a positive lesson. The modern text says only that we are not taught to be particular, which is the mere absence of a teaching and loses the exhortation."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.13.36-John.13.38",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "7a61728cee314bf31bf030adcd7eadbfc429d79d20f925726db96dd577c6d87c",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 11,
+      "detail": "\"he can hide pride from them\" turns Henry's \"he will hide pride from them\" into a statement of what Christ is able to do. Henry promised that Christ will do it for those he loves; the modern text only says he is able to."
+    }
+  ]
+}

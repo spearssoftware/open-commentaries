@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.14.1-John.14.11",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "c32cd415d1375beb7cf8ef723970ee56f2ad43e971229fac00d57dd7325b43a9",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 5,
+      "detail": "Henry says disciples should keep their minds quiet 'more than others'. The modern 'as much as others' drops that higher duty and makes it equal to everyone else's."
+    }
+  ]
+}

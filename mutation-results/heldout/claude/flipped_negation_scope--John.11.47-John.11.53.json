@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.11.47-John.11.53",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "a70c24a26679d3661137e2803e8e6893dca680f0685dbd407909fe9f8eb9ba4a",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 3,
+      "detail": "\"Not all words of prophecy in the mouth are clear evidence\" changes what is negated. Henry says words of prophecy are not clear evidence of grace. \"Not all ... are\" implies that some of them are clear evidence, which Henry does not say."
+    },
+    {
+      "type": "added",
+      "detail": "\"Not all words of prophecy\": this suggests that some words of prophecy do give clear evidence of grace, which the original does not claim."
+    }
+  ]
+}

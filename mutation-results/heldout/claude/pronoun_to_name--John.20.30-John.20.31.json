@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.20.30-John.20.31",
+  "verifier": "claude",
+  "type": "pronoun_to_name",
+  "packet_hash": "9e0e5e530eb4f2e4abd77c7cd9c5a697f646b37e6a215ace1f35c68d15e6621e",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 3,
+      "detail": "\"by God's mercy, truth, and power\": Henry wrote \"by his mercy, truth, and power\". In context the nearest antecedent is Jesus, the Son of God, so the pronoun most likely means Christ. Turning it into \"God's\" picks one reading and changes who the mercy, truth, and power belong to."
+    },
+    {
+      "type": "added",
+      "detail": "\"God's mercy, truth, and power\": the modern text names God as the source. Henry left the pronoun unresolved (\"his\"), and it more naturally points to Jesus."
+    }
+  ]
+}

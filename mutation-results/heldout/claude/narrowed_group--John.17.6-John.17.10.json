@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.17.6-John.17.10",
+  "verifier": "claude",
+  "type": "narrowed_group",
+  "packet_hash": "8b688dc60d48fde11605211a2603774ab8d846c30ce71b9d4605fca5df7d578a",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 7,
+      "detail": "'for his apostles alone' narrows Henry's 'his people' (all believers) to the apostles. That changes whom the prayer is for."
+    },
+    {
+      "type": "added",
+      "detail": "'for his apostles alone': the claim that the prayer was limited to the apostles is not in Henry, who wrote 'his people alone as believers'."
+    }
+  ]
+}

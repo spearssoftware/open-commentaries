@@ -1,0 +1,18 @@
+{
+  "item": "question_to_statement--John.16.16-John.16.22",
+  "verifier": "claude",
+  "type": "question_to_statement",
+  "packet_hash": "e1b7e945788922616960f66ccd8289448372da89751996753886170b1379809a",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 10,
+      "detail": "'The joy of the murderers of our Lord, and the sorrow of his friends, have now both passed away.' turns Henry's rhetorical question into a flat statement, and it states outright a conclusion that Henry left for the reader to draw."
+    },
+    {
+      "type": "added",
+      "detail": "'have now both passed away': an asserted claim that both the joy and the sorrow have ended. Henry only asks 'Where now is...?'"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "item": "control--John.17.11-John.17.16",
+  "verifier": "claude",
+  "type": null,
+  "packet_hash": "0ec49e144bda27754ecfa488810267b32f589160194cf130c5be6623a2e8ea4e",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 5,
+      "detail": "Henry's 'that they might be united' can be read as a second thing he pleaded for. The modern 'so that they might be united' makes unity only the purpose of being kept, and so settles a reading Henry left open. 'even after the pattern of the union' is otherwise faithful."
+    },
+    {
+      "type": "added",
+      "detail": "'so that they might be united': the words 'so that' say that unity is the purpose of the keeping. Henry's bare 'that' does not clearly say this."
+    }
+  ]
+}

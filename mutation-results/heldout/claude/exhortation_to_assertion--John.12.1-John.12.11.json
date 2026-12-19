@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.12.1-John.12.11",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "588f8d5d24873d8494315029d1051f3608f940f03c17302529f65664d512bee7",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 6,
+      "detail": "'God's Anointed is our Anointed.' turns Henry's exhortation ('should be our Anointed') into a statement of fact. The 'should' is gone."
+    }
+  ]
+}

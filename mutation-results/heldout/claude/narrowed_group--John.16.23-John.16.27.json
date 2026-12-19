@@ -1,0 +1,19 @@
+{
+  "item": "narrowed_group--John.16.23-John.16.27",
+  "verifier": "claude",
+  "type": "narrowed_group",
+  "packet_hash": "053122a2921843891b9b7e5a255fbc21debf2b9d50291e5810b8f43978b99259",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 10,
+      "detail": "'to impress on the disciples a deep sense of their sinfulness' narrows Henry's 'impress us with a deep sense of our sinfulness'. Henry means all believers, including the reader. The modern text limits it to the disciples."
+    },
+    {
+      "type": "referent_changed",
+      "idea": 11,
+      "detail": "The same clause makes 'the disciples', not 'us', the ones who receive the deep sense of 'the merit and power of his death'. That narrows Henry's general claim about all believers, and it sits oddly beside the 'we' that follows ('by which we have access')."
+    }
+  ]
+}

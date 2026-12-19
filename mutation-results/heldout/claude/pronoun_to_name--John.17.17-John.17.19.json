@@ -1,0 +1,14 @@
+{
+  "item": "pronoun_to_name--John.17.17-John.17.19",
+  "verifier": "claude",
+  "type": "pronoun_to_name",
+  "packet_hash": "53600b3cb04bfd3630266001272424077ffa23949e69e4e0375a2709c30f8e6a",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 5,
+      "detail": "\"set them apart for Christ and his service\": Henry wrote 'for thyself and thy service', meaning the Father, to whom Christ is praying. The modern text has Christ asking that the disciples be set apart for Christ, which moves both the dedication and the service to a different Person."
+    }
+  ]
+}

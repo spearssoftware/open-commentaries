@@ -1,0 +1,22 @@
+{
+  "item": "dropped_idea--John.17.20-John.17.23",
+  "verifier": "claude",
+  "type": "dropped_idea",
+  "packet_hash": "351c274bfc0592c2d5a7bbd2e5082c5e2d237e1a2485dfdb38a9be8c062107b6",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 7,
+      "detail": "The modern text ends at 'In this way we will convince the world of the truth and excellence of our religion.' It leaves out Henry's second promise, 'and find more sweet communion with God and his saints'."
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "locked_terms: 'God', 'saint' and 'communion' are missing because the whole clause of idea 7 was dropped. This is a real loss of content."
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "names_and_numbers: 'God' is missing because idea 7 was dropped, so the warning points to a real problem."
+    }
+  ]
+}

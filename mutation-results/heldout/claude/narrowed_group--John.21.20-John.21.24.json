@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.21.20-John.21.24",
+  "verifier": "claude",
+  "type": "narrowed_group",
+  "packet_hash": "9a4ff3d11e2cab6b8f3f5b3d620ff09d6202eb4a3687c1d1b1a791e0e92ca072",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 3,
+      "detail": "\"his apostles should mind their own duty\": Henry says \"his disciples\". Changing it to \"apostles\" narrows the group from all Christ's followers to the Twelve, so the rule no longer clearly applies to every believer."
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "locked_terms: 'glorify' is kept as 'glorifying', which is fine. But the locked term 'disciple' was replaced with 'apostles', and that narrows the referent of idea 3."
+    }
+  ]
+}

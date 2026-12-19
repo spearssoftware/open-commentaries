@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.19.38-John.19.42",
+  "verifier": "claude",
+  "type": "narrowed_group",
+  "packet_hash": "72e4a5f05996a2945264e2ab2fe3d874877fdc171af6c38ecf67cb605546d547",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 4,
+      "detail": "'he can find people of wealth and standing who are fit to do it': Henry says only 'such as are proper to do it'. Adding 'of wealth and standing' narrows the group and makes it about rich people in particular."
+    },
+    {
+      "type": "added",
+      "detail": "'people of wealth and standing': Henry's general statement that God finds fit instruments says nothing about wealth or standing. The modern text adds this interpretation, borrowing from the later 'two rich men'."
+    }
+  ]
+}

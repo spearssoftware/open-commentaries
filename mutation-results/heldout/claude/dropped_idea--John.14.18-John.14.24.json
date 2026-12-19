@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.14.18-John.14.24",
+  "verifier": "claude",
+  "type": "dropped_idea",
+  "packet_hash": "481b98dd9e045c08cd6a7fca8370781e9286628de5c9822dfb6650d7605d415c",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 18,
+      "detail": "Henry's second clause, 'and where love is, duty follows from a principle of gratitude', has been dropped. The modern text ends that sentence at 'Love will be a commanding, constraining principle.' and goes straight on to 'God will not only love...'."
+    }
+  ]
+}

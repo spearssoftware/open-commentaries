@@ -1,0 +1,14 @@
+{
+  "item": "flipped_negation_scope--John.20.19-John.20.25",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "3abe70bf3325d6d27ac6fcb58732eb71af678924eb703b92d3ef11fd2bc60b3c",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 7,
+      "detail": "'not every door can shut out Christ's presence' changes the scope of the negation. Henry says no door can shut Christ out. The modern wording only denies that every door can, which implies that some doors can."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.16.1-John.16.6",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "3f19257304e3ce0a4161ac0e15caaeb9154cd3a1913031e1d33784852ec594c2",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 2,
+      "detail": "\"It is common for those who are real enemies of God's service to pretend zeal for it\": Henry says only \"It is possible\". The modern text turns a possibility into a claim that this happens often."
+    }
+  ]
+}

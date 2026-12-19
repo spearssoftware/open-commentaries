@@ -1,0 +1,14 @@
+{
+  "item": "softened_theology--John.15.9-John.15.17",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "402814f11183376459152985f83131553439aab44c931b956616e91b16ae8cd1",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 8,
+      "detail": "'we would find it harder to remain in it' softens Henry's 'we should not long abide in it'. Henry says we would soon stop remaining in that love, not just that remaining would be harder."
+    }
+  ]
+}

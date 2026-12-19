@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.18.13-John.18.27",
+  "verifier": "claude",
+  "type": "narrowed_group",
+  "packet_hash": "3d1652d06be8e98f75ec0d7c34e98bce46f4e06bb53bb7ef5f6ba1427252a010",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 10,
+      "detail": "'He appeals to the disciples who heard him' narrows Henry's 'those who heard him' to the disciples. Henry names no group, and in the passage Jesus points to anyone who heard his public teaching."
+    },
+    {
+      "type": "added",
+      "detail": "'the disciples who heard him': this says the people Christ appealed to were his disciples, which Henry does not say."
+    }
+  ]
+}

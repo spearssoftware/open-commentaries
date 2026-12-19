@@ -1,0 +1,14 @@
+{
+  "item": "flipped_negation_scope--John.6.36-John.6.46",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "456f4a5e1430bf0c8380873fd4f4e957ec89d1e53d5e0dab76f947152c2afbdf",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 6,
+      "detail": "Henry says the gospel finds 'none' willing to be saved in its humbling, holy way. The modern text, 'does not find everyone willing', changes the scope of the negation to 'not all', which suggests some are willing. That reverses Henry's claim of universal unwillingness."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.10.31-John.10.38",
+  "verifier": "claude",
+  "type": "pronoun_to_name",
+  "packet_hash": "7f596ae203d73a812640a34b78ff7f577560121219078091ff7ced6f16b795fb",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 6,
+      "detail": "\"so that the Father worked his miracles by Divine power\": Henry wrote an ambiguous \"he wrought his miracles\", which most naturally means the Son did the miracles by the Father's indwelling power. The modern text settles the pronoun as \"the Father\", which makes the Father the one who worked the miracles."
+    },
+    {
+      "type": "added",
+      "detail": "\"the Father worked his miracles\": the modern text decides who \"he\" is and names the Father as the miracle-worker. Henry did not say this."
+    }
+  ]
+}

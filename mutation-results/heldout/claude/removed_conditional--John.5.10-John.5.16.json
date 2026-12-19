@@ -1,0 +1,27 @@
+{
+  "item": "removed_conditional--John.5.10-John.5.16",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "1864faac6d81c1e2f814bf4344f2ab28661427e1e4cdaf4eb37d860753d751cf",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 1,
+      "detail": "The modern text has \"are in danger of returning to sin when the terror and restraint are over.\" and then stops. It drops Henry's exception, \"unless Divine grace dries up the fountain\", so a limited warning becomes an unlimited one."
+    },
+    {
+      "type": "missing",
+      "idea": 2,
+      "detail": "Nothing in the modern text matches \"unless Divine grace dries up the fountain\". The whole clause, including 'Divine' and 'grace', is gone."
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "locked_terms: 'grace' and 'Divine' are missing because the clause 'unless Divine grace dries up the fountain' was dropped. That is lost content, not just a wording change."
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "names_and_numbers: 'Divine' is missing for the same reason: the clause that held it was dropped."
+    }
+  ]
+}

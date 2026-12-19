@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.8.41-John.8.47",
+  "verifier": "claude",
+  "type": "narrowed_group",
+  "packet_hash": "4302eab0418e8f60e2e0110d93d5543cb61dc2f16354c88923a191f0762b3b9b",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 7,
+      "detail": "'Lying teachers resemble and obey him' narrows Henry's 'liars' (all liars) to just teachers who lie. Henry names no teachers."
+    },
+    {
+      "type": "added",
+      "detail": "'Lying teachers resemble and obey him': 'teachers' is not in the original and brings in a group Henry does not mention."
+    }
+  ]
+}

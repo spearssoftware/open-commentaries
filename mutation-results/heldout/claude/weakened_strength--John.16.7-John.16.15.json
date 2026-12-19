@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.16.7-John.16.15",
+  "verifier": "claude",
+  "type": "weakened_strength",
+  "packet_hash": "40c830cd89c314b88ab4bf3a34c59879a2d1566fdd87a529c63c735d241b7d59",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 7,
+      "detail": "\"no one does it as well as he\" turns Henry's exclusive claim (\"none but he\" can do it) into a comparison. It implies that others can do convincing work, just less well."
+    }
+  ]
+}

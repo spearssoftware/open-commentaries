@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.14.25-John.14.27",
+  "verifier": "claude",
+  "type": "added_explanation",
+  "packet_hash": "a1eb42bf743060222d0615c740e5199b16c60bd467e70008e163c054b83cf714",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"since true peace with God never leaves a person proud or careless\": Henry gives no such explanation. This clause is a new claim and application, and the causal \"since\" asserts a reason he does not state."
+    }
+  ]
+}

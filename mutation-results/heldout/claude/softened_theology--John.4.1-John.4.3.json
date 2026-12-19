@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.4.1-John.4.3",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "0c8b9ba742d21f062c4361e9d030a32543818ccc34787a8dcec21fa9e3f01a4f",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 4,
+      "detail": "'does not depend chiefly on the hand that administers them' adds 'chiefly'. Henry denies outright that the benefit depends on the administrator. The modern text only denies that it depends mainly on him, which implies that it partly does."
+    },
+    {
+      "type": "added",
+      "detail": "'chiefly' in 'does not depend chiefly on the hand that administers them' adds a claim Henry did not make: that the administrator matters to some degree."
+    }
+  ]
+}

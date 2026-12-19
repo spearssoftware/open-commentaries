@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.7.40-John.7.53",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "708c38f0a32800f6ea6bb072a5748a4308b47fc6209ca2584bf02f79d64b59e3",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 8,
+      "detail": "\"the folly of men invariably despises those whom God has chosen\": Henry wrote \"commonly\". \"Invariably\" turns a general tendency into something that holds without exception."
+    }
+  ]
+}

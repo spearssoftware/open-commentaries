@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.11.17-John.11.32",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "f39b2c24a1460bf820f32f2fc388ea166064caf81e91e91e2ccc48452720cd10",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 20,
+      "detail": "\"set themselves at Christ's feet to be taught by him will, in a day of trouble, cast themselves at his feet with comfort\": Henry's \"may\" says they are free and assured to come to him. \"Will\" turns this into a flat prediction that they will do it."
+    }
+  ]
+}

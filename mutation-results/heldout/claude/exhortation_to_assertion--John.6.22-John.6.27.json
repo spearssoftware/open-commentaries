@@ -1,0 +1,23 @@
+{
+  "item": "exhortation_to_assertion--John.6.22-John.6.27",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "7296058d3bff952f3d8a6218edfcc1b3088b4320b2b26e73ef2fc609746669bf",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 3,
+      "detail": "Henry wrote 'should be employed', an exhortation. The modern 'The utmost earnestness is used in seeking salvation, in the use of the appointed means' turns it into a statement that this earnestness is in fact used."
+    },
+    {
+      "type": "form_changed",
+      "idea": 5,
+      "detail": "'The utmost earnestness is used in seeking salvation' says earnestness is used. Henry said it should be used. The 'should' was dropped, so the exhortation became an assertion."
+    },
+    {
+      "type": "added",
+      "detail": "'The utmost earnestness is used in seeking salvation' claims that people actually seek salvation with the utmost earnestness. Henry only said they should."
+    }
+  ]
+}

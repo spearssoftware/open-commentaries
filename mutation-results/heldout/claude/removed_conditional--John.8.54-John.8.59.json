@@ -1,0 +1,18 @@
+{
+  "item": "removed_conditional--John.8.54-John.8.59",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "2971cecfc0e2015192d30201ede87b20ffc0dc8025c2e0a8765e7aa28c2b6ea0",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 17,
+      "detail": "\"And as heirs of Abraham's faith, we will rejoice\" turns Henry's condition (\"if heirs of Abraham's faith, we shall rejoice\") into a statement that the readers are heirs. The promise now applies to every reader without any condition."
+    },
+    {
+      "type": "added",
+      "detail": "\"as heirs of Abraham's faith\": states that the readers (\"we\") are heirs of Abraham's faith. Henry made this a condition (\"if\"), not a claim."
+    }
+  ]
+}

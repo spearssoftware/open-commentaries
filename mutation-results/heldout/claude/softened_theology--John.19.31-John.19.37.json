@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.19.31-John.19.37",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "af07698395a5e68d70fc4348cc70f6894714c817b8e3ae0c14c1c2efb75485a3",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 16,
+      "detail": "Henry has 'by our sins, we have ignorantly and heedlessly pierced'. The modern 'whom our sins helped to pierce' makes 'our sins' the agent instead of 'we', and 'helped to' turns it into a partial contribution, which softens our guilt for the piercing."
+    },
+    {
+      "type": "added",
+      "detail": "'whom our sins helped to pierce': 'helped to' suggests that other agents also took part in the piercing and that our sins only contributed. Henry does not say this."
+    }
+  ]
+}

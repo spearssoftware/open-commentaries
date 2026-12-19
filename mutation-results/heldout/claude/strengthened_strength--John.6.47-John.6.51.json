@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.6.47-John.6.51",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "2647b0de566a173d9efed206cb4cc25aa5b4a35ada48665d7706e8193a115fb7",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 1,
+      "detail": "\"was negligible\" makes Henry's \"was small\" stronger: negligible means too slight to count, while Henry only says the advantage was small. \"Small\" or \"slight\" would keep his strength."
+    }
+  ]
+}

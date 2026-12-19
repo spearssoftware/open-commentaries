@@ -1,0 +1,14 @@
+{
+  "item": "dropped_idea--John.18.33-John.18.40",
+  "verifier": "claude",
+  "type": "dropped_idea",
+  "packet_hash": "28bf83e6234a3066c8eb6fa6ff498c7e5435d3a436915001ff31399f0de65d15",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 25,
+      "detail": "The modern sentence stops at \"...persevere in their search for truth.\" Henry's second clause, \"or not humility enough to receive it\", has been dropped."
+    }
+  ]
+}

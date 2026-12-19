@@ -1,0 +1,18 @@
+{
+  "item": "removed_conditional--John.10.39-John.10.42",
+  "verifier": "claude",
+  "type": "removed_conditional",
+  "packet_hash": "0ebad029c1beb0f7027815954c1140e756302fa9cfa049a09313f60b17be7682",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 9,
+      "detail": "\"We know Christ by faith in our hearts, and we find...\" turns Henry's condition (\"When we know Christ...\") into a flat claim that we do know Christ. The finding of Scripture true no longer depends on knowing Christ by faith."
+    },
+    {
+      "type": "added",
+      "detail": "\"We know Christ by faith in our hearts\": states as a fact about the reader what Henry gave only as a condition (\"When we know...\")."
+    }
+  ]
+}

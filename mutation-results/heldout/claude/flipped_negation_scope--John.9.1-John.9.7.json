@@ -1,0 +1,14 @@
+{
+  "item": "flipped_negation_scope--John.9.1-John.9.7",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "69f2f86700740384a1fb5332ab561b8623408f599000f54262334578fb9dc5bf",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 7,
+      "detail": "The modern text says 'they are never to be regarded as special punishments for sin', but Henry wrote 'not always to be looked on as'. The negation now covers every case, which says uncommon calamities are never punishments. That changes his claim and clashes with the 'sometimes' that follows."
+    }
+  ]
+}

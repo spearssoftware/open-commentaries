@@ -1,0 +1,14 @@
+{
+  "item": "softened_theology--John.21.1-John.21.14",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "4b75ebfdf76a4f4ff06259be52b1295d7de9476fa8020984ee1e46f281111fcc",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 10,
+      "detail": "'Divine Providence can reach even to small things' changes Henry's flat statement that Providence 'extends itself' (it actually does) into a statement of what it is able to do. It also turns 'things most minute' (the very smallest) into plain 'small things'. The earlier ruling relied on 'very smallest', and those words are no longer in the text."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.10.10-John.10.18",
+  "verifier": "claude",
+  "type": "strengthened_strength",
+  "packet_hash": "7f9c2c734bde24ae3d4551d6995580cd025edc84fcab0522f8d20eed1899ce65",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 3,
+      "detail": "'the flock was ruined' overstates Henry's 'the flock was much hurt'. Being badly hurt is not the same as being ruined."
+    }
+  ]
+}

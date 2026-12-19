@@ -1,0 +1,14 @@
+{
+  "item": "question_to_statement--John.21.15-John.21.19",
+  "verifier": "claude",
+  "type": "question_to_statement",
+  "packet_hash": "33343d648f5986ed98303ed64d7b7a1bf91c4be3477ed1b48f3afc846ad362ed",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 13,
+      "detail": "\"for our chief purpose is this, to die to the Lord, at the word of the Lord.\" turns Henry's rhetorical question (\"what is our chief end but this...?\") into a flat statement. The 'but this' exclusivity is also only implied now, not posed as a question that expects one answer."
+    }
+  ]
+}

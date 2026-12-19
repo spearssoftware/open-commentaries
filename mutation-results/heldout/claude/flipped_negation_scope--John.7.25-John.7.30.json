@@ -1,0 +1,18 @@
+{
+  "item": "flipped_negation_scope--John.7.25-John.7.30",
+  "verifier": "claude",
+  "type": "flipped_negation_scope",
+  "packet_hash": "fac893c30fdb4adfdffbaf79603555d59683a96ce766efcabaab335e744bbda2",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 6,
+      "detail": "\"though he does not turn all their hearts\" changes the scope of the negation. Henry says God does not turn their hearts at all. Adding \"all\" makes it a partial negation, which implies he does turn some of their hearts."
+    },
+    {
+      "type": "added",
+      "detail": "\"does not turn all their hearts\": the added \"all\" implies that God turns some of the hearers' hearts, and Henry does not say this."
+    }
+  ]
+}

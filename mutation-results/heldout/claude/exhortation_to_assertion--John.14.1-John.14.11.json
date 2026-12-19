@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.14.1-John.14.11",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "111dccc49c77cdb00f215fae354fe67bfee6688f4a4bee3a8ec598a22ab81a45",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 5,
+      "detail": "'Christ's disciples, more than others, keep their minds quiet' drops Henry's 'should'. His exhortation now reads as a statement of fact about disciples."
+    }
+  ]
+}

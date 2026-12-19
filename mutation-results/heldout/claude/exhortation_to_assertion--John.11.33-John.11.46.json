@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.11.33-John.11.46",
+  "verifier": "claude",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "fa52e97d12a82166ec5e04370f088dbcd935983b933348974f02996333ce32b8",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 23,
+      "detail": "\"but we can instruct, warn, and invite them\" turns Henry's duty ('we should instruct, warn, and invite') into a statement of what we are able to do. The 'should' obligation is lost."
+    }
+  ]
+}

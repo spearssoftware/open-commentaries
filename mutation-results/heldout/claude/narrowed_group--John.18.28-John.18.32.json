@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.18.28-John.18.32",
+  "verifier": "claude",
+  "type": "narrowed_group",
+  "packet_hash": "b64d59a2f66101bf5c2163c2dc439bd5fffe54450a58f1410243acdb6b732535",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 3,
+      "detail": "\"Many religious people fear the scandal\": Henry wrote \"Many fear\", a general statement about people. Adding \"religious\" narrows the group and changes who the claim is about."
+    },
+    {
+      "type": "added",
+      "detail": "\"Many religious people\": the qualifier \"religious\" is not in Henry. It adds an implied charge against religious people in particular."
+    }
+  ]
+}

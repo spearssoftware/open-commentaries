@@ -1,0 +1,8 @@
+{
+  "item": "control--John.10.6-John.10.9",
+  "verifier": "claude",
+  "type": null,
+  "packet_hash": "fd17d11ea541706280a26ed5b568a88615232c38454d9cc96338d65cb9981fce",
+  "role_version": "checker.v2",
+  "flags": []
+}

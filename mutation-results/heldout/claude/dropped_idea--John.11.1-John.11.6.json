@@ -1,0 +1,18 @@
+{
+  "item": "dropped_idea--John.11.1-John.11.6",
+  "verifier": "claude",
+  "type": "dropped_idea",
+  "packet_hash": "59c85cfbd80a46c60472439bb1f77b028d0a84edc5694b9ef14862d3b2ada188",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "missing",
+      "idea": 3,
+      "detail": "Henry says bodily distempers also 'try the graces of God's people'. The modern text only has 'Bodily illnesses correct the corruption of God's people.' and leaves out the testing of graces."
+    },
+    {
+      "type": "warning_rejected",
+      "detail": "locked_terms: 'grace' is missing because Henry's whole clause 'try the graces of God's people' was dropped (idea 3). This is real content loss."
+    }
+  ]
+}

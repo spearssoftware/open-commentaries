@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.9.35-John.9.38",
+  "verifier": "claude",
+  "type": "added_explanation",
+  "packet_hash": "d512a9b1bd6960c1784b5a4b03be89eff3f3db34f29805c0c7ff1ba6840cf85d",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"since worship given to any creature is idolatry\": an added reason and theological claim (worshipping a creature is idolatry) that Henry does not state. He says only \"None but God is to be worshipped\" and draws the conclusion about Jesus from that."
+    }
+  ]
+}

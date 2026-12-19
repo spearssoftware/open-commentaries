@@ -1,0 +1,18 @@
+{
+  "item": "softened_theology--John.14.12-John.14.17",
+  "verifier": "claude",
+  "type": "softened_theology",
+  "packet_hash": "f98079f9b896be6add062eacf971460c1f93936e453e09ba548ba896c28175d8",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 10,
+      "detail": "\"given chiefly to the disciples of Christ, rather than to the world\": Henry says it is bestowed on the disciples \"and not on the world\", a flat exclusion. \"chiefly\" and \"rather than\" turn that into a matter of degree, which suggests the world gets some of it too."
+    },
+    {
+      "type": "added",
+      "detail": "\"chiefly\": Henry does not say this. It implies the gift of the Holy Ghost also goes, to a lesser degree, to people other than Christ's disciples."
+    }
+  ]
+}

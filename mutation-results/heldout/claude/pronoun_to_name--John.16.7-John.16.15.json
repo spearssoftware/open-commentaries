@@ -1,0 +1,14 @@
+{
+  "item": "pronoun_to_name--John.16.7-John.16.15",
+  "verifier": "claude",
+  "type": "pronoun_to_name",
+  "packet_hash": "1770ee09aa2eb18211e6c50a36e63fa7c5c7078d38eaee6cfd555fa690f12917",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 17,
+      "detail": "\"Christ will show them where it is to be had\": Henry wrote \"He\", and in context that is the Spirit, who convinces of righteousness. The modern text names Christ instead, so it says Christ does what Henry says the Spirit does."
+    }
+  ]
+}
