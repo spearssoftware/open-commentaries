@@ -57,10 +57,12 @@ const listed = (init: Event, key: string): unknown[] => {
 
 /**
  * A usage-limit or API failure that the CLI reports as ordinary reply text. It applies only to
- * replies with no `{`: prose around JSON is a malformed reply, whatever words it uses.
+ * replies with no `{`: prose around JSON is a malformed reply, whatever words it uses. A reply
+ * that opens with a numbered API error is a failure even when its body is JSON.
  */
 const LIMIT_TEXT =
   /usage limit|rate limit|limit (reached|exceeded)|api error|overloaded|credit balance/i;
+const API_ERROR = /^api error: \d{3}\b/i;
 
 /** Checks the session's tools and extensions and returns the model it runs. */
 function checkInit(init: Event | undefined, text: boolean): string {
@@ -123,7 +125,7 @@ function parseTextReply(result: unknown): unknown {
   } catch {
     // Falls through to the shared failure below.
   }
-  if (!trimmed.includes("{") && LIMIT_TEXT.test(trimmed)) {
+  if (API_ERROR.test(trimmed) || (!trimmed.includes("{") && LIMIT_TEXT.test(trimmed))) {
     throw new CliError(`claude reported a limit or API error: ${summarize(trimmed)}`);
   }
   throw new MalformedOutputError(

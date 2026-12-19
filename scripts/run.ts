@@ -395,6 +395,8 @@ async function recheckCommand(
   for (const id of picked) {
     const located = locate(id, env.dataDir);
     if (id in results) {
+      // A run that died before committing left this section's file uncommitted.
+      env.touched.add(located.path);
       console.log(`  ${shortId(located.state)}: already re-checked`);
       continue;
     }
@@ -426,14 +428,15 @@ async function recheckCommand(
   const disagreements = outcomes.filter((r) => r === "flags").length;
   const errors = outcomes.filter((r) => r === "pipeline_error").length;
   const skips = outcomes.filter((r) => r.startsWith("skipped")).length;
+  const checked = outcomes.filter((r) => r === "pass" || r === "flags").length;
   commitProgress(
     env,
-    `Re-check ${book} ${chapterArg}: ${disagreements} of ${picked.length} disagree${
+    `Re-check ${book} ${chapterArg}: ${disagreements} of ${checked} disagree${
       errors ? `, ${plural(errors, "pipeline error")}` : ""
     }${skips ? `, ${plural(skips, "skip")}` : ""}`,
   );
   console.log(
-    `${disagreements} of ${picked.length} re-checked sections disagree${disagreements ? `; send them back with \`just run ${book} ${chapterArg}\`` : ""}`,
+    `${disagreements} of ${checked} re-checked sections disagree${disagreements ? `; send them back with \`just run ${book} ${chapterArg}\`` : ""}`,
   );
   if (errors)
     console.log(`${plural(errors, "pipeline error")}: \`just run\` resets and reruns them`);

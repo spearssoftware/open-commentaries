@@ -314,6 +314,13 @@ describe("runClaude text mode", () => {
     expect(await runClaude(textCall).catch((e: unknown) => e)).toBeInstanceOf(CliError);
   });
 
+  test("a numbered API error with a JSON body is a CLI error", async () => {
+    script("claude", [
+      { raw: 'API Error: 529 {"type":"error","error":{"type":"overloaded_error"}}' },
+    ]);
+    expect(await runClaude(textCall).catch((e: unknown) => e)).toBeInstanceOf(CliError);
+  });
+
   test("limit wording in prose around JSON is malformed output, not a CLI error", async () => {
     const prose = { raw: 'Sorry, the model was overloaded. {"answer":"x"}' };
     script("claude", [prose, prose, prose]);

@@ -24,7 +24,8 @@ commits state after each section outcome, and prints what it did. Exit codes:
 `just run` resets `pipeline_error` sections and stale sections in range by itself; do not reset
 them first. It leaves a section with open GPT flags to Kevin, and says so, only when the reset
 would start from extract: the extractor version changed, or a `pipeline_error` hit before both
-extractions. Modernizer or checker staleness resets from modernize and keeps the GPT flags.
+extractions. Any other staleness (modernizer, checker, or glossary) resets from modernize and
+keeps the GPT flags.
 
 For one step at a time, `just call <id> <role>` (`extractor`, `modernizer`, `checker`, or
 `recheck`) builds the packet, runs the role, and records the result. It refuses when the role is

@@ -941,14 +941,14 @@ describe("just recheck", () => {
     scriptClaude([malformed, malformed, malformed]);
     const first = await quiet(["recheck", "John", "1", "100", "5", ...flags(d)]);
     expect(first.code).toBe(0);
-    expect(first.log).toContain("0 of 1 re-checked sections disagree");
+    expect(first.log).toContain("0 of 0 re-checked sections disagree");
     expect(first.log).toContain("1 pipeline error");
     expect(results(file)).toEqual({ [ID]: "pipeline_error" });
     expect(existsSync(`${file}.tmp`)).toBe(false);
 
     const again = await quiet(["recheck", "John", "1", "100", "5", ...flags(d)]);
     expect(again.code).toBe(0);
-    expect(again.log).toContain("0 of 1 re-checked sections disagree");
+    expect(again.log).toContain("0 of 0 re-checked sections disagree");
     expect(again.log).toContain("1 pipeline error");
     expect(claudeCalls()).toHaveLength(3);
   });
