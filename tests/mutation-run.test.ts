@@ -1,6 +1,14 @@
 // Scoring the mutation test through the local role runner (stub claude) and comparing verifiers.
 import { afterAll, describe, expect, spyOn, test } from "bun:test";
-import { mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
+import {
+  existsSync,
+  mkdirSync,
+  mkdtempSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import {
@@ -12,7 +20,12 @@ import {
   saveItem,
   testItems,
 } from "../src/pipeline/mutation.ts";
-import { compareResults, comparisonLines, scoreWithRunner } from "../src/pipeline/mutation-run.ts";
+import {
+  compareResults,
+  comparisonLines,
+  scoreWithRunner,
+  splitStale,
+} from "../src/pipeline/mutation-run.ts";
 import { readRole } from "../src/pipeline/roles.ts";
 import type { StubResponse } from "./stubs/common.ts";
 import { claudeCalls, scriptClaude, useStubClaude } from "./stubs/harness.ts";
@@ -89,8 +102,13 @@ describe("scoreWithRunner", () => {
     expect(new Set(results.map((r) => r.role_version))).toEqual(
       new Set([readRole("checker").version]),
     );
-    const logged = readFileSync(join(w.runsDir, "John.jsonl"), "utf8").trim().split("\n");
-    expect(logged.map((l) => JSON.parse(l).role)).toEqual(["checker", "checker"]);
+    const logged = readFileSync(join(w.runsDir, "mutation-tuning.jsonl"), "utf8")
+      .trim()
+      .split("\n")
+      .map((l) => JSON.parse(l));
+    expect(logged.map((l) => l.role)).toEqual(["checker", "checker"]);
+    expect(new Set(logged.map((l) => l.purpose))).toEqual(new Set(["mutation:tuning"]));
+    expect(existsSync(join(w.runsDir, "John.jsonl"))).toBe(false);
     expect(readResults("tuning", "claude", w.root)).toEqual([]);
   });
 
@@ -125,6 +143,62 @@ describe("scoreWithRunner", () => {
     expect(readResults("tuning", "claude-runner", w.root).map((r) => r.item)).toEqual([
       (w.items[1] as { item: string }).item,
     ]);
+  });
+});
+
+describe("stale results", () => {
+  const stored = (w: ReturnType<typeof workspace>, hash: string) => {
+    for (const r of readResults("tuning", "claude-runner", w.root)) {
+      writeFileSync(
+        join(w.root, "mutation-results", "tuning", "claude-runner", `${r.item}.json`),
+        JSON.stringify({ ...r, packet_hash: hash }),
+      );
+    }
+  };
+
+  test("an item whose stored packet hash is out of date is scored again and overwritten", async () => {
+    const w = workspace();
+    scriptClaude(w.items.map(okFor));
+    await quiet(() => scoreWithRunner("tuning", w.items, g, w));
+    stored(w, "old-hash");
+    expect(splitStale(w.items, readResults("tuning", "claude-runner", w.root), g)).toEqual({
+      fresh: [],
+      stale: w.items.map((i) => i.item).sort(),
+    });
+
+    scriptClaude(w.items.map(okFor));
+    rmSync(join(process.env.TMPDIR as string, "oc-stub", "claude.calls.jsonl"));
+    const { value } = await quiet(() => scoreWithRunner("tuning", w.items, g, w));
+    expect(value).toBe(0);
+    expect(claudeCalls()).toHaveLength(w.items.length);
+    const results = readResults("tuning", "claude-runner", w.root);
+    expect(results.map((r) => r.packet_hash)).not.toContain("old-hash");
+    expect(splitStale(w.items, results, g).stale).toEqual([]);
+  });
+
+  test("a fresh result is kept and not scored again", async () => {
+    const w = workspace();
+    scriptClaude(w.items.map(okFor));
+    await quiet(() => scoreWithRunner("tuning", w.items, g, w));
+    rmSync(join(process.env.TMPDIR as string, "oc-stub", "claude.calls.jsonl"));
+    scriptClaude([]);
+    await quiet(() => scoreWithRunner("tuning", w.items, g, w));
+    expect(claudeCalls()).toHaveLength(0);
+  });
+});
+
+describe("logging order", () => {
+  test("a call is logged even when saving its result throws", async () => {
+    const w = workspace();
+    mkdirSync(w.root, { recursive: true });
+    writeFileSync(join(w.root, "mutation-results"), "not a directory");
+    scriptClaude([okFor(w.items[0] as never)]);
+    const error = await scoreWithRunner("tuning", w.items.slice(0, 1), g, w).catch(
+      (e: unknown) => e,
+    );
+    expect(error).toBeInstanceOf(Error);
+    const lines = readFileSync(join(w.runsDir, "mutation-tuning.jsonl"), "utf8").trim().split("\n");
+    expect(JSON.parse(lines[0] ?? "").outcome).toBe("ok");
   });
 });
 

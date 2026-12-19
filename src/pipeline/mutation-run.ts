@@ -14,9 +14,10 @@ import {
   type testItems,
   type Verifier,
 } from "./mutation.ts";
-import { ROLE_EFFORT, runRole } from "./role-runner.ts";
+import { acceptRecording } from "./record.ts";
+import { runRole } from "./role-runner.ts";
 import { ROOT } from "./roles.ts";
-import { logCall, outcomeOf, RUNS_DIR } from "./usage-log.ts";
+import { type CallBase, logFailure, logSuccess, RUNS_DIR } from "./usage-log.ts";
 
 type TestItem = ReturnType<typeof testItems>[number];
 
@@ -25,10 +26,23 @@ export interface RunnerDirs {
   runsDir?: string;
 }
 
+/** Splits stored results into those made from the item's current packet and the stale rest. */
+export function splitStale(
+  items: TestItem[],
+  results: MutationResult[],
+  g: Glossaries,
+): { fresh: MutationResult[]; stale: string[] } {
+  const hashes = new Map(items.map((i) => [i.item, itemPacket(i.section, i.text, g).hash]));
+  const fresh = results.filter((r) => hashes.get(r.item) === r.packet_hash);
+  const stale = results.filter((r) => hashes.has(r.item) && hashes.get(r.item) !== r.packet_hash);
+  return { fresh, stale: stale.map((r) => r.item) };
+}
+
 /**
- * Runs the checker role on every item without a `claude-runner` result and saves each result.
- * Returns the exit code: 0 when the pass finished (items that stayed malformed are left
- * unscored), 2 when the CLI failed and a rerun resumes, 3 when the isolation check failed.
+ * Runs the checker role on every item without a current `claude-runner` result and saves each
+ * result; a stored result made from an older packet is scored again and overwritten. Returns the
+ * exit code: 0 when the pass finished (items that stayed malformed are left unscored), 2 when the
+ * CLI failed and a rerun resumes, 3 when the isolation check failed.
  */
 export async function scoreWithRunner(
   set: MutationSet,
@@ -36,35 +50,26 @@ export async function scoreWithRunner(
   g: Glossaries,
   { root = ROOT, runsDir = RUNS_DIR }: RunnerDirs = {},
 ): Promise<number> {
-  const done = new Set(readResults(set, "claude-runner", root).map((r) => r.item));
+  const { fresh } = splitStale(items, readResults(set, "claude-runner", root), g);
+  const done = new Set(fresh.map((r) => r.item));
   for (const i of items.filter((x) => !done.has(x.item))) {
     const packet = itemPacket(i.section, i.text, g);
+    const base: CallBase = {
+      role: "checker",
+      section: i.section.id,
+      packet_hash: packet.hash,
+      purpose: `mutation:${set}`,
+    };
     const started = performance.now();
-    const logged = (
-      fields: Pick<Parameters<typeof logCall>[0], "model" | "usage" | "attempts" | "outcome">,
-    ) =>
-      logCall(
-        {
-          ts: new Date().toISOString(),
-          role: "checker",
-          section: i.section.id,
-          packet_hash: packet.hash,
-          effort: ROLE_EFFORT,
-          durationMs: Math.round(performance.now() - started),
-          ...fields,
-        },
-        runsDir,
-      );
     const toResult = (output: unknown, roleVersion: string) =>
       claudeResult(i.item, i.type, i.section, i.text, output, g, roleVersion, "claude-runner");
+    let run: Awaited<ReturnType<typeof runRole>>;
     try {
-      const run = await runRole("checker", packet, {
-        accept: (output) => void toResult(output, "unused"),
+      run = await runRole("checker", packet, {
+        accept: acceptRecording((output) => void toResult(output, "unused")),
       });
-      saveResult(set, toResult(run.output, run.roleVersion), root);
-      logged({ model: run.model, usage: run.usage, attempts: run.attempts, outcome: "ok" });
     } catch (error) {
-      logged({ model: null, usage: null, attempts: null, outcome: outcomeOf(error) });
+      logFailure(base, started, error, runsDir);
       if (error instanceof IsolationError) {
         console.error(`Stopped at ${i.item}: ${error.message}`);
         console.error("isolation check failed: report to Kevin");
@@ -76,7 +81,10 @@ export async function scoreWithRunner(
       }
       if (!(error instanceof MalformedOutputError)) throw error;
       console.error(`${i.item}: ${error.message}`);
+      continue;
     }
+    logSuccess(base, started, run, runsDir);
+    saveResult(set, toResult(run.output, run.roleVersion), root);
   }
   return 0;
 }

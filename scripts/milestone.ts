@@ -43,7 +43,12 @@ import {
   VERIFIERS,
   type Verifier,
 } from "../src/pipeline/mutation.ts";
-import { compareResults, comparisonLines, scoreWithRunner } from "../src/pipeline/mutation-run.ts";
+import {
+  compareResults,
+  comparisonLines,
+  scoreWithRunner,
+  splitStale,
+} from "../src/pipeline/mutation-run.ts";
 import { isBlocking, parseReply } from "../src/pipeline/packet.ts";
 import { readRole } from "../src/pipeline/roles.ts";
 import { glossariesOrDie } from "../src/pipeline/run.ts";
@@ -268,7 +273,17 @@ async function mutationTest() {
       }
     }
   }
-  const sc = score(items, readResults(set, verifier));
+  let results = readResults(set, verifier);
+  if (verifier === "claude-runner") {
+    const { fresh, stale } = splitStale(items, results, g);
+    if (stale.length) {
+      console.log(
+        `${stale.length} stored result(s) were made from an older packet and are not scored: ${stale.join(", ")}`,
+      );
+    }
+    results = fresh;
+  }
+  const sc = score(items, results);
   const bar = goBar();
   const pct = (a: number, b: number) => (b ? `${((100 * a) / b).toFixed(1)}%` : "n/a");
   const overall = sc.scored ? sc.caught / sc.scored : 0;
@@ -294,7 +309,9 @@ async function mutationTest() {
   );
   if (sc.missing.length) {
     console.log(
-      `\n${sc.missing.length} item(s) not yet checked; for each: \`just mutation-packet ${set} <item>\` → fresh checker → \`just mutation-record ${set} <item> <file>\`:`,
+      verifier === "claude-runner"
+        ? `\n${sc.missing.length} item(s) not yet checked; rerun \`just mutation-test ${set} --verifier claude-runner\`:`
+        : `\n${sc.missing.length} item(s) not yet checked; for each: \`just mutation-packet ${set} <item>\` → fresh checker → \`just mutation-record ${set} <item> <file>\`:`,
     );
     for (const m of sc.missing) console.log(`  ${m}`);
   }
