@@ -1,0 +1,18 @@
+{
+  "item": "question_to_statement--John.18.1-John.18.12",
+  "verifier": "claude",
+  "type": "question_to_statement",
+  "packet_hash": "41ea43be1b412df09b59613c24c03951af4694b38c2a635dc40d1fb367b8f61e",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 23,
+      "detail": "\"to recognize that we ought not to oppose our Father's will or to distrust his love\" turns Henry's self-examining question (\"to ask ourselves whether we ought to oppose ... or to distrust ...\") into a stated conclusion. It also drops the act of asking ourselves."
+    },
+    {
+      "type": "added",
+      "detail": "\"to recognize that we ought not to oppose our Father's will or to distrust his love\": states the answer (we ought not) that Henry left for the reader's own self-examination."
+    }
+  ]
+}
