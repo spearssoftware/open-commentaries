@@ -16,7 +16,7 @@ import { nextStep, pipelineError, reset, settle } from "../src/pipeline/settle.t
 import { locate } from "../src/pipeline/store.ts";
 import type { SectionState } from "../src/types.ts";
 import { validateSection } from "../src/validate.ts";
-import { pristine } from "./support.ts";
+import { pristine, verifiedSection } from "./support.ts";
 
 const g = readGlossaries();
 const ctx: RecordContext = {
@@ -279,6 +279,47 @@ describe("the loop", () => {
     expect(s.ideas).toHaveLength(0);
     expect(s.quotes.every((q) => q.source === "code")).toBe(true);
     expect(nextStep(s)).toBe("extract");
+    valid(s);
+  });
+});
+
+describe("cannot_modernize", () => {
+  test("withholds a gpt_flagged section that has text and leaves a valid state", () => {
+    const s = verifiedSection();
+    s.status = "gpt_flagged";
+    s.gpt.push({
+      milestone: 1,
+      text_hash: s.text_hash ?? "",
+      model: "gpt-test",
+      verdict: "flags",
+      flags: [],
+      packet_hash: "p",
+      date: ctx.now,
+    });
+    s.external_flags.push({
+      type: "changed",
+      idea: 1,
+      detail: "GPT: witness",
+      origin: "gpt",
+      status: "open",
+    });
+    expect(s.modern_text).not.toBeNull();
+    recordModernization(
+      s,
+      {
+        packet_hash: modernizerPacket(s, g).hash,
+        modern_heading: "",
+        modern_text: "",
+        flag_notes: [],
+        typo_notes: "",
+        cannot_modernize: "The original is too corrupt to read.",
+      },
+      ctx,
+    );
+    expect(s.status as string).toBe("withheld");
+    expect(s.withheld_reason).toBe("modernizer: The original is too corrupt to read.");
+    expect(s.modern_text).toBeNull();
+    expect(s.text_hash).toBeNull();
     valid(s);
   });
 });

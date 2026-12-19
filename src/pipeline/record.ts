@@ -22,6 +22,7 @@ import {
   modernizerPacket,
 } from "./packet.ts";
 import { OUTPUT_SCHEMAS } from "./roles.ts";
+import { withhold } from "./settle.ts";
 import { squash } from "./text.ts";
 
 export interface RecordContext {
@@ -125,8 +126,7 @@ export function recordModernization(s: SectionState, output: unknown, ctx: Recor
   const packet = modernizerPacket(s, ctx.glossaries);
   const out = validated<ModernizerOutput>("modernizer", output, packet.hash);
   if (out.cannot_modernize.trim()) {
-    s.status = "withheld";
-    s.withheld_reason = `modernizer: ${out.cannot_modernize.trim()}`;
+    withhold(s, `modernizer: ${out.cannot_modernize.trim()}`);
     return `withheld: ${s.withheld_reason}`;
   }
   if (!out.modern_text.trim()) throw new Error("modernizer output is malformed: empty modern_text");
