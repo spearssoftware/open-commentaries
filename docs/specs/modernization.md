@@ -189,7 +189,9 @@ enforced, not assumed.
 - Each laptop session starts with `just probe-roles`, which sends each role's probe through the
   runner with a canary `CLAUDE.md` and `AGENTS.md` planted above the temp directory, and fails if
   the role has a tool, can read the repo, or shows the canary. An isolation failure during a run
-  stops it (exit 3).
+  stops it (exit 3). The canary probe covers the probe's own calls only, not every call. The CLI
+  also adds its own environment context (working directory, date, account context) beyond the
+  role body, which the runner does not control.
 - **Cloud fallback (subagents).** Each cloud driver session starts with `just probe-agents`,
   which prints a probe packet asking each tool-less role to list its tools, read a repo file,
   leave a canary string where another agent could find it, and look for a canary left by an earlier role. The driver sends the probes one
@@ -339,9 +341,9 @@ the report.
 
 ### If the laptop is off
 
-Milestones wait. Batches keep running, but nothing ships and the final report cannot be
-written until every milestone has run. The driver notes in the batch PR that a milestone is
-waiting.
+Milestones wait. Batches run only through the cloud fallback (subagents), because the local
+runner needs the laptop. Nothing ships and the final report cannot be written until every
+milestone has run. The driver notes in the batch PR that a milestone is waiting.
 
 ## Tuning (what agents may change)
 
@@ -649,7 +651,7 @@ The report also includes:
 | Kevin's gates | Plan approval and go/no-go after John | He was the bottleneck | Kevin |
 | Fidelity target | Idea for idea, no interpretation | The modern version of what Henry meant | Kevin |
 | Where the daily loop runs | The isolated `claude -p` runner on Kevin's laptop; cloud subagents are the fallback (Kevin, 2026-12-19) | Runs on his laptop, with the isolation enforced in code on every call | Kevin |
-| GPT cross-check | `codex exec` from one laptop session at milestones | Keeps a different model family in the loop without running every call on his Mac | Kevin |
+| GPT cross-check | `codex exec` from one laptop session at milestones | Keeps a different model family in the loop, and one GPT pass per milestone is far fewer calls than one per section | Kevin |
 | Human review | Real readers, through GitHub issues | Assigned review is where the work stalled | Kevin |
 | Scope | Henry Concise, John first | Unchanged | Kevin |
 | Claude roles in text mode | Role file body as the system prompt, empty tool list, packet on stdin; the role files are unchanged | Enforced per call and matches the role contract; subagents stay as the cloud fallback | Kevin, 2026-12-19 |

@@ -16,12 +16,18 @@ in `.claude/agents/`; do not add any here.
 `just run John <chapters>` runs every section in the range through the isolated local runner,
 commits state after each section outcome, and prints what it did. Exit codes:
 
-- **2** (usage limit or CLI error): commit and push what is done, then follow "Usage limits".
-  Rerunning `just run` resumes from state.
+- **1** (a bug or config error): stop and report. Do not rerun blindly.
+- **2** (usage limit or CLI error, or three sections in a row ending in `pipeline_error`): commit
+  and push what is done, then follow "Usage limits". Rerunning `just run` resumes from state.
 - **3** (isolation check failed): stop and report to Kevin. Do not rerun.
 
+`just run` resets `pipeline_error` sections and stale sections in range by itself; do not reset
+them first. It leaves a stale section with open GPT flags to Kevin and says so.
+
 For one step at a time, `just call <id> <role>` (`extractor`, `modernizer`, `checker`, or
-`recheck`) builds the packet, runs the role, and records the result.
+`recheck`) builds the packet, runs the role, and records the result. It refuses when the role is
+not the section's next step (`recheck` needs an `agent_verified` section). A successful
+`just call` does not commit: commit `data runs` yourself.
 
 ## End of a batch
 
