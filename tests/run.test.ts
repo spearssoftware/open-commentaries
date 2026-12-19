@@ -422,6 +422,11 @@ describe("just recheck", () => {
     expect(read(d).rounds.at(-1)?.kind).toBe("recheck");
     const sample = JSON.parse(readFileSync(join(d.samples, "John-1-7.json"), "utf8"));
     expect(sample.sections).toEqual([read(d).id]);
+
+    const again = await quiet(["recheck", "John", "1", "100", "7", ...flags(d)]);
+    expect(again.code).toBe(0);
+    expect(again.log).toContain("already re-checked");
+    expect(claudeCalls()).toHaveLength(1);
   });
 
   test("a failed re-check on a section that used all its checks is withheld", async () => {

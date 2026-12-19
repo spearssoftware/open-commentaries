@@ -1,7 +1,7 @@
 // Runs the Claude roles through the isolated local runner: one step (`call`), the per-section
 // loop over a book (`run`), and the sample re-check (`recheck`). Usage: bun scripts/run.ts <command>
 // [args] [--data dir] [--runs dir] [--samples dir] [--no-commit]; see the justfile.
-import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
@@ -266,24 +266,37 @@ async function callCommand(env: Env, id: string, which: string): Promise<number>
   }
 }
 
+function readSample(file: string): { picked: string[]; from: number } {
+  const { sections, from } = JSON.parse(readFileSync(file, "utf8")) as {
+    sections: string[];
+    from: number;
+  };
+  return { picked: sections, from };
+}
+
 async function recheckCommand(
   env: Env,
   [book, chapterArg, percent, seed]: [string, string, number, number],
 ): Promise<number> {
   if (!(percent > 0 && percent <= 100) || !Number.isInteger(seed))
     throw new Error("percent must be 1–100 and seed an integer");
-  const { picked, from } = sampleSections(
-    book,
-    chapterArg,
-    percent,
-    seed,
-    env.dataDir,
-    env.samplesDir,
-  );
+  // A resumed re-check reuses the sample it wrote: resampling would pick from a set the first
+  // run already changed.
+  const samplesDir = env.samplesDir ?? join(ROOT, "samples");
+  const sampleFile = join(samplesDir, `${book}-${chapterArg}-${seed}.json`);
+  const { picked, from } = existsSync(sampleFile)
+    ? readSample(sampleFile)
+    : sampleSections(book, chapterArg, percent, seed, env.dataDir, samplesDir);
   console.log(`${picked.length} of ${from} agent_verified sections (seed ${seed}), re-checking:`);
   let disagreements = 0;
   for (const id of picked) {
     const located = locate(id, env.dataDir);
+    const last = located.state.rounds.at(-1);
+    if (last?.kind === "recheck") {
+      if (last.check?.verdict !== "pass") disagreements++;
+      console.log(`  ${shortId(located.state)}: already re-checked`);
+      continue;
+    }
     try {
       const result = await callRole(env, located, "recheck");
       if (located.state.status !== "agent_verified") disagreements++;
