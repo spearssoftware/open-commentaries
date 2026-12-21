@@ -1666,8 +1666,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": "Christ's tender sympathy with these grieving friends showed in the troubling of his spirit. In all the afflictions of believers he is afflicted. His concern for them showed in his kind question about the remains of his dead friend. Being found in fashion as a man, he acts in the way and manner of the sons of men. It also showed in his tears. He was a man of sorrows, and acquainted with grief. Tears of compassion are like Christ's tears. But Christ never approved the kind of sensitivity that many are proud of, when they weep at mere stories of distress but are hardened to real suffering. He sets us an example of leaving scenes of giddy merriment so that we may comfort the afflicted. And we have not a High Priest who cannot be touched with a feeling of our infirmities. It is a good step toward raising a soul to spiritual life when the stone is taken away: when prejudices are removed and overcome, and a way is made for the word to enter the heart. If we take Christ's word and rely on his power and faithfulness, we will see the glory of God and be happy in seeing it. By his own example, our Lord Jesus has taught us to call God Father in prayer, and to come near to him as children come to a father, with humble reverence, yet with holy boldness. He spoke these words to God openly, with eyes lifted up and a loud voice, so that they might be convinced the Father had sent him into the world as his beloved Son. He could have raised Lazarus by the silent exercise of his power and will, and the unseen working of the Spirit of life; but he did it with a loud call. This was a picture of the gospel call, by which dead souls are brought out of the grave of sin; and of the sound of the archangel's trumpet on the last day, by which all who sleep in the dust will be awakened and summoned before the great judgment seat. The grave of sin and this world is no place for those whom Christ has made alive; they must come forth. Lazarus was fully revived, and returned not only to life but to health. The sinner cannot make his own soul alive, but he is to use the means of grace; the believer cannot sanctify himself, but he is to lay aside every weight and hindrance. We cannot convert our relatives and friends, but we should instruct, warn, and invite them.",
-  "text_hash": "edc1a739c941d8fe9ca2dd60e2bfb312453f2c7a4ebaf7c2eddbfe634eac31f1",
+  "modern_text": "Christ's tender sympathy with these afflicted friends showed in the troubling of his spirit. In all the afflictions of believers he is afflicted. His concern for them showed in his kind question about the remains of his dead friend. Being found in fashion as a man, he acts in the way and manner of the sons of men. It also showed in his tears. He was a man of sorrows, and acquainted with grief. Tears of compassion are like Christ's tears. But Christ never approved the kind of sensitivity that many are proud of, when they weep at mere stories of distress but are hardened to real suffering. He sets us an example of leaving scenes of giddy merriment so that we may comfort the afflicted. And we have not a High Priest who cannot be touched with a feeling of our infirmities. It is a good step toward raising a soul to spiritual life when the stone is taken away: when prejudices are removed and overcome, and a way is made for the word to enter the heart. If we take Christ's word and rely on his power and faithfulness, we will see the glory of God and be happy in seeing it. By his own example, our Lord Jesus has taught us to call God Father in prayer, and to come near to him as children come to a father, with humble reverence, yet with holy boldness. He spoke these words to God openly, with eyes lifted up and a loud voice, so that they might be convinced the Father had sent him into the world as his beloved Son. He could have raised Lazarus by the silent exercise of his power and will, and the unseen working of the Spirit of life; but he did it with a loud call. This was a picture of the gospel call, by which dead souls are brought out of the grave of sin; and of the sound of the archangel's trumpet on the last day, by which all who sleep in the dust will be awakened and summoned before the great judgment seat. The grave of sin and this world is no place for those whom Christ has made alive; they must come forth. Lazarus was fully revived, and returned not only to life but to health. The sinner cannot make his own soul alive, but he is to use the means of grace; the believer cannot sanctify himself, but he is to lay aside every weight and hindrance. We cannot convert our relatives and friends, but we should instruct, warn, and invite them.",
+  "text_hash": "613a2ac0ea65d6d7f0f815ce0a6e31d2e2910aa7b1f0aded53f95085f5800eba",
   "code_checks": [
     {
       "check": "references",
@@ -1855,6 +1855,140 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ's tender sympathy with these afflicted friends showed in the troubling of his spirit. In all the afflictions of believers he is afflicted. His concern for them showed in his kind question about the remains of his dead friend. Being found in fashion as a man, he acts in the way and manner of the sons of men. It also showed in his tears. He was a man of sorrows, and acquainted with grief. Tears of compassion are like Christ's tears. But Christ never approved the kind of sensitivity that many are proud of, when they weep at mere stories of distress but are hardened to real suffering. He sets us an example of leaving scenes of giddy merriment so that we may comfort the afflicted. And we have not a High Priest who cannot be touched with a feeling of our infirmities. It is a good step toward raising a soul to spiritual life when the stone is taken away: when prejudices are removed and overcome, and a way is made for the word to enter the heart. If we take Christ's word and rely on his power and faithfulness, we will see the glory of God and be happy in seeing it. By his own example, our Lord Jesus has taught us to call God Father in prayer, and to come near to him as children come to a father, with humble reverence, yet with holy boldness. He spoke these words to God openly, with eyes lifted up and a loud voice, so that they might be convinced the Father had sent him into the world as his beloved Son. He could have raised Lazarus by the silent exercise of his power and will, and the unseen working of the Spirit of life; but he did it with a loud call. This was a picture of the gospel call, by which dead souls are brought out of the grave of sin; and of the sound of the archangel's trumpet on the last day, by which all who sleep in the dust will be awakened and summoned before the great judgment seat. The grave of sin and this world is no place for those whom Christ has made alive; they must come forth. Lazarus was fully revived, and returned not only to life but to health. The sinner cannot make his own soul alive, but he is to use the means of grace; the believer cannot sanctify himself, but he is to lay aside every weight and hindrance. We cannot convert our relatives and friends, but we should instruct, warn, and invite them.",
+      "modernizer_packet_hash": "7b79497528a502c46065b0096d406032e6bbb32116cf7ff71c7b760d934b641b",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "be378ef15a1e1fb3f0efb602c5eef90fb2518a877d89f5d3e0652b45b3520ec4",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": "The current text reads \"these afflicted friends,\" not \"grieving friends,\" so the outside flag no longer applies. \"Showed in the troubling of his spirit\" matches \"appeared by the troubles of his spirit.\""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [
@@ -1885,7 +2019,7 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
+  "status": "agent_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1901,10 +2035,10 @@
       "verify": "gpt-verify.v1"
     },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
-    "modernizer_model": "opus",
-    "checker_model": "opus",
+    "modernizer_model": "claude-opus-5-5",
+    "checker_model": "claude-opus-5-5",
     "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": "2026-12-15T00:16:00.407Z"
+    "generated_at": "2026-12-21T16:31:26.735Z"
   }
 }
