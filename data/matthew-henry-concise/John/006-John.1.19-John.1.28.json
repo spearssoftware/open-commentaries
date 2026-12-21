@@ -1221,6 +1221,80 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 5,
+      "cycle": 1,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "John denies that he is the Christ, who was now expected and waited for. He came in the spirit and power of Elias, but he was not Elias in person. John was not that Prophet whom Moses said the Lord would raise up to them from among their brethren, like him. He was not the kind of prophet they expected, one who would rescue them from the Romans. He gave such an account of himself as might stir and awaken them to listen to him. He baptized the people with water as a profession of repentance, and as an outward sign of the spiritual blessings to be given to them by the Messiah, who was in the midst of them, though they did not know him, and for whom he was unworthy to do even the lowest service.",
+      "modernizer_packet_hash": "5c137bdc36c640ae532f8a1503b1e9a467d3af9f0ef4eaff92667f5df5b6d404",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "a193645947c5d9b92348baa585ce053ac7a4f92905494911e039d849f52c5958",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "The modern text reads \"like him\", keeping Henry's pronoun. The outside flag about \"like Moses\" does not apply to the current text."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "The modern text reads \"for whom he was unworthy\", keeping the relative pronoun with no explicit title. The outside flag does not apply. \"even the lowest service\" matches the force of \"the meanest service\"."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [

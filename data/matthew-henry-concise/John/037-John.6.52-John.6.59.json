@@ -1116,6 +1116,80 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 3,
+      "cycle": 1,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "The flesh and blood of the Son of man stand for the Redeemer in the nature of man; Christ and him crucified, and the redemption worked out by him, with all the precious benefits of redemption: pardon of sin, acceptance with God, the way to the throne of grace, the promises of the covenant, and eternal life. These are called the flesh and blood of Christ because they are bought by the breaking of his body and the shedding of his blood. They are also called so because they are food and drink to our souls. Eating this flesh and drinking this blood mean believing in Christ. We share in Christ and his benefits by faith. The soul that rightly knows its state and needs finds in the Redeemer, God manifest in the flesh, whatever can calm the conscience and promote true holiness. Meditating on the cross of Christ gives life to our repentance, love, and gratitude. We live by him, as our bodies live by our food. We live by him, as the members of the body live by the head and the branches by the root: because he lives we shall live also.",
+      "modernizer_packet_hash": "a507f7c4e03a44345a1fbad0c254eabea8bd64ee91421241e19800149917ebbd",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "8411b3fc7687cffb0bbb74cef281bf364d76ce22706232d4604024aac96f5017",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "The current text reads \"the members of the body live by the head,\" not \"the limbs.\" The outside flag about narrowing to limbs does not apply. \"Of the body\" only fixes the bodily sense of \"members\" that Henry's pairing with \"the head\" already requires, so the referent is unchanged."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [

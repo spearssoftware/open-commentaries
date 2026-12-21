@@ -1,0 +1,23 @@
+{
+  "book": "John",
+  "chapters": "1-21",
+  "percent": 20,
+  "seed": 1014438580,
+  "from": 28,
+  "sections": [
+    "matthew-henry-concise:John.1.19-John.1.28",
+    "matthew-henry-concise:John.1.29-John.1.36",
+    "matthew-henry-concise:John.20.19-John.20.25",
+    "matthew-henry-concise:John.21.15-John.21.19",
+    "matthew-henry-concise:John.4.4-John.4.26",
+    "matthew-henry-concise:John.6.52-John.6.59"
+  ],
+  "results": {
+    "matthew-henry-concise:John.1.19-John.1.28": "pass",
+    "matthew-henry-concise:John.1.29-John.1.36": "pass",
+    "matthew-henry-concise:John.20.19-John.20.25": "pass",
+    "matthew-henry-concise:John.21.15-John.21.19": "pass",
+    "matthew-henry-concise:John.4.4-John.4.26": "pass",
+    "matthew-henry-concise:John.6.52-John.6.59": "pass"
+  }
+}

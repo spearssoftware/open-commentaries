@@ -1158,6 +1158,97 @@
           }
         ]
       }
+    },
+    {
+      "round": 2,
+      "cycle": 1,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "Our Lord addressed Peter by his original name, as if he had lost the right to the name Peter by denying him. He now answered, \"Thou knowest that I love thee\"; but he did not claim to love Jesus more than others did. We must not be surprised to have our sincerity called into question when we ourselves have done something that makes it doubtful. Every memory of past sins, even pardoned sins, renews the sorrow of a true penitent. Aware of his own integrity, Peter solemnly appealed to Christ as the one who knows all things, even the secrets of his heart. It is good when our falls and mistakes make us more humble and watchful. The sincerity of our love to God must be put to the test; and it is necessary for us to inquire whether we are able to stand this test, asking the heart-searching God, with earnest, preserving prayer, to examine and prove us. No one can be qualified to feed the sheep and lambs of Christ who does not love the good Shepherd more than any earthly advantage or object. It is the great concern of every good man, whatever death he dies, to glorify God in it; for what is our chief purpose but this, to die to the Lord, at the word of the Lord?",
+      "modernizer_packet_hash": "c7c0e03b04911def8d714f8a5271d6c3b9ecf352c37d5072735e37c3a480b3c3",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "03728b0e00dc80b4b7b6033fcbc2450430546cf8e286d933213f4843abd61a4b",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "The outside reviewer's flags do not apply to the current text. It does not say \"It is right for us to ask\"; it says \"it is necessary for us to inquire\", which is a glossary replacement for 'behoves' and keeps the obligation. It keeps our duty to inquire explicit, and it keeps Henry's \"preserving prayer\" rather than \"persevering\". The reordering keeps the sense: we inquire whether we can stand the test by praying to God to examine and prove us."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "\"preserving prayer\" (kept from the source) and \"prove us\" may puzzle a modern reader, but they do not change the meaning.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [
