@@ -1803,8 +1803,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": "Jesus Christ is the Vine, the true Vine. The union of the human and Divine natures in him, and the fullness of the Spirit that is in him, are like the root of the vine made fruitful by moisture from a rich soil. Believers are branches of this Vine. The root is unseen, and our life is hid with Christ. The root bears up the tree and spreads sap through it, and in Christ are all supports and supplies. The branches of the vine are many, yet because they meet in the root, they are all only one vine. In the same way all true Christians, though far apart from each other in place and opinion, meet in Christ. Believers, like the branches of the vine, are weak, and cannot stand except as they are held up. The Father is the vinedresser. Never was any vinedresser so wise and so watchful over his vineyard as God is over his church, and therefore his church must prosper. We must be fruitful. From a vine we look for grapes, and from a Christian we look for a Christian frame of mind, disposition, and life. We must honour God and do good; this is bearing fruit. The unfruitful are taken away. And even fruitful branches need pruning, for even the best have ideas, passions, and moods that need to be taken away. Christ has promised these prunings to advance the sanctification of believers, and they will be thankful for them. The word of Christ is spoken to all believers, and there is a cleansing power in that word, as it produces grace and drives out corruption. And the more fruit we bear, the more we abound in what is good, the more our Lord is glorified. In order to be fruitful, we must remain in Christ and must have union with him by faith. It is the great concern of all Christ's disciples to keep up constant dependence on Christ and communion with him. True Christians find by experience that any interruption in the exercise of their faith causes their holy desires to decline, their corruptions to revive, and their comforts to droop. Those who do not remain in Christ, though they may flourish for a while in an outward profession of faith, still come to nothing. The fire is the fittest place for withered branches; they are good for nothing else. Let us seek to live more simply on the fullness of Christ, and to grow more fruitful in every good word and work; so may our joy in Him and in his salvation be full.",
-  "text_hash": "ffa12f2cde5a3eb7808d60cbbc838016ed02cef9e493d948dc8e6ef2499b9c76",
+  "modern_text": "Jesus Christ is the Vine, the true Vine. The union of the human and Divine natures in him, and the fullness of the Spirit that is in him, are like the root of the vine made fruitful by moisture from a rich soil. Believers are branches of this Vine. The root is unseen, and our life is hid with Christ. The root bears up the tree and spreads sap through it, and in Christ are all supports and supplies. The branches of the vine are many, yet because they meet in the root, they are all only one vine. In the same way all true Christians, though far apart from each other in place and opinion, meet in Christ. Believers, like the branches of the vine, are weak, and cannot stand except as they are held up. The Father is the vinedresser. Never was any vinedresser so wise and so watchful over his vineyard as God is over his church, and therefore his church must prosper. We must be fruitful. From a vine we look for grapes, and from a Christian we look for a Christian temperament, disposition, and life. We must honour God and do good; this is bearing fruit. The unfruitful are taken away. And even fruitful branches need pruning, for even the best have ideas, passions, and moods that need to be taken away, which Christ has promised, to advance the sanctification of believers; and they will be thankful for them. The word of Christ is spoken to all believers, and there is a cleansing power in that word, as it produces grace and drives out corruption. And the more fruit we bear, the more we abound in what is good, the more our Lord is glorified. In order to be fruitful, we must remain in Christ and must have union with him by faith. It is the great concern of all Christ's disciples to keep up constant dependence on Christ and communion with him. True Christians find by experience that any interruption in the exercise of their faith causes their holy desires and feelings to decline, their corruptions to revive, and their comforts to droop. Those who do not remain in Christ, though they may flourish for a while in an outward profession of faith, still come to nothing. The fire is the fittest place for withered branches; they are good for nothing else. Let us seek to live more simply on the fullness of Christ, and to grow more fruitful in every good word and work; so may our joy in Him and in his salvation be full.",
+  "text_hash": "655eadbbfb01f1104a44c7917cd139f66f17acee01187fd36ab5244a33dbf550",
   "code_checks": [
     {
       "check": "references",
@@ -2014,6 +2014,167 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Jesus Christ is the Vine, the true Vine. The union of the human and Divine natures in him, and the fullness of the Spirit that is in him, are like the root of the vine made fruitful by moisture from a rich soil. Believers are branches of this Vine. The root is unseen, and our life is hid with Christ. The root bears up the tree and spreads sap through it, and in Christ are all supports and supplies. The branches of the vine are many, yet because they meet in the root, they are all only one vine. In the same way all true Christians, though far apart from each other in place and opinion, meet in Christ. Believers, like the branches of the vine, are weak, and cannot stand except as they are held up. The Father is the vinedresser. Never was any vinedresser so wise and so watchful over his vineyard as God is over his church, and therefore his church must prosper. We must be fruitful. From a vine we look for grapes, and from a Christian we look for a Christian temperament, disposition, and life. We must honour God and do good; this is bearing fruit. The unfruitful are taken away. And even fruitful branches need pruning, for even the best have ideas, passions, and moods that need to be taken away, which Christ has promised, to advance the sanctification of believers; and they will be thankful for them. The word of Christ is spoken to all believers, and there is a cleansing power in that word, as it produces grace and drives out corruption. And the more fruit we bear, the more we abound in what is good, the more our Lord is glorified. In order to be fruitful, we must remain in Christ and must have union with him by faith. It is the great concern of all Christ's disciples to keep up constant dependence on Christ and communion with him. True Christians find by experience that any interruption in the exercise of their faith causes their holy desires and feelings to decline, their corruptions to revive, and their comforts to droop. Those who do not remain in Christ, though they may flourish for a while in an outward profession of faith, still come to nothing. The fire is the fittest place for withered branches; they are good for nothing else. Let us seek to live more simply on the fullness of Christ, and to grow more fruitful in every good word and work; so may our joy in Him and in his salvation be full.",
+      "modernizer_packet_hash": "a6d7f469d7bd04e9067746d68d3e8291d44f03be3a3074f8ec542f1a98fcdbb2",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "86e8842e3c82e97cbe11b68db709b6d325934b8cceb973cffd78fff602806e74",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "'vinedresser' is an accurate equivalent of 'Husbandman' for a vineyard."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": "The current text has 'a Christian temperament', not the 'frame of mind' that the outside flag describes. 'Temperament' keeps the sense of a settled disposition, so the outside flag does not apply to this text."
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": "The modern text keeps Henry's ambiguous 'which Christ has promised' and 'they will be thankful for them'. The phrase 'these prunings' that the outside flag cites is not in the current text."
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": "'holy desires and feelings' covers both senses of 'holy affections'. The narrowing that the outside flag describes is not present."
+          },
+          {
+            "idea": 24,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 25,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 26,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 27,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "dated_view",
+            "detail": "Henry's view here may read as dated or harsh today.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [
@@ -2084,10 +2245,12 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
+  "status": "agent_verified",
   "withheld_reason": null,
   "ai_modernized": true,
-  "tags": [],
+  "tags": [
+    "dated_view"
+  ],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
@@ -2100,10 +2263,10 @@
       "verify": "gpt-verify.v1"
     },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
-    "modernizer_model": "opus",
-    "checker_model": "opus",
+    "modernizer_model": "claude-opus-5-5",
+    "checker_model": "claude-opus-5-5",
     "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": "2026-12-15T05:08:11.991Z"
+    "generated_at": "2026-12-21T16:33:29.250Z"
   }
 }
