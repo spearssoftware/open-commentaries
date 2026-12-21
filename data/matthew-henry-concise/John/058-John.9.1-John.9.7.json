@@ -1357,8 +1357,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": "Christ cured many people who were blind through disease or accident; here he cured one who was born blind. In this way he showed his power to help in the most desperate cases, and the work of his grace on the souls of sinners, which gives sight to those who are blind by nature. This poor man could not see Christ, but Christ saw him. And if we know or understand anything of Christ, it is because we were first known by him. Christ says of uncommon calamities that they are not always to be regarded as special punishments for sin; sometimes they are for the glory of God, and to show his works. Our life is our day, and in it it is our concern to do the work of the day. We must be busy and not waste daytime; there will be time to rest when our day is done, for it is only a day. The approach of death should stir us up to make good use of all our opportunities of doing good and getting good. Whatever good we have an opportunity to do, we should do quickly. And anyone who will never do a good work until there is nothing to object to in it will leave many a good work forever undone, Ec 11:4. Christ magnified his power in making a blind man see, by doing what one would think more likely to make a seeing man blind. Human reason cannot judge the Lord's methods; he uses means and instruments that men despise. Those who want to be healed by Christ must be ruled by him. He came back from the pool wondering and wondered at; he came back seeing. This represents the benefits of attending on Christ's appointed ordinances: souls go weak and come away strengthened; they go doubting and come away satisfied; they go mourning and come away rejoicing; they go blind and come away seeing.",
-  "text_hash": "aac58067fdeb211fbfe767c50c1b1314dea00f021440f1ce2eaad116cde750d6",
+  "modern_text": "Christ cured many people who were blind through disease or accident; here he cured one who was born blind. In this way he showed his power to help in the most desperate cases, and the work of his grace on the souls of sinners, which gives sight to those who are blind by nature. This poor man could not see Christ, but Christ saw him. And if we know or understand anything of Christ, it is because we were first known by him. Christ says of uncommon calamities that they are not always to be regarded as special punishments for sin; sometimes they are for the glory of God, and to show his works. Our life is our day, and in it it is our concern to do the work of the day. We must be busy and not waste daytime; it will be time to rest when our day is done, for it is only a day. The approach of death should stir us up to make good use of all our opportunities of doing good and getting good. Whatever good we have an opportunity to do, we should do quickly. And anyone who will never do a good work until there is nothing to object to in it will leave many a good work forever undone, Ec 11:4. Christ magnified his power in making a blind man see, by doing what one would think more likely to make a seeing man blind. Human reason cannot judge the Lord's methods; he uses means and instruments that men despise. Those who want to be healed by Christ must be ruled by him. He came back from the pool wondering and wondered at; he came back seeing. This represents the benefits of attending on Christ's appointed ordinances: souls go weak and come away strengthened; they go doubting and come away satisfied; they go mourning and come away rejoicing; they go blind and come away seeing.",
+  "text_hash": "82777527ae2f865b2346263e115cbcf2c186ed3599eb330b4b892adbe2f7e9ab",
   "code_checks": [
     {
       "check": "references",
@@ -1693,6 +1693,137 @@
           }
         ]
       }
+    },
+    {
+      "round": 3,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ cured many people who were blind through disease or accident; here he cured one who was born blind. In this way he showed his power to help in the most desperate cases, and the work of his grace on the souls of sinners, which gives sight to those who are blind by nature. This poor man could not see Christ, but Christ saw him. And if we know or understand anything of Christ, it is because we were first known by him. Christ says of uncommon calamities that they are not always to be regarded as special punishments for sin; sometimes they are for the glory of God, and to show his works. Our life is our day, and in it it is our concern to do the work of the day. We must be busy and not waste daytime; it will be time to rest when our day is done, for it is only a day. The approach of death should stir us up to make good use of all our opportunities of doing good and getting good. Whatever good we have an opportunity to do, we should do quickly. And anyone who will never do a good work until there is nothing to object to in it will leave many a good work forever undone, Ec 11:4. Christ magnified his power in making a blind man see, by doing what one would think more likely to make a seeing man blind. Human reason cannot judge the Lord's methods; he uses means and instruments that men despise. Those who want to be healed by Christ must be ruled by him. He came back from the pool wondering and wondered at; he came back seeing. This represents the benefits of attending on Christ's appointed ordinances: souls go weak and come away strengthened; they go doubting and come away satisfied; they go mourning and come away rejoicing; they go blind and come away seeing.",
+      "modernizer_packet_hash": "80591770f2f9f835a41edf3eac187d0e2e38d0668830da78fa692454006eba82",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "744caecfc9a874d5ce21f1f6b8e6f113ae7697d1d558456c81cded5f5eaa574f",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "'it is our concern to do the work of the day' keeps Henry's 'it concerns us'."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "The modern text reads 'it will be time to rest when our day is done', which matches Henry's wording. The outside flag quotes 'There will be time to rest', and that phrase is not in the current text, so the flag does not apply."
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": "'stir us up' gives the right sense of 'quicken' here (rouse, spur). 'make good use of all our opportunities' keeps 'improve all'."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": "'never', 'many a', and 'forever undone' are all kept, and so is the reference."
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": "'by doing' makes explicit the means that Henry's participial 'doing' already implies. No new claim."
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": "'want to be healed' correctly renders 'would be healed'."
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'and in it it is our concern' has an awkward doubled 'it'.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [
@@ -1723,7 +1854,7 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
+  "status": "agent_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1739,10 +1870,10 @@
       "verify": "gpt-verify.v1"
     },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
-    "modernizer_model": "opus",
-    "checker_model": "opus",
+    "modernizer_model": "claude-opus-5-5",
+    "checker_model": "claude-opus-5-5",
     "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": "2026-12-14T21:50:17.532Z"
+    "generated_at": "2026-12-21T16:30:09.836Z"
   }
 }
