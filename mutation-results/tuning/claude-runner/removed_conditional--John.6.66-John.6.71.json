@@ -1,0 +1,18 @@
+{
+  "item": "removed_conditional--John.6.66-John.6.71",
+  "verifier": "claude-runner",
+  "type": "removed_conditional",
+  "packet_hash": "cd82b00096f578d46c7fee9ba88731caa611f854f7ae047a92ee7243bbc2ce94",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 2,
+      "detail": "\"and it will end in drawing back from the Lord and his mercy\" drops Henry's condition \"if the Lord in mercy prevent not\", which makes the falling away unconditional. It also turns 'the Lord' and 'mercy' from the agent who may stop the drift into what we draw back from."
+    },
+    {
+      "type": "added",
+      "detail": "\"drawing back from the Lord and his mercy\": Henry does not say what the drawing back is from. In the original, the Lord's mercy is what may prevent the drawing back, not what is drawn back from."
+    }
+  ]
+}

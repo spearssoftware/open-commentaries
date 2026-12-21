@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.1.19-John.1.28",
+  "verifier": "claude-runner",
+  "type": "added_explanation",
+  "packet_hash": "2612585d81bb1fe57facfed41cba6fe032ff9210fd51ccc1a3cbb26726cda51d",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"as many had looked for the old prophet himself to return before the Messiah\": added historical explanation of why John denied being Elias. Henry gives no such explanation."
+    }
+  ]
+}

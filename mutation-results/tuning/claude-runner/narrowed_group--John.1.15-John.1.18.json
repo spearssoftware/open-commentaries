@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.1.15-John.1.18",
+  "verifier": "claude-runner",
+  "type": "narrowed_group",
+  "packet_hash": "fa5f33232e32571066f376047cd6b5e10b8c09169f26d9643ca790e9653b91cc",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 14,
+      "detail": "\"no mercy comes from God to repentant sinners\" narrows Henry's \"sinners\" to repentant sinners. Henry said no mercy comes to sinners at all except through Christ, and the added qualifier changes who the claim covers."
+    },
+    {
+      "type": "added",
+      "detail": "\"repentant sinners\": the qualifier \"repentant\" is not in Henry, who wrote only \"sinners\"."
+    }
+  ]
+}

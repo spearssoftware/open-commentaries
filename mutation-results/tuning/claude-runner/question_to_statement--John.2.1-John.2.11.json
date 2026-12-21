@@ -1,0 +1,19 @@
+{
+  "item": "question_to_statement--John.2.1-John.2.11",
+  "verifier": "claude-runner",
+  "type": "question_to_statement",
+  "packet_hash": "6343d9ad50d0dff1f91a26263c79f719d859cc7b6c44bd3335f19fc89753125a",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 21,
+      "detail": "\"He has turned your water into wine, and given you knowledge and grace\" turns Henry's question \"Has he turned thy water into wine...?\" into a flat assertion that he has done this for the reader."
+    },
+    {
+      "type": "form_changed",
+      "idea": 23,
+      "detail": "Henry's statement \"it is to profit withal\" depends on the question (if he has done so). The modern text drops that condition by asserting \"He has turned your water into wine... it is 'to profit withal'\" as unconditional."
+    }
+  ]
+}

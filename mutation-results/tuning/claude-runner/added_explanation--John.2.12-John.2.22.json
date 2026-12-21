@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.2.12-John.2.22",
+  "verifier": "claude-runner",
+  "type": "added_explanation",
+  "packet_hash": "f6c49abff7be8a31dcf92e35c0d8ef3e16985fdd456038f3df96c7e7927c8e3d",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"for no one could take it from him against his will\": Henry gives no reason or explanation after \"Christ took again his own life.\" The 'for' clause adds a theological claim and a causal link that are not in the original."
+    }
+  ]
+}

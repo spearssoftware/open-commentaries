@@ -57,6 +57,10 @@ glossary-approve:
 glossary-check:
     bun scripts/glossary-check.ts
 
+# Probe each role through the isolated local runner: no tools, no canary leak, no repo reads.
+probe-roles:
+    bun scripts/probe-roles.ts
+
 # Print a probe packet for each role; the driver sends each to its subagent before a run.
 probe-agents:
     bun scripts/pipeline.ts probe-agents
@@ -72,6 +76,18 @@ packet id role:
 # Validate a role's JSON reply against its schema and current packet, and write it into state.
 record id role file:
     bun scripts/pipeline.ts record "$1" "$2" "$3"
+
+# One role step through the isolated local runner: extractor, modernizer, checker, or recheck.
+call id role *flags:
+    bun scripts/run.ts call "$@"
+
+# Run every section in the chapters through the local runner until none needs a role; commits as it goes.
+run book chapters *flags:
+    bun scripts/run.ts run "$@"
+
+# Pick the re-check sample like `just sample`, then send each section to a fresh checker.
+recheck book chapters percent seed *flags:
+    bun scripts/run.ts recheck "$@"
 
 # Run the code checks on a section's latest modern text.
 checks id:
@@ -121,9 +137,13 @@ mutation-packet set item:
 mutation-record set item file:
     bun scripts/milestone.ts mutation-record "$1" "$2" "$3"
 
-# Score a checker on a mutation set; `--verifier gpt` (laptop only) runs GPT on unscored items first.
+# Score a checker on a mutation set; `--verifier claude-runner` runs the local role runner and `--verifier gpt` (laptop only) runs GPT on unscored items first.
 mutation-test set *flags:
     bun scripts/milestone.ts mutation-test "$@"
+
+# List items where two verifiers disagree on a mutation set, over items with identical checker packets.
+mutation-compare set a b:
+    bun scripts/milestone.ts mutation-compare "$1" "$2" "$3"
 
 # Browse ingested sections and triage the glossaries in a local page (http://127.0.0.1:4173).
 review-local book="John":

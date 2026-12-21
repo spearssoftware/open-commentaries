@@ -44,8 +44,17 @@ function frontMatter(text: string): Record<string, string> {
   return out;
 }
 
-export function readRole(role: Role, dir = AGENTS_DIR): RoleFile {
-  const fm = frontMatter(readFileSync(join(dir, `${ROLE_FILES[role]}.md`), "utf8"));
+export const roleFileText = (role: Role, dir = AGENTS_DIR): string =>
+  readFileSync(join(dir, `${ROLE_FILES[role]}.md`), "utf8");
+
+/** A role file without its front matter: the instructions the role runs under. */
+export const roleBody = (text: string): string => text.replace(/^---\n[\s\S]*?\n---\n*/, "");
+
+export const readRole = (role: Role, dir = AGENTS_DIR): RoleFile =>
+  parseRole(role, roleFileText(role, dir));
+
+export function parseRole(role: Role, text: string): RoleFile {
+  const fm = frontMatter(text);
   const { name, version, model } = fm;
   if (!name || !version || !model)
     throw new Error(`${role}: front matter needs name, version, model`);

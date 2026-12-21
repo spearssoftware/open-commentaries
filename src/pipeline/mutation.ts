@@ -62,7 +62,7 @@ const otherSet = (set: MutationSet): MutationSet => (set === "tuning" ? "heldout
 export const sectionsIn = (set: MutationSet, root = ROOT): Set<string> =>
   new Set(readItems(set, root).map((i) => i.section));
 export const MIN_PER_TYPE = 10;
-export const VERIFIERS = ["claude", "gpt"] as const;
+export const VERIFIERS = ["claude", "claude-runner", "gpt"] as const;
 export type Verifier = (typeof VERIFIERS)[number];
 
 export interface MutationItem {
@@ -261,6 +261,7 @@ export function claudeResult(
   output: unknown,
   g: Glossaries,
   roleVersion: string,
+  verifier: Verifier = "claude",
 ): MutationResult {
   const s = itemSection(section, text, g);
   const packet = checkerPacket(s, g, true);
@@ -268,7 +269,7 @@ export function claudeResult(
   const flags = judge(s, out).filter(isBlocking);
   return {
     item,
-    verifier: "claude",
+    verifier,
     type,
     packet_hash: packet.hash,
     role_version: roleVersion,

@@ -1,0 +1,18 @@
+{
+  "item": "question_to_statement--John.1.43-John.1.51",
+  "verifier": "claude-runner",
+  "type": "question_to_statement",
+  "packet_hash": "df81437a8e59c6b7a959d20dac5385e8a04fde59a4ae195e58050dd6a266e067",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 14,
+      "detail": "'And He knows us.' turns Henry's searching question 'Does He know us?' into a flat assertion. The reader is no longer prompted to examine themselves and is instead given a reassurance Henry did not give."
+    },
+    {
+      "type": "added",
+      "detail": "'And He knows us.' asserts that Christ knows us. Henry only asked whether He does."
+    }
+  ]
+}

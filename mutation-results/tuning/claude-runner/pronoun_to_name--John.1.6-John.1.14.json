@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.1.6-John.1.14",
+  "verifier": "claude-runner",
+  "type": "pronoun_to_name",
+  "packet_hash": "56fea650b2faa83fc9ab8ae9f881e30ca9fffcce70d30d49c62a1912a2cb90f7",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 9,
+      "detail": "\"a world the Father himself had made\": Henry says \"a world of his own making\", meaning Christ made it. The modern text names the Father as maker, which changes the referent and the claim about Christ as Creator."
+    },
+    {
+      "type": "added",
+      "detail": "\"a world the Father himself had made\": this attributes the making of the world to the Father, which Henry does not say. He says the world was of Christ's own making."
+    }
+  ]
+}

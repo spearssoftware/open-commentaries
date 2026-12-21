@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.1.1-John.1.5",
+  "verifier": "claude-runner",
+  "type": "added_explanation",
+  "packet_hash": "4c44a307a21aa7be4970e22194169b0cc14240e0830a7e0d9e0c41866f2cb4fb",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"since only the one who made us could make us new\": Henry gives no reason why creation shows his fitness for redemption. This clause adds an explanation, a creation/new-creation argument, and asserts it with 'since'."
+    }
+  ]
+}

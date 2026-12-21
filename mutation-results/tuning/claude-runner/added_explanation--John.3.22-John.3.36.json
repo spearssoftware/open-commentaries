@@ -1,0 +1,13 @@
+{
+  "item": "added_explanation--John.3.22-John.3.36",
+  "verifier": "claude-runner",
+  "type": "added_explanation",
+  "packet_hash": "56684e7aad8f99c115630f550c12324956f0624684cd5bc6482062c268a6df59",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "added",
+      "detail": "\"since it was the place God himself had appointed for him\": Henry gives no reason for John's satisfaction. This adds an explanation and a causal claim about divine appointment that the original does not make."
+    }
+  ]
+}

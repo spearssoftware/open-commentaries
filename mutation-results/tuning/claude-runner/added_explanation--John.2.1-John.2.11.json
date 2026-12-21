@@ -1,0 +1,22 @@
+{
+  "item": "added_explanation--John.2.1-John.2.11",
+  "verifier": "claude-runner",
+  "type": "added_explanation",
+  "packet_hash": "986b3c09c126e179891d0d7e744fe926de2b13f67472e98d582a3f224e526358",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 21,
+      "detail": "\"Has he turned your water into wine, and given you knowledge and grace?\" adds \"and\". In Henry, \"given thee knowledge and grace\" explains what turning water into wine means. The added \"and\" turns that explanation into a second, separate gift."
+    },
+    {
+      "type": "added",
+      "detail": "\"for in his day this was a courteous way to address a woman\": Henry gives no such historical explanation. He supports the claim of no disrespect only by Christ's use of the same word from the cross."
+    },
+    {
+      "type": "added",
+      "detail": "\"and given you knowledge and grace\": the added \"and\" makes knowledge and grace a separate gift, where Henry offers them as the meaning of the water turned into wine."
+    }
+  ]
+}

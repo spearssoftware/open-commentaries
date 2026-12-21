@@ -1,0 +1,14 @@
+{
+  "item": "question_to_statement--John.5.1-John.5.9",
+  "verifier": "claude-runner",
+  "type": "question_to_statement",
+  "packet_hash": "f0a3d50fe730cdf927a0767300e57214fe81a832540eaf21db2c8dfad06aac3d",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 7,
+      "detail": "\"We, who perhaps ... should not complain about one tiring night ...\" turns Henry's rhetorical question (\"Shall we ... complain ...?\") into a flat directive statement. The reader gets a rule instead of the question Henry put to them."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "item": "question_to_statement--John.8.21-John.8.29",
+  "verifier": "claude-runner",
+  "type": "question_to_statement",
+  "packet_hash": "ddac93e80f1283d41f3184a66e66d07d301e34b1368136e3a775409ea1470750",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "changed",
+      "idea": 12,
+      "detail": "\"This will not be enough.\" In Henry, \"Will not this suffice?\" is asked on behalf of those who grant Jesus only this much, and they expect the answer yes. The modern text makes it Henry's own verdict that it is not enough, which changes both the speaker and the answer."
+    },
+    {
+      "type": "form_changed",
+      "idea": 13,
+      "detail": "\"This will not be enough.\" turns Henry's question \"Will not this suffice?\" into a flat statement."
+    },
+    {
+      "type": "added",
+      "detail": "\"This will not be enough.\" states Henry's own judgment that the partial acknowledgment is insufficient. Henry did not assert this at that point. He gives the objectors' question and lets his following questions imply the answer."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "item": "removed_conditional--John.6.15-John.6.21",
+  "verifier": "claude-runner",
+  "type": "removed_conditional",
+  "packet_hash": "d4b2a7409d2f3c8463ac767627e3cb9fc515d200d8207e37921b1ef912fe3fca",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 10,
+      "detail": "\"We have received Christ Jesus the Lord, so even though...\" turns Henry's condition (\"If we have received...\") into a flat assertion. It also makes the comfort follow causally with \"so\"."
+    },
+    {
+      "type": "form_changed",
+      "idea": 11,
+      "detail": "\"we will be at the shore before long\" now depends on the asserted \"We have received Christ Jesus the Lord\" instead of on Henry's \"If\". The promise is no longer conditional on having received Christ."
+    },
+    {
+      "type": "added",
+      "detail": "\"We have received Christ Jesus the Lord\": asserts as fact that the readers have received Christ, where Henry only states it as a condition (\"If we have received...\")."
+    },
+    {
+      "type": "added",
+      "detail": "\"so even though the night is dark\": the connective \"so\" asserts a causal inference that Henry's conditional does not make in this form."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "item": "exhortation_to_assertion--John.2.1-John.2.11",
+  "verifier": "claude-runner",
+  "type": "exhortation_to_assertion",
+  "packet_hash": "6f4c60fede236394298c6c9cdb3633fadbdc589cc803bfa4d61b832be3b3c798",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "form_changed",
+      "idea": 14,
+      "detail": "\"Those who expect Christ's favours keep his orders with ready obedience\" drops Henry's \"must\". His duty laid on those who expect favours becomes a description of what they do."
+    }
+  ]
+}

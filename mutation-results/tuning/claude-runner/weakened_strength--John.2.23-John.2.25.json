@@ -1,0 +1,14 @@
+{
+  "item": "weakened_strength--John.2.23-John.2.25",
+  "verifier": "claude-runner",
+  "type": "weakened_strength",
+  "packet_hash": "dd36bd8a6d17e27bfaf06b16bc9393fd0db846e4baa9f1a5e84a499236d0eca3",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "weakened",
+      "idea": 11,
+      "detail": "'they cannot easily deceive the heart-searching God' adds 'easily'. That implies men can deceive God with effort, which turns Henry's absolute 'cannot impose' into a qualified claim."
+    }
+  ]
+}

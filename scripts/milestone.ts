@@ -40,8 +40,15 @@ import {
   saveResult,
   score,
   testItems,
+  VERIFIERS,
   type Verifier,
 } from "../src/pipeline/mutation.ts";
+import {
+  compareResults,
+  comparisonLines,
+  scoreWithRunner,
+  splitStale,
+} from "../src/pipeline/mutation-run.ts";
 import { isBlocking, parseReply } from "../src/pipeline/packet.ts";
 import { readRole } from "../src/pipeline/roles.ts";
 import { glossariesOrDie } from "../src/pipeline/run.ts";
@@ -223,9 +230,13 @@ async function mutationTest() {
   const verifier = (
     args.includes("--verifier") ? args[args.indexOf("--verifier") + 1] : "claude"
   ) as Verifier;
-  if (verifier !== "claude" && verifier !== "gpt") fail("verifier must be claude or gpt");
+  if (!VERIFIERS.includes(verifier)) fail(`verifier must be ${VERIFIERS.join(", ")}`);
   const g = glossariesOrDie();
   const items = testItems(set, johnSections());
+  if (verifier === "claude-runner") {
+    const code = await scoreWithRunner(set, items, g);
+    if (code) process.exit(code);
+  }
   if (verifier === "gpt") {
     const done = new Set(readResults(set, "gpt").map((r) => r.item));
     for (const i of items.filter((x) => !done.has(x.item))) {
@@ -262,7 +273,17 @@ async function mutationTest() {
       }
     }
   }
-  const sc = score(items, readResults(set, verifier));
+  let results = readResults(set, verifier);
+  if (verifier === "claude-runner") {
+    const { fresh, stale } = splitStale(items, results, g);
+    if (stale.length) {
+      console.log(
+        `${stale.length} stored result(s) were made from an older packet and are not scored: ${stale.join(", ")}`,
+      );
+    }
+    results = fresh;
+  }
+  const sc = score(items, results);
   const bar = goBar();
   const pct = (a: number, b: number) => (b ? `${((100 * a) / b).toFixed(1)}%` : "n/a");
   const overall = sc.scored ? sc.caught / sc.scored : 0;
@@ -288,7 +309,9 @@ async function mutationTest() {
   );
   if (sc.missing.length) {
     console.log(
-      `\n${sc.missing.length} item(s) not yet checked; for each: \`just mutation-packet ${set} <item>\` → fresh checker → \`just mutation-record ${set} <item> <file>\`:`,
+      verifier === "claude-runner"
+        ? `\n${sc.missing.length} item(s) not yet checked; rerun \`just mutation-test ${set} --verifier claude-runner\`:`
+        : `\n${sc.missing.length} item(s) not yet checked; for each: \`just mutation-packet ${set} <item>\` → fresh checker → \`just mutation-record ${set} <item> <file>\`:`,
     );
     for (const m of sc.missing) console.log(`  ${m}`);
   }
@@ -307,6 +330,21 @@ async function mutationTest() {
   );
 }
 
+function mutationCompare() {
+  const set = asSet(need(0, "set"));
+  const [a, b] = [need(1, "verifierA"), need(2, "verifierB")].map((v) =>
+    VERIFIERS.includes(v as Verifier)
+      ? (v as Verifier)
+      : fail(`verifier must be ${VERIFIERS.join(", ")}`),
+  ) as [Verifier, Verifier];
+  const c = compareResults(
+    testItems(set, johnSections()),
+    readResults(set, a),
+    readResults(set, b),
+  );
+  console.log(comparisonLines(set, a, b, c).join("\n"));
+}
+
 const COMMANDS: Record<string, () => void | Promise<void>> = {
   "milestone-ready": milestoneReady,
   "gpt-verify": gptVerify,
@@ -315,6 +353,7 @@ const COMMANDS: Record<string, () => void | Promise<void>> = {
   "mutation-packet": mutationPacket,
   "mutation-record": mutationRecord,
   "mutation-test": mutationTest,
+  "mutation-compare": mutationCompare,
 };
 
 const run = COMMANDS[command ?? ""] ?? fail(`commands: ${Object.keys(COMMANDS).join(", ")}`);

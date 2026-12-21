@@ -1,0 +1,18 @@
+{
+  "item": "narrowed_group--John.1.19-John.1.28",
+  "verifier": "claude-runner",
+  "type": "narrowed_group",
+  "packet_hash": "7b779e909fdf320ab1c5ccc2a83b25f14f2e7a80a07ff02c4028d028f116ad22",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 8,
+      "detail": "\"baptized the common people\" narrows Henry's \"the people\" to the lower classes, a distinction Henry does not make."
+    },
+    {
+      "type": "added",
+      "detail": "\"the common people\": the word \"common\" adds a social-class qualification that Henry's \"the people\" lacks."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # Modernized Classic Commentaries
 
 Status: Draft (replaces the October 12, 2026 spec)
-Date: 2026-12-14
+Date: 2026-12-19
 Summary: Agents modernize Matthew Henry's Concise Commentary on John idea for idea, check each
 other until they agree, cross-check with GPT at milestones, and publish the result with the
 original as an open dataset. Kevin approves this plan and makes one go/no-go call after John.
@@ -17,8 +17,8 @@ done:
 |---|---|---|
 | Kevin's role | Reviewer, adjudicator, prompt tuner, committer | Two gates: approve this plan, and go/no-go after John |
 | Fidelity target | Word for word, sentence for sentence | Idea for idea, no interpretation |
-| Where models run | `claude -p` and `codex exec` on Kevin's Mac, every call | Claude Code cloud sessions for the daily loop; one laptop session runs the GPT cross-check at milestones |
-| Checking | GPT verifies every round | An independent Claude checker every round; GPT verifies every settled section at milestones |
+| Where models run | `claude -p` and `codex exec` on Kevin's Mac, every call | The Claude roles run through the isolated `claude -p` runner on Kevin's laptop (cloud subagents are the fallback); GPT runs through `codex exec` on the laptop at milestones |
+| Checking | GPT verifies every round | An independent Claude checker every round, run in text mode with no tools; GPT verifies every settled section at milestones |
 | Human review | Assigned reviewers on a private review site, blind decisions, adjudication | Real readers using the product; reports come in as GitHub issues. The review site is retired. |
 | Stuck sections | `needs_human`, resolved by Kevin | Agents rerun or withhold them; withheld sections ship with the original only |
 | Commits | Kevin commits | Agents work on branches, open PRs, and merge when CI passes |
@@ -133,21 +133,27 @@ breaks, and sentence structure are free. Meaning is not.
 
 ### Agents
 
-All agents are Claude Code sessions or subagents running on Kevin's Claude subscription, except
-the GPT verifier.
+All agents run on Kevin's Claude subscription, except the GPT verifier. The four roles below run
+through the isolated `claude -p` runner on Kevin's laptop (`just run`, `just call`, `just
+recheck`), which calls each role in text mode with an empty tool list, the role file body as the
+system prompt, and the packet on stdin. In a cloud session, where `claude -p` is not signed in,
+they run as Claude Code subagents instead (the cloud fallback). The role files are the same in
+both.
 
-- **Driver** (a Claude Code cloud session). Runs the loop for a batch of sections, runs the code
-  checks, records results through `just` recipes, tunes prompts within the limits below, commits
-  state on a branch, opens PRs, and merges them when CI passes. The driver never writes modern
-  text or judges fidelity itself; it routes work between the roles below.
-- **Idea extractor** (subagent, `.claude/agents/idea-extractor.md`). Lists the ideas in one
+- **Driver** (a Claude Code session, on the laptop by default). Runs the loop for a batch of
+  sections, runs the code checks, records results through `just` recipes, tunes prompts within
+  the limits below, commits state on a branch, opens PRs, and merges them when CI passes. On the
+  laptop `just run` routes the calls itself; in the cloud fallback the driver relays each packet
+  to a subagent. The driver never writes modern text or judges fidelity itself; it routes work
+  between the roles below.
+- **Idea extractor** (`.claude/agents/idea-extractor.md`). Lists the ideas in one
   original section. Run twice per section in separate fresh contexts.
-- **Modernizer** (subagent, `.claude/agents/modernizer.md`). Writes the modern text from the
+- **Modernizer** (`.claude/agents/modernizer.md`). Writes the modern text from the
   original and the idea ledger, and revises it against flags.
-- **Checker** (subagent, `.claude/agents/checker.md`). Compares the modern text with the
+- **Checker** (`.claude/agents/checker.md`). Compares the modern text with the
   original idea by idea and returns `pass` or flags. It never sees the modernizer's prompt, its
   reasoning, or earlier drafts.
-- **Mutator** (subagent, `.claude/agents/mutator.md`). Plants one known error in a verified
+- **Mutator** (`.claude/agents/mutator.md`). Plants one known error in a verified
   section for the mutation test.
 - **Milestone session** (a Claude Code session on Kevin's laptop). Runs `just gpt-verify` and
   `just mutation-test --verifier gpt`, commits the results on a branch, and opens a PR. It only
@@ -161,20 +167,35 @@ the GPT verifier.
 The independence of the checker is what makes "the agents agree" mean anything, so it is
 enforced, not assumed.
 
-- Each role runs in a fresh subagent context with its role file as its system prompt. Role files
-  hold the role's full instructions; `CLAUDE.md` holds only the driver's runbook and no fidelity
+- Each role runs in a fresh context with its role file as its system prompt. Role files hold the
+  role's full instructions; `CLAUDE.md` holds only the driver's runbook and no fidelity
   instructions.
-- Extractor, checker, and mutator subagents have no tools. Their whole input is a **packet**
-  built by code (`just packet <id> <role>`), which the driver passes verbatim. The packet's
+- Extractor, checker, and mutator have no tools. Their whole input is a **packet** built by code
+  (`just packet <id> <role>`), which the runner (or, in the cloud fallback, the driver) passes
+  verbatim. The packet's
   SHA-256 is recorded with the result, and `just record` rejects a result whose packet hash does
   not match what code would build now.
 - The checker packet holds the original text, the idea ledger, the current modern text, the code
   check results, the checker's own earlier flags for this section, and the modernizer's short
   notes on those flags, labeled as claims rather than evidence. It never holds the modernizer's
   role file, its reasoning, or earlier drafts.
-- Each driver session starts with `just probe-agents`, which prints a probe packet asking each
-  tool-less role to list its tools, read a repo file, leave a canary string where another agent
-  could find it, and look for a canary left by an earlier role. The driver sends the probes one
+- **Runner checks (laptop).** Every call gets a fresh empty working directory, stdin only, and an
+  env allowlist. It runs with `--tools ""`, `--safe-mode`, and `--setting-sources ""`. The call
+  fails if the init event lists any tool, MCP server, slash command, skill, or installed plugin
+  (the CLI's built-in plugins cannot be turned off and are allowed), if a hook event appears, if
+  the model calls a tool, or if any file is left in the working directory. Output is checked against the
+  role's schema, and the record checks (packet hash, sentence indexes, empty text, judgment
+  coverage) share the same 2 retries. Not checked per call: managed (admin) settings and
+  managed-plugin hooks, which `--safe-mode` does not disable.
+- Each laptop session starts with `just probe-roles`, which sends each role's probe through the
+  runner with a canary `CLAUDE.md` and `AGENTS.md` planted above the temp directory, and fails if
+  the role has a tool, can read the repo, or shows the canary. An isolation failure during a run
+  stops it (exit 3). The canary probe covers the probe's own calls only, not every call. The CLI
+  also adds its own environment context (working directory, date, account context) beyond the
+  role body, which the runner does not control.
+- **Cloud fallback (subagents).** Each cloud driver session starts with `just probe-agents`,
+  which prints a probe packet asking each tool-less role to list its tools, read a repo file,
+  leave a canary string where another agent could find it, and look for a canary left by an earlier role. The driver sends the probes one
   at a time, in order, and `just probe-check` checks each reply. The run stops if any role has a
   tool beyond `ReportFindings` (listed only so the role file can name an explicit, harmless
   allowlist: it posts to the host UI, cannot read files, and nothing can read back what it
@@ -227,7 +248,7 @@ no section ships on Claude-only agreement.
 5. **Stage 3: report and release candidate.**
    - Final milestone: GPT re-verifies every section whose text changed since its last GPT pass,
      and scores the held-out mutation set.
-   - The cloud checker scores the held-out mutation set.
+   - The Claude checker scores the held-out mutation set.
    - Write `docs/pilot-report.md` and `docs/dated-views.md`.
    - Build `dist/` and attach it to a draft GitHub release.
    - Kevin reads the report and decides go/no-go, which covers both publishing John and scaling
@@ -308,7 +329,7 @@ the report.
 
 - A GPT blocking flag on an `agent_verified` section moves it to `gpt_flagged`. It ships with
   the original only.
-- The section goes back into the cloud loop with the GPT flag attached as an **external flag**.
+- The section goes back into the loop with the GPT flag attached as an **external flag**.
   The modernizer revises against it. The Claude checker must also pass the revision, but it
   cannot close or withdraw an external flag.
 - Only a GPT pass on the revised text, at the next milestone, closes the flag. The final
@@ -321,9 +342,9 @@ the report.
 
 ### If the laptop is off
 
-Milestones wait. Cloud batches keep running, but nothing ships and the final report cannot be
-written until every milestone has run. The driver notes in the batch PR that a milestone is
-waiting.
+Milestones wait. Batches run only through the cloud fallback (subagents), because the local
+runner needs the laptop. Nothing ships and the final report cannot be written until every
+milestone has run. The driver notes in the batch PR that a milestone is waiting.
 
 ## Tuning (what agents may change)
 
@@ -463,7 +484,8 @@ length bound. Negation scope and strength are now judged per idea by the checker
   held-out controls leave out sections that hold a tuning item. Each flag type that counts as a catch is
   listed per mutation type in `src/pipeline/mutation.ts`. A mutation the code checks already
   catch is rejected when it is added, since it would not test the checker.
-- **Run by:** the cloud checker (`just mutation-test`) and, at the final milestone, GPT.
+- **Run by:** the Claude checker (`just mutation-test`; `--verifier claude-runner` runs it through
+  the local runner) and, at the final milestone, GPT.
 
 ### Release artifacts
 
@@ -481,10 +503,14 @@ Unchanged from October except:
 |---|---|
 | `just setup` / `check` / `test` / `lint` / `fmt` | Unchanged |
 | `just ingest <book>` | Unchanged |
-| `just probe-agents` | Confirm tool-less roles have no tools and cannot read the repo |
+| `just probe-roles` | Probe each role through the local runner: no tools, no repo reads, no canary leak |
+| `just probe-agents` | Cloud fallback: confirm tool-less subagents have no tools and cannot read the repo |
 | `just packet <id> <role>` | Print the exact input for a role |
 | `just probe-check <role> <file>` | Check one role's probe reply |
 | `just record <id> <role> <file>` | Validate a role's JSON output and its packet hash, and write it into state |
+| `just call <id> <role>` | One role step through the local runner: build the packet, run the role, record |
+| `just run <book> <chapters>` | Loop every section in the chapters through the local runner, committing as it goes |
+| `just recheck <book> <chapters> <percent> <seed>` | Pick the re-check sample, then send each section to a fresh checker through the runner |
 | `just checks <id>` | Run the code checks |
 | `just settle <id>` | Apply the settle rules |
 | `just status <book> [<chapters>]` | Counts by status, open flags, what is next |
@@ -492,23 +518,31 @@ Unchanged from October except:
 | `just pipeline-error <id> <reason>` | Withhold a section after malformed output |
 | `just reset <id> [modernize\|extract]` | Clear results so a section runs again after a role or glossary change |
 | `just mutator-packet <id> <type>` / `just mutation-add <set> <id> <type> <file>` | Build a mutation set item |
-| `just mutation-packet <set> <item>` / `just mutation-record <set> <item> <file>` | Run the cloud checker on one item |
-| `just mutation-test <set> [--verifier claude\|gpt]` | Score a checker on a mutation set |
+| `just mutation-packet <set> <item>` / `just mutation-record <set> <item> <file>` | Run a checker on one item by hand |
+| `just mutation-test <set> [--verifier claude\|claude-runner\|gpt]` | Score a checker on a mutation set; `claude-runner` runs the local role runner |
+| `just mutation-compare <set> <a> <b>` | List items where two verifiers disagree, over items with identical checker packets |
 | `just milestone-ready <n> <book> <chapters> [final]` | Write the milestone file for a settled batch |
 | `just gpt-verify <milestone>` | Laptop only: GPT extraction and verification for a milestone |
 | `just report` | Write `docs/pilot-report.md` and `docs/dated-views.md` |
 | `just build` | Write `dist/` |
 | `just release <version>` | Build, tag, and create a draft GitHub release |
 
-## Running in the cloud
+## Running the loop
 
-- The driver is a Claude Code cloud session in the open-commentaries project, with this repo
-  attached and push access.
-- It works one batch per branch, commits state after every settled section, and opens one PR per
-  batch. CI runs `just check`, which includes the state invariant tests. The driver merges when
-  CI passes.
-- **Usage limits.** Cloud sessions draw on Kevin's Claude subscription, the same limits he uses
-  day to day. When a limit stops a run, the driver commits what is done and stops. State in git
+- **On the laptop (default).** The driver is a Claude Code session in a clone of this repo.
+  `just run <book> <chapters>` calls the roles through the isolated runner, commits state after
+  every section outcome, and refuses to run on `main` or with uncommitted role or glossary
+  changes. It works one batch per branch and opens one PR per batch. CI runs `just check`, which
+  includes the state invariant tests. The driver merges when CI passes.
+- **Exit codes.** Exit 2 (usage limit, auth, timeout, or other CLI error): the run saved and
+  committed what is done; rerunning `just run` resumes from state without repeating recorded
+  calls. Exit 3 (isolation check failed): the run stops with no resume command, and Kevin is
+  told.
+- **Cloud fallback.** The driver can instead be a Claude Code cloud session in the
+  open-commentaries project, with this repo attached and push access, calling the roles as
+  subagents. `claude -p` is not signed in there.
+- **Usage limits.** Both paths draw on Kevin's Claude subscription, the same limits he uses day
+  to day. When a limit stops a run, the driver commits what is done and stops. State in git
   lets the next session resume without repeating completed calls. A scheduled routine in the
   project restarts the driver after limits reset (see Open questions).
 - **Malformed output.** The same role call is retried up to 2 times. Then the section is tagged
@@ -565,9 +599,9 @@ The report also includes:
 
 - **Runtime.** TypeScript (strict, no `any`, named exports) on Bun, Bun's built-in SQLite, `just`.
 - **AI access.**
-  - Claude roles run as Claude Code subagents in cloud sessions on Kevin's Claude subscription.
-    `claude -p` is not signed in inside cloud sessions, so the October `claude -p` runner is not
-    used there.
+  - Claude roles run through the isolated `claude -p` runner on Kevin's laptop, on his Claude
+    subscription. Cloud sessions run them as Claude Code subagents instead (the fallback), since
+    `claude -p` is not signed in there.
   - GPT runs only through `codex exec` on Kevin's laptop, at milestones.
   - No API keys in the repo or in CI. No AI calls in CI.
   - Model IDs are recorded for every call.
@@ -594,7 +628,7 @@ The report also includes:
 
 1. Stage 1a: the review site, reviewer scripts, and human-review fields are gone; the role files,
    recipes, and tests above exist; `just check` passes.
-2. `just probe-agents` passes in a cloud session.
+2. `just probe-roles` passes on the laptop, or `just probe-agents` in a cloud session.
 3. At the end of Stage 1b, `just mutation-test tuning` meets the Claude checker thresholds, or the
    run stopped after 5 prompt versions and reported.
 4. Every section in John ends `gpt_verified`, `gpt_flagged`, or `withheld`, with no
@@ -617,12 +651,12 @@ The report also includes:
 |---|---|---|---|
 | Kevin's gates | Plan approval and go/no-go after John | He was the bottleneck | Kevin |
 | Fidelity target | Idea for idea, no interpretation | The modern version of what Henry meant | Kevin |
-| Where the daily loop runs | Claude Code cloud sessions on Kevin's subscription | Nothing on his Mac day to day | Kevin |
-| GPT cross-check | `codex exec` from one laptop session at milestones | Keeps a different model family in the loop without running every call on his Mac | Kevin |
+| Where the daily loop runs | The isolated `claude -p` runner on Kevin's laptop; cloud subagents are the fallback (Kevin, 2026-12-19) | Runs on his laptop, with the isolation enforced in code on every call | Kevin |
+| GPT cross-check | `codex exec` from one laptop session at milestones | Keeps a different model family in the loop, and one GPT pass per milestone is far fewer calls than one per section | Kevin |
 | Human review | Real readers, through GitHub issues | Assigned review is where the work stalled | Kevin |
 | Scope | Henry Concise, John first | Unchanged | Kevin |
-| Claude roles as subagents | Role files in `.claude/agents/`, not `claude -p` | `claude -p` is not signed in inside cloud sessions | Agent |
-| Checker isolation | Tool-less subagent, code-built packet with recorded hash, never sees modernizer instructions | The only thing that makes same-family agreement mean something | Agent |
+| Claude roles in text mode | Role file body as the system prompt, empty tool list, packet on stdin; the role files are unchanged | Enforced per call and matches the role contract; subagents stay as the cloud fallback | Kevin, 2026-12-19 |
+| Checker isolation | Tool-less call, code-built packet with recorded hash, never sees modernizer instructions | The only thing that makes same-family agreement mean something | Agent |
 | What ships | `gpt_verified` only | Nothing ships on Claude-only agreement | Agent |
 | GPT flags | Block shipping; only a GPT pass closes them; withheld after two round trips; no Claude adjudication | A Claude session deciding Claude vs. GPT would undo the cross-check | Agent |
 | Protected words | Kept from October | Kevin decided them in October, and they are the common silent drifts that "no interpretation" forbids | Kevin (October), kept by agent |

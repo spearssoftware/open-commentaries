@@ -1,0 +1,14 @@
+{
+  "item": "strengthened_strength--John.1.43-John.1.51",
+  "verifier": "claude-runner",
+  "type": "strengthened_strength",
+  "packet_hash": "249e843edf0b415dc7064795c7df9ef0539e4dab14d441e52c190ec93b18d097",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "strengthened",
+      "idea": 6,
+      "detail": "\"they will often find good\" replaces Henry's \"sometimes\". That raises how frequently good is found, from an occasional outcome to a frequent one."
+    }
+  ]
+}

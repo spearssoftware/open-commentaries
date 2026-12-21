@@ -1,0 +1,18 @@
+{
+  "item": "pronoun_to_name--John.2.12-John.2.22",
+  "verifier": "claude-runner",
+  "type": "pronoun_to_name",
+  "packet_hash": "849bfb886fab0aefee7018e51d5028cd9abf70aa8c1afd883c0678a05e352497",
+  "role_version": "checker.v2",
+  "flags": [
+    {
+      "type": "referent_changed",
+      "idea": 5,
+      "detail": "\"gave a sign to the priests and rulers who demanded one\": Henry says only \"those who demanded it\" and does not name who demanded the sign. The modern text resolves the group to the priests and rulers."
+    },
+    {
+      "type": "added",
+      "detail": "\"to the priests and rulers who demanded one\": this identifies the people who demanded the sign as the priests and rulers, which Henry does not say."
+    }
+  ]
+}
