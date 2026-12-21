@@ -550,8 +550,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": "The Divine power of the miracle proved Jesus to be the Son of God. He declared that he worked with his Father, and like his Father, as he saw fit. These long-standing enemies of Christ understood him, and they became more violent. They charged him not only with breaking the sabbath but with blasphemy, for calling God his own Father and making himself equal with God. But all things, both now and at the final judgment, are committed to the Son, on purpose so that all men might honour the Son, as they honour the Father. And every one who does not honour the Son in this way, whatever he may think or pretend, does not honour the Father who sent him.",
-  "text_hash": "ed3c3431bf5ea49a7c1c69d625bf5be93c19d75165f0d0fd482eb6795bf11f58",
+  "modern_text": "The Divine power of the miracle proved Jesus to be the Son of God. He declared that he worked with his Father, and like his Father, as he saw fit. These ancient enemies of Christ understood him, and they became more violent. They charged him not only with breaking the sabbath but with blasphemy, for calling God his own Father and making himself equal with God. But all things, both now and at the final judgment, are committed to the Son, on purpose so that all men might honour the Son, as they honour the Father. And every one who does not honour the Son in this way, whatever he may think or pretend, does not honour the Father who sent him.",
+  "text_hash": "04129e3d051f2b1043bd953114b65d01cb7fad295ff8e1896ba9cf8f7c0eba83",
   "code_checks": [
     {
       "check": "references",
@@ -586,7 +586,7 @@
     {
       "check": "length_ratio",
       "result": "pass",
-      "detail": "modern/original = 1.07 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+      "detail": "modern/original = 1.06 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
     },
     {
       "check": "drift_words",
@@ -718,6 +718,65 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 2,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "The Divine power of the miracle proved Jesus to be the Son of God. He declared that he worked with his Father, and like his Father, as he saw fit. These ancient enemies of Christ understood him, and they became more violent. They charged him not only with breaking the sabbath but with blasphemy, for calling God his own Father and making himself equal with God. But all things, both now and at the final judgment, are committed to the Son, on purpose so that all men might honour the Son, as they honour the Father. And every one who does not honour the Son in this way, whatever he may think or pretend, does not honour the Father who sent him.",
+      "modernizer_packet_hash": "d34c7494b4d2716298462574fe4949ddc2506634b6d96ccc6aaa7c4c4ef108c6",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "d6c531a91f7dcfb9a499305023919f63eccf23419a21d5c35a6b6f2c815c9e98",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "The modern text keeps Henry's word: \"These ancient enemies of Christ understood him.\" The outside flag about \"long-standing\" matches the idea paraphrase, not the modern text, so it does not apply."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "\"for calling God his own Father\" for \"in calling\" still names what the blasphemy charge consisted of. The meaning is kept."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "\"every one\" and \"whatever he may think or pretend\" are both kept."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [
@@ -760,7 +819,7 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
+  "status": "agent_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -776,10 +835,10 @@
       "verify": "gpt-verify.v1"
     },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
-    "modernizer_model": "opus",
-    "checker_model": "opus",
+    "modernizer_model": "claude-opus-5-5",
+    "checker_model": "claude-opus-5-5",
     "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": "2026-12-14T20:52:09.860Z"
+    "generated_at": "2026-12-21T16:28:28.074Z"
   }
 }
