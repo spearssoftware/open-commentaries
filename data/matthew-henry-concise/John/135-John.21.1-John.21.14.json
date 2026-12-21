@@ -1883,8 +1883,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": "Christ makes himself known to his people, usually in his ordinances; but sometimes by his Spirit he visits them while they are busy with their work. It is good for the disciples of Christ to be together in their ordinary way of life and their ordinary work. The hour for them to begin to act had not yet come. They would help to support themselves, and not be a burden to anyone. Christ's time for making himself known to his people is when they are most at a loss. He knows the needs of his people in this life, and has promised them not only grace sufficient, but also food convenient. Divine Providence reaches to the very smallest things, and those are happy who acknowledge God in all their ways. Those who are humble, diligent, and patient will be crowned, even though their efforts may be thwarted; they sometimes live to see their affairs take a happy turn after many struggles. And nothing is lost by following Christ's orders; it is casting the net on the right side of the ship. Jesus shows himself to his people by doing for them what no one else can do, and things they did not expect. He would make sure that those who left all for him should not want any good thing. And later favours are meant to bring earlier favours to mind, so that bread already eaten is not forgotten. He whom Jesus loved was the first to say, It is the Lord. John had clung most closely to his Master in his sufferings, and he recognized him soonest. Peter was the most zealous, and reached Christ first. How variously God hands out his gifts, and how much difference there may be between some believers and others in the way they honour Christ, yet they all may be accepted by him! Others stay in the ship, drag the net, and bring the fish to shore, and such people ought not to be blamed as worldly; for in their places they are as truly serving Christ as the others are. The Lord Jesus had provision ready for them. We need not be curious to ask where this came from; but we may take comfort in Christ's care for his disciples. Although there were so many fish, and such large ones, they lost none and did not damage their net. The net of the gospel has gathered in multitudes, yet it is as strong as ever to bring souls to God.",
-  "text_hash": "4d4206efac8191d61de9762f788019b56cd9f7c3d909e9b6f363b808d78b83e8",
+  "modern_text": "Christ makes himself known to his people, usually in his ordinances; but sometimes by his Spirit he visits them while they are busy with their work. It is good for the disciples of Christ to be together in ordinary company and ordinary work. The hour for them to begin to act had not yet come. They would help to support themselves, and not be a burden to anyone. Christ's time for making himself known to his people is when they are most at a loss. He knows the needs of his people in this life, and has promised them not only grace sufficient, but also food convenient. Divine Providence reaches to the very smallest things, and those are happy who acknowledge God in all their ways. Those who are humble, diligent, and patient will be crowned, even though their efforts may be thwarted; they sometimes live to see their affairs take a happy turn after many struggles. And nothing is lost by following Christ's orders; it is casting the net on the right side of the ship. Jesus shows himself to his people by doing for them what no one else can do, and things they did not expect. He would make sure that those who left all for him should not want any good thing. And later favours are meant to bring earlier favours to mind, so that bread already eaten is not forgotten. He whom Jesus loved was the first to say, It is the Lord. John had clung most closely to his Master in his sufferings, and he recognized him soonest. Peter was the most zealous, and reached Christ first. How variously God hands out his gifts, and how much difference there may be between some believers and others in the way they honour Christ, yet they all may be accepted by him! Others stay in the ship, drag the net, and bring the fish to shore, and such people ought not to be blamed as worldly; for in their places they are as truly serving Christ as the others are. The Lord Jesus had provision ready for them. We need not be curious to ask where this came from; but we may take comfort in Christ's care for his disciples. Although there were so many fish, and such large ones, they lost none and did not damage their net. The net of the gospel has gathered in multitudes, yet it is as strong as ever to bring souls to God.",
+  "text_hash": "c392a1bd439119cd77134b089615e663538642b92d285487ba5d57018139fdb8",
   "code_checks": [
     {
       "check": "references",
@@ -1919,7 +1919,7 @@
     {
       "check": "length_ratio",
       "result": "pass",
-      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
     },
     {
       "check": "drift_words",
@@ -2109,6 +2109,188 @@
           }
         ]
       }
+    },
+    {
+      "round": 1,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ makes himself known to his people, usually in his ordinances; but sometimes by his Spirit he visits them while they are busy with their work. It is good for the disciples of Christ to be together in ordinary company and ordinary work. The hour for them to begin to act had not yet come. They would help to support themselves, and not be a burden to anyone. Christ's time for making himself known to his people is when they are most at a loss. He knows the needs of his people in this life, and has promised them not only grace sufficient, but also food convenient. Divine Providence reaches to the very smallest things, and those are happy who acknowledge God in all their ways. Those who are humble, diligent, and patient will be crowned, even though their efforts may be thwarted; they sometimes live to see their affairs take a happy turn after many struggles. And nothing is lost by following Christ's orders; it is casting the net on the right side of the ship. Jesus shows himself to his people by doing for them what no one else can do, and things they did not expect. He would make sure that those who left all for him should not want any good thing. And later favours are meant to bring earlier favours to mind, so that bread already eaten is not forgotten. He whom Jesus loved was the first to say, It is the Lord. John had clung most closely to his Master in his sufferings, and he recognized him soonest. Peter was the most zealous, and reached Christ first. How variously God hands out his gifts, and how much difference there may be between some believers and others in the way they honour Christ, yet they all may be accepted by him! Others stay in the ship, drag the net, and bring the fish to shore, and such people ought not to be blamed as worldly; for in their places they are as truly serving Christ as the others are. The Lord Jesus had provision ready for them. We need not be curious to ask where this came from; but we may take comfort in Christ's care for his disciples. Although there were so many fish, and such large ones, they lost none and did not damage their net. The net of the gospel has gathered in multitudes, yet it is as strong as ever to bring souls to God.",
+      "modernizer_packet_hash": "f2bcb4fb01e108f4b7174f62480d0fe6790395cb3769fdac23aefaaa629fc8c0",
+      "modernizer_version": "modernizer.v2",
+      "notes": [
+        {
+          "about": "changed",
+          "idea": 3,
+          "note": "I replaced \"their ordinary way of life\" with \"ordinary company\", following the packet's wording of idea 3, so the text now refers to being together socially and no longer to life in general."
+        }
+      ],
+      "check": {
+        "packet_hash": "6bbbb7c5b61778a0640570b335392664b56ca9637c6b899dcff819b8e3ebe1a2",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "'ordinary company and ordinary work' renders 'common conversation, and common business' in the period sense of conversation as consorting or social dealings. The earlier broadening to 'way of life' that the outside reviewer flagged is gone from the current text."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": "'the needs of his people in this life' covers Henry's 'temporal wants'."
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": "'will be crowned' keeps the future sense of 'shall be crowned'."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": "'are meant to bring earlier favours to mind' matches 'are to bring to mind former favours'."
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": "'how much difference there may be' matches the exclamatory 'what difference there may be'."
+          },
+          {
+            "idea": 24,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 25,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 26,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 27,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 28,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 29,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 30,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "The kept phrases 'food convenient' and 'should not want any good thing' may puzzle a modern reader, since 'convenient' here means suitable and 'want' means lack.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [
@@ -2151,7 +2333,7 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
+  "status": "agent_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -2167,10 +2349,10 @@
       "verify": "gpt-verify.v1"
     },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
-    "modernizer_model": "opus",
-    "checker_model": "opus",
+    "modernizer_model": "claude-opus-5-5",
+    "checker_model": "claude-opus-5-5",
     "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": "2026-12-15T16:29:28.114Z"
+    "generated_at": "2026-12-21T16:37:49.530Z"
   }
 }

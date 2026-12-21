@@ -912,8 +912,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": "It is nothing new for those whom Christ loves to be sick. Bodily illnesses correct the corruption of God's people and test their graces. He did not come to keep his people from these afflictions, but to save them from their sins and from the wrath to come. Even so, it is right for us to go to Him on behalf of our friends and relatives when they are sick and afflicted. Let this reconcile us to the darkest dealings of Providence: they are all for the glory of God. Sickness, loss, and disappointment are for the glory of God; and if God is glorified, we ought to be satisfied. Jesus loved Martha, and her sister, and Lazarus. Families in which love and peace abound are greatly favoured; but those whom Jesus loves, and who love him, are the most happy. Sadly, this is seldom the case with every person, even in small families. God has gracious intentions even when he seems to delay. When the work of deliverance, whether temporal or spiritual, public or personal, is delayed, it is only waiting for the right time.",
-  "text_hash": "f7a41ec510e7f0f06ba14984e12a296361945b4c43b1de37993fd8d1ae3df821",
+  "modern_text": "It is nothing new for those whom Christ loves to be sick. Bodily illnesses correct the corruption of God's people and test their graces. He did not come to keep his people from these afflictions, but to save them from their sins and from the wrath to come. Even so, we ought to go to Him on behalf of our friends and relatives when they are sick and afflicted. Let this reconcile us to the darkest dealings of Providence: they are all for the glory of God. Sickness, loss, and disappointment are for the glory of God; and if God is glorified, we ought to be satisfied. Jesus loved Martha, and her sister, and Lazarus. Families in which love and peace abound are greatly favoured; but those whom Jesus loves, and who love him, are the most happy. Sadly, this is seldom the case with every person, even in small families. God has gracious intentions even when he seems to delay. When the work of deliverance, whether temporal or spiritual, public or personal, is delayed, it is only waiting for the right time.",
+  "text_hash": "0286256694b48c1ca0692f1bac240377bec3c8d0ad1ccbaa3bf4bb5cc9480c65",
   "code_checks": [
     {
       "check": "references",
@@ -948,7 +948,7 @@
     {
       "check": "length_ratio",
       "result": "pass",
-      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
     },
     {
       "check": "drift_words",
@@ -1056,6 +1056,107 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "It is nothing new for those whom Christ loves to be sick. Bodily illnesses correct the corruption of God's people and test their graces. He did not come to keep his people from these afflictions, but to save them from their sins and from the wrath to come. Even so, we ought to go to Him on behalf of our friends and relatives when they are sick and afflicted. Let this reconcile us to the darkest dealings of Providence: they are all for the glory of God. Sickness, loss, and disappointment are for the glory of God; and if God is glorified, we ought to be satisfied. Jesus loved Martha, and her sister, and Lazarus. Families in which love and peace abound are greatly favoured; but those whom Jesus loves, and who love him, are the most happy. Sadly, this is seldom the case with every person, even in small families. God has gracious intentions even when he seems to delay. When the work of deliverance, whether temporal or spiritual, public or personal, is delayed, it is only waiting for the right time.",
+      "modernizer_packet_hash": "1634a04cc4ed40585b5dd464d2c7dd77b79f1bb7fd82e816fbcc3f2d842bf5b9",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "49709d5a1722f8984152732718a9f069f336c2c35ca197b3ca6788d67e7dd1ac",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "The current text reads \"we ought to go to Him,\" which keeps the obligation in \"it behoves us.\" The outside flag quoted \"It is right for us,\" which is not in this text, so that weakening is gone."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "dated_view",
+            "detail": "Henry's view here may read as dated or harsh today.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [
@@ -1086,10 +1187,12 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
+  "status": "agent_verified",
   "withheld_reason": null,
   "ai_modernized": true,
-  "tags": [],
+  "tags": [
+    "dated_view"
+  ],
   "editorial_note": null,
   "provenance": {
     "role_versions": {
@@ -1102,10 +1205,10 @@
       "verify": "gpt-verify.v1"
     },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
-    "modernizer_model": "opus",
-    "checker_model": "opus",
+    "modernizer_model": "claude-opus-5-5",
+    "checker_model": "claude-opus-5-5",
     "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": "2026-12-15T00:08:33.374Z"
+    "generated_at": "2026-12-21T16:31:02.369Z"
   }
 }

@@ -1080,8 +1080,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": "When we allow hard thoughts about the words and works of Jesus into our minds, we enter into temptation, and unless the Lord in mercy goes before, it will end in drawing back. The corrupt and wicked heart of man often makes the very thing that is the greatest comfort an occasion for taking offence. In the discourse just before, our Lord had promised eternal life to his followers. The disciples held on to that plain saying and resolved to cling to him, while others held on to the hard sayings and forsook him. Christ's doctrine is the word of eternal life, therefore we must live and die by it. If we forsake Christ, we forsake our own mercies. They believed that this Jesus was the Messiah promised to their fathers, the Son of the living God. When we are tempted to backslide or turn away, it is good to remember first principles and to keep to them. And let us always remember our Lord's searching question: Shall we go away and forsake our Redeemer? To whom can we go? He alone can give salvation through the forgiveness of sins. And this alone brings confidence, comfort, and joy, and makes fear and despondency flee away. It gains the only solid happiness in this world, and opens a way to the happiness of the next.",
-  "text_hash": "6bc275d57518f088d18278f010cfe4e3c50914bf5d4d1c60113043af18fb39f8",
+  "modern_text": "When we allow hard thoughts about the words and works of Jesus into our minds, we enter into temptation, and unless the Lord in mercy forestalls it, it will end in drawing back. The corrupt and wicked heart of man often makes the very thing that is the greatest comfort an occasion for taking offence. In the discourse just before, our Lord had promised eternal life to his followers. The disciples held on to that plain saying and resolved to cling to him, while others held on to the hard sayings and forsook him. Christ's doctrine is the word of eternal life, therefore we must live and die by it. If we forsake Christ, we forsake our own mercies. They believed that this Jesus was the Messiah promised to their fathers, the Son of the living God. When we are tempted to backslide or turn away, it is good to remember first principles and to keep to them. And let us always remember our Lord's searching question: Shall we go away and forsake our Redeemer? To whom can we go? He alone can give salvation through the forgiveness of sins. And this alone brings confidence, comfort, and joy, and bids fear and despondency to flee away. It gains the only solid happiness in this world, and opens a way to the happiness of the next.",
+  "text_hash": "3a49ce7dc01ab78bebb326959c297afdde8e64b9ec210b16903e7ad2fbca6b22",
   "code_checks": [
     {
       "check": "references",
@@ -1246,6 +1246,126 @@
           }
         ]
       }
+    },
+    {
+      "round": 1,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "When we allow hard thoughts about the words and works of Jesus into our minds, we enter into temptation, and unless the Lord in mercy forestalls it, it will end in drawing back. The corrupt and wicked heart of man often makes the very thing that is the greatest comfort an occasion for taking offence. In the discourse just before, our Lord had promised eternal life to his followers. The disciples held on to that plain saying and resolved to cling to him, while others held on to the hard sayings and forsook him. Christ's doctrine is the word of eternal life, therefore we must live and die by it. If we forsake Christ, we forsake our own mercies. They believed that this Jesus was the Messiah promised to their fathers, the Son of the living God. When we are tempted to backslide or turn away, it is good to remember first principles and to keep to them. And let us always remember our Lord's searching question: Shall we go away and forsake our Redeemer? To whom can we go? He alone can give salvation through the forgiveness of sins. And this alone brings confidence, comfort, and joy, and bids fear and despondency to flee away. It gains the only solid happiness in this world, and opens a way to the happiness of the next.",
+      "modernizer_packet_hash": "4ce02b15bebae4853d30ce8f6578d8550b7b3fe404d566554fe23d111cef8528",
+      "modernizer_version": "modernizer.v2",
+      "notes": [
+        {
+          "about": "changed",
+          "idea": 2,
+          "note": "The text now reads \"forestalls it\", so the temptation is once more the object. \"Forestall\" means to act beforehand and so stop something. It keeps both the older sense of \"prevent\" (go before) and the outcome being averted, without choosing between them."
+        },
+        {
+          "about": "strengthened",
+          "idea": 16,
+          "note": "Henry's \"bids\" is restored: \"bids fear and despondency to flee away\"."
+        }
+      ],
+      "check": {
+        "packet_hash": "fc58a177417f678f3f29795cd61759ab186c52f252f836c7d135d669d122920b",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "\"unless the Lord in mercy forestalls it, it will end in drawing back\" keeps the condition, the Lord's mercy and the definite 'will'. 'Forestalls' covers both acting beforehand and averting the outcome. The earlier 'goes before' wording that the outside reviewer flagged is gone."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "\"often makes the very thing that is the greatest comfort an occasion for taking offence\" keeps 'often' and the same content."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "\"while others held on to the hard sayings\" is a fair rendering of 'when others fastened on hard sayings'."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": "\"always\" is the glossary equivalent of 'ever'."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": "\"through\" for 'by' keeps the meaning."
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": "\"bids fear and despondency to flee away\" restores Henry's 'bids'. The outside reviewer's 'makes' flag no longer applies."
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [
@@ -1302,7 +1422,7 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
+  "status": "agent_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1318,10 +1438,10 @@
       "verify": "gpt-verify.v1"
     },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
-    "modernizer_model": "opus",
-    "checker_model": "opus",
+    "modernizer_model": "claude-opus-5-5",
+    "checker_model": "claude-opus-5-5",
     "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": "2026-12-14T21:23:24.519Z"
+    "generated_at": "2026-12-21T16:29:20.941Z"
   }
 }

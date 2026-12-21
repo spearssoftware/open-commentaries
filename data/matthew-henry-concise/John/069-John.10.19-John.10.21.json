@@ -334,8 +334,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": "Satan ruins many by turning them against the word and the ordinances. Men would not allow themselves to be laughed out of their necessary food, yet they allow themselves to be laughed in this way out of what is far more necessary. If our zeal and earnestness in the cause of Christ, especially in the blessed work of bringing his sheep into his fold, bring bad names on us, let us not pay attention to it, but remember that our Master was reproached in the same way before us.",
-  "text_hash": "e5dc9cc509467ac02607a4090d7d82701c21c696f64601f5a1da4d921b2d107e",
+  "modern_text": "Satan ruins many by making them lose their liking for the word and the ordinances. Men would not allow themselves to be laughed out of their necessary food, yet they allow themselves to be laughed in this way out of what is far more necessary. If our zeal and earnestness in the cause of Christ, especially in the blessed work of bringing his sheep into his fold, bring bad names on us, let us not pay attention to it, but remember that our Master was reproached in the same way before us.",
+  "text_hash": "badc54e45c6724e11c9e53227525a604526a86f38fb3ef59cd883ad58b21893c",
   "code_checks": [
     {
       "check": "references",
@@ -370,7 +370,7 @@
     {
       "check": "length_ratio",
       "result": "pass",
-      "detail": "modern/original = 1.11 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+      "detail": "modern/original = 1.14 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
     },
     {
       "check": "drift_words",
@@ -428,6 +428,50 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Satan ruins many by making them lose their liking for the word and the ordinances. Men would not allow themselves to be laughed out of their necessary food, yet they allow themselves to be laughed in this way out of what is far more necessary. If our zeal and earnestness in the cause of Christ, especially in the blessed work of bringing his sheep into his fold, bring bad names on us, let us not pay attention to it, but remember that our Master was reproached in the same way before us.",
+      "modernizer_packet_hash": "dfa3d31780b92f95a10237ef50adb9ac36bd122d8e5b07af7792ffdec04eb16b",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "c3284a1ec386e5adbc441f3809605387a4bae7ed3852202bde79e3ecf5884113",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": "\"making them lose their liking for the word and the ordinances\" correctly renders \"putting them out of conceit with\". The outside flag concerned the wording \"turning them against\", which does not appear in the modern text, so it is closed."
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "The condition, the word \"especially\", and the exhortation \"let us not pay attention to it\" are all kept."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [
@@ -458,7 +502,7 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
+  "status": "agent_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -474,10 +518,10 @@
       "verify": "gpt-verify.v1"
     },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
-    "modernizer_model": "opus",
-    "checker_model": "opus",
+    "modernizer_model": "claude-opus-5-5",
+    "checker_model": "claude-opus-5-5",
     "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": "2026-12-15T00:03:22.133Z"
+    "generated_at": "2026-12-21T16:30:44.738Z"
   }
 }

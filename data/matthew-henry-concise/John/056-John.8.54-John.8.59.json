@@ -1284,8 +1284,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": "Christ and all who are his depend on God for honour. Men may be able to argue about God and yet may not know him. Those who know not God, and obey not the gospel of Christ, are put together, 2Th 1:8. All who rightly know anything of Christ earnestly desire to know more of him. Those who see the dawn of the light of the Sun of Righteousness wish to see his rising. \"Before Abraham was, I AM.\" This shows Abraham to be a creature and our Lord to be the Creator; so he might, with good reason, make himself greater than Abraham. I AM is the name of God, Ex 3:14; it speaks of his self-existence. He is the First and the Last, always the same, Re 1:8. So he was not only before Abraham, but before all worlds, Pr 8:23; Joh 1:1. As Mediator, he was the appointed Messiah long before Abraham, the Lamb slain from the foundation of the world, Re 13:8. Before Abraham, the Lord Jesus was made by God Wisdom, Righteousness, Sanctification, and Redemption to Adam, to Abel, and to all who lived and died by faith in him. The Jews were about to stone Jesus for blasphemy, but he withdrew; by his miraculous power he passed through them unhurt. Let us steadfastly profess what we know and believe about God. And if we are heirs of Abraham's faith, we will rejoice in looking forward to the day when the Saviour will appear in glory, to the confusion of his enemies, and to complete the salvation of all who believe in him.",
-  "text_hash": "f3a462a202a22b42ab1e6b0c4515c96c3c43c3c4d705330cdebdeec1905aa6a6",
+  "modern_text": "Christ and all who are his depend on God for honour. Men may be able to argue about God and yet may not know him. Those who know not God, and obey not the gospel of Christ, are put together, 2Th 1:8. All who rightly know anything of Christ earnestly desire to know more of him. Those who see the dawn of the light of the Sun of Righteousness wish to see his rising. \"Before Abraham was, I AM.\" This shows Abraham to be a creature and our Lord to be the Creator; so he might, with good reason, make himself greater than Abraham. I AM is the name of God, Ex 3:14; it speaks of his self-existence. He is the First and the Last, always the same, Re 1:8. So he was not only before Abraham, but before all worlds, Pr 8:23; Joh 1:1. As Mediator, he was the appointed Messiah long before Abraham, the Lamb slain from the foundation of the world, Re 13:8. The Lord Jesus was made by God Wisdom, Righteousness, Sanctification, and Redemption to Adam, to Abel, and to all who lived and died by faith in him, before Abraham. The Jews were about to stone Jesus for blasphemy, but he withdrew; by his miraculous power he passed through them unhurt. Let us steadfastly profess what we know and believe about God. And if we are heirs of Abraham's faith, we will rejoice in looking forward to the day when the Saviour will appear in glory, to the confusion of his enemies, and to complete the salvation of all who believe in him.",
+  "text_hash": "568ea88e89b2da84e78211905177b68407d76be72a6a176e2c873a4462233bfa",
   "code_checks": [
     {
       "check": "references",
@@ -1558,6 +1558,117 @@
           }
         ]
       }
+    },
+    {
+      "round": 2,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Christ and all who are his depend on God for honour. Men may be able to argue about God and yet may not know him. Those who know not God, and obey not the gospel of Christ, are put together, 2Th 1:8. All who rightly know anything of Christ earnestly desire to know more of him. Those who see the dawn of the light of the Sun of Righteousness wish to see his rising. \"Before Abraham was, I AM.\" This shows Abraham to be a creature and our Lord to be the Creator; so he might, with good reason, make himself greater than Abraham. I AM is the name of God, Ex 3:14; it speaks of his self-existence. He is the First and the Last, always the same, Re 1:8. So he was not only before Abraham, but before all worlds, Pr 8:23; Joh 1:1. As Mediator, he was the appointed Messiah long before Abraham, the Lamb slain from the foundation of the world, Re 13:8. The Lord Jesus was made by God Wisdom, Righteousness, Sanctification, and Redemption to Adam, to Abel, and to all who lived and died by faith in him, before Abraham. The Jews were about to stone Jesus for blasphemy, but he withdrew; by his miraculous power he passed through them unhurt. Let us steadfastly profess what we know and believe about God. And if we are heirs of Abraham's faith, we will rejoice in looking forward to the day when the Saviour will appear in glory, to the confusion of his enemies, and to complete the salvation of all who believe in him.",
+      "modernizer_packet_hash": "ccfe33b9fc4e14399b3f846c20fbf5979fd1cce68da5a02e563bb90d03e33b1b",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "2117b85fb1bcc8a4535359f607c4b4d6dcf1f5e2f61e0a7c8e81ccd6a9837804",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'argue' for 'dispute' keeps the sense, and the 'may' hedge is kept on both clauses."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "Kept nearly verbatim, with the reference."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "'see' for 'discern' is an acceptable rendering."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "'so he might, with good reason' renders 'well, therefore, might he' faithfully."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "'always' for 'ever' is an allowed equivalent."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "'So' for 'Thus'; 'all worlds' is kept."
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": "'long before Abraham' is kept."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": "The outside flag does not apply to the current text. 'before Abraham' stays at the end of the sentence, as in Henry's order, so the scope is unchanged. 'made by God' renders 'made of God'."
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": "The exhortation and 'steadfastly' are kept."
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": "The condition is kept. 'will' renders the future sense of 'shall'."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "'Those who know not God, and obey not the gospel of Christ' keeps archaic negation that reads stiffly in modern English.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [
@@ -1588,7 +1699,7 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
+  "status": "agent_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1604,10 +1715,10 @@
       "verify": "gpt-verify.v1"
     },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
-    "modernizer_model": "opus",
-    "checker_model": "opus",
+    "modernizer_model": "claude-opus-5-5",
+    "checker_model": "claude-opus-5-5",
     "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": "2026-12-14T21:46:26.975Z"
+    "generated_at": "2026-12-21T16:29:45.626Z"
   }
 }

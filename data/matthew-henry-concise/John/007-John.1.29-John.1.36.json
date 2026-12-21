@@ -1313,8 +1313,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": "John saw Jesus coming to him, and pointed him out as the Lamb of God. The paschal lamb represented the salvation of sinners by faith in Christ: the shedding and sprinkling of its blood, the roasting and eating of its flesh, and all the other details of the ordinance. And the lambs sacrificed every morning and evening can only refer to Christ, slain as a sacrifice to redeem us to God by his blood. John came as a preacher of repentance. Yet he told his followers that they were to look to Jesus only, and to his death, for the pardon of their sins. It is consistent with God's glory to pardon all who depend on the atoning sacrifice of Christ. He takes away the sin of the world; he purchases pardon for all who repent and believe the gospel. This encourages our faith: if Christ takes away the sin of the world, then why not my sin? He bore sin for us, and so he carries it away from us. God could have taken away sin by taking away the sinner, as he took away the sin of the old world. But here is a way of doing away with sin while sparing the sinner: by making his Son sin, that is, a sin-offering, for us. See Jesus taking away sin, and let that cause hatred of sin, and resolutions against it. Let us not hold on to what the Lamb of God came to take away. To confirm his testimony about Christ, John declares what appeared at his baptism, in which God himself bore witness to him. He saw and bare record that he is the Son of God. The purpose and object of John's testimony is this: that Jesus was the promised Messiah. John took every opportunity that came to lead people to Christ.",
-  "text_hash": "616ed95e748500d95fa9f74c752ecd8f0dfe60530616acce37c708836f4e237d",
+  "modern_text": "John saw Jesus coming to him, and pointed him out as the Lamb of God. The paschal lamb represented the salvation of sinners by faith in Christ: the shedding and sprinkling of its blood, the roasting and eating of its flesh, and all the other details of the ordinance. And the lambs sacrificed every morning and evening can only refer to Christ, slain as a sacrifice to redeem us to God by his blood. John came as a preacher of repentance. Yet he told his followers that they were to look to Jesus only, and to his death, for the pardon of their sins. It is consistent with God's glory to pardon all who depend on the atoning sacrifice of Christ. He takes away the sin of the world; he purchases pardon for all who repent and believe the gospel. This encourages our faith: if Christ takes away the sin of the world, then why not my sin? He bore sin for us, and so he carries it away from us. God could have taken away sin by taking away the sinner, as he took away the sin of the old world. But here is a way of doing away with sin while sparing the sinner: by making his Son sin, that is, a sin-offering, for us. See Jesus taking away sin, and let that cause hatred of sin, and resolutions against it. Let us not hold tightly to what the Lamb of God came to take away. To confirm his testimony about Christ, John declares what appeared at his baptism, in which God himself bore witness to him. He saw and bare record that he is the Son of God. The purpose and object of John's testimony is this: that Jesus was the promised Messiah. John took every opportunity that came to lead people to Christ.",
+  "text_hash": "e584bb430abc8541e81e930ab4f62f1ace262bd1ca6c27bf70a6fc65dbad790c",
   "code_checks": [
     {
       "check": "references",
@@ -1349,7 +1349,7 @@
     {
       "check": "length_ratio",
       "result": "pass",
-      "detail": "modern/original = 1.00 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+      "detail": "modern/original = 1.01 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
     },
     {
       "check": "drift_words",
@@ -1490,6 +1490,258 @@
           }
         ]
       }
+    },
+    {
+      "round": 1,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "John saw Jesus coming to him, and pointed him out as the Lamb of God. The paschal lamb represented the salvation of sinners by faith in Christ: the shedding and sprinkling of its blood, the roasting and eating of its flesh, and all the other details of the ordinance. And the lambs sacrificed every morning and evening can only refer to Christ, slain as a sacrifice to redeem us to God by his blood. John came as a preacher of repentance. Yet he told his followers that they were to look to Jesus only, and to his death, for the pardon of their sins. It is consistent with God's glory to pardon all who depend on the atoning sacrifice of Christ. He takes away the sin of the world; he purchases pardon for all who repent and believe the gospel. This encourages our faith: if Christ takes away the sin of the world, then why not my sin? He bore sin for us, and so he carries it away from us. God could have taken away sin by taking away the sinner, as he took away the sin of the old world. But here is a way of doing away with sin while sparing the sinner: by making his Son sin, that is, a sin-offering, for us. See Jesus taking away sin, and let that cause hatred of sin, and resolutions against it. Let us not hold tightly to what the Lamb of God came to take away. To confirm his testimony about Christ, John declares what appeared at his baptism, in which God himself bore witness to him. He saw and bare record that he is the Son of God. The purpose and object of John's testimony is this: that Jesus was the promised Messiah. John took every opportunity that came to lead people to Christ.",
+      "modernizer_packet_hash": "1d1256ea95427133c6f8fbc0798cc552ea45fd4bed60611ff71fdcd9b0dc2933",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "a43d1add64bf93ad046eb3e1159c10607c8d854bc1e109487decea0beea877a3",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "The modern text moves Henry's list of rites after a colon, but the meaning is unchanged. \"Details\" for \"circumstances\" and \"all\" are kept."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "The word order changes (\"look to Jesus only, and to his death, for the pardon\"), but \"only\" and the contrast \"Yet\" are kept."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": "\"Hold tightly to\" keeps the force of \"hold that fast\". The outside flag concerned \"hold on to\", which is not in the current text."
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "\"bare record\" and \"let that cause hatred of sin, and resolutions against it\" read as archaic or stiff.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "cycle": 1,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "John saw Jesus coming to him, and pointed him out as the Lamb of God. The paschal lamb represented the salvation of sinners by faith in Christ: the shedding and sprinkling of its blood, the roasting and eating of its flesh, and all the other details of the ordinance. And the lambs sacrificed every morning and evening can only refer to Christ, slain as a sacrifice to redeem us to God by his blood. John came as a preacher of repentance. Yet he told his followers that they were to look to Jesus only, and to his death, for the pardon of their sins. It is consistent with God's glory to pardon all who depend on the atoning sacrifice of Christ. He takes away the sin of the world; he purchases pardon for all who repent and believe the gospel. This encourages our faith: if Christ takes away the sin of the world, then why not my sin? He bore sin for us, and so he carries it away from us. God could have taken away sin by taking away the sinner, as he took away the sin of the old world. But here is a way of doing away with sin while sparing the sinner: by making his Son sin, that is, a sin-offering, for us. See Jesus taking away sin, and let that cause hatred of sin, and resolutions against it. Let us not hold tightly to what the Lamb of God came to take away. To confirm his testimony about Christ, John declares what appeared at his baptism, in which God himself bore witness to him. He saw and bare record that he is the Son of God. The purpose and object of John's testimony is this: that Jesus was the promised Messiah. John took every opportunity that came to lead people to Christ.",
+      "modernizer_packet_hash": "1d1256ea95427133c6f8fbc0798cc552ea45fd4bed60611ff71fdcd9b0dc2933",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "a43d1add64bf93ad046eb3e1159c10607c8d854bc1e109487decea0beea877a3",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "The details of the ordinance are moved into a list after a colon, but they are still presented as the means by which the paschal lamb represented salvation by faith in Christ."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "Splitting the sentence with \"Yet\" keeps Henry's contrast, and \"Jesus only, and to his death\" keeps the exclusivity."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "It is still a question: \"then why not my sin?\""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": "Henry's wording is kept, and it is still an exhortation."
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": "The current text reads \"hold tightly to\", which keeps the firm-clinging sense of \"hold fast\". The outside flag was about \"hold on to\", which is no longer in the text."
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "\"bare record\" is archaic, and \"let that cause hatred of sin, and resolutions against it\" reads stiffly.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [
@@ -1520,7 +1772,7 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
+  "status": "agent_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1536,10 +1788,10 @@
       "verify": "gpt-verify.v1"
     },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
-    "modernizer_model": "opus",
-    "checker_model": "opus",
+    "modernizer_model": "claude-opus-5-5",
+    "checker_model": "claude-opus-5-5",
     "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": "2026-12-14T16:58:41.117Z"
+    "generated_at": "2026-12-21T16:23:15.595Z"
   }
 }

@@ -915,8 +915,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": "Our Lord addressed Peter by his original name, as if he had lost the right to the name Peter by denying him. He now answered, \"Thou knowest that I love thee\"; but he did not claim to love Jesus more than others did. We must not be surprised to have our sincerity called into question when we ourselves have done something that makes it doubtful. Every memory of past sins, even pardoned sins, renews the sorrow of a true penitent. Aware of his own integrity, Peter solemnly appealed to Christ as the one who knows all things, even the secrets of his heart. It is good when our falls and mistakes make us more humble and watchful. The sincerity of our love to God must be put to the test; and it is right for us to ask the heart-searching God, in earnest, persevering prayer, to examine and test us, to see whether we are able to stand this test. No one can be qualified to feed the sheep and lambs of Christ who does not love the good Shepherd more than any earthly advantage or object. It is the great concern of every good man, whatever death he dies, to glorify God in it; for what is our chief purpose but this, to die to the Lord, at the word of the Lord?",
-  "text_hash": "8723acd903a1a5b1eb9a90eff2ba564a72f74311437661847b399abc343e8422",
+  "modern_text": "Our Lord addressed Peter by his original name, as if he had lost the right to the name Peter by denying him. He now answered, \"Thou knowest that I love thee\"; but he did not claim to love Jesus more than others did. We must not be surprised to have our sincerity called into question when we ourselves have done something that makes it doubtful. Every memory of past sins, even pardoned sins, renews the sorrow of a true penitent. Aware of his own integrity, Peter solemnly appealed to Christ as the one who knows all things, even the secrets of his heart. It is good when our falls and mistakes make us more humble and watchful. The sincerity of our love to God must be put to the test; and it is necessary for us to inquire whether we are able to stand this test, asking the heart-searching God, with earnest, preserving prayer, to examine and prove us. No one can be qualified to feed the sheep and lambs of Christ who does not love the good Shepherd more than any earthly advantage or object. It is the great concern of every good man, whatever death he dies, to glorify God in it; for what is our chief purpose but this, to die to the Lord, at the word of the Lord?",
+  "text_hash": "8e68b3abb025418ccacaccb90624e08c13f93177d1828bcdc7fe29a3029523ed",
   "code_checks": [
     {
       "check": "references",
@@ -1061,6 +1061,194 @@
           }
         ]
       }
+    },
+    {
+      "round": 1,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Our Lord addressed Peter by his original name, as if he had lost the right to the name Peter by denying him. He now answered, \"Thou knowest that I love thee\"; but he did not claim to love Jesus more than others did. We must not be surprised to have our sincerity called into question when we ourselves have done something that makes it doubtful. Every memory of past sins, even pardoned sins, renews the sorrow of a true penitent. Aware of his own integrity, Peter solemnly appealed to Christ as the one who knows all things, even the secrets of his heart. It is good when our falls and mistakes make us more humble and watchful. The sincerity of our love to God must be put to the test; and it is necessary for us to inquire whether we are able to stand this test, asking the heart-searching God, with earnest, preserving prayer, to examine and prove us. No one can be qualified to feed the sheep and lambs of Christ who does not love the good Shepherd more than any earthly advantage or object. It is the great concern of every good man, whatever death he dies, to glorify God in it; for what is our chief purpose but this, to die to the Lord, at the word of the Lord?",
+      "modernizer_packet_hash": "c7c0e03b04911def8d714f8a5271d6c3b9ecf352c37d5072735e37c3a480b3c3",
+      "modernizer_version": "modernizer.v2",
+      "notes": [
+        {
+          "about": "added",
+          "idea": 10,
+          "note": "The text now keeps the supplied original's word \"preserving\" and does not emend it to \"persevering\"."
+        }
+      ],
+      "check": {
+        "packet_hash": "c4a404623db97fbc41a13d0ad92779024f041fbb120f9b88fe4fdedf00ecb981",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "\"as if he had lost the right to the name Peter by denying him\" keeps the 'as if' hedge, and the pronouns stay as ambiguous as Henry's."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "\"Every memory of past sins\" for 'Every remembrance' keeps the universal claim and the 'even pardoned sins' extension."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "\"Aware of his own integrity\" matches 'Conscious of integrity'. \"as the one who knows all things\" matches 'as knowing all things'."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "\"it is necessary for us\" is a glossary replacement for 'behoves', so the outside reviewer's 'It is right for us' weakening is no longer in the text. \"preserving prayer\" is kept as in the supplied original. The inquiry is still made through prayer to the heart-searching God to examine and prove us. Only the clause order changed."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": "\"chief purpose\" is the glossary replacement for 'chief end'. It stays a rhetorical question with 'but this'."
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "\"with earnest, preserving prayer\" reads oddly to a modern reader, though it faithfully keeps the supplied original's word.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "cycle": 1,
+      "kind": "recheck",
+      "modern_heading": null,
+      "modern_text": "Our Lord addressed Peter by his original name, as if he had lost the right to the name Peter by denying him. He now answered, \"Thou knowest that I love thee\"; but he did not claim to love Jesus more than others did. We must not be surprised to have our sincerity called into question when we ourselves have done something that makes it doubtful. Every memory of past sins, even pardoned sins, renews the sorrow of a true penitent. Aware of his own integrity, Peter solemnly appealed to Christ as the one who knows all things, even the secrets of his heart. It is good when our falls and mistakes make us more humble and watchful. The sincerity of our love to God must be put to the test; and it is necessary for us to inquire whether we are able to stand this test, asking the heart-searching God, with earnest, preserving prayer, to examine and prove us. No one can be qualified to feed the sheep and lambs of Christ who does not love the good Shepherd more than any earthly advantage or object. It is the great concern of every good man, whatever death he dies, to glorify God in it; for what is our chief purpose but this, to die to the Lord, at the word of the Lord?",
+      "modernizer_packet_hash": "c7c0e03b04911def8d714f8a5271d6c3b9ecf352c37d5072735e37c3a480b3c3",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "03728b0e00dc80b4b7b6033fcbc2450430546cf8e286d933213f4843abd61a4b",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "The outside reviewer's flags do not apply to the current text. It does not say \"It is right for us to ask\"; it says \"it is necessary for us to inquire\", which is a glossary replacement for 'behoves' and keeps the obligation. It keeps our duty to inquire explicit, and it keeps Henry's \"preserving prayer\" rather than \"persevering\". The reordering keeps the sense: we inquire whether we can stand the test by praying to God to examine and prove us."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "\"preserving prayer\" (kept from the source) and \"prove us\" may puzzle a modern reader, but they do not change the meaning.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [
@@ -1103,7 +1291,7 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
+  "status": "agent_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1119,10 +1307,10 @@
       "verify": "gpt-verify.v1"
     },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
-    "modernizer_model": "opus",
-    "checker_model": "opus",
+    "modernizer_model": "claude-opus-5-5",
+    "checker_model": "claude-opus-5-5",
     "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": "2026-12-15T16:27:22.304Z"
+    "generated_at": "2026-12-21T16:38:30.692Z"
   }
 }

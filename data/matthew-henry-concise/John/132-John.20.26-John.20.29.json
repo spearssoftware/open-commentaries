@@ -922,8 +922,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": "It was appointed from the beginning that one day in seven should be religiously observed. And it was pointed out that, in the kingdom of the Messiah, the first day of the week should be that solemn day, in that Christ more than once met his disciples on that day in a religious assembly. The religious observance of that day has come down to us through every age of the church. There is not an unbelieving word on our tongues, nor thought in our minds, that is not known to the Lord Jesus; and he was pleased to adapt himself even to Thomas, rather than leave him in his unbelief. We ought in the same way to bear with the weak, Ro 15:1, 2. This warning is given to all. If we are faithless, we are Christless and graceless, hopeless and joyless. Thomas was ashamed of his unbelief, and cried out, My Lord and my God. He spoke with feeling, as one who took hold of Christ with all his might: \"My Lord and my God.\" Sound and sincere believers, though slow and weak, will be graciously accepted by the Lord Jesus. It is the duty of those who read and hear the gospel to believe, to embrace the doctrine of Christ and the record concerning him, 1Jo 5:11.",
-  "text_hash": "459a4f235be4e7053e4839d1c343d05f4dda90c21d873c6052e84a6f008bb27a",
+  "modern_text": "It was appointed from the beginning that one day in seven should be religiously observed. And it was pointed out that, in the kingdom of the Messiah, the first day of the week should be that solemn day, in that Christ more than once met his disciples on that day in a religious assembly. The religious observance of that day has come down to us through every age of the church. There is not an unbelieving word on our tongues, nor thought in our minds, that is not known to the Lord Jesus; and he was pleased to adapt himself even to Thomas, rather than leave him in his unbelief. We ought in the same way to bear with the weak, Ro 15:1, 2. This warning is given to all. If we are faithless, we are Christless and graceless, hopeless and joyless. Thomas was ashamed of his unbelief, and cried out, My Lord and my God. He spoke with affection, as one who took hold of Christ with all his might: \"My Lord and my God.\" Sound and sincere believers, though slow and weak, will be graciously accepted by the Lord Jesus. It is the duty of those who read and hear the gospel to believe, to embrace the doctrine of Christ and the record concerning him, 1Jo 5:11.",
+  "text_hash": "be6cf163333799aaf758b17660b836bfd592de0743d0bab0c4b93993dc06c3ee",
   "code_checks": [
     {
       "check": "references",
@@ -962,8 +962,9 @@
     },
     {
       "check": "drift_words",
-      "result": "pass",
-      "detail": "none"
+      "result": "warn",
+      "detail": "still present: affections (desires, inclinations of the heart)",
+      "checker_ruling": "accepted"
     },
     {
       "check": "loose_quotations",
@@ -1068,6 +1069,219 @@
           }
         ]
       }
+    },
+    {
+      "round": 1,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "It was appointed from the beginning that one day in seven should be religiously observed. And it was pointed out that, in the kingdom of the Messiah, the first day of the week should be that solemn day, in that Christ more than once met his disciples on that day in a religious assembly. The religious observance of that day has come down to us through every age of the church. There is not an unbelieving word on our tongues, nor thought in our minds, that is not known to the Lord Jesus; and he was pleased to adapt himself even to Thomas, rather than leave him in his unbelief. We ought in the same way to bear with the weak, Ro 15:1, 2. This warning is given to all. If we are faithless, we are Christless and graceless, hopeless and joyless. Thomas was ashamed of his unbelief, and cried out, My Lord and my God. He spoke with heartfelt affection, as one who took hold of Christ with all his might: \"My Lord and my God.\" Sound and sincere believers, though slow and weak, will be graciously accepted by the Lord Jesus. It is the duty of those who read and hear the gospel to believe, to embrace the doctrine of Christ and the record concerning him, 1Jo 5:11.",
+      "modernizer_packet_hash": "fc35dda9e23a704734ed38f441aadfcc3d121f4607a28a94c131d9a7e087d244",
+      "modernizer_version": "modernizer.v2",
+      "notes": [
+        {
+          "about": "weakened",
+          "idea": 12,
+          "note": "Restored Henry's word \"affection\" and added \"heartfelt\" to carry the glossary sense (inclinations of the heart), so the specific emotion is kept rather than a generic \"feeling\"."
+        }
+      ],
+      "check": {
+        "packet_hash": "8dc4d40884461975831b3d34e645dfc22efa2669ad4eb4bb37406dcdec482bd8",
+        "role_version": "checker.v2",
+        "verdict": "flags",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "\"more than once\" correctly renders \"once and again\"."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "\"not an unbelieving word ... that is not known to the Lord Jesus\" keeps the universal negative."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "\"adapt himself\" is a fair rendering of \"accommodate himself\", and \"even\" is kept."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "strengthened",
+            "detail": "\"spoke with heartfelt affection\": Henry says only \"with affection\". The added \"heartfelt\" intensifies the affection and makes a claim about its sincerity that Henry did not make. The earlier problem (\"with feeling\") is fixed, but this intensifier is new."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": "\"will\" is the future-promise sense of \"shall\", which fits here."
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [
+          "\"heartfelt\" in \"He spoke with heartfelt affection\": an intensifier Henry does not have."
+        ],
+        "flags": [
+          {
+            "type": "strengthened",
+            "idea": 12,
+            "detail": "\"spoke with heartfelt affection\": Henry says only \"with affection\". The added \"heartfelt\" intensifies the affection and makes a claim about its sincerity that Henry did not make. The earlier problem (\"with feeling\") is fixed, but this intensifier is new.",
+            "origin": "checker",
+            "status": "closed"
+          },
+          {
+            "type": "added",
+            "detail": "\"heartfelt\" in \"He spoke with heartfelt affection\": an intensifier Henry does not have.",
+            "origin": "checker",
+            "status": "closed"
+          },
+          {
+            "type": "voice",
+            "detail": "\"in that Christ more than once met his disciples\" is slightly stiff; \"as shown by Christ meeting...\" would read more naturally.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "It was appointed from the beginning that one day in seven should be religiously observed. And it was pointed out that, in the kingdom of the Messiah, the first day of the week should be that solemn day, in that Christ more than once met his disciples on that day in a religious assembly. The religious observance of that day has come down to us through every age of the church. There is not an unbelieving word on our tongues, nor thought in our minds, that is not known to the Lord Jesus; and he was pleased to adapt himself even to Thomas, rather than leave him in his unbelief. We ought in the same way to bear with the weak, Ro 15:1, 2. This warning is given to all. If we are faithless, we are Christless and graceless, hopeless and joyless. Thomas was ashamed of his unbelief, and cried out, My Lord and my God. He spoke with affection, as one who took hold of Christ with all his might: \"My Lord and my God.\" Sound and sincere believers, though slow and weak, will be graciously accepted by the Lord Jesus. It is the duty of those who read and hear the gospel to believe, to embrace the doctrine of Christ and the record concerning him, 1Jo 5:11.",
+      "modernizer_packet_hash": "4fb46efd7230820e5ce0ac32549d0703558f1b7b6df50b612195f8dbc2fa075f",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "1acfa2a85356d5183e64716eef6b7e2ba666a0e1b21e6e0b1aef5d2142f9ce75",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "\"more than once\" correctly renders \"once and again\"."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": "\"not an unbelieving word ... nor thought ... that is not known to the Lord Jesus\" keeps the universal negative."
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "\"adapt himself\" is a fair rendering of \"accommodate himself\"; \"even\" is kept."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "\"in the same way\" renders \"thus\"; \"ought\" is kept."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": "\"He spoke with affection\" now matches Henry. The earlier \"heartfelt\" and \"with feeling\" problems are gone."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": "\"will be graciously accepted\" uses the future sense of \"shall\", which fits Henry's promise."
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "\"in that Christ more than once met his disciples on that day\" is still slightly stiff; \"as Christ showed by meeting his disciples...\" would read more naturally.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [
@@ -1098,7 +1312,7 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
+  "status": "agent_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1114,10 +1328,10 @@
       "verify": "gpt-verify.v1"
     },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
-    "modernizer_model": "opus",
-    "checker_model": "opus",
+    "modernizer_model": "claude-opus-5-5",
+    "checker_model": "claude-opus-5-5",
     "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": "2026-12-15T16:21:00.705Z"
+    "generated_at": "2026-12-21T16:37:09.310Z"
   }
 }

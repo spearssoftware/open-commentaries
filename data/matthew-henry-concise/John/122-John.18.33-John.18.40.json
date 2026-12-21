@@ -2002,8 +2002,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": "Art thou the King of the Jews? Are you that King of the Jews who has been expected for so long? Messiah the Prince; are you he? Do you call yourself that, and do you want to be thought so? Christ answered this question with another, not to evade it, but so that Pilate might consider what he was doing. He never took on himself any earthly power, and he was never charged with any traitorous principles or practices. Christ explained the nature of his kingdom. Its nature is not worldly. It is a kingdom within men, set up in their hearts and consciences. Its riches are spiritual, its power is spiritual, and its glory is within. Its supports are not worldly; its weapons are spiritual. It did not need force to maintain and advance it, and it did not use force, and it opposed no kingdom except that of sin and Satan. Its object and purpose are not worldly. When Christ said, I am the Truth, he was in effect saying, I am a King. He conquers by the convincing evidence of truth; he rules by the commanding power of truth. The subjects of this kingdom are those who are of the truth. Pilate asked a good question when he said, What is truth? When we search the Scriptures and attend the ministry of the word, it must be with this question, What is truth? and with this prayer, Lead me in thy truth; into all truth. But many ask this question who do not have the patience to persevere in their search for truth, or do not have humility enough to receive it. By this solemn declaration of Christ's innocence it appears that, though the Lord Jesus was treated as the worst of evildoers, he never deserved such treatment. But it reveals the purpose of his death: that he died as a Sacrifice for our sins. Pilate was willing to please all sides, and was governed more by worldly wisdom than by the rules of justice. Sin is a robber, yet many foolishly choose it rather than Christ, who would truly make us rich. Let us try to make our accusers ashamed, as Christ did; and let us beware of crucifying Christ afresh.",
-  "text_hash": "fb6f29d76b1a2cc9df5ef0abd470af862a39fb368f463527f74d15e6df40e427",
+  "modern_text": "Art thou the King of the Jews? Are you that King of the Jews who has been expected for so long? Messiah the Prince; are you he? Do you call yourself that, and do you want to be thought so? Christ answered this question with another, not to evade it, but so that Pilate might consider what he was doing. He never took on himself any earthly power, and he was never charged with any traitorous principles or practices. Christ explained the nature of his kingdom. Its nature is not worldly. It is a kingdom within men, set up in their hearts and consciences. Its riches are spiritual, its power is spiritual, and its glory is within. Its supports are not worldly; its weapons are spiritual. It neither needed nor used force to maintain and advance it, and it opposed no kingdom except that of sin and Satan. Its object and purpose are not worldly. When Christ said, I am the Truth, he was in effect saying, I am a King. He conquers by the convincing evidence of truth; he rules by the commanding power of truth. The subjects of this kingdom are those who are of the truth. Pilate asked a good question when he said, What is truth? When we search the Scriptures and attend the ministry of the word, it must be with this question, What is truth? and with this prayer, Lead me in thy truth; into all truth. But many ask this question who do not have the patience to persevere in their search for truth, or do not have humility enough to receive it. By this solemn declaration of Christ's innocence it appears that, though the Lord Jesus was treated as the worst of evildoers, he never deserved such treatment. But it reveals the purpose of his death: that he died as a Sacrifice for our sins. Pilate was willing to please all sides, and was governed more by worldly wisdom than by the rules of justice. Sin is a robber, yet many foolishly choose it rather than Christ, who would truly make us rich. Let us try to make our accusers ashamed, as Christ did; and let us beware of crucifying Christ afresh.",
+  "text_hash": "43f65e46b1d29f6f21c685ac9e98fb93059b052c768293b3f3a877d6abefaafa",
   "code_checks": [
     {
       "check": "references",
@@ -2038,7 +2038,7 @@
     {
       "check": "length_ratio",
       "result": "pass",
-      "detail": "modern/original = 1.04 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+      "detail": "modern/original = 1.03 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
     },
     {
       "check": "drift_words",
@@ -2443,6 +2443,207 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 2,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "Art thou the King of the Jews? Are you that King of the Jews who has been expected for so long? Messiah the Prince; are you he? Do you call yourself that, and do you want to be thought so? Christ answered this question with another, not to evade it, but so that Pilate might consider what he was doing. He never took on himself any earthly power, and he was never charged with any traitorous principles or practices. Christ explained the nature of his kingdom. Its nature is not worldly. It is a kingdom within men, set up in their hearts and consciences. Its riches are spiritual, its power is spiritual, and its glory is within. Its supports are not worldly; its weapons are spiritual. It neither needed nor used force to maintain and advance it, and it opposed no kingdom except that of sin and Satan. Its object and purpose are not worldly. When Christ said, I am the Truth, he was in effect saying, I am a King. He conquers by the convincing evidence of truth; he rules by the commanding power of truth. The subjects of this kingdom are those who are of the truth. Pilate asked a good question when he said, What is truth? When we search the Scriptures and attend the ministry of the word, it must be with this question, What is truth? and with this prayer, Lead me in thy truth; into all truth. But many ask this question who do not have the patience to persevere in their search for truth, or do not have humility enough to receive it. By this solemn declaration of Christ's innocence it appears that, though the Lord Jesus was treated as the worst of evildoers, he never deserved such treatment. But it reveals the purpose of his death: that he died as a Sacrifice for our sins. Pilate was willing to please all sides, and was governed more by worldly wisdom than by the rules of justice. Sin is a robber, yet many foolishly choose it rather than Christ, who would truly make us rich. Let us try to make our accusers ashamed, as Christ did; and let us beware of crucifying Christ afresh.",
+      "modernizer_packet_hash": "5676a26573c63013eafda27d308759e197c9ea66d048abbc5a52a0c83527284f",
+      "modernizer_version": "modernizer.v2",
+      "notes": [
+        {
+          "about": "typo",
+          "note": "\"it glory within\" rendered as \"its glory is within\"; \"preserve in their search\" rendered as \"persevere in their search\"."
+        }
+      ],
+      "check": {
+        "packet_hash": "64e0bf39edafb5c32548d353b95038946a98caa3b1e4c8e7807ef73134214844",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": "The current text reads \"It neither needed nor used force to maintain and advance it\". The purpose phrase governs both verbs, as in Henry. The outside flag quotes \"and it did not use force\", which is not in the current text."
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 24,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 25,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 26,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 27,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 28,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 29,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 30,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 31,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 32,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 33,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 34,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "\"Messiah the Prince; are you he?\" is slightly stiff, but clear.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [
@@ -2485,7 +2686,7 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
+  "status": "agent_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -2501,10 +2702,10 @@
       "verify": "gpt-verify.v1"
     },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
-    "modernizer_model": "opus",
-    "checker_model": "opus",
+    "modernizer_model": "claude-opus-5-5",
+    "checker_model": "claude-opus-5-5",
     "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": "2026-12-15T16:08:10.000Z"
+    "generated_at": "2026-12-21T16:35:17.459Z"
   }
 }
