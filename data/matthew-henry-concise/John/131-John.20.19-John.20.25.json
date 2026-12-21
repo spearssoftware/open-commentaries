@@ -1646,8 +1646,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": "This was the first day of the week, and the sacred writers often mention this day afterwards; for it was evidently set apart as the Christian sabbath, in remembrance of Christ's resurrection. The disciples had shut the doors for fear of the Jews; and when they were not expecting it, Jesus himself came and stood in the midst of them, having opened the doors by a miracle, though silently. It is a comfort to Christ's disciples, when their assemblies can only be held in private, that no doors can shut out Christ's presence. When He shows his love to believers by the comforts of his Spirit, he assures them that because he lives, they shall live also. A sight of Christ will gladden the heart of a disciple at any time; and the more we see of Jesus, the more we will rejoice. He said, Receive ye the Holy Ghost, showing in this way that their spiritual life, as well as all their ability for their work, would come from him and depend on him. Every word of Christ that is received in the heart by faith comes with this Divine breathing; and without this there is neither light nor life. Nothing of God is seen, known, discerned, or felt except through this. After this, Christ directed the apostles to declare the only way by which sin would be forgiven. This power did not exist in the apostles at all as a power to give judgment, but only as a power to declare the character of those whom God would accept or reject in the day of judgment. They have clearly laid down the marks by which a child of God may be discerned and distinguished from one who falsely professes faith; and every case will be decided in the day of judgment according to what they have declared. When we assemble in Christ's name, especially on his holy day, he will meet with us and speak peace to us. The disciples of Christ should try to build up one another in their most holy faith, both by repeating what they have heard to those who were absent and by making known what they have experienced. Thomas limited the Holy One of Israel when he would be convinced by his own method or not at all. He might justly have been left in his unbelief after rejecting such abundant proofs. The fears and sorrows of the disciples are often lengthened to punish their negligence.",
-  "text_hash": "8ddc50ae43b5b97568942460774ec3c33a7836d11af6b850312e1ea47d84ecd1",
+  "modern_text": "This was the first day of the week, and the sacred writers often mention this day afterwards; for it was evidently set apart as the Christian sabbath, in remembrance of Christ's resurrection. The disciples had shut the doors for fear of the Jews; and when they were not expecting it, Jesus himself came and stood in the midst of them, having opened the doors by a miracle, though silently. It is a comfort to Christ's disciples, when their assemblies can only be held in private, that no doors can shut out Christ's presence. When He shows his love to believers by the comforts of his Spirit, he assures them that because he lives, they shall live also. A sight of Christ will gladden the heart of a disciple at any time; and the more we see of Jesus, the more we will rejoice. He said, Receive ye the Holy Ghost, showing in this way that their spiritual life, as well as all their ability for their work, would come from him, and depended on him. Every word of Christ that is received in the heart by faith comes with this Divine breathing; and without this there is neither light nor life. Nothing of God is seen, known, discerned, or felt except through this. After this, Christ directed the apostles to declare the only way by which sin would be forgiven. This power did not exist in the apostles at all as a power to give judgment, but only as a power to declare the character of those whom God would accept or reject in the day of judgment. They have clearly laid down the marks by which a child of God may be discerned and distinguished from one who falsely professes faith; and every case will be decided in the day of judgment according to what they have declared. When we assemble in Christ's name, especially on his holy day, he will meet with us and speak peace to us. The disciples of Christ should try to build up one another in their most holy faith, both by repeating what they have heard to those who were absent and by making known what they have experienced. Thomas limited the Holy One of Israel when he would be convinced by his own method or not at all. He might justly have been left in his unbelief after rejecting such abundant proofs. The fears and sorrows of the disciples are often lengthened to punish their negligence.",
+  "text_hash": "6cd642509cb35057dfb6b1aa06c3aebd85d8aa82355717ce94cc014c1cb00402",
   "code_checks": [
     {
       "check": "references",
@@ -1840,6 +1840,155 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 1,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "This was the first day of the week, and the sacred writers often mention this day afterwards; for it was evidently set apart as the Christian sabbath, in remembrance of Christ's resurrection. The disciples had shut the doors for fear of the Jews; and when they were not expecting it, Jesus himself came and stood in the midst of them, having opened the doors by a miracle, though silently. It is a comfort to Christ's disciples, when their assemblies can only be held in private, that no doors can shut out Christ's presence. When He shows his love to believers by the comforts of his Spirit, he assures them that because he lives, they shall live also. A sight of Christ will gladden the heart of a disciple at any time; and the more we see of Jesus, the more we will rejoice. He said, Receive ye the Holy Ghost, showing in this way that their spiritual life, as well as all their ability for their work, would come from him, and depended on him. Every word of Christ that is received in the heart by faith comes with this Divine breathing; and without this there is neither light nor life. Nothing of God is seen, known, discerned, or felt except through this. After this, Christ directed the apostles to declare the only way by which sin would be forgiven. This power did not exist in the apostles at all as a power to give judgment, but only as a power to declare the character of those whom God would accept or reject in the day of judgment. They have clearly laid down the marks by which a child of God may be discerned and distinguished from one who falsely professes faith; and every case will be decided in the day of judgment according to what they have declared. When we assemble in Christ's name, especially on his holy day, he will meet with us and speak peace to us. The disciples of Christ should try to build up one another in their most holy faith, both by repeating what they have heard to those who were absent and by making known what they have experienced. Thomas limited the Holy One of Israel when he would be convinced by his own method or not at all. He might justly have been left in his unbelief after rejecting such abundant proofs. The fears and sorrows of the disciples are often lengthened to punish their negligence.",
+      "modernizer_packet_hash": "7ad7f74ca8e4185d84af539c79b53bd8db047933ccfd7f02503ee41ae8658395",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "06301fa266d9781aa8845fbb3e7cab27ce64a20483bf398709e51988d829e01e",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": "The outside flag quotes the idea paraphrase, not the modern text. The modern text reads \"would come from him, and depended on him\", which keeps Henry's past-tense \"depended upon him\"."
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": "\"one who falsely professes faith\" is a faithful rendering of \"false professor\"."
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 24,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 25,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 26,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [
@@ -1870,7 +2019,7 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
+  "status": "agent_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1886,10 +2035,10 @@
       "verify": "gpt-verify.v1"
     },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
-    "modernizer_model": "opus",
-    "checker_model": "opus",
+    "modernizer_model": "claude-opus-5-5",
+    "checker_model": "claude-opus-5-5",
     "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": "2026-12-15T16:18:05.975Z"
+    "generated_at": "2026-12-21T16:36:03.247Z"
   }
 }
