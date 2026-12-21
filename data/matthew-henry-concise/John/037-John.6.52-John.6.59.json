@@ -844,8 +844,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": "The flesh and blood of the Son of man stand for the Redeemer in the nature of man; Christ and him crucified, and the redemption worked out by him, with all the precious benefits of redemption: pardon of sin, acceptance with God, the way to the throne of grace, the promises of the covenant, and eternal life. These are called the flesh and blood of Christ because they are bought by the breaking of his body and the shedding of his blood. They are also called so because they are food and drink to our souls. Eating this flesh and drinking this blood mean believing in Christ. We share in Christ and his benefits by faith. The soul that rightly knows its state and needs finds in the Redeemer, God manifest in the flesh, whatever can calm the conscience and promote true holiness. Meditating on the cross of Christ gives life to our repentance, love, and gratitude. We live by him, as our bodies live by our food. We live by him, as the limbs live by the head and the branches by the root: because he lives we shall live also.",
-  "text_hash": "ec5853490c9bfb14cc0e18b6a7112ac1e10727e262a2ae5ed594702e5bba6fa1",
+  "modern_text": "The flesh and blood of the Son of man stand for the Redeemer in the nature of man; Christ and him crucified, and the redemption worked out by him, with all the precious benefits of redemption: pardon of sin, acceptance with God, the way to the throne of grace, the promises of the covenant, and eternal life. These are called the flesh and blood of Christ because they are bought by the breaking of his body and the shedding of his blood. They are also called so because they are food and drink to our souls. Eating this flesh and drinking this blood mean believing in Christ. We share in Christ and his benefits by faith. The soul that rightly knows its state and needs finds in the Redeemer, God manifest in the flesh, whatever can calm the conscience and promote true holiness. Meditating on the cross of Christ gives life to our repentance, love, and gratitude. We live by him, as our bodies live by our food. We live by him, as the members of the body live by the head and the branches by the root: because he lives we shall live also.",
+  "text_hash": "d81700ef5029f8bb620eb4946819677366684209e171cad2732720e214d271a3",
   "code_checks": [
     {
       "check": "references",
@@ -880,7 +880,7 @@
     {
       "check": "length_ratio",
       "result": "pass",
-      "detail": "modern/original = 1.02 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
+      "detail": "modern/original = 1.03 (allowed 0.7–1.3); long output often means added explanation, short output dropped content"
     },
     {
       "check": "drift_words",
@@ -1042,6 +1042,80 @@
         "added": [],
         "flags": []
       }
+    },
+    {
+      "round": 2,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "The flesh and blood of the Son of man stand for the Redeemer in the nature of man; Christ and him crucified, and the redemption worked out by him, with all the precious benefits of redemption: pardon of sin, acceptance with God, the way to the throne of grace, the promises of the covenant, and eternal life. These are called the flesh and blood of Christ because they are bought by the breaking of his body and the shedding of his blood. They are also called so because they are food and drink to our souls. Eating this flesh and drinking this blood mean believing in Christ. We share in Christ and his benefits by faith. The soul that rightly knows its state and needs finds in the Redeemer, God manifest in the flesh, whatever can calm the conscience and promote true holiness. Meditating on the cross of Christ gives life to our repentance, love, and gratitude. We live by him, as our bodies live by our food. We live by him, as the members of the body live by the head and the branches by the root: because he lives we shall live also.",
+      "modernizer_packet_hash": "a507f7c4e03a44345a1fbad0c254eabea8bd64ee91421241e19800149917ebbd",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "8411b3fc7687cffb0bbb74cef281bf364d76ce22706232d4604024aac96f5017",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": "'stand for' renders 'denote'; 'the Redeemer in the nature of man; Christ and him crucified' is kept."
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": "'the redemption worked out by him, with all the precious benefits of redemption' keeps 'all' and the full list of benefits."
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": "'bought by the breaking of his body and the shedding of his blood' matches 'purchased by'."
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": "'They are also called so because they are food and drink to our souls' matches Henry."
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": "'share in' renders 'partake of'."
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": "'The soul that rightly knows its state and needs' keeps the restricted subject. 'whatever can calm the conscience and promote true holiness' keeps the strength."
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": "The outside flag about 'the limbs' does not apply to the current text, which reads 'the members of the body live by the head'. Henry's members are those of a body under a head, so 'of the body' states his sense and does not narrow it."
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "'because he lives we shall live also' is verbatim and keeps the promise."
+          }
+        ],
+        "added": [],
+        "flags": []
+      }
     }
   ],
   "external_flags": [
@@ -1072,7 +1146,7 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
+  "status": "agent_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [],
@@ -1088,10 +1162,10 @@
       "verify": "gpt-verify.v1"
     },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
-    "modernizer_model": "opus",
-    "checker_model": "opus",
+    "modernizer_model": "claude-opus-5-5",
+    "checker_model": "claude-opus-5-5",
     "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": "2026-12-14T21:19:51.809Z"
+    "generated_at": "2026-12-21T16:28:48.847Z"
   }
 }
