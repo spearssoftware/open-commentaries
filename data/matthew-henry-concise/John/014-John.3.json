@@ -226,9 +226,9 @@
       "disputed": false
     }
   ],
-  "modern_heading": "Chapter Outline",
-  "modern_text": "Christ's conversation with Nicodemus. (1-21)\n\nThe baptism of John. John's testimony of Christ. (22-36)",
-  "text_hash": "5236690df9b3fb78031449d55904b7e1ed7e47c45bc35cdf9268153524e11431",
+  "modern_heading": null,
+  "modern_text": null,
+  "text_hash": null,
   "code_checks": [
     {
       "check": "references",
@@ -358,9 +358,9 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
-  "withheld_reason": null,
-  "ai_modernized": true,
+  "status": "withheld",
+  "withheld_reason": "modernizer: In the second outline item, Henry's unpunctuated \"The baptism of John of Christ John's testimony\" leaves it open whether \"of Christ\" goes with the baptism (the baptism of Christ, idea 4) or with the testimony (John's testimony of Christ, idea 3), and any modern punctuation or wording would choose one.",
+  "ai_modernized": false,
   "tags": [],
   "editorial_note": null,
   "provenance": {
