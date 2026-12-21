@@ -1858,8 +1858,8 @@
     }
   ],
   "modern_heading": null,
-  "modern_text": "When there is a marriage, it is very desirable to have Christ own and bless it. Those who would have Christ with them at their marriage must invite him by prayer, and he will come. While we are in this world, we sometimes find ourselves in need, even when we think we have plenty. There was a lack at a marriage feast. Those who have come to care for the things of the world must expect trouble and count on disappointment. When we come to Christ, we must humbly lay our case before him, and then leave it to him to do as he pleases. There was no disrespect in Christ's reply to his mother. He used the same word when he spoke to her with affection from the cross; yet it stands as a lasting testimony against the idolatry of later ages in giving undue honours to his mother. His hour has come when we do not know what to do. Delays of mercy are not denials of prayer. Those who expect Christ's favours must keep his orders with ready obedience. The way of duty is the way to mercy, and Christ's methods must not be objected to. The first of Moses' miracles was turning water into blood, Ex 7:20; the first of Christ's miracles was turning water into wine. This may remind us of the difference between the law of Moses and the gospel of Christ. He showed that he makes good use of creature-comforts for all true believers, and makes them comforts indeed. And all Christ's works are for use. Has he turned your water into wine, and given you knowledge and grace? It is \"to profit withal\"; therefore \"draw out now,\" and use it. It was the best wine. Christ's works commend themselves even to those who do not know their Author. What was produced by miracles was always the best of its kind. Though Christ by this allows a right use of wine, he does not in the least set aside his own caution, \"that our hearts be not at any time overcharged with surfeiting and drunkenness,\" Lu 21:34. Though we need not have scruples about feasting with our friends on proper occasions, yet every social gathering should be conducted in such a way that we might invite the Redeemer to join us, if he were now on earth; and all levity, luxury, and excess offend him.",
-  "text_hash": "30e38895b34057df65c1505853bf3a992c9ad5d3e46bee7a051b2d24147b69ee",
+  "modern_text": "When there is a marriage, it is very desirable to have Christ own and bless it. Those who would have Christ with them at their marriage must invite him by prayer, and he will come. While we are in this world, we sometimes find ourselves in need, even when we think we have plenty. There was a lack at a marriage feast. Those who have come to care for the things of the world must expect trouble and count on disappointment. When we come to Christ, we must humbly lay our case before him, and then entrust ourselves to him to do as he pleases. There was no disrespect in Christ's reply to his mother. He used the same word when he spoke to her with affection from the cross; yet it stands as a lasting testimony against the idolatry of later ages in giving undue honours to his mother. His hour has come when we do not know what to do. Delays of mercy are not denials of prayer. Those who expect Christ's favours must keep his orders with ready obedience. The way of duty is the way to mercy, and Christ's methods must not be objected to. The first of Moses' miracles was turning water into blood, Ex 7:20; the first of Christ's miracles was turning water into wine. This may remind us of the difference between the law of Moses and the gospel of Christ. He showed that he improves creature-comforts for all true believers, and makes them comforts indeed. And all Christ's works are for use. Has he turned your water into wine — given you knowledge and grace? It is \"to profit withal\"; therefore \"draw out now,\" and use it. It was the best wine. Christ's works commend themselves even to those who do not know their Author. What was produced by miracles was always the best of its kind. Though Christ by this allows a right use of wine, he does not in the least set aside his own caution, \"that our hearts be not at any time overcharged with surfeiting and drunkenness,\" Lu 21:34. Though we need not have scruples about feasting with our friends on proper occasions, yet every social gathering should be conducted in such a way that we might invite the Redeemer to join us, if he were now on earth; and all levity, luxury, and excess offend him.",
+  "text_hash": "8ec42c4cf211569897b6da1f62d45ca76651253a3a0a4644fd09a8d901b7cf32",
   "code_checks": [
     {
       "check": "references",
@@ -1899,7 +1899,7 @@
     {
       "check": "drift_words",
       "result": "warn",
-      "detail": "still present: affections (desires, inclinations of the heart)",
+      "detail": "still present: affections (desires, inclinations of the heart); improve (make good use of)",
       "checker_ruling": "accepted"
     },
     {
@@ -2095,6 +2095,193 @@
           }
         ]
       }
+    },
+    {
+      "round": 1,
+      "cycle": 1,
+      "kind": "draft",
+      "modern_heading": null,
+      "modern_text": "When there is a marriage, it is very desirable to have Christ own and bless it. Those who would have Christ with them at their marriage must invite him by prayer, and he will come. While we are in this world, we sometimes find ourselves in need, even when we think we have plenty. There was a lack at a marriage feast. Those who have come to care for the things of the world must expect trouble and count on disappointment. When we come to Christ, we must humbly lay our case before him, and then entrust ourselves to him to do as he pleases. There was no disrespect in Christ's reply to his mother. He used the same word when he spoke to her with affection from the cross; yet it stands as a lasting testimony against the idolatry of later ages in giving undue honours to his mother. His hour has come when we do not know what to do. Delays of mercy are not denials of prayer. Those who expect Christ's favours must keep his orders with ready obedience. The way of duty is the way to mercy, and Christ's methods must not be objected to. The first of Moses' miracles was turning water into blood, Ex 7:20; the first of Christ's miracles was turning water into wine. This may remind us of the difference between the law of Moses and the gospel of Christ. He showed that he improves creature-comforts for all true believers, and makes them comforts indeed. And all Christ's works are for use. Has he turned your water into wine — given you knowledge and grace? It is \"to profit withal\"; therefore \"draw out now,\" and use it. It was the best wine. Christ's works commend themselves even to those who do not know their Author. What was produced by miracles was always the best of its kind. Though Christ by this allows a right use of wine, he does not in the least set aside his own caution, \"that our hearts be not at any time overcharged with surfeiting and drunkenness,\" Lu 21:34. Though we need not have scruples about feasting with our friends on proper occasions, yet every social gathering should be conducted in such a way that we might invite the Redeemer to join us, if he were now on earth; and all levity, luxury, and excess offend him.",
+      "modernizer_packet_hash": "a7439831abe131b4f532c293eeb4ccd133b676ff173641b380bb0e478184f23c",
+      "modernizer_version": "modernizer.v2",
+      "notes": [],
+      "check": {
+        "packet_hash": "2768f9f3d60dd0e5462c803e81ad17703b17e6c13c18ee5b8d21857137cea3b8",
+        "role_version": "checker.v2",
+        "verdict": "pass",
+        "judgments": [
+          {
+            "idea": 1,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 2,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 3,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 4,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 5,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 6,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 7,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 8,
+            "verdict": "same",
+            "detail": "The text now reads \"entrust ourselves to him to do as he pleases\", which keeps Henry's reflexive \"refer ourselves to him\". The outside flag about \"leave it to him\" no longer applies to the current text."
+          },
+          {
+            "idea": 9,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 10,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 11,
+            "verdict": "same",
+            "detail": "\"it stands as a lasting testimony\" keeps Henry's unresolved \"it\" and the force of \"standing testimony\"."
+          },
+          {
+            "idea": 12,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 13,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 14,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 15,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 16,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 17,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 18,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 19,
+            "verdict": "same",
+            "detail": "The text keeps \"he improves creature-comforts for all true believers, and makes them comforts indeed\". The outside flag about \"makes good use of\" does not apply to the current text."
+          },
+          {
+            "idea": 20,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 21,
+            "verdict": "same",
+            "detail": "The dash in \"turned your water into wine — given you knowledge and grace?\" keeps the appositive restatement. The outside flag about a coordinated \"and given\" does not apply."
+          },
+          {
+            "idea": 22,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 23,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 24,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 25,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 26,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 27,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 28,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 29,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 30,
+            "verdict": "same",
+            "detail": ""
+          },
+          {
+            "idea": 31,
+            "verdict": "same",
+            "detail": ""
+          }
+        ],
+        "added": [],
+        "flags": [
+          {
+            "type": "voice",
+            "detail": "The quoted archaic phrase \"to profit withal\" may be unclear to modern readers, though it is kept as a quotation.",
+            "origin": "checker",
+            "status": "open"
+          },
+          {
+            "type": "dated_view",
+            "detail": "Henry's view here may read as dated or harsh today.",
+            "origin": "checker",
+            "status": "open"
+          }
+        ]
+      }
     }
   ],
   "external_flags": [
@@ -2165,7 +2352,7 @@
       "date": "2026-12-19T15:17:31.709Z"
     }
   ],
-  "status": "gpt_flagged",
+  "status": "agent_verified",
   "withheld_reason": null,
   "ai_modernized": true,
   "tags": [
@@ -2183,10 +2370,10 @@
       "verify": "gpt-verify.v1"
     },
     "glossary_hash": "daca375301a45ee91319ddc18d104a5149aa82566b753f71ab0fa32a97beb3e6",
-    "modernizer_model": "opus",
-    "checker_model": "opus",
+    "modernizer_model": "claude-opus-5-5",
+    "checker_model": "claude-opus-5-5",
     "gpt_model": "gpt-6.3-astra",
     "source_edition": "SWORD MHCC 2.0 (2021-02-14), Moody Press 28th printing",
-    "generated_at": "2026-12-14T17:16:43.333Z"
+    "generated_at": "2026-12-21T16:23:55.207Z"
   }
 }
