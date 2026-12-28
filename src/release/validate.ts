@@ -102,6 +102,9 @@ function sectionProblems(
   else if (sha256(row.modern_text) !== row.text_hash) bad("modern_text does not match text_hash");
   if (row.text_hash !== s.text_hash) bad("text_hash differs from the state file");
   if (row.ai_modernized !== 1) bad("ai_modernized must be 1 on a gpt_verified section");
+  if (audit.rounds.some((r) => r.modern_text !== null && r.modern_text !== s.modern_text)) {
+    bad("rounds ship a draft that was replaced");
+  }
   return out;
 }
 

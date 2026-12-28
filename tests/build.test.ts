@@ -25,7 +25,7 @@ const sections = readdirSync(DATA_DIR, { withFileTypes: true })
   .filter((e) => e.isDirectory())
   .flatMap((e) => bookSections(e.name))
   .map((l) => l.state);
-const stamp = { gitSha: "0".repeat(40), buildDate: "2026-01-01" };
+const stamp = { gitSha: "0".repeat(40), buildDate: "2026-01-01", validate: () => [] };
 
 beforeAll(() => buildDist({ sections, outDir: dist, ...stamp }), TIMEOUT);
 afterAll(() => rmSync(root, { recursive: true, force: true }));
@@ -155,6 +155,30 @@ describe("buildDist", () => {
     expect(readdirSync(parent)).toEqual(["dist"]);
     expect(existsSync(join(out, DATABASE_FILE))).toBe(true);
   });
+});
+
+test("a build that fails validation leaves the old one in place", () => {
+  const out = join(root, "invalid", "dist");
+  const s = verified();
+  buildDist({ sections: [s], outDir: out, ...stamp });
+  const before = contents(out);
+  expect(() =>
+    buildDist({ sections: [s], outDir: out, ...stamp, validate: () => ["bad row"] }),
+  ).toThrow(/bad row/);
+  expect(contents(out)).toEqual(before);
+  expect(readdirSync(join(root, "invalid"))).toEqual(["dist"]);
+});
+
+test("a verified section ships its final text but not the drafts it replaced", () => {
+  const s = structuredClone(verified());
+  const first = s.rounds[0];
+  if (!first) throw new Error("the test section has no rounds");
+  s.rounds.unshift({ ...structuredClone(first), modern_text: "Replaced draft sentinel" });
+  const out = join(root, "replaced");
+  buildDist({ sections: [s], outDir: out, ...stamp });
+  expect(validateDist(out, [s])).toEqual([]);
+  expect(leaked(contents(out), "Replaced draft sentinel")).toBe(false);
+  expect(leaked(contents(out), s.modern_text ?? "")).toBe(true);
 });
 
 describe("validateDist", () => {

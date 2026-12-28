@@ -1,6 +1,11 @@
 // Renders docs/pilot-report.md and docs/dated-views.md (spec "Go bar for John").
 import type { Milestone } from "../pipeline/milestone.ts";
-import { MUTATION_TYPES, type MutationItem, type MutationResult } from "../pipeline/mutation.ts";
+import {
+  MIN_PER_TYPE,
+  MUTATION_TYPES,
+  type MutationItem,
+  type MutationResult,
+} from "../pipeline/mutation.ts";
 import { isBlocking } from "../pipeline/packet.ts";
 import type { CallRecord } from "../pipeline/usage-log.ts";
 import type { SectionState } from "../types.ts";
@@ -9,6 +14,7 @@ import {
   countBy,
   firstPass,
   pickShipped,
+  recheckedBeforeGpt,
   rechecks,
   recordedScore,
   shortId,
@@ -172,6 +178,7 @@ function mutationSection(r: ReportInput): string {
   const gpt = recordedScore(r.heldoutItems, r.gptResults);
   const at = (s: typeof claude, t: string) =>
     `${s.perType[t]?.caught ?? 0}/${s.perType[t]?.items ?? 0}`;
+  const short = MUTATION_TYPES.filter((t) => (claude.perType[t]?.items ?? 0) < MIN_PER_TYPE);
   return `${table(
     ["Planted error", "Claude checker", "GPT"],
     [
@@ -184,7 +191,7 @@ function mutationSection(r: ReportInput): string {
       ],
     ],
   )}
-
+${short.length ? `\nThe spec asks for at least ${MIN_PER_TYPE} items of each type. Short of that: ${short.map((t) => `\`${t}\``).join(", ")}.\n` : ""}
 GPT's controls are only the sections it had just passed, because flagged sections left the control
 group before this test ran. Its false-positive rate is therefore flattering, and does not say how
 many of its flags on real sections were false alarms.`;
@@ -196,9 +203,13 @@ function disagreement(r: ReportInput): string {
     (s.gpt[0]?.flags ?? []).filter(isBlocking).map((flag) => ({ s, flag })),
   );
   const withdrawn = withdrawnFlags(r.sections);
+  const re = recheckedBeforeGpt(r.sections);
   return `GPT's first pass flagged ${flagged.length} of ${checked} sections the Claude checker had passed, with
 ${flags.length} blocking flags. The upper 95% bound on the GPT-observed checker miss rate is
 **${(100 * upperBound95(flagged.length, checked)).toFixed(1)}%** (one-sided, exact binomial). GPT can be wrong too, so this counts disagreement, not proven error.
+
+GPT flagged ${re.flagged} of the ${re.passed} sections that had also passed a Claude sample re-check before GPT saw them.
+A clean re-check shows that Claude agrees with itself, not that the text is right.
 
 ${table(
   ["Flag type", "Flags", "Sections"],
@@ -242,6 +253,7 @@ function usage(r: ReportInput): string {
   const projected = (pick: (x: typeof modernizer) => number) =>
     factor * (calls.modernizer * pick(modernizer) + calls.checker * pick(checker));
   const stops = rows.reduce((n, x) => n + x.stopped, 0);
+  const isolation = rows.reduce((n, x) => n + x.isolationFailures, 0);
   return `**Calls behind the current results,** counted from section state. These are minimums: retries, and
 rounds cleared by a reset, leave no trace there.
 
@@ -284,7 +296,7 @@ ${table(
   ]),
 )}
 
-Usage-limit or CLI stops in the log: ${stops}.
+Usage-limit or CLI stops in the log: ${stops}. Calls stopped by the isolation check: ${isolation}.
 
 **Rough projection for the modernizer and checker only,** at the logged per-call averages: about
 ${num(projected((x) => x.output) / 1e6)} million output tokens, ${num(projected((x) => x.minutes) / 60)} hours of model time one call at a time, and $${num(projected((x) => x.cost))} at API

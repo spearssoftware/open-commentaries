@@ -192,7 +192,7 @@ function insertSection(db: Database, s: SectionState): void {
       round: r.round,
       cycle: r.cycle,
       kind: r.kind,
-      modern_text: verified ? r.modern_text : null,
+      modern_text: verified && r.modern_text === s.modern_text ? r.modern_text : null,
       verdict: r.check?.verdict ?? null,
       flags: flags(r.check?.flags ?? []),
       notes: JSON.stringify(verified ? r.notes : []),
@@ -217,6 +217,8 @@ export interface BuildOptions {
   outDir: string;
   gitSha: string;
   buildDate: string;
+  /** Checks the finished build before it replaces the old one; returns its problems. */
+  validate: (dir: string) => string[];
 }
 
 function writeDatabase(path: string, { sections, gitSha, buildDate }: BuildOptions): void {
@@ -297,6 +299,12 @@ export function buildDist(options: BuildOptions): void {
     writeDatabase(join(staging, DATABASE_FILE), options);
     for (const id of new Set(options.sections.map((s) => s.commentary_id))) {
       writeCommentaryJson(join(staging, "json"), id, options);
+    }
+    const problems = options.validate(staging);
+    if (problems.length) {
+      throw new Error(
+        `The build has ${problems.length} problem(s), so ${outDir} was not changed:\n${problems.join("\n")}`,
+      );
     }
     if (replacing) renameSync(outDir, previous);
     try {

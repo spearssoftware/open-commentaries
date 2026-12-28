@@ -31,19 +31,20 @@ function main(): number {
     outDir,
     gitSha: git("rev-parse", "HEAD"),
     buildDate: new Date().toISOString().slice(0, 10),
+    validate: (dir) => validateDist(dir, sections),
   });
-  const problems = validateDist(outDir, sections);
   const { statuses, gpt_verified_coverage } = coverageOf(sections);
   console.log(`Built ${outDir}: ${sections.length} sections`);
   for (const [status, n] of Object.entries(statuses)) console.log(`  ${status}: ${n}`);
   console.log(
     `${statuses.gpt_verified} ship modern text; GPT-verified coverage ${(gpt_verified_coverage * 100).toFixed(1)}%`,
   );
-  if (!problems.length) return 0;
-  console.error(
-    `${problems.length} problem(s); do not release this build:\n${problems.join("\n")}`,
-  );
-  return 1;
+  return 0;
 }
 
-if (import.meta.main) process.exit(main());
+try {
+  process.exit(main());
+} catch (error) {
+  console.error((error as Error).message);
+  process.exit(1);
+}

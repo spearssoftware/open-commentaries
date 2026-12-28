@@ -145,6 +145,8 @@ describe("pilotReport", () => {
       "upper 95% bound",
       "Projected for the whole commentary (× 10.0)",
       "Usage-limit or CLI stops",
+      "Short of that: `question_to_statement`",
+      "had also passed a Claude sample re-check",
       "same-family limitation",
       "Note sentinel.",
     ]) {

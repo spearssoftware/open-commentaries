@@ -503,6 +503,8 @@ Unchanged from October except:
 - **Which sections ship modern text:** only `gpt_verified`. Everything else ships with
   `modern_text` null and the original only. For those sections the audit data keeps verdicts and
   flag types but drops draft texts, notes, code checks, and flag details, which can quote a draft.
+  `withheld_reason` ships as recorded, so readers can see why a section has no modern text.
+- **Replaced drafts never ship.** `rounds.modern_text` is null unless it is the section's final text.
 
 ### Commands (`justfile`)
 

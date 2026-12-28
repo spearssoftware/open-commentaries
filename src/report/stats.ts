@@ -104,6 +104,16 @@ export function checkerCalls(sections: SectionState[], cycle: number): [number, 
   return [...counts].sort((a, b) => a[0] - b[0]);
 }
 
+/** Sections that passed a Claude re-check before GPT saw them, and how many of those GPT then flagged. */
+export function recheckedBeforeGpt(sections: SectionState[]): { passed: number; flagged: number } {
+  const passed = sections.filter(
+    (s) =>
+      s.gpt.length &&
+      s.rounds.some((r) => r.cycle === 0 && r.kind === "recheck" && r.check?.verdict === "pass"),
+  );
+  return { passed: passed.length, flagged: firstPass(passed).flagged.length };
+}
+
 export interface Withdrawn {
   section: string;
   flag: Flag;
@@ -144,6 +154,7 @@ export interface UsageRow {
   calls: number;
   retried: number;
   stopped: number;
+  isolationFailures: number;
   outputTokens: number;
   inputTokens: number;
   costUsd: number | null;
@@ -168,6 +179,7 @@ export function usageRows(runs: CallRecord[]): UsageRow[] {
       calls: calls.length,
       retried: calls.filter((c) => (c.attempts ?? 1) > 1).length,
       stopped: calls.filter((c) => c.outcome === "cli_error" || c.outcome === "timeout").length,
+      isolationFailures: calls.filter((c) => c.outcome === "isolation_error").length,
       outputTokens: total((c) => c.usage?.outputTokens),
       inputTokens: total(
         (c) =>
