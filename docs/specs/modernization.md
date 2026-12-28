@@ -246,13 +246,16 @@ no section ships on Claude-only agreement.
 4. **Stage 2: John 4–21.** Run in three batches, John 4–9, 10–15, and 16–21. Each batch ends
    with a milestone. Sections from earlier batches are rerun if role or prompt versions changed.
 5. **Stage 3: report and release candidate.**
-   - Final milestone: GPT re-verifies every section whose text changed since its last GPT pass,
-     and scores the held-out mutation set.
+   - Final milestone: GPT verifies every section still waiting for it (`agent_verified`), and
+     scores the held-out mutation set.
    - The Claude checker scores the held-out mutation set.
    - Write `docs/pilot-report.md` and `docs/dated-views.md`.
    - Build `dist/` and attach it to a draft GitHub release.
    - Kevin reads the report and decides go/no-go, which covers both publishing John and scaling
      to the rest of Henry Concise.
+   - If GPT is unavailable, the report and `dist/` may be written with sections still waiting for
+     it. The report is then headed provisional, those sections ship the original only, and both are
+     rebuilt after GPT has run (Kevin, 2026-12-28).
 
 ## Per-section loop
 
@@ -313,10 +316,9 @@ the report.
    clone of the repo with `codex` signed in, with the instruction to run milestone `<n>`. A
    one-time setup step (Remote Control in that folder) makes this possible; see Open questions.
 3. **Run.** The milestone session pulls `main` and runs:
-   - `just gpt-verify <n>`: for every `agent_verified` section in the milestone whose current
-     `text_hash` has no GPT pass, GPT extracts its own idea list from the original, then verifies
-     the modern text against the original, its own ideas, and the reconciled ledger, with the same
-     verdict vocabulary as the checker. Ideas GPT finds that the ledger lacks are added to the
+   - `just gpt-verify <n>`: for every `agent_verified` section in the milestone, GPT extracts its
+     own idea list from the original, then verifies the modern text against the original, its own
+     ideas, and the reconciled ledger, with the same verdict vocabulary as the checker. Ideas GPT finds that the ledger lacks are added to the
      ledger and count as `missing` if the modern text lacks them. Results are written into state
      with the GPT model ID.
    - On the final milestone only, `just mutation-test heldout --verifier gpt`.
@@ -332,8 +334,9 @@ the report.
 - The section goes back into the loop with the GPT flag attached as an **external flag**.
   The modernizer revises against it. The Claude checker must also pass the revision, but it
   cannot close or withdraw an external flag.
-- Only a GPT pass on the revised text, at the next milestone, closes the flag. The final
-  milestone exists partly for this.
+- Only a GPT pass at the next milestone closes the flag. The final milestone exists partly for
+  this. If the modernizer answered the flag and the checker passed the text unchanged, GPT looks at
+  the same text once more, under the same limit.
 - A section GPT flags a second time (one revision against its flags did not satisfy it)
   becomes `withheld`. The limit is `gpt_round_trips_max` in `config/go-bar.json`.
 - Every first-pass GPT flag on a Claude-verified section is counted in the report as a possible
@@ -343,7 +346,7 @@ the report.
 ### If the laptop is off
 
 Milestones wait. Batches run only through the cloud fallback (subagents), because the local
-runner needs the laptop. Nothing ships and the final report cannot be written until every
+runner needs the laptop. Nothing ships and only a provisional report can be written until every
 milestone has run. The driver notes in the batch PR that a milestone is waiting.
 
 ## Tuning (what agents may change)
@@ -404,7 +407,8 @@ Issue text written by readers is public on GitHub. The README and the issue form
 | `docs/milestone-session.md` | The laptop session's runbook and one-time setup |
 | `milestones/` | One file per milestone: batch, sections, commit, GPT results summary |
 | `.github/ISSUE_TEMPLATE/` | The reader report form (deferred) |
-| `docs/pilot-report.md`, `docs/dated-views.md` | Written in Stage 3 |
+| `docs/pilot-report.md`, `docs/dated-views.md` | Written in Stage 3 by `just report` |
+| `docs/pilot-notes.md` | The driver's hand-written notes, copied into the pilot report |
 | `src/models/` | Existing isolated runner, used for `codex exec` at milestones and kept for an API-key path later |
 | `review-site/`, review scripts | Removed in Stage 1a |
 
@@ -430,8 +434,7 @@ flags and GPT results are added.
   - `check` is null when a blocking code check sent the text back without a checker call;
     otherwise `{ packet_hash, role_version, verdict, judgments, added, flags }`.
   - Each flag is `{ type, idea?, detail, origin: checker | gpt | reader, status: open | withdrawn_after_note | closed, issue? }`.
-- `external_flags`: open and closed flags from GPT and readers. Only a GPT pass on changed text
-  closes them.
+- `external_flags`: open and closed flags from GPT and readers. Only a later GPT pass closes them.
 - `gpt`: an array of `{ milestone, text_hash, model, verdict, flags, packet_hash, date }`
 - `status`: `unprocessed` | `agent_verified` | `gpt_verified` | `gpt_flagged` | `withheld`
   - An `agent_verified` section may still have an open outside flag: the Claude checker passed
@@ -494,8 +497,12 @@ Unchanged from October except:
 - `sections` drops `human_edited`; the `reviews` table is removed; `review_status` becomes
   `status`; a `gpt` table holds GPT verdicts; `meta.human_review_coverage` becomes
   `meta.gpt_verified_coverage`.
+- `modern_sentences` and the `overrides` table are removed; `claims` becomes `ideas`; `rule_checks`
+  becomes `code_checks`; `sections` gains `withheld_reason`, `quotes` gains `source`, and `rounds`
+  has `cycle` and `kind` instead of `verifier_model` and `contest`.
 - **Which sections ship modern text:** only `gpt_verified`. Everything else ships with
-  `modern_text` null and the original only.
+  `modern_text` null and the original only. For those sections the audit data keeps verdicts and
+  flag types but drops draft texts, notes, code checks, and flag details, which can quote a draft.
 
 ### Commands (`justfile`)
 
