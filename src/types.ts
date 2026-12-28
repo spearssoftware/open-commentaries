@@ -219,7 +219,7 @@ export interface SectionState {
   text_hash: string | null;
   code_checks: CodeCheck[];
   rounds: Round[];
-  /** Flags from GPT and readers. Only a GPT pass on changed text closes them. */
+  /** Flags from GPT and readers. Only a later GPT pass closes them. */
   external_flags: Flag[];
   gpt: GptPass[];
   status: Status;
