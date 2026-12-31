@@ -145,6 +145,14 @@ mutation-test set *flags:
 mutation-compare set a b:
     bun scripts/milestone.ts mutation-compare "$1" "$2" "$3"
 
+# Write docs/pilot-report.md and docs/dated-views.md from committed state (the seed picks the ten sections to read).
+report *seed:
+    bun scripts/report.ts "$@"
+
+# Write and validate dist/ (SQLite and JSON) from committed section state. Only gpt_verified sections ship modern text.
+build:
+    bun scripts/build.ts
+
 # Browse ingested sections and triage the glossaries in a local page (http://127.0.0.1:4173).
 review-local book="John":
     bun scripts/review-local.ts "$1"

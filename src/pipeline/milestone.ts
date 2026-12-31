@@ -48,7 +48,10 @@ export function notReady(sections: SectionState[]): string[] {
   return sections.filter((s) => !SETTLED.has(s.status)).map((s) => `${s.id} (${s.status})`);
 }
 
-/** Sections GPT must check: agent_verified with no GPT pass on the current text. */
+/**
+ * Sections GPT must check. Every GPT result moves a section out of agent_verified, so the status
+ * alone decides, even when a flagged text came back unchanged.
+ */
 export function needsGpt(s: SectionState): boolean {
-  return s.status === "agent_verified" && !s.gpt.some((p) => p.text_hash === s.text_hash);
+  return s.status === "agent_verified";
 }

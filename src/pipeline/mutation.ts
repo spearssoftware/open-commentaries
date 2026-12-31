@@ -292,6 +292,7 @@ export function readResults(set: MutationSet, verifier: Verifier, root = ROOT): 
   if (!existsSync(dir)) return [];
   return readdirSync(dir)
     .filter((f) => f.endsWith(".json"))
+    .sort()
     .map((f) => JSON.parse(readFileSync(join(dir, f), "utf8")) as MutationResult);
 }
 

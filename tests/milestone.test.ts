@@ -67,6 +67,22 @@ describe("GPT milestone", () => {
     valid(s);
   });
 
+  test("a flagged text that comes back unchanged is sent to GPT again", () => {
+    const s = verifiedSection();
+    const flaggedHash = s.text_hash;
+    gpt(s, { 1: "weakened" });
+    expect(needsGpt(s)).toBe(false);
+    draft(s, s.modern_text ?? "");
+    recordCheck(s, checkerReply(s), ctx);
+    settle(s, limits, ctx.now);
+    expect(s.text_hash).toBe(flaggedHash);
+    expect(s.external_flags[0]?.status).toBe("open");
+    expect(needsGpt(s)).toBe(true);
+    expect(gpt(s)).toBe("gpt_verified");
+    expect(s.external_flags[0]?.status).toBe("closed");
+    valid(s);
+  });
+
   test("a new GPT idea joins the ledger; flags send the section back, then a pass closes them", () => {
     const s = verifiedSection();
     expect(gpt(s, {}, "missing")).toMatch(/gpt_flagged/);

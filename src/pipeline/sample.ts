@@ -5,7 +5,7 @@ import { ROOT } from "./roles.ts";
 import { bookSections, inChapters, parseChapters } from "./store.ts";
 
 /** A small seeded PRNG (mulberry32) so a sample can be reproduced from its seed. */
-function mulberry32(seed: number) {
+export function mulberry32(seed: number) {
   let a = seed >>> 0;
   return () => {
     a = (a + 0x6d2b79f5) >>> 0;
